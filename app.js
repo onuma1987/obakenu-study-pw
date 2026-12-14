@@ -5,7 +5,7 @@ let sample=[];
 function subjectQuestions(){const s=catalog.subjects.find(x=>x.name===subject);return (s?.units||[]).flatMap(u=>u.questions.map(q=>({...q,unitId:u.id,unitName:u.name})));}
 
 const messages=['一意専心 — 一つのことに集中して取り組もう！','初志貫徹 — 決めた目標を最後までやり抜こう！','七転八起 — 失敗しても、何度でも挑戦しよう！','日進月歩 — 少しずつでも、毎日成長していこう！','温故知新 — 復習から新しい発見を見つけよう！','切磋琢磨 — 努力を重ねて、さらに成長しよう！','千里の道も一歩から — まずは今日の一問から！'];
-let subject='理科',mode='all',index=0,selected=null,answers=[],activeQuestions=[],hintLevel=0,startedAt=0,elapsed=0,reviewQueue=[],currentRecord=null,settings={opening:true};
+let subject='理科',mode='all',index=0,selected=null,answerConfirmed=false,answers=[],activeQuestions=[],hintLevel=0,startedAt=0,elapsed=0,reviewQueue=[],currentRecord=null,settings={opening:true};
 let db;
 function updateConnection(){connection.textContent=navigator.onLine?'オンライン':'オフライン';}
 window.addEventListener('online',updateConnection);window.addEventListener('offline',updateConnection);updateConnection();
@@ -18,11 +18,91 @@ function add(store,value){return new Promise((res,rej)=>{const t=db.transaction(
 function esc(s){return String(s??'').replace(/[&<>\"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 function home(){const msg=messages[Math.floor(Math.random()*messages.length)];root.innerHTML=`<section class="home-screen"><div class="home-hero"><img src="assets/home-hero.png" alt="オバケーヌ Studyの学習風景"></div><div class="home-heading"><span>LEARNING MENU</span><h1>学習する教科</h1></div><div class="subjects">${[['理科','⚗️','SCIENCE'],['社会','🏛️','SOCIAL STUDIES'],['算数','📐','MATHEMATICS'],['国語','📚','JAPANESE']].map(([n,i,e])=>`<button class="subject" data-s="${n}"><span class="subject-icon">${i}</span><b>${n}</b><small>${e}</small><i>›</i></button>`).join('')}</div><div class="home-bottom"><div class="message"><img src="assets/message-icon.png" alt=""><div><b>TODAY'S MESSAGE</b><p>${msg}</p></div></div><div class="home-tools"><button class="tool-button" id="showHistory">▣　学習記録</button><button class="tool-button" id="settings">⚙　設定</button></div></div></section>`;root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;modes()});document.getElementById('showHistory').onclick=history;document.getElementById('settings').onclick=settingsPage;}
 function modes(){root.innerHTML=`<section class="panel mode-panel"><div class="screen-brand">オバケーヌ <em>Study</em></div><p class="eyebrow">${subject}</p><h1>学習モード</h1><p class="muted">取り組み方を選んでください。</p><div class="mode-list"><button class="mode" id="start"><span>📖</span><div><b>最初から</b><small>単元の問題を順番にすべて解く</small></div><i>›</i></button><button class="mode" id="random"><span>🔀</span><div><b>ランダム</b><small>最大10問。順番を入れ替えて出題</small></div><i>›</i></button><button class="mode" id="wrong"><span>🎯</span><div><b>間違えた問題だけ</b><small>これまでに間違えた問題を復習</small></div><i>›</i></button><button class="mode" id="check"><span>🧭</span><div><b>理解度確認</b><small>最大5問で理解度をチェック</small></div><i>›</i></button></div><div class="actions"><button class="secondary" id="back">教科選択に戻る</button></div></section>`;document.getElementById('start').onclick=()=>begin('all');document.getElementById('random').onclick=()=>begin('random');document.getElementById('wrong').onclick=()=>begin('wrong');document.getElementById('check').onclick=()=>begin('check');document.getElementById('back').onclick=home;}
-async function begin(which){mode=which;sample=subjectQuestions();if(!sample.length){alert('この教科には、まだ教材が登録されていません。教材データの移植後に利用できます。');return;}let stats=await getAll('questionStats');let wrongIds=new Set(stats.filter(s=>s.status==='wrong').map(s=>s.id));let qs=[...sample];if(which==='random')qs.sort((a,b)=>{const sa=stats.find(s=>s.id===statKey(a)),sb=stats.find(s=>s.id===statKey(b));const rank=s=>!s?2:s.status==='wrong'?0:s.mastered?3:1;return rank(sa)-rank(sb)||Math.random()-.5}).splice(0,10);else if(which==='wrong')qs=qs.filter(q=>wrongIds.has(statKey(q)));else if(which==='check')qs.sort(()=>Math.random()-.5).splice(5);if(!qs.length){alert('復習対象の問題はありません。');return}activeQuestions=qs;index=0;selected=null;answers=[];hintLevel=0;reviewQueue=[];startedAt=Date.now();elapsed=0;quiz();}
-function quiz(){const q=activeQuestions[index];root.innerHTML=`<section class="quiz-layout"><div class="quiz-main"><div class="q-meta"><span>${subject}　｜　問題 ${index+1} / ${activeQuestions.length}</span><span>正解 ${answers.filter((a,i)=>a===activeQuestions[i].a).length} 問</span></div><div class="progress"><span style="width:${((index+(selected!==null?1:0))/activeQuestions.length)*100}%"></span></div><h1 class="question">${esc(q.q)}</h1><div class="choices">${q.c.map((v,i)=>`<button class="choice ${selected===i?'selected':''} ${selected!==null&&i===q.a?'correct':''} ${selected===i&&selected!==q.a?'wrong':''}" data-choice="${i}" ${selected!==null?'disabled':''}><b>${String.fromCharCode(65+i)}</b>${esc(v)}${selected!==null&&i===q.a?'<strong>✓</strong>':''}</button>`).join('')}</div><div id="feedback">${selected!==null?`<div class="feedback ${selected===q.a?'good':'bad'}"><b>${selected===q.a?'正解！':'不正解'}</b>　${selected===q.a?'よくできました。':`正解は「${esc(q.c[q.a])}」です。`}<p>${esc(q.explain)}</p><small>重要ポイント：${esc(q.point)}</small></div>`:''}</div><div class="quiz-actions"><button class="secondary" id="exit">モード選択に戻る</button><button class="primary" id="next" ${selected===null?'disabled':''}>${index===activeQuestions.length-1?'結果を見る':'次の問題へ'}　›</button></div></div><aside class="hint-panel"><div><span class="eyebrow">HINT</span><h2>考えるヒント</h2><p>${hintLevel?q.hints[hintLevel-1]:'ヒントを使って考える方向をつかもう。'}</p></div><button class="secondary" id="hint1" ${hintLevel>=1?'disabled':''}>ヒント1を見る</button><button class="secondary" id="hint2" ${hintLevel>=2?'disabled':''}>ヒント2を見る</button><button class="secondary home-return" id="home">ホームへ戻る</button></aside></section>`;root.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{if(selected!==null)return;selected=Number(b.dataset.choice);quiz()});document.getElementById('hint1').onclick=()=>{hintLevel=Math.max(hintLevel,1);quiz()};document.getElementById('hint2').onclick=()=>{hintLevel=2;quiz()};document.getElementById('next').onclick=async()=>{if(selected===null)return;answers.push(selected);await updateQuestionStat(q,selected===q.a,hintLevel);if(index<activeQuestions.length-1){index++;selected=null;hintLevel=0;quiz()}else finish()};document.getElementById('exit').onclick=modes;document.getElementById('home').onclick=home;}
+async function begin(which){mode=which;sample=subjectQuestions();if(!sample.length){alert('この教科には、まだ教材が登録されていません。教材データの移植後に利用できます。');return;}let stats=await getAll('questionStats');let wrongIds=new Set(stats.filter(s=>s.status==='wrong').map(s=>s.id));let qs=[...sample];if(which==='random')qs.sort((a,b)=>{const sa=stats.find(s=>s.id===statKey(a)),sb=stats.find(s=>s.id===statKey(b));const rank=s=>!s?2:s.status==='wrong'?0:s.mastered?3:1;return rank(sa)-rank(sb)||Math.random()-.5}).splice(0,10);else if(which==='wrong')qs=qs.filter(q=>wrongIds.has(statKey(q)));else if(which==='check')qs.sort(()=>Math.random()-.5).splice(5);if(!qs.length){alert('復習対象の問題はありません。');return}activeQuestions=qs;index=0;selected=null;answerConfirmed=false;answers=[];hintLevel=0;reviewQueue=[];startedAt=Date.now();elapsed=0;quiz();}
+function normalizeText(v){
+ return String(v??'').normalize('NFKC').toLowerCase()
+ .replace(/[　\s、。，．・「」『』（）()［］\[\]{}:：;；!！?？]/g,'')
+ .replace(/[‐‑‒–—―ー]/g,'-')
+ .trim();
+}
+function getChoices(q){
+ return q.choices?.length?q.choices:(q.c||[]).map((text,i)=>({id:String(i),text}));
+}
+function correctIds(q){
+ if(q.correctChoiceIds?.length)return q.correctChoiceIds.map(String);
+ if(Number.isInteger(q.a))return [String(q.a)];
+ return [];
+}
+function isCorrect(q,answer){
+ if(q.type==='text'){
+  const accepted=q.acceptedAnswers||q.correctAnswers||[q.answer??''];
+  const actual=normalizeText(answer);
+  return accepted.some(x=>normalizeText(x)===actual);
+ }
+ const expected=correctIds(q).sort();
+ const actual=(Array.isArray(answer)?answer:[answer]).map(String).sort();
+ return expected.length===actual.length&&expected.every((v,i)=>v===actual[i]);
+}
+function answerLabel(q,answer){
+ if(q.type==='text')return String(answer??'');
+ const choices=getChoices(q);
+ return (Array.isArray(answer)?answer:[answer]).map(id=>choices.find(c=>String(c.id)===String(id))?.text||'').join('、');
+}
+function renderChoice(q,c,i){
+ const id=String(c.id??i), picked=Array.isArray(selected)?selected.includes(id):String(selected)===id;
+ const correct=selected!==null&&correctIds(q).includes(id);
+ return `<button class="choice ${picked?'selected':''} ${selected!==null&&correct?'correct':''} ${selected!==null&&picked&&!correct?'wrong':''}" data-choice="${esc(id)}" ${selected!==null?'disabled':''}><b>${String.fromCharCode(65+i)}</b>${esc(c.text)}${selected!==null&&correct?'<strong>✓</strong>':''}</button>`;
+}
+function quiz(){
+ const q=activeQuestions[index], choices=getChoices(q), isText=q.type==='text';
+ const explanation=q.explanation||{correctReason:q.explain||'',keyPoint:q.point||'',wrongReason:''};
+ const answered=answerConfirmed;
+ const correct=answered&&isCorrect(q,selected);
+ let answerUI=isText
+  ? `<input id="textAnswer" class="text-answer" type="text" autocomplete="off" placeholder="答えを入力" value="${esc(selected??'')}" ${answered?'disabled':''}>`
+  : `<div class="choices">${choices.map(renderChoice.bind(null,q)).join('')}</div>`;
+ root.innerHTML=`<section class="quiz-layout"><div class="quiz-main"><div class="q-meta"><span>${subject}　｜　問題 ${index+1} / ${activeQuestions.length}</span><span>正解 ${answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length} 問</span></div><div class="progress"><span style="width:${((index+(answered?1:0))/activeQuestions.length)*100}%"></span></div><h1 class="question">${esc(q.question||q.q)}</h1>${answerUI}
+ ${!answered&&isText?'<div class="quiz-actions"><span></span><button class="primary" id="submitText">回答を確定</button></div>':''}
+ <div id="feedback">${answered?`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p>${esc(correct?explanation.correctReason:(explanation.wrongReason||'正解を確認しましょう。'))}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||'')}</p>${!correct?`<p><b>正解：</b>${esc(answerLabel(q,correctIds(q)))}</p>`:''}</div>`:''}</div>
+ <div class="quiz-actions"><button class="secondary" id="exit">モード選択に戻る</button><button class="primary" id="next" ${!answered?'disabled':''}>${index===activeQuestions.length-1?'結果を見る':'次の問題へ'}　›</button></div></div>
+ <aside class="hint-panel"><div><span class="eyebrow">HINT</span><h2>考えるヒント</h2><p>${hintLevel?(q.hints||[])[hintLevel-1]||'この問題のヒントはありません。':'ヒントを使って考える方向をつかもう。'}</p></div><button class="secondary" id="hint1" ${hintLevel>=1||answered?'disabled':''}>ヒント1を見る</button><button class="secondary" id="hint2" ${hintLevel>=2||answered?'disabled':''}>ヒント2を見る</button><button class="secondary home-return" id="home">ホームへ戻る</button></aside></section>`;
+ if(!answered&&!isText){
+  root.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{
+   const id=b.dataset.choice;
+   if(q.type==='multiple'||q.type==='true_false_combo'){
+    selected=Array.isArray(selected)?selected:[];
+    selected=selected.includes(id)?selected.filter(x=>x!==id):[...selected,id];
+    quiz();
+   }else{selected=id;answerConfirmed=true;quiz();}
+  });
+  if(q.type==='multiple'||q.type==='true_false_combo'){
+   const old=document.getElementById('next');old.disabled=false;old.textContent='選択を確定　›';
+   old.onclick=()=>{if(!Array.isArray(selected)||!selected.length)return;answerConfirmed=true;quizConfirm();}
+  }
+ }
+ if(!answered&&isText)document.getElementById('submitText').onclick=()=>{const v=document.getElementById('textAnswer').value.trim();if(!v)return;selected=v;answerConfirmed=true;quiz()};
+ document.getElementById('hint1').onclick=()=>{hintLevel=Math.max(hintLevel,1);quiz()};
+ document.getElementById('hint2').onclick=()=>{hintLevel=2;quiz()};
+ document.getElementById('next').onclick=async()=>{if(selected===null)return;await advanceAnswer()};
+ document.getElementById('exit').onclick=modes;document.getElementById('home').onclick=home;
+}
+function quizConfirm(){answerConfirmed=true;const q=activeQuestions[index];const explanation=q.explanation||{};const correct=isCorrect(q,selected);root.querySelector('#feedback').innerHTML=`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p>${esc(correct?(explanation.correctReason||q.explain||''):(explanation.wrongReason||'正解を確認しましょう。'))}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||q.point||'')}</p>${!correct?`<p><b>正解：</b>${esc(answerLabel(q,correctIds(q)))}</p>`:''}</div>`;root.querySelectorAll('[data-choice]').forEach(b=>{b.disabled=true;if(correctIds(q).includes(b.dataset.choice))b.classList.add('correct');if((selected||[]).includes(b.dataset.choice)&&!correctIds(q).includes(b.dataset.choice))b.classList.add('wrong')});root.querySelector('#next').textContent=index===activeQuestions.length-1?'結果を見る　›':'次の問題へ　›';root.querySelector('#next').onclick=advanceAnswer;root.querySelector('#hint1').disabled=true;root.querySelector('#hint2').disabled=true;}
+async function advanceAnswer(){const q=activeQuestions[index];answers.push(selected);await updateQuestionStat(q,isCorrect(q,selected),hintLevel);if(index<activeQuestions.length-1){index++;selected=null;answerConfirmed=false;hintLevel=0;quiz()}else finish();}
 function statKey(q){return `${subject}::${q.unitId||'default'}::${q.id}`;}
-async function updateQuestionStat(q,correct,hints){const key=statKey(q);const old=await getOne('questionStats',key)||{id:key,questionId:q.id,subject,unitId:q.unitId||'default',attempts:0,correctStreak:0,mastered:false,status:'new',wrongCount:0};old.attempts++;old.correctStreak=correct?old.correctStreak+1:0;if(!correct){old.status='wrong';old.wrongCount++;old.mastered=false}else{old.status=old.correctStreak>=2?'mastered':'learning';old.mastered=old.correctStreak>=2}old.lastCorrect=correct;old.lastHintLevel=hints;old.updatedAt=new Date().toISOString();await put('questionStats',old)}
-async function finish(){const correct=answers.filter((a,i)=>a===activeQuestions[i].a).length;const score=Math.round(correct/activeQuestions.length*100);const duration=Math.max(1,Math.round((Date.now()-startedAt)/1000));const details=activeQuestions.map((q,i)=>({id:q.id,question:q.q,selected:q.c[answers[i]],correct:q.c[q.a],isCorrect:answers[i]===q.a}));const record={subject,unitId:activeQuestions[0]?.unitId||'default',unitName:activeQuestions[0]?.unitName||'教材未設定',mode,correct,total:activeQuestions.length,score,duration,details,date:new Date().toISOString()};await add('history',record);const stats=await getAll('questionStats');const mastered=stats.filter(s=>s.mastered).length;const wrong=stats.filter(s=>s.status==='wrong').length;root.innerHTML=`<section class="panel result-panel"><span class="eyebrow">STUDY RESULT</span><h1>学習結果</h1><p class="muted">${subject}　${modeLabel(mode)}</p><div class="score-main"><strong>${score}</strong><span>点</span></div><div class="result-grid"><div class="stat"><strong>${correct}</strong>正解</div><div class="stat"><strong>${activeQuestions.length-correct}</strong>不正解</div><div class="stat"><strong>${activeQuestions.length}</strong>出題数</div></div><div class="result-grid"><div class="stat"><strong>${mastered}</strong>習得済み</div><div class="stat"><strong>${wrong}</strong>復習必要</div><div class="stat"><strong>${Math.floor(duration/60)}:${String(duration%60).padStart(2,'0')}</strong>学習時間</div></div><p class="saved">✓ 学習記録を保存しました</p><div class="actions"><button class="secondary" id="tohome">ホームへ戻る</button><button class="secondary" id="wrongAgain">間違えた問題を復習</button><button class="primary" id="again">もう一度挑戦</button></div></section>`;document.getElementById('tohome').onclick=home;document.getElementById('again').onclick=()=>begin('all');document.getElementById('wrongAgain').onclick=()=>begin('wrong');}
+async function updateQuestionStat(q,correct,hints){
+ const key=statKey(q),old=await getOne('questionStats',key)||{id:key,questionId:q.id,subject,unitId:q.unitId||'default',attempts:0,correctStreak:0,mastered:false,status:'new',wrongCount:0};
+ old.attempts++;old.correctStreak=correct?old.correctStreak+1:0;
+ if(!correct){old.status='wrong';old.wrongCount++;old.mastered=false}else{old.status=old.correctStreak>=2?'mastered':'learning';old.mastered=old.correctStreak>=2}
+ old.lastCorrect=correct;old.lastHintLevel=hints;old.updatedAt=new Date().toISOString();await put('questionStats',old);
+}
+async function finish(){
+ const correct=answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length,score=Math.round(correct/activeQuestions.length*100),duration=Math.max(1,Math.round((Date.now()-startedAt)/1000));
+ const details=activeQuestions.map((q,i)=>({id:q.id,question:q.question||q.q,selected:answerLabel(q,answers[i]),correct:answerLabel(q,correctIds(q)),isCorrect:isCorrect(q,answers[i])}));
+ const record={subject,unitId:activeQuestions[0]?.unitId||'default',unitName:activeQuestions[0]?.unitName||'教材未設定',mode,correct,total:activeQuestions.length,score,duration,details,date:new Date().toISOString()};
+ await add('history',record);const stats=await getAll('questionStats'),mastered=stats.filter(s=>s.mastered).length,wrong=stats.filter(s=>s.status==='wrong').length;
+ root.innerHTML=`<section class="panel result-panel"><span class="eyebrow">STUDY RESULT</span><h1>学習結果</h1><p class="muted">${subject}　${modeLabel(mode)}</p><div class="score-main"><strong>${score}</strong><span>点</span></div><div class="result-grid"><div class="stat"><strong>${correct}</strong>正解</div><div class="stat"><strong>${activeQuestions.length-correct}</strong>不正解</div><div class="stat"><strong>${activeQuestions.length}</strong>出題数</div></div><div class="result-grid"><div class="stat"><strong>${mastered}</strong>習得済み</div><div class="stat"><strong>${wrong}</strong>復習必要</div><div class="stat"><strong>${Math.floor(duration/60)}:${String(duration%60).padStart(2,'0')}</strong>学習時間</div></div><p class="saved">✓ 学習記録を保存しました</p><div class="actions"><button class="secondary" id="tohome">ホームへ戻る</button><button class="secondary" id="wrongAgain">間違えた問題を復習</button><button class="primary" id="again">もう一度挑戦</button></div></section>`;
+ document.getElementById('tohome').onclick=home;document.getElementById('again').onclick=()=>begin('all');document.getElementById('wrongAgain').onclick=()=>begin('wrong');
+}
 function modeLabel(m){return ({all:'最初から',random:'ランダム',wrong:'間違えた問題だけ',check:'理解度確認'})[m]||m}
 async function history(){const rows=(await getAll('history')).sort((a,b)=>b.id-a.id);root.innerHTML=`<section class="panel history-panel"><span class="eyebrow">STUDY RECORD</span><h1>学習記録</h1><p class="muted">この端末に保存された学習履歴です。</p><div class="history-list">${rows.length?rows.map(r=>`<div class="history-item"><span>${new Date(r.date).toLocaleString('ja-JP')}　${esc(r.subject)}<small>　${modeLabel(r.mode||'all')}・${Math.floor((r.duration||0)/60)}分${(r.duration||0)%60}秒</small></span><b>${r.score}%（${r.correct}/${r.total}）</b></div>`).join(''):'<p class="muted">まだ記録がありません。</p>'}</div><div class="actions"><button class="primary" id="homeback">ホームへ戻る</button></div></section>`;document.getElementById('homeback').onclick=home;}
 async function settingsPage(){const s=await getOne('settings','opening');settings.opening=s?s.value:true;root.innerHTML=`<section class="panel"><span class="eyebrow">PARENT / APP SETTINGS</span><h1>設定</h1><p class="muted">起動時のオープニング動画</p><label class="setting-row"><span>オープニングを再生する</span><input type="checkbox" id="openingToggle" ${settings.opening?'checked':''}></label><p class="muted">iPadでは音声付き自動再生が制限される場合があります。音声が出ない場合は動画画面の「音声を再生」を押してください。</p><div class="actions"><button class="primary" id="settingsBack">ホームへ戻る</button></div></section>`;document.getElementById('openingToggle').onchange=async e=>{settings.opening=e.target.checked;await put('settings',{key:'opening',value:settings.opening})};document.getElementById('settingsBack').onclick=home;}
