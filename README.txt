@@ -18,3 +18,11 @@ V6 changes:
 - Added subject-level mastery/review status screen.
 - Retains existing IndexedDB database and stores; existing records are preserved.
 - Bone award fields (firstAttemptCorrect, hintUsed) are recorded for future reward implementation; bone display/award is not yet enabled.
+
+
+V7追加機能
+- 学習記録に単元名・学習モード・日時・正答率・学習時間を表示
+- 成績・学習分析画面を追加
+- 学習回数、解答数、総合正答率、累計学習時間を集計
+- 教科別正答率・習得済み問題数・累計学習時間を表示
+- 最近の学習履歴を最大10回表示
