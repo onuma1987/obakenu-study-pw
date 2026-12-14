@@ -27,3 +27,8 @@
 .report-bar i{display:block;height:100%;background:var(--gold);border-radius:8px}
 .report-recent{max-height:230px}
 @media(max-width:760px){.report-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.report-row-head{align-items:flex-start;flex-direction:column;gap:4px}.report-row-head span{text-align:left}.report-panel{padding:16px}}
+
+.bone-balance{display:flex;align-items:center;justify-content:center;gap:8px;padding:10px 14px;border:1px solid var(--gold);border-radius:12px;color:var(--gold);font-weight:800;background:#0b1c33}
+.bone-total{font-size:clamp(44px,6vw,72px);font-weight:900;color:var(--gold);text-align:center;margin:12px 0}
+.bone-total small{font-size:20px;margin-left:8px}
+.message small{display:block;color:var(--muted);font-size:11px;margin-top:4px}

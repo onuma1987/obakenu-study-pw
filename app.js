@@ -16,7 +16,7 @@ function getOne(store,key){return new Promise((res,rej)=>{const r=tx(store).get(
 function put(store,value){return new Promise((res,rej)=>{const t=db.transaction(store,'readwrite');t.objectStore(store).put(value);t.oncomplete=()=>res();t.onerror=()=>rej(t.error)})}
 function add(store,value){return new Promise((res,rej)=>{const t=db.transaction(store,'readwrite');t.objectStore(store).add(value);t.oncomplete=()=>res();t.onerror=()=>rej(t.error)})}
 function esc(s){return String(s??'').replace(/[&<>\"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
-function home(){const msg=messages[Math.floor(Math.random()*messages.length)];root.innerHTML=`<section class="home-screen"><div class="home-hero"><img src="assets/home-hero.png" alt="オバケーヌ Studyの学習風景"></div><div class="home-heading"><span>LEARNING MENU</span><h1>学習する教科</h1></div><div class="subjects">${[['理科','⚗️','SCIENCE'],['社会','🏛️','SOCIAL STUDIES'],['算数','📐','MATHEMATICS'],['国語','📚','JAPANESE']].map(([n,i,e])=>`<button class="subject" data-s="${n}"><span class="subject-icon">${i}</span><b>${n}</b><small>${e}</small><i>›</i></button>`).join('')}</div><div class="home-bottom"><div class="message"><img src="assets/message-icon.png" alt=""><div><b>TODAY'S MESSAGE</b><p>${msg}</p></div></div><div class="home-tools"><button class="tool-button" id="showHistory">▣　学習記録</button><button class="tool-button" id="showReport">▤　成績・分析</button><button class="tool-button" id="showProgress">✓　習得度・復習</button><button class="tool-button" id="settings">⚙　設定</button></div></div></section>`;root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;modes()});document.getElementById('showHistory').onclick=history;document.getElementById('showReport').onclick=reportPage;document.getElementById('showProgress').onclick=()=>progressPage();document.getElementById('settings').onclick=settingsPage;}
+function home(){const msg=messages[Math.floor(Math.random()*messages.length)];root.innerHTML=`<section class="home-screen"><div class="home-hero"><img src="assets/home-hero.png" alt="オバケーヌ Studyの学習風景"></div><div class="home-heading"><span>LEARNING MENU</span><h1>学習する教科</h1></div><div class="subjects">${[['理科','⚗️','SCIENCE'],['社会','🏛️','SOCIAL STUDIES'],['算数','📐','MATHEMATICS'],['国語','📚','JAPANESE']].map(([n,i,e])=>`<button class="subject" data-s="${n}"><span class="subject-icon">${i}</span><b>${n}</b><small>${e}</small><i>›</i></button>`).join('')}</div><div class="home-bottom"><div class="message"><img src="assets/message-icon.png" alt=""><div><b>今日のことば</b><p>${msg}</p><small>四字熟語・ことわざ</small></div></div><div class="home-tools"><div class="bone-balance">🦴 <span id="boneBalance">骨を確認中…</span></div><button class="tool-button" id="showBones">🦴　骨の記録</button><button class="tool-button" id="showHistory">▣　学習記録</button><button class="tool-button" id="showReport">▤　成績・分析</button><button class="tool-button" id="showProgress">✓　習得度・復習</button><button class="tool-button" id="settings">⚙　設定</button></div></div></section>`;root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;modes()});document.getElementById('showBones').onclick=bonePage;refreshBoneBalance();document.getElementById('showHistory').onclick=history;document.getElementById('showReport').onclick=reportPage;document.getElementById('showProgress').onclick=()=>progressPage();document.getElementById('settings').onclick=settingsPage;}
 function modes(){root.innerHTML=`<section class="panel mode-panel"><div class="screen-brand">オバケーヌ <em>Study</em></div><p class="eyebrow">${subject}</p><h1>学習モード</h1><p class="muted">取り組み方を選んでください。</p><div class="mode-list"><button class="mode" id="start"><span>📖</span><div><b>最初から</b><small>単元の問題を順番にすべて解く</small></div><i>›</i></button><button class="mode" id="random"><span>🔀</span><div><b>ランダム</b><small>最大10問。順番を入れ替えて出題</small></div><i>›</i></button><button class="mode" id="wrong"><span>🎯</span><div><b>間違えた問題だけ</b><small>これまでに間違えた問題を復習</small></div><i>›</i></button><button class="mode" id="check"><span>🧭</span><div><b>理解度確認</b><small>最大5問で理解度をチェック</small></div><i>›</i></button></div><div class="actions"><button class="secondary" id="back">教科選択に戻る</button></div></section>`;document.getElementById('start').onclick=()=>begin('all');document.getElementById('random').onclick=()=>begin('random');document.getElementById('wrong').onclick=()=>begin('wrong');document.getElementById('check').onclick=()=>begin('check');document.getElementById('back').onclick=home;}
 async function begin(which){mode=which;sample=subjectQuestions();if(!sample.length){alert('この教科には、まだ教材が登録されていません。教材データの移植後に利用できます。');return;}let stats=await getAll('questionStats');let wrongIds=new Set(stats.filter(s=>s.status==='wrong').map(s=>s.id));let qs=[...sample];if(which==='random')qs.sort((a,b)=>{const sa=stats.find(s=>s.id===statKey(a)),sb=stats.find(s=>s.id===statKey(b));return reviewRank(sa)-reviewRank(sb)||Math.random()-.5}).splice(0,10);else if(which==='wrong')qs=qs.filter(q=>wrongIds.has(statKey(q)));else if(which==='check')qs.sort(()=>Math.random()-.5).splice(5);if(!qs.length){alert('復習対象の問題はありません。');return}activeQuestions=qs;index=0;selected=null;answerConfirmed=false;answers=[];hintLevel=0;reviewQueue=[];startedAt=Date.now();elapsed=0;quiz();}
 function normalizeText(v){
@@ -87,7 +87,39 @@ function quiz(){
  document.getElementById('exit').onclick=modes;document.getElementById('home').onclick=home;
 }
 function quizConfirm(){answerConfirmed=true;const q=activeQuestions[index];const explanation=q.explanation||{};const correct=isCorrect(q,selected);root.querySelector('#feedback').innerHTML=`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p>${esc(correct?(explanation.correctReason||q.explain||''):(explanation.wrongReason||'正解を確認しましょう。'))}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||q.point||'')}</p>${!correct?`<p><b>正解：</b>${esc(answerLabel(q,correctIds(q)))}</p>`:''}</div>`;root.querySelectorAll('[data-choice]').forEach(b=>{b.disabled=true;if(correctIds(q).includes(b.dataset.choice))b.classList.add('correct');if((selected||[]).includes(b.dataset.choice)&&!correctIds(q).includes(b.dataset.choice))b.classList.add('wrong')});root.querySelector('#next').textContent=index===activeQuestions.length-1?'結果を見る　›':'次の問題へ　›';root.querySelector('#next').onclick=advanceAnswer;root.querySelector('#hint1').disabled=true;root.querySelector('#hint2').disabled=true;}
-async function advanceAnswer(){const q=activeQuestions[index];answers.push(selected);await updateQuestionStat(q,isCorrect(q,selected),hintLevel);if(index<activeQuestions.length-1){index++;selected=null;answerConfirmed=false;hintLevel=0;quiz()}else finish();}
+
+// Bone reward ledger. Daily ordinary-learning cap is provisionally set to 10;
+// bonus rewards are kept separate for future unit/period completion features.
+const DAILY_BONE_CAP=10;
+function localDateKey(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
+async function getBoneLedger(){return await getOne('settings','boneLedger')||{key:'boneLedger',balance:0,entries:[],daily:{}}}
+async function refreshBoneBalance(){
+ const el=document.getElementById('boneBalance');if(!el)return;
+ const ledger=await getBoneLedger();el.textContent=`${ledger.balance||0}本`;
+}
+async function awardBoneIfEligible(q,correct,hints){
+ if(!correct||hints>0)return false;
+ const key=statKey(q),old=await getOne('questionStats',key);
+ // Only the first-ever answer to this question can earn an ordinary bone.
+ if(old&&old.attempts>0)return false;
+ const ledger=await getBoneLedger(),day=localDateKey();
+ ledger.daily=ledger.daily||{};
+ const today=ledger.daily[day]||0;
+ if(today>=DAILY_BONE_CAP)return false;
+ ledger.balance=(ledger.balance||0)+1;
+ ledger.daily[day]=today+1;
+ ledger.entries=ledger.entries||[];
+ ledger.entries.push({type:'ordinary',amount:1,questionId:q.id,subject,unitId:q.unitId||'default',date:new Date().toISOString(),dateKey:day,reason:'初回回答で正解・ヒント未使用'});
+ await put('settings',ledger);
+ return true;
+}
+async function bonePage(){
+ const ledger=await getBoneLedger(),entries=[...(ledger.entries||[])].sort((x,y)=>new Date(y.date)-new Date(x.date));
+ const daily=ledger.daily||{},today=daily[localDateKey()]||0;
+ root.innerHTML=`<section class="panel history-panel"><span class="eyebrow">GAUSS / BONE COLLECTION</span><h1>骨の記録 🦴</h1><div class="bone-total">${ledger.balance||0}<small>本</small></div><p class="muted">通常学習で初回回答時に正解し、ヒントを使っていない問題が獲得対象です。</p><p class="muted">本日の通常獲得：${today}/${DAILY_BONE_CAP}本</p><div class="history-list">${entries.length?entries.map(e=>`<div class="history-item"><span>${new Date(e.date).toLocaleString('ja-JP')}<small>${esc(e.subject||'')}　${esc(e.reason||'')}</small></span><b>+${e.amount||1}本</b></div>`).join(''):'<p class="muted">まだ骨の獲得記録はありません。</p>'}</div><div class="actions"><button class="primary" id="boneBack">ホームへ戻る</button></div></section>`;
+ document.getElementById('boneBack').onclick=home;
+}
+async function advanceAnswer(){const q=activeQuestions[index];answers.push(selected);await awardBoneIfEligible(q,isCorrect(q,selected),hintLevel);await updateQuestionStat(q,isCorrect(q,selected),hintLevel);if(index<activeQuestions.length-1){index++;selected=null;answerConfirmed=false;hintLevel=0;quiz()}else finish();}
 function statKey(q){return `${subject}::${q.unitId||'default'}::${q.id}`;}
 async function updateQuestionStat(q,correct,hints){
  const key=statKey(q),old=await getOne('questionStats',key)||{id:key,questionId:q.id,subject,unitId:q.unitId||'default',attempts:0,correctStreak:0,mastered:false,status:'new',wrongCount:0,correctVariantIds:[]};
