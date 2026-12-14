@@ -32,3 +32,59 @@
 .bone-total{font-size:clamp(44px,6vw,72px);font-weight:900;color:var(--gold);text-align:center;margin:12px 0}
 .bone-total small{font-size:20px;margin-left:8px}
 .message small{display:block;color:var(--muted);font-size:11px;margin-top:4px}
+
+/* V9: compact, balanced home dashboard; fit the full menu in one viewport */
+.home-screen{
+  height:100%;
+  min-height:0;
+  display:grid;
+  grid-template-rows:minmax(110px,18vh) auto auto minmax(0,1fr);
+  gap:clamp(7px,1.1vh,12px);
+  justify-content:stretch;
+  overflow:hidden;
+}
+.home-hero{height:100%;min-height:0;border-radius:16px}
+.home-heading{align-self:center}
+.home-heading h1{font-size:clamp(21px,2.2vw,30px);margin:2px 0 0}
+.subjects{gap:clamp(8px,1vw,12px)}
+.subject{min-height:clamp(82px,13vh,124px);padding:8px}
+.home-bottom{
+  min-height:0;
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  grid-template-rows:auto 1fr;
+  gap:8px;
+}
+.message{min-height:66px;padding:7px 12px;gap:12px}
+.message img{width:48px;height:48px}
+.message p{font-size:clamp(12px,1.05vw,14px);margin:2px 0}
+.home-tools{
+  min-height:0;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  grid-template-rows:repeat(2,minmax(42px,1fr));
+  gap:8px;
+}
+.bone-balance,.tool-button{
+  min-width:0;
+  min-height:42px;
+  width:100%;
+  padding:8px 10px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  font-size:clamp(12px,1.05vw,15px);
+  border-radius:11px;
+}
+.bone-balance{font-size:clamp(14px,1.25vw,17px)}
+@media(max-width:760px){
+ .home-screen{height:auto;min-height:100%;overflow:visible;display:flex;gap:10px;justify-content:flex-start}
+ .home-hero{height:clamp(105px,19vh,165px);flex:none}
+ .home-heading{flex:none}
+ .subjects{flex:none;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .home-bottom{display:flex;flex-direction:column;flex:none}
+ .message{min-height:64px}
+ .home-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}
+ .bone-balance,.tool-button{min-height:48px}
+}
