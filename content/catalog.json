@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "4.0.0",
+  "subjects": [
+    {
+      "id": "science",
+      "name": "理科",
+      "units": [
+        {
+          "id": "science-demo",
+          "name": "動作確認用サンプル",
+          "lessonNumber": 0,
+          "sourceStatus": "demo",
+          "questions": [
+            {
+              "id": "sample-001",
+              "type": "single",
+              "question": "日本で一番高い山は？",
+              "choices": [
+                {
+                  "id": "a",
+                  "text": "北岳"
+                },
+                {
+                  "id": "b",
+                  "text": "富士山"
+                },
+                {
+                  "id": "c",
+                  "text": "槍ヶ岳"
+                },
+                {
+                  "id": "d",
+                  "text": "奥穂高岳"
+                }
+              ],
+              "correctChoiceIds": [
+                "b"
+              ],
+              "hints": [
+                "日本の中央部にある山です。",
+                "標高が3,000mを超える山の中で最も高い山です。"
+              ],
+              "explanation": {
+                "correctReason": "富士山は標高3,776mで、日本で最も高い山です。",
+                "keyPoint": "日本の最高峰は富士山。",
+                "wrongReason": "ほかの選択肢はいずれも高い山ですが、日本の最高峰ではありません。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "q": "日本で一番高い山は？",
+              "c": [
+                "北岳",
+                "富士山",
+                "槍ヶ岳",
+                "奥穂高岳"
+              ],
+              "a": 1,
+              "explain": "富士山は標高3,776mで、日本で最も高い山です。",
+              "point": "日本の最高峰は富士山。"
+            },
+            {
+              "id": "sample-002",
+              "type": "single",
+              "question": "水が氷になる温度は？（標準的な気圧）",
+              "choices": [
+                {
+                  "id": "a",
+                  "text": "0℃"
+                },
+                {
+                  "id": "b",
+                  "text": "10℃"
+                },
+                {
+                  "id": "c",
+                  "text": "50℃"
+                },
+                {
+                  "id": "d",
+                  "text": "100℃"
+                }
+              ],
+              "correctChoiceIds": [
+                "a"
+              ],
+              "hints": [
+                "水が凍り始める温度を思い出そう。",
+                "水の融点・凝固点は同じ温度です。"
+              ],
+              "explanation": {
+                "correctReason": "標準的な気圧では、水は0℃で凍り始めます。",
+                "keyPoint": "水の融点・凝固点は0℃。",
+                "wrongReason": "10℃・50℃・100℃はいずれも標準気圧で水が凍る温度ではありません。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "q": "水が氷になる温度は？（標準的な気圧）",
+              "c": [
+                "0℃",
+                "10℃",
+                "50℃",
+                "100℃"
+              ],
+              "a": 0,
+              "explain": "標準的な気圧では、水は0℃で凍り始めます。",
+              "point": "水の融点・凝固点は0℃。"
+            },
+            {
+              "id": "sample-003",
+              "type": "single",
+              "question": "地球が太陽のまわりを回ることを何という？",
+              "choices": [
+                {
+                  "id": "a",
+                  "text": "自転"
+                },
+                {
+                  "id": "b",
+                  "text": "公転"
+                },
+                {
+                  "id": "c",
+                  "text": "回転"
+                },
+                {
+                  "id": "d",
+                  "text": "移動"
+                }
+              ],
+              "correctChoiceIds": [
+                "b"
+              ],
+              "hints": [
+                "地球自身が回る動きと区別しよう。",
+                "太陽の周りを一定の周期で回る運動です。"
+              ],
+              "explanation": {
+                "correctReason": "地球が太陽の周りを回る運動を公転といいます。",
+                "keyPoint": "太陽の周り＝公転／地軸を中心＝自転。",
+                "wrongReason": "自転は地球自身が地軸を中心に回る運動です。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "q": "地球が太陽のまわりを回ることを何という？",
+              "c": [
+                "自転",
+                "公転",
+                "回転",
+                "移動"
+              ],
+              "a": 1,
+              "explain": "地球が太陽の周りを回る運動を公転といいます。",
+              "point": "太陽の周り＝公転／地軸を中心＝自転。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "name": "社会",
+      "units": []
+    },
+    {
+      "id": "math",
+      "name": "算数",
+      "units": []
+    },
+    {
+      "id": "japanese",
+      "name": "国語",
+      "units": []
+    }
+  ],
+  "questionSchema": {
+    "required": [
+      "id",
+      "type",
+      "question",
+      "choices",
+      "correctChoiceIds",
+      "hints",
+      "explanation",
+      "difficulty",
+      "important"
+    ],
+    "types": [
+      "single",
+      "multiple",
+      "true_false_combo",
+      "text"
+    ],
+    "difficulty": [
+      "basic",
+      "applied",
+      "advanced"
+    ],
+    "rules": {
+      "questionId": "同一問題の表現・解説・ヒント修正では維持。正解・問う知識・条件の大幅変更では新規ID",
+      "multipleChoice": "複数選択はcorrectChoiceIdsの完全一致で採点",
+      "hints": "2段階。正解そのものは表示しない",
+      "explanation": [
+        "correctReason",
+        "keyPoint",
+        "wrongReason"
+      ]
+    }
+  }
+}
