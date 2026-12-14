@@ -16,9 +16,9 @@ function getOne(store,key){return new Promise((res,rej)=>{const r=tx(store).get(
 function put(store,value){return new Promise((res,rej)=>{const t=db.transaction(store,'readwrite');t.objectStore(store).put(value);t.oncomplete=()=>res();t.onerror=()=>rej(t.error)})}
 function add(store,value){return new Promise((res,rej)=>{const t=db.transaction(store,'readwrite');t.objectStore(store).add(value);t.oncomplete=()=>res();t.onerror=()=>rej(t.error)})}
 function esc(s){return String(s??'').replace(/[&<>\"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
-function home(){const msg=messages[Math.floor(Math.random()*messages.length)];root.innerHTML=`<section class="home-screen"><div class="home-hero"><img src="assets/home-hero.png" alt="オバケーヌ Studyの学習風景"></div><div class="home-heading"><span>LEARNING MENU</span><h1>学習する教科</h1></div><div class="subjects">${[['理科','⚗️','SCIENCE'],['社会','🏛️','SOCIAL STUDIES'],['算数','📐','MATHEMATICS'],['国語','📚','JAPANESE']].map(([n,i,e])=>`<button class="subject" data-s="${n}"><span class="subject-icon">${i}</span><b>${n}</b><small>${e}</small><i>›</i></button>`).join('')}</div><div class="home-bottom"><div class="message"><img src="assets/message-icon.png" alt=""><div><b>TODAY'S MESSAGE</b><p>${msg}</p></div></div><div class="home-tools"><button class="tool-button" id="showHistory">▣　学習記録</button><button class="tool-button" id="settings">⚙　設定</button></div></div></section>`;root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;modes()});document.getElementById('showHistory').onclick=history;document.getElementById('settings').onclick=settingsPage;}
+function home(){const msg=messages[Math.floor(Math.random()*messages.length)];root.innerHTML=`<section class="home-screen"><div class="home-hero"><img src="assets/home-hero.png" alt="オバケーヌ Studyの学習風景"></div><div class="home-heading"><span>LEARNING MENU</span><h1>学習する教科</h1></div><div class="subjects">${[['理科','⚗️','SCIENCE'],['社会','🏛️','SOCIAL STUDIES'],['算数','📐','MATHEMATICS'],['国語','📚','JAPANESE']].map(([n,i,e])=>`<button class="subject" data-s="${n}"><span class="subject-icon">${i}</span><b>${n}</b><small>${e}</small><i>›</i></button>`).join('')}</div><div class="home-bottom"><div class="message"><img src="assets/message-icon.png" alt=""><div><b>TODAY'S MESSAGE</b><p>${msg}</p></div></div><div class="home-tools"><button class="tool-button" id="showHistory">▣　学習記録</button><button class="tool-button" id="showProgress">✓　習得度・復習</button><button class="tool-button" id="settings">⚙　設定</button></div></div></section>`;root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;modes()});document.getElementById('showHistory').onclick=history;document.getElementById('showProgress').onclick=()=>progressPage();document.getElementById('settings').onclick=settingsPage;}
 function modes(){root.innerHTML=`<section class="panel mode-panel"><div class="screen-brand">オバケーヌ <em>Study</em></div><p class="eyebrow">${subject}</p><h1>学習モード</h1><p class="muted">取り組み方を選んでください。</p><div class="mode-list"><button class="mode" id="start"><span>📖</span><div><b>最初から</b><small>単元の問題を順番にすべて解く</small></div><i>›</i></button><button class="mode" id="random"><span>🔀</span><div><b>ランダム</b><small>最大10問。順番を入れ替えて出題</small></div><i>›</i></button><button class="mode" id="wrong"><span>🎯</span><div><b>間違えた問題だけ</b><small>これまでに間違えた問題を復習</small></div><i>›</i></button><button class="mode" id="check"><span>🧭</span><div><b>理解度確認</b><small>最大5問で理解度をチェック</small></div><i>›</i></button></div><div class="actions"><button class="secondary" id="back">教科選択に戻る</button></div></section>`;document.getElementById('start').onclick=()=>begin('all');document.getElementById('random').onclick=()=>begin('random');document.getElementById('wrong').onclick=()=>begin('wrong');document.getElementById('check').onclick=()=>begin('check');document.getElementById('back').onclick=home;}
-async function begin(which){mode=which;sample=subjectQuestions();if(!sample.length){alert('この教科には、まだ教材が登録されていません。教材データの移植後に利用できます。');return;}let stats=await getAll('questionStats');let wrongIds=new Set(stats.filter(s=>s.status==='wrong').map(s=>s.id));let qs=[...sample];if(which==='random')qs.sort((a,b)=>{const sa=stats.find(s=>s.id===statKey(a)),sb=stats.find(s=>s.id===statKey(b));const rank=s=>!s?2:s.status==='wrong'?0:s.mastered?3:1;return rank(sa)-rank(sb)||Math.random()-.5}).splice(0,10);else if(which==='wrong')qs=qs.filter(q=>wrongIds.has(statKey(q)));else if(which==='check')qs.sort(()=>Math.random()-.5).splice(5);if(!qs.length){alert('復習対象の問題はありません。');return}activeQuestions=qs;index=0;selected=null;answerConfirmed=false;answers=[];hintLevel=0;reviewQueue=[];startedAt=Date.now();elapsed=0;quiz();}
+async function begin(which){mode=which;sample=subjectQuestions();if(!sample.length){alert('この教科には、まだ教材が登録されていません。教材データの移植後に利用できます。');return;}let stats=await getAll('questionStats');let wrongIds=new Set(stats.filter(s=>s.status==='wrong').map(s=>s.id));let qs=[...sample];if(which==='random')qs.sort((a,b)=>{const sa=stats.find(s=>s.id===statKey(a)),sb=stats.find(s=>s.id===statKey(b));return reviewRank(sa)-reviewRank(sb)||Math.random()-.5}).splice(0,10);else if(which==='wrong')qs=qs.filter(q=>wrongIds.has(statKey(q)));else if(which==='check')qs.sort(()=>Math.random()-.5).splice(5);if(!qs.length){alert('復習対象の問題はありません。');return}activeQuestions=qs;index=0;selected=null;answerConfirmed=false;answers=[];hintLevel=0;reviewQueue=[];startedAt=Date.now();elapsed=0;quiz();}
 function normalizeText(v){
  return String(v??'').normalize('NFKC').toLowerCase()
  .replace(/[　\s、。，．・「」『』（）()［］\[\]{}:：;；!！?？]/g,'')
@@ -90,10 +90,27 @@ function quizConfirm(){answerConfirmed=true;const q=activeQuestions[index];const
 async function advanceAnswer(){const q=activeQuestions[index];answers.push(selected);await updateQuestionStat(q,isCorrect(q,selected),hintLevel);if(index<activeQuestions.length-1){index++;selected=null;answerConfirmed=false;hintLevel=0;quiz()}else finish();}
 function statKey(q){return `${subject}::${q.unitId||'default'}::${q.id}`;}
 async function updateQuestionStat(q,correct,hints){
- const key=statKey(q),old=await getOne('questionStats',key)||{id:key,questionId:q.id,subject,unitId:q.unitId||'default',attempts:0,correctStreak:0,mastered:false,status:'new',wrongCount:0};
- old.attempts++;old.correctStreak=correct?old.correctStreak+1:0;
- if(!correct){old.status='wrong';old.wrongCount++;old.mastered=false}else{old.status=old.correctStreak>=2?'mastered':'learning';old.mastered=old.correctStreak>=2}
- old.lastCorrect=correct;old.lastHintLevel=hints;old.updatedAt=new Date().toISOString();await put('questionStats',old);
+ const key=statKey(q),old=await getOne('questionStats',key)||{id:key,questionId:q.id,subject,unitId:q.unitId||'default',attempts:0,correctStreak:0,mastered:false,status:'new',wrongCount:0,correctVariantIds:[]};
+ const variantId=String(q.wordingVariantId||q.variantId||q.id);
+ old.attempts++;
+ old.lastCorrect=correct;
+ old.lastHintLevel=hints;
+ old.updatedAt=new Date().toISOString();
+ if(!correct){
+  old.status='wrong';old.wrongCount++;old.mastered=false;old.correctStreak=0;old.correctVariantIds=[];
+ }else{
+  old.correctVariantIds=Array.isArray(old.correctVariantIds)?old.correctVariantIds:[];
+  if(!old.correctVariantIds.includes(variantId))old.correctVariantIds.push(variantId);
+  old.correctStreak=old.correctVariantIds.length;
+  // 習得には異なる聞き方（wordingVariantId / variantId）の2種類での正解が必要。
+  old.mastered=old.correctVariantIds.length>=2;
+  old.status=old.mastered?'mastered':'learning';
+  if(old.mastered)old.masteredAt=new Date().toISOString();
+ }
+ // 骨の獲得判定に必要な情報だけを保存。実際の骨付与は後続バージョンで実装。
+ old.firstAttemptCorrect=old.firstAttemptCorrect===undefined?Boolean(correct):old.firstAttemptCorrect;
+ old.hintUsed=Boolean(old.hintUsed||hints>0);
+ await put('questionStats',old);
 }
 async function finish(){
  const correct=answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length,score=Math.round(correct/activeQuestions.length*100),duration=Math.max(1,Math.round((Date.now()-startedAt)/1000));
@@ -104,6 +121,28 @@ async function finish(){
  document.getElementById('tohome').onclick=home;document.getElementById('again').onclick=()=>begin('all');document.getElementById('wrongAgain').onclick=()=>begin('wrong');
 }
 function modeLabel(m){return ({all:'最初から',random:'ランダム',wrong:'間違えた問題だけ',check:'理解度確認'})[m]||m}
+
+function reviewRank(stat){
+ if(!stat)return 2;                 // 未挑戦
+ if(stat.status==='wrong')return 0; // 繰り返し間違い・誤答あり
+ if(!stat.mastered)return 1;        // 学習中
+ return 3;                          // 習得済み
+}
+async function learningProgress(){
+ const stats=await getAll('questionStats');
+ const total=subjectQuestions().length;
+ const mastered=stats.filter(x=>x.subject===subject&&x.mastered).length;
+ const wrong=stats.filter(x=>x.subject===subject&&x.status==='wrong').length;
+ const learning=stats.filter(x=>x.subject===subject&&x.status==='learning').length;
+ return {total,mastered,wrong,learning,untouched:Math.max(0,total-new Set(stats.filter(x=>x.subject===subject).map(x=>x.questionId)).size)};
+}
+async function progressPage(){
+ const stats=(await getAll('questionStats')).filter(x=>x.subject===subject);
+ const qs=subjectQuestions();
+ const rows=qs.map((q,i)=>{const st=stats.find(x=>x.id===statKey(q));const label=!st?'未挑戦':st.mastered?'習得済み':st.status==='wrong'?'間違いあり':'学習中';const cls=!st?'new':st.mastered?'mastered':st.status==='wrong'?'wrong':'learning';return `<div class="progress-row"><span>${i+1}. ${esc(q.question||q.q)}</span><b class="${cls}">${label}</b><small>解答 ${st?.attempts||0}回／誤答 ${st?.wrongCount||0}回</small></div>`}).join('');
+ root.innerHTML=`<section class="panel history-panel"><span class="eyebrow">MASTERY & REVIEW</span><h1>習得度・復習状況</h1><p class="muted">${subject}の問題別状態です。習得済みは異なる聞き方で2回正解した問題です。</p><div class="progress-list">${rows||'<p class="muted">この教科には教材がありません。</p>'}</div><div class="actions"><button class="primary" id="progressBack">ホームへ戻る</button></div></section>`;
+ document.getElementById('progressBack').onclick=home;
+}
 async function history(){const rows=(await getAll('history')).sort((a,b)=>b.id-a.id);root.innerHTML=`<section class="panel history-panel"><span class="eyebrow">STUDY RECORD</span><h1>学習記録</h1><p class="muted">この端末に保存された学習履歴です。</p><div class="history-list">${rows.length?rows.map(r=>`<div class="history-item"><span>${new Date(r.date).toLocaleString('ja-JP')}　${esc(r.subject)}<small>　${modeLabel(r.mode||'all')}・${Math.floor((r.duration||0)/60)}分${(r.duration||0)%60}秒</small></span><b>${r.score}%（${r.correct}/${r.total}）</b></div>`).join(''):'<p class="muted">まだ記録がありません。</p>'}</div><div class="actions"><button class="primary" id="homeback">ホームへ戻る</button></div></section>`;document.getElementById('homeback').onclick=home;}
 async function settingsPage(){const s=await getOne('settings','opening');settings.opening=s?s.value:true;root.innerHTML=`<section class="panel"><span class="eyebrow">PARENT / APP SETTINGS</span><h1>設定</h1><p class="muted">起動時のオープニング動画</p><label class="setting-row"><span>オープニングを再生する</span><input type="checkbox" id="openingToggle" ${settings.opening?'checked':''}></label><p class="muted">iPadでは音声付き自動再生が制限される場合があります。音声が出ない場合は動画画面の「音声を再生」を押してください。</p><div class="actions"><button class="primary" id="settingsBack">ホームへ戻る</button></div></section>`;document.getElementById('openingToggle').onchange=async e=>{settings.opening=e.target.checked;await put('settings',{key:'opening',value:settings.opening})};document.getElementById('settingsBack').onclick=home;}
 async function opening(){const s=await getOne('settings','opening');if(s&&s.value===false){home();return}root.innerHTML=`<section class="opening-screen"><video id="openingVideo" playsinline webkit-playsinline autoplay muted preload="auto"><source src="assets/opening.mp4" type="video/mp4"></video><div class="opening-controls"><button id="sound">🔊 音声を再生</button><button id="skip">スキップ</button></div></section>`;const v=document.getElementById('openingVideo');let done=false;const finish=()=>{if(done)return;done=true;home()};v.onended=finish;v.onerror=finish;const timer=setTimeout(finish,6000);document.getElementById('skip').onclick=()=>{clearTimeout(timer);finish()};document.getElementById('sound').onclick=async()=>{try{v.muted=false;v.currentTime=0;await v.play();document.getElementById('sound').textContent='音声再生中'}catch(e){document.getElementById('sound').textContent='音声を再生できません'}};v.play().catch(()=>{});}

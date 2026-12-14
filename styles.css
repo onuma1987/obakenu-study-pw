@@ -8,3 +8,6 @@
 @media(max-width:760px){.mode-list{grid-template-columns:1fr}.opening-controls{left:12px;right:12px;justify-content:space-between}.result-panel{overflow:auto;justify-content:flex-start}}
 
 .text-answer{width:100%;padding:16px;border:1px solid var(--gold);border-radius:12px;background:var(--panel2);color:var(--cream);font:inherit;font-size:20px;margin:10px 0}
+
+.progress-list{display:grid;gap:8px;overflow:auto;margin:14px 0}.progress-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 14px;align-items:center;padding:12px 14px;background:#0b1c33;border-radius:10px}.progress-row span{font-weight:600}.progress-row b{font-size:13px}.progress-row small{grid-column:1/-1;color:var(--muted)}.progress-row .new{color:#aeb9c8}.progress-row .learning{color:#e5c77e}.progress-row .wrong{color:#e58d8d}.progress-row .mastered{color:#91d0a5}
+.home-tools{flex-wrap:wrap}

@@ -11,3 +11,10 @@ V4を基準に、問題形式別の回答・採点処理を拡張した版です
 ヒントは hints 配列の1・2段階を表示します。
 教材は content/catalog.json に登録してください。
 現行サンプル教材は理科の動作確認用3問のみです。
+
+V6 changes:
+- Question mastery tracking requires correct answers on two distinct wording variants (wordingVariantId or variantId).
+- Random mode prioritizes wrong, learning, untouched, then mastered questions.
+- Added subject-level mastery/review status screen.
+- Retains existing IndexedDB database and stores; existing records are preserved.
+- Bone award fields (firstAttemptCorrect, hintUsed) are recorded for future reward implementation; bone display/award is not yet enabled.
