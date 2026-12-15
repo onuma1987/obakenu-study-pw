@@ -1,157 +1,530 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "4.0.0",
+  "contentVersion": "18.0.0",
   "subjects": [
     {
       "id": "science",
       "name": "理科",
       "units": [
         {
-          "id": "science-demo",
-          "name": "動作確認用サンプル",
-          "lessonNumber": 0,
-          "sourceStatus": "demo",
+          "id": "science-16-electricity-magnetism",
+          "name": "第16回 電流と磁界",
+          "lessonNumber": 16,
+          "sourceStatus": "official",
+          "source": "理科_第16回_電流と磁界_V1.html／予習シリーズ理科5年下・第16回",
           "questions": [
             {
-              "id": "sample-001",
-              "type": "single",
-              "question": "日本で一番高い山は？",
-              "choices": [
-                {
-                  "id": "a",
-                  "text": "北岳"
-                },
-                {
-                  "id": "b",
-                  "text": "富士山"
-                },
-                {
-                  "id": "c",
-                  "text": "槍ヶ岳"
-                },
-                {
-                  "id": "d",
-                  "text": "奥穂高岳"
-                }
+              "id": "sci16-q01",
+              "type": "text",
+              "question": "図1のA・Bのように、南北方向に置いた導線の真下に方位磁針を置き、電流を流しました。A・Bの方位磁針のN極は、それぞれ東西のどちらにふれますか。「A：西、B：東」のように答えなさい。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "a西b東",
+                "a:西,b:東",
+                "a西、b東",
+                "西東",
+                "a西b東"
               ],
-              "correctChoiceIds": [
-                "b"
-              ],
+              "answer": "A：西、B：東",
               "hints": [
-                "日本の中央部にある山です。",
-                "標高が3,000mを超える山の中で最も高い山です。"
+                "電流の向きが反対になると、磁界の向きも反対になります。"
               ],
               "explanation": {
-                "correctReason": "富士山は標高3,776mで、日本で最も高い山です。",
-                "keyPoint": "日本の最高峰は富士山。",
-                "wrongReason": "ほかの選択肢はいずれも高い山ですが、日本の最高峰ではありません。"
+                "correctReason": "解答資料の第16回・問1では、Aは西、Bは東です。",
+                "keyPoint": "方位磁針と電流",
+                "wrongReason": ""
               },
               "difficulty": "basic",
               "important": false,
-              "q": "日本で一番高い山は？",
-              "c": [
-                "北岳",
-                "富士山",
-                "槍ヶ岳",
-                "奥穂高岳"
-              ],
-              "a": 1,
-              "explain": "富士山は標高3,776mで、日本で最も高い山です。",
-              "point": "日本の最高峰は富士山。"
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<svg viewBox='0 0 320 145' role='img' aria-label='南北方向の導線AとB'><text x='22' y='18' font-size='13'>北</text><path d='M35 28v20m-8-12 8-8 8 8' stroke='currentColor' fill='none'/><g stroke='#333' stroke-width='5'><path d='M105 35v85'/><path d='M225 35v85'/></g><g fill='none' stroke='#24618a' stroke-width='2'><circle cx='105' cy='78' r='24'/><circle cx='225' cy='78' r='24'/></g><g fill='#24618a' font-size='15' font-weight='bold'><text x='98' y='22'>A</text><text x='218' y='22'>B</text><text x='94' y='83'>N</text><text x='214' y='83'>N</text></g><g stroke='#c45b27' stroke-width='2' fill='none'><path d='M105 78h-32m0 0 7-5m-7 5 7 5'/><path d='M225 78h32m0 0-7-5m7 5-7 5'/></g><text x='68' y='118' font-size='12'>西</text><text x='257' y='118' font-size='12'>東</text></svg>"
             },
             {
-              "id": "sample-002",
-              "type": "single",
-              "question": "水が氷になる温度は？（標準的な気圧）",
-              "choices": [
-                {
-                  "id": "a",
-                  "text": "0℃"
-                },
-                {
-                  "id": "b",
-                  "text": "10℃"
-                },
-                {
-                  "id": "c",
-                  "text": "50℃"
-                },
-                {
-                  "id": "d",
-                  "text": "100℃"
-                }
+              "id": "sci16-q02",
+              "type": "text",
+              "question": "図2のように、東西方向に置いた導線の真下に方位磁針を置き、導線に電流を流しました。方位磁針のN極はどうなりますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "ふれない",
+                "振れない",
+                "ふれません",
+                "動かない"
               ],
-              "correctChoiceIds": [
-                "a"
-              ],
+              "answer": "ふれない",
               "hints": [
-                "水が凍り始める温度を思い出そう。",
-                "水の融点・凝固点は同じ温度です。"
+                "磁界の向きと、方位磁針がもともと向いている向きとの関係を考えます。"
               ],
               "explanation": {
-                "correctReason": "標準的な気圧では、水は0℃で凍り始めます。",
-                "keyPoint": "水の融点・凝固点は0℃。",
-                "wrongReason": "10℃・50℃・100℃はいずれも標準気圧で水が凍る温度ではありません。"
+                "correctReason": "この配置では、方位磁針のN極はふれません。",
+                "keyPoint": "方位磁針と電流",
+                "wrongReason": ""
               },
               "difficulty": "basic",
               "important": false,
-              "q": "水が氷になる温度は？（標準的な気圧）",
-              "c": [
-                "0℃",
-                "10℃",
-                "50℃",
-                "100℃"
-              ],
-              "a": 0,
-              "explain": "標準的な気圧では、水は0℃で凍り始めます。",
-              "point": "水の融点・凝固点は0℃。"
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本"
             },
             {
-              "id": "sample-003",
-              "type": "single",
-              "question": "地球が太陽のまわりを回ることを何という？",
-              "choices": [
-                {
-                  "id": "a",
-                  "text": "自転"
-                },
-                {
-                  "id": "b",
-                  "text": "公転"
-                },
-                {
-                  "id": "c",
-                  "text": "回転"
-                },
-                {
-                  "id": "d",
-                  "text": "移動"
-                }
+              "id": "sci16-q03",
+              "type": "text",
+              "question": "図3のように、導線のまわりに置いた方位磁針A～Dがあります。AのN極が下向きにふれるとき、B・C・DのN極はそれぞれどちら向きにふれますか。B・C・Dの順に答えなさい。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "左上右",
+                "b左c上d右",
+                "左、上、右",
+                "左上右"
               ],
-              "correctChoiceIds": [
-                "b"
-              ],
+              "answer": "B：左、C：上、D：右",
               "hints": [
-                "地球自身が回る動きと区別しよう。",
-                "太陽の周りを一定の周期で回る運動です。"
+                "導線のまわりには、同心円状の磁界ができます。Aの反対側は逆向きになります。"
               ],
               "explanation": {
-                "correctReason": "地球が太陽の周りを回る運動を公転といいます。",
-                "keyPoint": "太陽の周り＝公転／地軸を中心＝自転。",
-                "wrongReason": "自転は地球自身が地軸を中心に回る運動です。"
+                "correctReason": "解答資料第16回・問3の図に合わせると、Bは左、Cは上、Dは右です。",
+                "keyPoint": "方位磁針と電流",
+                "wrongReason": ""
               },
               "difficulty": "basic",
               "important": false,
-              "q": "地球が太陽のまわりを回ることを何という？",
-              "c": [
-                "自転",
-                "公転",
-                "回転",
-                "移動"
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<svg viewBox='0 0 320 210' role='img' aria-label='導線のまわりの方位磁針AからD'><rect x='18' y='15' width='284' height='180' rx='8' fill='#f7f9fb' stroke='#9aaab5'/><path d='M160 28v154' stroke='#333' stroke-width='5'/><path d='M151 43l9-16 9 16' fill='none' stroke='#333' stroke-width='2'/><text x='173' y='30' font-size='12'>導線</text><g fill='white' stroke='#24618a' stroke-width='2'><circle cx='85' cy='105' r='22'/><circle cx='160' cy='62' r='22'/><circle cx='235' cy='105' r='22'/><circle cx='160' cy='153' r='22'/></g><g stroke='#c45b27' stroke-width='3' fill='none'><path d='M85 89v31m0 0-6-8m6 8 6-8'/><path d='M144 62h32m0 0-8-6m8 6-8 6'/><path d='M235 121V89m0 0-6 8m6-8 6 8'/><path d='M176 153h-32m0 0 8-6m-8 6 8 6'/></g><g font-size='15' font-weight='bold' fill='#17324d'><text x='78' y='72'>A</text><text x='153' y='28'>B</text><text x='242' y='72'>C</text><text x='153' y='190'>D</text></g></svg>"
+            },
+            {
+              "id": "sci16-q04",
+              "type": "text",
+              "question": "図4のコイルに電流を流したとき、①A側は何極になりますか。②A側に近づけた方位磁針は、選択肢ア～エのどの向きになりますか。「①N極、②エ」のように答えなさい。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "n極エ",
+                "n極,エ",
+                "n極②エ",
+                "①n極②エ",
+                "n極え"
               ],
-              "a": 1,
-              "explain": "地球が太陽の周りを回る運動を公転といいます。",
-              "point": "太陽の周り＝公転／地軸を中心＝自転。"
+              "answer": "①N極　②エ",
+              "hints": [
+                "コイルの巻き方と電流の向きから、右手でN極の向きを考えます。"
+              ],
+              "explanation": {
+                "correctReason": "正式解答は、A側がN極、方位磁針はエです。",
+                "keyPoint": "電磁石",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci16-q05",
+              "type": "text",
+              "question": "図4の乾電池の＋極と－極を反対につなぎかえたとき、コイルのA側は何極になりますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "s極",
+                "s",
+                "南極"
+              ],
+              "answer": "S極",
+              "hints": [
+                "電流の向きを反対にすると、電磁石のN極とS極も入れかわります。"
+              ],
+              "explanation": {
+                "correctReason": "電流の向きを反対にすると、コイルの磁極も反対になり、A側はS極になります。",
+                "keyPoint": "電磁石",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci16-q06",
+              "type": "text",
+              "question": "コイルの導線の巻き数を多くして、図4と同じように電流を流すと、磁力はどうなりますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "強くなる",
+                "大きくなる",
+                "強くなる。"
+              ],
+              "answer": "強くなる",
+              "hints": [
+                "同じ電流なら、コイルの巻き数が多いほど磁力は大きくなります。"
+              ],
+              "explanation": {
+                "correctReason": "コイルの巻き数を多くすると、磁力は強くなります。",
+                "keyPoint": "電磁石",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci16-q07",
+              "type": "text",
+              "question": "コイルに軟鉄心を入れて磁力を強くしたものを何といいますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "電磁石",
+                "でんじしゃく"
+              ],
+              "answer": "電磁石",
+              "hints": [
+                "電流を流しているときに磁石のようにはたらくものです。"
+              ],
+              "explanation": {
+                "correctReason": "コイルに軟鉄心を入れて磁力を強くしたものを電磁石といいます。",
+                "keyPoint": "電磁石",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci16-q08",
+              "type": "text",
+              "question": "磁力がはたらくまわりの空間を何といいますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "磁界",
+                "じかい"
+              ],
+              "answer": "磁界",
+              "hints": [
+                "磁力の「界」です。"
+              ],
+              "explanation": {
+                "correctReason": "磁力がはたらくまわりの空間を磁界といいます。",
+                "keyPoint": "方位磁針と電流",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci16-q09",
+              "type": "text",
+              "question": "方位磁針のN極がさす向きを何といいますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "磁界の向き",
+                "磁界",
+                "じかいのむき"
+              ],
+              "answer": "磁界の向き",
+              "hints": [
+                "磁力がはたらく空間の向きを表します。"
+              ],
+              "explanation": {
+                "correctReason": "方位磁針のN極がさす方向を磁界の向きといいます。",
+                "keyPoint": "方位磁針と電流",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci16-q10",
+              "type": "text",
+              "question": "磁界の向きをなめらかにつないだ線を何といいますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "磁力線",
+                "じりょくせん"
+              ],
+              "answer": "磁力線",
+              "hints": [
+                "磁界の向きを線で表したものです。"
+              ],
+              "explanation": {
+                "correctReason": "磁界の向きをなめらかにつないだ線を磁力線といいます。",
+                "keyPoint": "方位磁針と電流",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci16-q11",
+              "type": "text",
+              "question": "磁力線が集まっているところでは、磁界はどうなっていますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "強くなっている",
+                "強い",
+                "強くなる",
+                "磁界が強い"
+              ],
+              "answer": "強くなっている",
+              "hints": [
+                "磁力線の間隔がせまいところです。"
+              ],
+              "explanation": {
+                "correctReason": "磁力線が集まっているところでは磁界が強くなっています。",
+                "keyPoint": "方位磁針と電流",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci16-q12",
+              "type": "text",
+              "question": "導線に流す電流を大きくすると、導線の上下に置いた方位磁針のふれ角度はどうなりますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "大きくなる",
+                "大きく",
+                "ふれが大きくなる"
+              ],
+              "answer": "大きくなる",
+              "hints": [
+                "電流が大きいほど、導線のまわりの磁界も強くなります。"
+              ],
+              "explanation": {
+                "correctReason": "電流が大きいほど、方位磁針のふれ角度は大きくなります。ただし、電流の大きさに比例するわけではありません。",
+                "keyPoint": "磁針におよぼす力",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci16-q13",
+              "type": "text",
+              "question": "方位磁針に導線を巻きつけるとき、巻き数を多くするほど磁針のふれはどうなりますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "大きくなる",
+                "大きく",
+                "ふれが大きくなる"
+              ],
+              "answer": "大きくなる",
+              "hints": [
+                "導線を巻く回数が多いほど、磁界が強くなります。"
+              ],
+              "explanation": {
+                "correctReason": "同じ電流なら、導線の巻き数が多いほど磁界が強くなり、磁針のふれも大きくなります。",
+                "keyPoint": "磁針におよぼす力",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci16-q14",
+              "type": "text",
+              "question": "電磁石のN極とS極は、コイルに流れる電流の向きを反対にするとどうなりますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "入れかわる",
+                "n極とs極が入れかわる",
+                "反対になる",
+                "逆になる"
+              ],
+              "answer": "N極とS極が入れかわる",
+              "hints": [
+                "電流の向きが反対になると、コイルの磁界の向きも反対になります。"
+              ],
+              "explanation": {
+                "correctReason": "電流の向きを反対にすると、電磁石のN極とS極が入れかわります。",
+                "keyPoint": "電磁石",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci16-q15",
+              "type": "text",
+              "question": "導線を方位磁針の真上に置く場合と、真下に置く場合では、同じ向きに電流を流しても磁針のふれ方はどう違いますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "反対向き",
+                "逆向き",
+                "反対にふれる",
+                "逆にふれる"
+              ],
+              "answer": "反対向きにふれる",
+              "hints": [
+                "導線の上と下では、方位磁針が受ける磁界の向きが逆になります。"
+              ],
+              "explanation": {
+                "correctReason": "導線の真上と真下では磁界の向きが逆になるため、方位磁針は反対向きにふれます。",
+                "keyPoint": "磁針におよぼす力",
+                "wrongReason": ""
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci16-q16",
+              "type": "text",
+              "question": "方位磁針の上に東西方向の導線を置き、電流を流さない状態から大きな電流を流すと、方位磁針はどうなりますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "180度回転",
+                "180°回転",
+                "180度",
+                "反対向きになる"
+              ],
+              "answer": "180度回転する",
+              "hints": [
+                "教科書147ページの「導線と直角に置いた方位磁針」の説明を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "導線に大きな電流を東から西へ流して振動を与えると、方位磁針は180度回転します。",
+                "keyPoint": "磁針におよぼす力",
+                "wrongReason": ""
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci16-q17",
+              "type": "text",
+              "question": "永久磁石と電磁石のちがいを、電磁石の磁極または磁力の変化にふれて説明しなさい。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "電流の向きで磁極が変わり電流の大きさで磁力が変わる",
+                "磁極や磁力を変えられる",
+                "電流で磁極と磁力を変えられる",
+                "磁極を変えられる"
+              ],
+              "answer": "電磁石は電流の向きや大きさを変えると、磁極や磁力を変えられる。",
+              "hints": [
+                "電磁石は電流を利用して磁石のはたらきをつくります。"
+              ],
+              "explanation": {
+                "correctReason": "永久磁石は磁極や磁力を自由に変えられませんが、電磁石は電流の向きや大きさを変えることで磁極や磁力を変えられます。",
+                "keyPoint": "電磁石",
+                "wrongReason": ""
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci16-q18",
+              "type": "text",
+              "question": "電磁石に鉄心として軟鉄を使うのはなぜですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "電流を切ると磁力が残らない",
+                "電流を切ると磁力がほとんど残らない",
+                "電流を流したときだけ磁石になる",
+                "磁力が残りにくい"
+              ],
+              "answer": "電流を切ると磁力がほとんど残らず、電流を流したときに磁石になるから。",
+              "hints": [
+                "鋼鉄は電流を切ったあとも磁力が長く残ります。"
+              ],
+              "explanation": {
+                "correctReason": "軟鉄は電流が流れているときに磁石になり、電流を切ると磁力がほとんど残りません。",
+                "keyPoint": "電磁石",
+                "wrongReason": ""
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci16-q19",
+              "type": "text",
+              "question": "ブザーは、電磁石が鉄片を引き寄せたあと、接点が離れて電流が流れなくなります。その後、鉄片がもとに戻ると何が起こり、このくり返しで音が出ますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "接点がつながり電流が流れる",
+                "接点が再びつながる",
+                "再び電流が流れる",
+                "電流が流れて電磁石が鉄片を引き寄せる"
+              ],
+              "answer": "接点が再びつながって電流が流れ、電磁石が鉄片を引き寄せる。",
+              "hints": [
+                "ばねの力で鉄片がもとに戻ったときの接点に注目します。"
+              ],
+              "explanation": {
+                "correctReason": "鉄片がもとに戻ると接点が再びつながり、電流が流れて電磁石が鉄片を引き寄せます。この動作をくり返して音が鳴ります。",
+                "keyPoint": "モーターとブザー",
+                "wrongReason": ""
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "発展"
+            },
+            {
+              "id": "sci16-q20",
+              "type": "text",
+              "question": "直流モーターで、整流子はどのようなはたらきをしていますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "半回転ごとに電流の向きを変える",
+                "電機子に流れる電流の向きを半回転ごとに変える",
+                "電流の向きを変える",
+                "半回転ごとに電流を反対向きにする"
+              ],
+              "answer": "半回転ごとに電機子に流れる電流の向きを変える。",
+              "hints": [
+                "電機子が半回転したあとも回転を続けるためのしくみです。"
+              ],
+              "explanation": {
+                "correctReason": "整流子は半回転ごとに電機子に流れる電流の向きを変え、回転を続けられるようにします。",
+                "keyPoint": "モーターとブザー",
+                "wrongReason": ""
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "発展"
             }
           ]
         }
@@ -199,7 +572,7 @@
     "rules": {
       "questionId": "同一問題の表現・解説・ヒント修正では維持。正解・問う知識・条件の大幅変更では新規ID",
       "multipleChoice": "複数選択はcorrectChoiceIdsの完全一致で採点",
-      "hints": "2段階。正解そのものは表示しない",
+      "hints": "2段階。正解そのものは表示しない。原HTMLに第2ヒントがない場合は未設定",
       "explanation": [
         "correctReason",
         "keyPoint",

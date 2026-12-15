@@ -107,3 +107,13 @@
 /* V16: iOS PWA opening fallback control */
 .opening-start{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);padding:14px 24px;border:1px solid rgba(255,255,255,.7);border-radius:999px;background:rgba(7,21,43,.88);color:#fff;font:inherit;font-weight:700;box-shadow:0 4px 20px rgba(0,0,0,.35)}
 .opening-start[hidden]{display:none!important}
+
+
+/* V18: weekly bone stamps, responsive iPad landscape, source diagrams */
+.top-right{display:flex;align-items:center;gap:14px}.top-bones{display:flex;align-items:center;gap:7px;color:var(--gold);font-weight:900;padding:5px 11px;border:1px solid var(--gold);border-radius:999px;background:#0b1c33}.bone-mark{font-size:19px;line-height:1;transform:rotate(-35deg)}
+.question-diagram{margin:14px auto;padding:12px;background:#f4f7fa;border:1px solid #d7e0e7;border-radius:12px;text-align:center;max-width:620px}.question-diagram svg{width:100%;height:auto;max-height:300px}
+.bone-section-title{color:var(--gold);font-size:20px;margin:18px 0 6px}.weekly-stamps{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:12px 0 20px}.stamp-day{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:10px 4px;border:1px dashed #8a9bb0;border-radius:12px;background:#0b1c33;color:var(--muted)}.stamp-day b{width:36px;height:36px;display:grid;place-items:center;border:2px solid #8a9bb0;border-radius:50%;font-size:20px;color:#8a9bb0}.stamp-day.stamped{border:1px solid var(--gold);background:#243a53;color:var(--cream)}.stamp-day.stamped b{border:2px solid var(--gold);background:var(--gold);color:#17263a}.stamp-day small{font-size:11px}.bone-conditions{padding:14px 18px;margin:12px 0;background:#0b1c33;border:1px solid var(--line);border-radius:12px}.bone-conditions h3{color:var(--gold);margin:0 0 8px}.bone-conditions ul{margin:0;padding-left:1.3em;line-height:1.8;color:var(--cream)}
+@media(min-width:761px) and (orientation:landscape){.mode-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.mode-panel{max-width:1050px;margin:0 auto}.mode{min-height:110px}.eyebrow{letter-spacing:.12em}}
+@media(max-width:760px){.weekly-stamps{gap:4px}.stamp-day{padding:8px 2px}.stamp-day b{width:30px;height:30px}.stamp-day small{font-size:9px}.top-right{gap:7px}.top-bones{padding:4px 8px}}
+
+.mode-subject{font-size:clamp(24px,3vw,38px);font-weight:900;color:var(--gold);margin:6px 0}.mode-bone-reward{display:inline-block;margin-top:7px;padding:3px 9px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);font-size:12px;font-style:normal;font-weight:800}.mode{align-items:center}.mode>div{min-width:0}
