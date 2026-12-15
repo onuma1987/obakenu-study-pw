@@ -334,69 +334,46 @@ async function backupPage(){
 async function settingsPage(){const saved=await getOne('settings','appSettings');if(saved?.value)settings={...settings,...saved.value};root.innerHTML=`<section class="panel"><span class="eyebrow">PARENT / APP SETTINGS</span><h1>設定</h1><div class="actions"><button class="secondary" id="parentAccess">🔒　保護者メニュー</button></div><label class="setting-row" for="bgmEnabled"><span><b>オープニングBGM</b><small class="muted" style="display:block">アプリ起動時のBGM再生（初期設定：ON）</small></span><input type="checkbox" id="bgmEnabled" ${settings.bgm!==false?'checked':''}></label><p class="muted">オープニングアニメーションはアプリ起動時に毎回再生されます。BGMをOFFにすると動画のみ再生します。</p><div class="actions"><button class="primary" id="settingsBack">ホームへ戻る</button></div></section>`;document.getElementById('parentAccess').onclick=parentPinPrompt;document.getElementById('bgmEnabled').onchange=async e=>{settings.bgm=e.target.checked;await put('settings',{key:'appSettings',value:{...settings}})};document.getElementById('settingsBack').onclick=home;}
 async function opening(){
  const bgmOn=settings.bgm!==false;
- root.innerHTML=`<section class="opening-screen" aria-label="オープニング"><video id="openingVideo" playsinline webkit-playsinline autoplay muted preload="auto" disablepictureinpicture><source src="assets/opening.mp4" type="video/mp4"></video></section>`;
+ // 最初の画面タップを再生許可として利用し、動画とBGMを同時に開始する。
+ // 自動再生は行わず、案内表示や追加ボタンも設けない。
+ root.innerHTML=`<section class="opening-screen" aria-label="オープニング"><video id="openingVideo" playsinline webkit-playsinline preload="auto" disablepictureinpicture><source src="assets/opening.mp4" type="video/mp4"></video></section>`;
  const v=document.getElementById('openingVideo');
  v.controls=false;
- let done=false, audioEnabled=false, audioAttempted=false;
- const removeGestureListeners=()=>{
-   document.removeEventListener('pointerdown',enableAudio,true);
-   document.removeEventListener('touchstart',enableAudio,true);
-   document.removeEventListener('keydown',enableAudio,true);
+ v.autoplay=false;
+ v.muted=!bgmOn;
+ v.volume=1;
+ let done=false, started=false;
+ const removeStartListeners=()=>{
+   document.removeEventListener('pointerdown',startOpening,true);
+   document.removeEventListener('touchstart',startOpening,true);
+   document.removeEventListener('keydown',startOpening,true);
  };
  const finish=()=>{
    if(done)return;
    done=true;
-   removeGestureListeners();
+   removeStartListeners();
    home();
  };
- // OP動画はミュート状態で自動再生を優先する。
- // iPadOSで音声の自動再生が拒否された場合、画面への最初の操作で
- // 同じ動画の音声を有効化する。案内表示や追加ボタンは出さない。
- function enableAudio(){
-   if(done||!bgmOn||audioEnabled||audioAttempted)return;
-   audioAttempted=true;
-   try{
-     v.muted=false;
-     v.volume=1;
-     const p=v.play();
-     if(p&&typeof p.then==='function'){
-       p.then(()=>{audioEnabled=true;})
-        .catch(()=>{v.muted=true;audioAttempted=false;});
-     }else{
-       audioEnabled=true;
-     }
-   }catch(e){
-     v.muted=true;
-     audioAttempted=false;
+ function startOpening(){
+   if(done||started)return;
+   started=true;
+   removeStartListeners();
+   // BGM設定がOFFなら動画のみ、ONなら音声付きで再生する。
+   v.muted=!bgmOn;
+   const p=v.play();
+   if(p&&typeof p.catch==='function'){
+     p.catch(()=>{
+       // 再生拒否・読み込み失敗時に固まらないようホームへ戻す。
+       finish();
+     });
    }
  }
  v.addEventListener('ended',finish,{once:true});
  v.addEventListener('error',finish,{once:true});
- if(bgmOn){
-   document.addEventListener('pointerdown',enableAudio,true);
-   document.addEventListener('touchstart',enableAudio,true);
-   document.addEventListener('keydown',enableAudio,true);
- }
- try{
-   v.muted=true;
-   await v.play();
- }catch(playError){
-   // ミュート自動再生自体が拒否された場合も、案内UIは追加せず、
-   // 次のユーザー操作を再生開始の機会として利用する。
-   const startOnGesture=()=>{
-     if(done)return;
-     try{
-       v.muted=!bgmOn;
-       const p=v.play();
-       if(p&&typeof p.then==='function')p.then(()=>{if(bgmOn)audioEnabled=true;}).catch(()=>{v.muted=true;});
-       else if(bgmOn)audioEnabled=true;
-     }catch(e){v.muted=true;}
-   };
-   document.addEventListener('pointerdown',startOnGesture,{capture:true,once:true});
-   document.addEventListener('touchstart',startOnGesture,{capture:true,once:true});
- }
+ document.addEventListener('pointerdown',startOpening,true);
+ document.addEventListener('touchstart',startOpening,true);
+ document.addEventListener('keydown',startOpening,true);
 }
-
 async function init(){try{await openDB();const saved=await getOne('settings','appSettings');if(saved?.value)settings={...settings,...saved.value};const response=await fetch('./content/catalog.json');if(!response.ok)throw new Error('教材カタログを読み込めません');catalog=await response.json();await opening()}catch(e){root.innerHTML=`<section class="panel"><h1>起動できませんでした</h1><p>${esc(e.message)}</p><button class="primary" onclick="location.reload()">再読み込み</button></section>`}}
 if('serviceWorker'in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(e=>console.error('SW registration failed',e)))}
 init();
