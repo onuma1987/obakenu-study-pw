@@ -299,7 +299,26 @@ async function parentPage(){
  document.getElementById('parentBack').onclick=home;
 }
 async function settingsPage(){const saved=await getOne('settings','appSettings');if(saved?.value)settings={...settings,...saved.value};root.innerHTML=`<section class="panel"><span class="eyebrow">PARENT / APP SETTINGS</span><h1>設定</h1><div class="actions"><button class="secondary" id="parentAccess">🔒　保護者メニュー</button></div><label class="setting-row" for="bgmEnabled"><span><b>オープニングBGM</b><small class="muted" style="display:block">アプリ起動時のBGM再生（初期設定：ON）</small></span><input type="checkbox" id="bgmEnabled" ${settings.bgm!==false?'checked':''}></label><p class="muted">オープニングアニメーションはアプリ起動時に毎回再生されます。BGMをOFFにすると動画のみ再生します。</p><div class="actions"><button class="primary" id="settingsBack">ホームへ戻る</button></div></section>`;document.getElementById('parentAccess').onclick=parentPinPrompt;document.getElementById('bgmEnabled').onchange=async e=>{settings.bgm=e.target.checked;await put('settings',{key:'appSettings',value:{...settings}})};document.getElementById('settingsBack').onclick=home;}
-async function opening(){const bgmOn=settings.bgm!==false;root.innerHTML=`<section class="opening-screen"><video id="openingVideo" playsinline webkit-playsinline autoplay ${bgmOn?'':'muted'} preload="auto"><source src="assets/opening.mp4" type="video/mp4"></video></section>`;const v=document.getElementById('openingVideo');let done=false;let timer;const finish=()=>{if(done)return;done=true;clearTimeout(timer);home()};v.onended=finish;v.onerror=finish;timer=setTimeout(finish,8000);if(bgmOn){v.muted=false;const playPromise=v.play();if(playPromise&&playPromise.catch)playPromise.catch(()=>{const enableAudio=async()=>{try{v.muted=false;await v.play()}catch(e){}document.removeEventListener('pointerdown',enableAudio,true)};document.addEventListener('pointerdown',enableAudio,true)});}else{v.muted=true;v.play().catch(()=>{});}}
+async function opening(){
+ const bgmOn=settings.bgm!==false;
+ root.innerHTML=`<section class="opening-screen" aria-label="オープニング"><video id="openingVideo" playsinline webkit-playsinline autoplay preload="auto" disablepictureinpicture><source src="assets/opening.mp4" type="video/mp4"></video></section>`;
+ const v=document.getElementById('openingVideo');
+ v.removeAttribute('controls');v.controls=false;v.muted=!bgmOn;v.volume=1;
+ let done=false;
+ const finish=()=>{if(done)return;done=true;home()};
+ v.addEventListener('ended',finish,{once:true});
+ v.addEventListener('error',finish,{once:true});
+ // Try unmuted autoplay immediately. Browsers may reject it until a user gesture.
+ const startAudio=async()=>{if(done||!bgmOn)return;try{v.muted=false;v.volume=1;await v.play();}catch(e){/* browser policy: retry on the next user gesture */}};
+ if(bgmOn){
+   startAudio();
+   const gestureStart=()=>{startAudio();if(!v.paused){document.removeEventListener('pointerdown',gestureStart,true);document.removeEventListener('touchstart',gestureStart,true);document.removeEventListener('keydown',gestureStart,true);}};
+   document.addEventListener('pointerdown',gestureStart,true);
+   document.addEventListener('touchstart',gestureStart,true);
+   document.addEventListener('keydown',gestureStart,true);
+ }else{v.muted=true;}
+ try{await v.play();}catch(e){/* retry on first gesture above */}
+}
 async function init(){try{await openDB();const saved=await getOne('settings','appSettings');if(saved?.value)settings={...settings,...saved.value};const response=await fetch('./content/catalog.json');if(!response.ok)throw new Error('教材カタログを読み込めません');catalog=await response.json();await opening()}catch(e){root.innerHTML=`<section class="panel"><h1>起動できませんでした</h1><p>${esc(e.message)}</p><button class="primary" onclick="location.reload()">再読み込み</button></section>`}}
 if('serviceWorker'in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(e=>console.error('SW registration failed',e)))}
 init();
