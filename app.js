@@ -284,10 +284,19 @@ function japanDateParts(){
 }
 function currentParentPin(){const p=japanDateParts();return `${p.month}${p.day}`;}
 async function parentPinPrompt(){
- const entered=prompt('保護者PIN（本日の日付4桁）を入力してください。');
- if(entered===null)return;
- if(entered!==currentParentPin()){alert('PINが一致しません。');return;}
- await parentPage();
+ // Use an in-app PIN screen instead of the browser's native prompt().
+ // Some browsers suppress repeated prompt() dialogs after the first use.
+ root.innerHTML=`<section class="panel history-panel" style="max-width:460px;margin:8vh auto;text-align:center"><span class="eyebrow">PARENT AUTHENTICATION</span><h1>保護者PIN入力</h1><p class="muted">本日の日付4桁（MMDD）を入力してください。</p><form id="parentPinForm"><input id="parentPinInput" class="text-answer" type="password" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" autocomplete="off" placeholder="4桁のPIN" aria-label="保護者PIN" style="text-align:center;letter-spacing:.35em;max-width:220px;margin:12px auto"/><p id="parentPinError" role="alert" style="color:#b42318;min-height:1.5em"></p><div class="actions" style="justify-content:center"><button class="primary" type="submit">認証する</button><button class="secondary" type="button" id="cancelParentPin">キャンセル</button></div></form></section>`;
+ const input=document.getElementById('parentPinInput');
+ input.focus();
+ document.getElementById('parentPinForm').onsubmit=async e=>{
+  e.preventDefault();
+  const entered=input.value.trim();
+  if(!/^\d{4}$/.test(entered)){document.getElementById('parentPinError').textContent='4桁の数字を入力してください。';input.focus();return;}
+  if(entered!==currentParentPin()){document.getElementById('parentPinError').textContent='PINが一致しません。もう一度確認してください。';input.value='';input.focus();return;}
+  await parentPage();
+ };
+ document.getElementById('cancelParentPin').onclick=settingsPage;
 }
 async function parentPage(){
  root.innerHTML=`<section class="panel history-panel"><span class="eyebrow">PARENT CONTROL</span><h1>保護者メニュー</h1><div class="parent-menu"><button class="mode" id="parentGoals">🎯　学習目標設定</button><button class="mode" id="parentSettings">⚙　アプリ設定</button><button class="mode" id="parentRecords">▤　成績・学習記録</button><button class="mode" id="parentBackup">💾　バックアップ・復元</button><button class="mode" id="parentData">📚　教材データ確認</button></div><div class="actions"><button class="primary" id="parentBack">ホームへ戻る</button></div></section>`;
