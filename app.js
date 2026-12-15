@@ -334,56 +334,66 @@ async function backupPage(){
 async function settingsPage(){const saved=await getOne('settings','appSettings');if(saved?.value)settings={...settings,...saved.value};root.innerHTML=`<section class="panel"><span class="eyebrow">PARENT / APP SETTINGS</span><h1>設定</h1><div class="actions"><button class="secondary" id="parentAccess">🔒　保護者メニュー</button></div><label class="setting-row" for="bgmEnabled"><span><b>オープニングBGM</b><small class="muted" style="display:block">アプリ起動時のBGM再生（初期設定：ON）</small></span><input type="checkbox" id="bgmEnabled" ${settings.bgm!==false?'checked':''}></label><p class="muted">オープニングアニメーションはアプリ起動時に毎回再生されます。BGMをOFFにすると動画のみ再生します。</p><div class="actions"><button class="primary" id="settingsBack">ホームへ戻る</button></div></section>`;document.getElementById('parentAccess').onclick=parentPinPrompt;document.getElementById('bgmEnabled').onchange=async e=>{settings.bgm=e.target.checked;await put('settings',{key:'appSettings',value:{...settings}})};document.getElementById('settingsBack').onclick=home;}
 async function opening(){
  const bgmOn=settings.bgm!==false;
- root.innerHTML=`<section class="opening-screen" aria-label="オープニング"><video id="openingVideo" playsinline webkit-playsinline autoplay muted preload="auto" disablepictureinpicture><source src="assets/opening.mp4" type="video/mp4"></video><button class="opening-start" id="openingStart" type="button" hidden>オープニングを再生</button></section>`;
+ root.innerHTML=`<section class="opening-screen" aria-label="オープニング"><video id="openingVideo" playsinline webkit-playsinline autoplay muted preload="auto" disablepictureinpicture><source src="assets/opening.mp4" type="video/mp4"></video></section>`;
  const v=document.getElementById('openingVideo');
- const startButton=document.getElementById('openingStart');
  v.controls=false;
- // iPadOS/iOS PWA permits autoplay most reliably when the video is muted.
- // Attempt audible autoplay first (requested behavior), then fall back to muted
- // autoplay so the opening video itself is not blocked by the audio policy.
- let done=false, audioEnabled=false;
- const finish=()=>{if(done)return;done=true;home()};
- v.addEventListener('ended',finish,{once:true});
- v.addEventListener('error',()=>{
-   if(done)return;
-   // A media decode/load error must not strand the app on a black opening screen.
-   finish();
- },{once:true});
+ let done=false, audioEnabled=false, audioAttempted=false;
  const removeGestureListeners=()=>{
    document.removeEventListener('pointerdown',enableAudio,true);
    document.removeEventListener('touchstart',enableAudio,true);
    document.removeEventListener('keydown',enableAudio,true);
  };
- const enableAudio=async()=>{
-   if(done||!bgmOn||audioEnabled)return;
-   try{
-     v.muted=false;v.volume=1;
-     // Calling play() inside the user's gesture satisfies iOS media policy.
-     await v.play();audioEnabled=true;removeGestureListeners();
-   }catch(e){v.muted=true;}
+ const finish=()=>{
+   if(done)return;
+   done=true;
+   removeGestureListeners();
+   home();
  };
+ // OP動画はミュート状態で自動再生を優先する。
+ // iPadOSで音声の自動再生が拒否された場合、画面への最初の操作で
+ // 同じ動画の音声を有効化する。案内表示や追加ボタンは出さない。
+ function enableAudio(){
+   if(done||!bgmOn||audioEnabled||audioAttempted)return;
+   audioAttempted=true;
+   try{
+     v.muted=false;
+     v.volume=1;
+     const p=v.play();
+     if(p&&typeof p.then==='function'){
+       p.then(()=>{audioEnabled=true;})
+        .catch(()=>{v.muted=true;audioAttempted=false;});
+     }else{
+       audioEnabled=true;
+     }
+   }catch(e){
+     v.muted=true;
+     audioAttempted=false;
+   }
+ }
+ v.addEventListener('ended',finish,{once:true});
+ v.addEventListener('error',finish,{once:true});
  if(bgmOn){
    document.addEventListener('pointerdown',enableAudio,true);
    document.addEventListener('touchstart',enableAudio,true);
    document.addEventListener('keydown',enableAudio,true);
  }
  try{
-   // First try autoplay with sound. If iOS rejects it, retry muted.
-   if(bgmOn){
-     v.muted=false;
-     try{await v.play();audioEnabled=true;}
-     catch(audioError){v.muted=true;await v.play();}
-   }else{
-     v.muted=true;await v.play();
-   }
+   v.muted=true;
+   await v.play();
  }catch(playError){
-   // Some embedded/PWA contexts block even muted autoplay. Offer an explicit
-   // start control while preserving the requested automatic attempt.
-   startButton.hidden=false;
-   startButton.addEventListener('click',async()=>{
-     try{v.muted=!bgmOn;await v.play();startButton.hidden=true;if(bgmOn)audioEnabled=true;}
-     catch(e){startButton.textContent='再生できません。もう一度タップしてください';}
-   },{once:false});
+   // ミュート自動再生自体が拒否された場合も、案内UIは追加せず、
+   // 次のユーザー操作を再生開始の機会として利用する。
+   const startOnGesture=()=>{
+     if(done)return;
+     try{
+       v.muted=!bgmOn;
+       const p=v.play();
+       if(p&&typeof p.then==='function')p.then(()=>{if(bgmOn)audioEnabled=true;}).catch(()=>{v.muted=true;});
+       else if(bgmOn)audioEnabled=true;
+     }catch(e){v.muted=true;}
+   };
+   document.addEventListener('pointerdown',startOnGesture,{capture:true,once:true});
+   document.addEventListener('touchstart',startOnGesture,{capture:true,once:true});
  }
 }
 
