@@ -246,8 +246,8 @@ async function reportPage(){
  const subjectHtml=subjectRows.map(x=>`<div class="report-row"><div class="report-row-head"><b>${x.s}</b><span>正答率 ${x.rate}%　・　習得 ${x.mastery}問　・　累計 ${Math.floor(x.seconds/60)}分</span></div><div class="report-bar"><i style="width:${x.rate}%"></i></div></div>`).join('');
  const recent=rows.slice(-10).reverse();
  const recentHtml=recent.length?recent.map(r=>`<div class="history-item"><span>${new Date(r.date).toLocaleDateString('ja-JP')}　${esc(r.subject)}<small>${esc(r.unitName||'教材未設定')}・${r.correct}/${r.total}問</small></span><b>${r.score}%</b></div>`).join(''):'<p class="muted">学習記録がまだありません。</p>';
- root.innerHTML=`<section class="panel report-panel"><span class="eyebrow">LEARNING REPORT</span><h1>成績・学習分析</h1><p class="muted">この端末に保存された学習記録から集計しています。</p><div class="report-summary"><div class="report-card"><strong>${totalSessions}</strong><span>学習回数</span></div><div class="report-card"><strong>${totalQuestions}</strong><span>解答数</span></div><div class="report-card"><strong>${avg}%</strong><span>総合正答率</span></div><div class="report-card"><strong>${Math.floor(totalSeconds/3600)}時間${Math.floor((totalSeconds%3600)/60)}分</strong><span>累計学習時間</span></div></div><h2>教科別の成績</h2><div class="report-subjects">${subjectHtml}</div><h2>最近の学習（最大10回）</h2><div class="history-list report-recent">${recentHtml}</div><div class="actions"><button class="primary" id="reportBack">ホームへ戻る</button></div></section>`;
- document.getElementById('reportBack').onclick=home;
+ root.innerHTML=`<section class="panel report-panel"><span class="eyebrow">LEARNING REPORT</span><h1>成績・学習分析</h1><p class="muted">この端末に保存された学習記録から集計しています。</p><div class="report-summary"><div class="report-card"><strong>${totalSessions}</strong><span>学習回数</span></div><div class="report-card"><strong>${totalQuestions}</strong><span>解答数</span></div><div class="report-card"><strong>${avg}%</strong><span>総合正答率</span></div><div class="report-card"><strong>${Math.floor(totalSeconds/3600)}時間${Math.floor((totalSeconds%3600)/60)}分</strong><span>累計学習時間</span></div></div><h2>教科別の成績</h2><div class="report-subjects">${subjectHtml}</div><h2>最近の学習（最大10回）</h2><div class="history-list report-recent">${recentHtml}</div><div class="actions"><button class="secondary" id="printReport">印刷／PDF保存</button><button class="primary" id="reportBack">ホームへ戻る</button></div></section>`;
+ document.getElementById('reportBack').onclick=home;document.getElementById('printReport').onclick=()=>window.print();
 }
 
 const GOAL_PERIODS=[{id:'1-5',label:'第1〜5回'},{id:'6-10',label:'第6〜10回'},{id:'11-15',label:'第11〜15回'}];
@@ -294,9 +294,34 @@ async function parentPage(){
  document.getElementById('parentGoals').onclick=goalsPage;
  document.getElementById('parentSettings').onclick=settingsPage;
  document.getElementById('parentRecords').onclick=reportPage;
- document.getElementById('parentBackup').onclick=typeof backupPage==='function'?backupPage:()=>alert('バックアップ機能はV15で追加されます。');
+ document.getElementById('parentBackup').onclick=backupPage;
  document.getElementById('parentData').onclick=()=>alert('現在の教材はcontent/catalog.jsonに登録されています。教材管理画面は後続バージョンで追加します。');
  document.getElementById('parentBack').onclick=home;
+}
+
+async function backupPage(){
+ root.innerHTML=`<section class="panel history-panel"><span class="eyebrow">BACKUP & RESTORE</span><h1>学習データのバックアップ</h1><p class="muted">学習履歴・習得度・骨・設定・目標をJSONファイルに保存します。教材データは含みません。</p><div class="actions"><button class="primary" id="exportBackup">バックアップを書き出す</button><label class="secondary file-label">バックアップから復元<input type="file" id="importBackup" accept=".json,application/json" hidden></label><button class="secondary" id="backupBack">保護者メニューへ戻る</button></div><p class="muted">復元すると、この端末の学習記録・設定は選択したバックアップの内容に置き換わります。実行前に現在のデータもバックアップしてください。</p></section>`;
+ document.getElementById('backupBack').onclick=parentPage;
+ document.getElementById('exportBackup').onclick=async()=>{
+  const data={app:'ObakenuStudy',schemaVersion:1,exportedAt:new Date().toISOString(),stores:{}};
+  for(const name of ['history','questionStats','settings','contentMeta'])data.stores[name]=await getAll(name);
+  const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(blob),link=document.createElement('a');
+  link.href=url;link.download=`ObakenuStudy_Backup_${localDateKey()}.json`;link.click();URL.revokeObjectURL(url);
+ };
+ document.getElementById('importBackup').onchange=async e=>{
+  const file=e.target.files?.[0];if(!file)return;
+  try{
+   const data=JSON.parse(await file.text());
+   if(data.app!=='ObakenuStudy'||!data.stores||!Array.isArray(data.stores.history)||!Array.isArray(data.stores.questionStats)||!Array.isArray(data.stores.settings))throw new Error('バックアップ形式が正しくありません。');
+   if(!confirm('現在の学習記録・設定をバックアップ内容で置き換えます。復元前のバックアップはありますか？'))return;
+   for(const name of ['history','questionStats','settings','contentMeta']){
+    const store=tx(name,'readwrite');await new Promise((resolve,reject)=>{const req=store.clear();req.onsuccess=resolve;req.onerror=()=>reject(req.error)});
+    for(const row of data.stores[name]||[])await put(name,row);
+   }
+   alert('バックアップを復元しました。アプリを再読み込みします。');location.reload();
+  }catch(err){alert(`復元できませんでした：${err.message}`)}
+ };
 }
 async function settingsPage(){const saved=await getOne('settings','appSettings');if(saved?.value)settings={...settings,...saved.value};root.innerHTML=`<section class="panel"><span class="eyebrow">PARENT / APP SETTINGS</span><h1>設定</h1><div class="actions"><button class="secondary" id="parentAccess">🔒　保護者メニュー</button></div><label class="setting-row" for="bgmEnabled"><span><b>オープニングBGM</b><small class="muted" style="display:block">アプリ起動時のBGM再生（初期設定：ON）</small></span><input type="checkbox" id="bgmEnabled" ${settings.bgm!==false?'checked':''}></label><p class="muted">オープニングアニメーションはアプリ起動時に毎回再生されます。BGMをOFFにすると動画のみ再生します。</p><div class="actions"><button class="primary" id="settingsBack">ホームへ戻る</button></div></section>`;document.getElementById('parentAccess').onclick=parentPinPrompt;document.getElementById('bgmEnabled').onchange=async e=>{settings.bgm=e.target.checked;await put('settings',{key:'appSettings',value:{...settings}})};document.getElementById('settingsBack').onclick=home;}
 async function opening(){
