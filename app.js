@@ -249,7 +249,35 @@ async function reportPage(){
  root.innerHTML=`<section class="panel report-panel"><span class="eyebrow">LEARNING REPORT</span><h1>成績・学習分析</h1><p class="muted">この端末に保存された学習記録から集計しています。</p><div class="report-summary"><div class="report-card"><strong>${totalSessions}</strong><span>学習回数</span></div><div class="report-card"><strong>${totalQuestions}</strong><span>解答数</span></div><div class="report-card"><strong>${avg}%</strong><span>総合正答率</span></div><div class="report-card"><strong>${Math.floor(totalSeconds/3600)}時間${Math.floor((totalSeconds%3600)/60)}分</strong><span>累計学習時間</span></div></div><h2>教科別の成績</h2><div class="report-subjects">${subjectHtml}</div><h2>最近の学習（最大10回）</h2><div class="history-list report-recent">${recentHtml}</div><div class="actions"><button class="primary" id="reportBack">ホームへ戻る</button></div></section>`;
  document.getElementById('reportBack').onclick=home;
 }
-async function settingsPage(){const s=await getOne('settings','opening');settings.opening=s?s.value:true;root.innerHTML=`<section class="panel"><span class="eyebrow">PARENT / APP SETTINGS</span><h1>設定</h1><p class="muted">起動時のオープニング動画</p><label class="setting-row"><span>オープニングを再生する</span><input type="checkbox" id="openingToggle" ${settings.opening?'checked':''}></label><p class="muted">iPadでは音声付き自動再生が制限される場合があります。音声が出ない場合は動画画面の「音声を再生」を押してください。</p><div class="actions"><button class="primary" id="settingsBack">ホームへ戻る</button></div></section>`;document.getElementById('openingToggle').onchange=async e=>{settings.opening=e.target.checked;await put('settings',{key:'opening',value:settings.opening})};document.getElementById('settingsBack').onclick=home;}
+
+const GOAL_PERIODS=[{id:'1-5',label:'第1〜5回'},{id:'6-10',label:'第6〜10回'},{id:'11-15',label:'第11〜15回'}];
+function lessonPeriod(n){if(n>=1&&n<=5)return '1-5';if(n>=6&&n<=10)return '6-10';if(n>=11&&n<=15)return '11-15';return null}
+async function goalsPage(){
+ const saved=await getOne('settings','learningGoals')||{items:{}};
+ const period=window.goalPeriod||'1-5';
+ const g=saved.items[period]||{};
+ const historyRows=await getAll('history');
+ const units=catalog.subjects.flatMap(s=>(s.units||[]).map(u=>({...u,subject:s.name}))).filter(u=>lessonPeriod(Number(u.lessonNumber))===period);
+ const unitIds=new Set(units.map(u=>u.id));
+ const periodRows=historyRows.filter(r=>unitIds.has(r.unitId));
+ const periodStats=(await getAll('questionStats')).filter(s=>units.some(u=>u.id===s.unitId&&u.subject===s.subject));
+ const allQuestions=units.reduce((n,u)=>n+(u.questions?.length||0),0);
+ const mastered=periodStats.filter(s=>s.mastered).length;
+ const achievedRate=allQuestions?Math.round(mastered/allQuestions*100):0;
+ const sessions=periodRows.length;
+ const seconds=periodRows.reduce((n,r)=>n+(r.duration||0),0);
+ root.innerHTML=`<section class="panel history-panel"><span class="eyebrow">LEARNING GOALS</span><h1>総合回ごとの学習目標</h1><label class="goal-select-label">対象期間<select id="goalPeriod">${GOAL_PERIODS.map(p=>`<option value="${p.id}" ${p.id===period?'selected':''}>${p.label}</option>`).join('')}</select></label><div class="goal-progress"><div><b>達成率</b><strong>${achievedRate}%</strong></div><div><b>学習回数</b><strong>${sessions}回</strong></div><div><b>学習時間</b><strong>${Math.floor(seconds/3600)}時間${Math.floor(seconds%3600/60)}分</strong></div></div><h2>目標を設定</h2><div class="goal-form"><label>達成率（%）<input type="number" min="1" max="100" id="goalRate" value="${g.rate??''}" placeholder="例：80"></label><label>学習回数（回）<input type="number" min="1" id="goalSessions" value="${g.sessions??''}" placeholder="例：10"></label><label>学習時間（分）<input type="number" min="1" id="goalMinutes" value="${g.minutes??''}" placeholder="例：300"></label></div><p class="muted">目標は期間ごとに保存されます。次の期間へ自動では引き継がれません。</p><div class="actions"><button class="secondary" id="goalBack">ホームへ戻る</button><button class="primary" id="saveGoals">目標を保存</button></div></section>`;
+ document.getElementById('goalPeriod').onchange=e=>{window.goalPeriod=e.target.value;goalsPage()};
+ document.getElementById('goalBack').onclick=home;
+ document.getElementById('saveGoals').onclick=async()=>{
+  const rate=document.getElementById('goalRate').value,sess=document.getElementById('goalSessions').value,mins=document.getElementById('goalMinutes').value;
+  const valid=(v,min,max)=>v===''||(!isNaN(Number(v))&&Number(v)>=min&&(max===null||Number(v)<=max));
+  if(!valid(rate,1,100)||!valid(sess,1,null)||!valid(mins,1,null)){alert('目標値を正しく入力してください。');return}
+  saved.items[period]={rate:rate===''?null:Number(rate),sessions:sess===''?null:Number(sess),minutes:mins===''?null:Number(mins),updatedAt:new Date().toISOString()};
+  await put('settings',{key:'learningGoals',items:saved.items});alert('学習目標を保存しました。');goalsPage();
+ };
+}
+async function settingsPage(){const s=await getOne('settings','opening');settings.opening=s?s.value:true;root.innerHTML=`<section class="panel"><span class="eyebrow">PARENT / APP SETTINGS</span><h1>設定</h1><div class="actions"><button class="secondary" id="openGoals">🎯　学習目標設定</button></div><p class="muted">起動時のオープニング動画</p><label class="setting-row"><span>オープニングを再生する</span><input type="checkbox" id="openingToggle" ${settings.opening?'checked':''}></label><p class="muted">iPadでは音声付き自動再生が制限される場合があります。音声が出ない場合は動画画面の「音声を再生」を押してください。</p><div class="actions"><button class="primary" id="settingsBack">ホームへ戻る</button></div></section>`;document.getElementById('openGoals').onclick=goalsPage;document.getElementById('openingToggle').onchange=async e=>{settings.opening=e.target.checked;await put('settings',{key:'opening',value:settings.opening})};document.getElementById('settingsBack').onclick=home;}
 async function opening(){const s=await getOne('settings','opening');if(s&&s.value===false){home();return}root.innerHTML=`<section class="opening-screen"><video id="openingVideo" playsinline webkit-playsinline autoplay muted preload="auto"><source src="assets/opening.mp4" type="video/mp4"></video><div class="opening-controls"><button id="sound">🔊 音声を再生</button><button id="skip">スキップ</button></div></section>`;const v=document.getElementById('openingVideo');let done=false;const finish=()=>{if(done)return;done=true;home()};v.onended=finish;v.onerror=finish;const timer=setTimeout(finish,6000);document.getElementById('skip').onclick=()=>{clearTimeout(timer);finish()};document.getElementById('sound').onclick=async()=>{try{v.muted=false;v.currentTime=0;await v.play();document.getElementById('sound').textContent='音声再生中'}catch(e){document.getElementById('sound').textContent='音声を再生できません'}};v.play().catch(()=>{});}
 async function init(){try{await openDB();const response=await fetch('./content/catalog.json');if(!response.ok)throw new Error('教材カタログを読み込めません');catalog=await response.json();await opening()}catch(e){root.innerHTML=`<section class="panel"><h1>起動できませんでした</h1><p>${esc(e.message)}</p><button class="primary" onclick="location.reload()">再読み込み</button></section>`}}
 if('serviceWorker'in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(e=>console.error('SW registration failed',e)))}
