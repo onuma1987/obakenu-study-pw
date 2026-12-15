@@ -103,3 +103,7 @@
 .opening-screen{position:fixed!important;inset:0!important;width:100vw!important;height:100dvh!important;margin:0!important;padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important;background:#000!important;z-index:9999!important;}
 .opening-screen video{display:block!important;width:100%!important;height:100%!important;max-width:100vw!important;max-height:100dvh!important;object-fit:contain!important;object-position:center center!important;margin:0!important;padding:0!important;border:0!important;outline:0!important;}
 .opening-screen video::-webkit-media-controls,.opening-screen video::-webkit-media-controls-enclosure,.opening-screen video::-webkit-media-controls-panel{display:none!important;-webkit-appearance:none!important;}
+
+/* V16: iOS PWA opening fallback control */
+.opening-start{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);padding:14px 24px;border:1px solid rgba(255,255,255,.7);border-radius:999px;background:rgba(7,21,43,.88);color:#fff;font:inherit;font-weight:700;box-shadow:0 4px 20px rgba(0,0,0,.35)}
+.opening-start[hidden]{display:none!important}
