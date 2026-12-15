@@ -299,11 +299,10 @@ async function parentPinPrompt(){
  document.getElementById('cancelParentPin').onclick=settingsPage;
 }
 async function parentPage(){
- root.innerHTML=`<section class="panel history-panel"><span class="eyebrow">PARENT CONTROL</span><h1>保護者メニュー</h1><div class="parent-menu"><button class="mode" id="parentGoals">🎯　学習目標設定</button><button class="mode" id="parentSettings">⚙　アプリ設定</button><button class="mode" id="parentRecords">▤　成績・学習記録</button><button class="mode" id="parentBackup">💾　バックアップ・復元</button><button class="mode" id="parentData">📚　教材データ確認</button></div><div class="actions"><button class="primary" id="parentBack">ホームへ戻る</button></div></section>`;
+ root.innerHTML=`<section class="panel history-panel"><span class="eyebrow">PARENT CONTROL</span><h1>保護者メニュー</h1><div class="parent-menu"><button class="mode" id="parentGoals">🎯　学習目標設定</button><button class="mode" id="parentSettings">⚙　アプリ設定</button><button class="mode" id="parentRecords">▤　成績・学習記録</button><button class="mode" id="parentData">📚　教材データ確認</button></div><div class="actions"><button class="primary" id="parentBack">ホームへ戻る</button></div></section>`;
  document.getElementById('parentGoals').onclick=goalsPage;
  document.getElementById('parentSettings').onclick=settingsPage;
  document.getElementById('parentRecords').onclick=reportPage;
- document.getElementById('parentBackup').onclick=backupPage;
  document.getElementById('parentData').onclick=()=>alert('現在の教材はcontent/catalog.jsonに登録されています。教材管理画面は後続バージョンで追加します。');
  document.getElementById('parentBack').onclick=home;
 }
