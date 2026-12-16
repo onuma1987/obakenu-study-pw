@@ -359,3 +359,56 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
  .stamp-day .stamp-mark{width:38px;height:38px}
  .stamp-day .bone-icon-stamp{width:24px;height:24px}
 }
+
+/* V18.2.6: unify transparent home controls and enlarge the quote / lower controls. */
+.app-shell.on-home .subjects .subject,
+.app-shell.on-home .home-tools .tool-button{
+  background:rgba(7,21,43,.06)!important;
+  border:1px solid rgba(235,215,170,.88)!important;
+  box-shadow:none!important;
+  backdrop-filter:none!important;
+}
+.app-shell.on-home .subjects .subject-icon,
+.app-shell.on-home .home-tools .tool-button img{
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+.app-shell.on-home .home-tools .tool-button{
+  min-height:63px!important;
+  padding:12px 14px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:8px!important;
+  border-radius:14px!important;
+  color:var(--cream)!important;
+  text-shadow:0 1px 4px rgba(0,0,0,.85);
+}
+.app-shell.on-home .home-tools .tool-button img{
+  width:30px!important;height:30px!important;object-fit:contain!important;
+}
+.app-shell.on-home .message{
+  min-height:99px!important;
+  padding:12px 18px!important;
+  gap:18px!important;
+  background:rgba(7,21,43,.06)!important;
+  border:1px solid rgba(235,215,170,.88)!important;
+  box-shadow:none!important;
+  backdrop-filter:none!important;
+}
+.app-shell.on-home .message img{
+  width:66px!important;height:66px!important;
+  object-fit:contain!important;
+  background:transparent!important;
+}
+.app-shell.on-home .message b{font-size:12px!important}
+.app-shell.on-home .message p{font-size:clamp(14px,1.35vw,18px)!important;line-height:1.45}
+.app-shell.on-home .message-flourish{font-size:52px!important}
+@media(max-width:760px){
+ .app-shell.on-home .message{min-height:96px!important;padding:10px 12px!important;gap:10px!important}
+ .app-shell.on-home .message img{width:58px!important;height:58px!important}
+ .app-shell.on-home .message-flourish{font-size:34px!important}
+ .app-shell.on-home .home-tools .tool-button{min-height:66px!important;padding:10px 8px!important}
+ .app-shell.on-home .home-tools .tool-button img{width:27px!important;height:27px!important}
+}
