@@ -15,38 +15,30 @@
           "questions": [
             {
               "id": "sci16-q01",
-              "type": "multiple",
-              "question": "図1のA・Bのように、南北方向に置いた導線の真下に方位磁針を置き、電流を流しました。A・Bの方位磁針のN極は、それぞれ東西のどちらにふれますか。「A：西、B：東」のように答えなさい。",
+              "type": "choice",
+              "question": "図1のA・Bのように、南北方向に置いた導線の真下に方位磁針を置き、電流を流しました。A・Bの方位磁針のN極がふれる向きの組み合わせを選びなさい。",
               "choices": [
                 {
-                  "id": "A-west",
-                  "text": "A：西"
+                  "id": "A",
+                  "text": "A：西、B：東"
                 },
                 {
-                  "id": "A-east",
-                  "text": "A：東"
+                  "id": "B",
+                  "text": "A：東、B：西"
                 },
                 {
-                  "id": "B-west",
-                  "text": "B：西"
+                  "id": "C",
+                  "text": "A：西、B：西"
                 },
                 {
-                  "id": "B-east",
-                  "text": "B：東"
+                  "id": "D",
+                  "text": "A：東、B：東"
                 }
               ],
               "correctChoiceIds": [
-                "A-west",
-                "B-east"
+                "A"
               ],
-              "acceptedAnswers": [
-                "a西b東",
-                "a:西,b:東",
-                "a西、b東",
-                "西東",
-                "a西b東",
-                "A：西、B：東"
-              ],
+              "acceptedAnswers": [],
               "answer": "A：西、B：東",
               "hints": [
                 "電流の向きが反対になると、磁界の向きも反対になります。",
@@ -62,7 +54,7 @@
               "sourceQuestionNumber": 1,
               "sourceDifficulty": "基本",
               "diagramHtml": "<svg viewBox='0 0 320 145' role='img' aria-label='南北方向の導線AとB'><text x='22' y='18' font-size='13'>北</text><path d='M35 28v20m-8-12 8-8 8 8' stroke='currentColor' fill='none'/><g stroke='#333' stroke-width='5'><path d='M105 35v85'/><path d='M225 35v85'/></g><g fill='none' stroke='#24618a' stroke-width='2'><circle cx='105' cy='78' r='24'/><circle cx='225' cy='78' r='24'/></g><g fill='#24618a' font-size='15' font-weight='bold'><text x='98' y='22'>A</text><text x='218' y='22'>B</text><text x='94' y='83'>N</text><text x='214' y='83'>N</text></g><g stroke='#c45b27' stroke-width='2' fill='none'><path d='M105 78h-32m0 0 7-5m-7 5 7 5'/><path d='M225 78h32m0 0-7-5m7 5-7 5'/></g><text x='68' y='118' font-size='12'>西</text><text x='257' y='118' font-size='12'>東</text></svg>",
-              "selectionInstruction": "AとBについて、それぞれ1つずつ選んでください。"
+              "selectionInstruction": "正しい組み合わせを1つ選んでください。"
             },
             {
               "id": "sci16-q02",
@@ -112,58 +104,30 @@
             },
             {
               "id": "sci16-q03",
-              "type": "multiple",
-              "question": "図3のように、導線のまわりに置いた方位磁針A～Dがあります。AのN極が下向きにふれるとき、B・C・DのN極はそれぞれどちら向きにふれますか。B・C・Dの順に答えなさい。",
+              "type": "choice",
+              "question": "図3のように、導線のまわりに置いた方位磁針A～Dがあります。AのN極が下向きにふれるとき、B・C・DのN極がふれる向きの組み合わせを選びなさい。",
               "choices": [
                 {
-                  "id": "B-left",
-                  "text": "B：左"
+                  "id": "A",
+                  "text": "B：左、C：上、D：右"
                 },
                 {
-                  "id": "B-up",
-                  "text": "B：上"
+                  "id": "B",
+                  "text": "B：右、C：下、D：左"
                 },
                 {
-                  "id": "B-right",
-                  "text": "B：右"
+                  "id": "C",
+                  "text": "B：左、C：下、D：右"
                 },
                 {
-                  "id": "C-left",
-                  "text": "C：左"
-                },
-                {
-                  "id": "C-up",
-                  "text": "C：上"
-                },
-                {
-                  "id": "C-right",
-                  "text": "C：右"
-                },
-                {
-                  "id": "D-left",
-                  "text": "D：左"
-                },
-                {
-                  "id": "D-up",
-                  "text": "D：上"
-                },
-                {
-                  "id": "D-right",
-                  "text": "D：右"
+                  "id": "D",
+                  "text": "B：右、C：上、D：左"
                 }
               ],
               "correctChoiceIds": [
-                "B-left",
-                "C-up",
-                "D-right"
+                "A"
               ],
-              "acceptedAnswers": [
-                "左上右",
-                "b左c上d右",
-                "左、上、右",
-                "左上右",
-                "B：左、C：上、D：右"
-              ],
+              "acceptedAnswers": [],
               "answer": "B：左、C：上、D：右",
               "hints": [
                 "導線のまわりには、同心円状の磁界ができます。Aの反対側は逆向きになります。",
@@ -179,50 +143,34 @@
               "sourceQuestionNumber": 3,
               "sourceDifficulty": "基本",
               "diagramHtml": "<svg viewBox='0 0 320 210' role='img' aria-label='導線のまわりの方位磁針AからD'><rect x='18' y='15' width='284' height='180' rx='8' fill='#f7f9fb' stroke='#9aaab5'/><path d='M160 28v154' stroke='#333' stroke-width='5'/><path d='M151 43l9-16 9 16' fill='none' stroke='#333' stroke-width='2'/><text x='173' y='30' font-size='12'>導線</text><g fill='white' stroke='#24618a' stroke-width='2'><circle cx='85' cy='105' r='22'/><circle cx='160' cy='62' r='22'/><circle cx='235' cy='105' r='22'/><circle cx='160' cy='153' r='22'/></g><g stroke='#c45b27' stroke-width='3' fill='none'><path d='M85 89v31m0 0-6-8m6 8 6-8'/><path d='M144 62h32m0 0-8-6m8 6-8 6'/><path d='M235 121V89m0 0-6 8m6-8 6 8'/><path d='M176 153h-32m0 0 8-6m-8 6 8 6'/></g><g font-size='15' font-weight='bold' fill='#17324d'><text x='78' y='72'>A</text><text x='153' y='28'>B</text><text x='242' y='72'>C</text><text x='153' y='190'>D</text></g></svg>",
-              "selectionInstruction": "B・C・Dについて、それぞれ1つずつ、合計3つ選んでください。"
+              "selectionInstruction": "正しい組み合わせを1つ選んでください。"
             },
             {
               "id": "sci16-q04",
-              "type": "multiple",
-              "question": "図4のコイルに電流を流したとき、①A側は何極になりますか。②A側に近づけた方位磁針は、選択肢ア～エのどの向きになりますか。「①N極、②エ」のように答えなさい。",
+              "type": "choice",
+              "question": "図4のコイルに電流を流したとき、①A側の極と、②A側に近づけた方位磁針の向きの組み合わせを選びなさい。",
               "choices": [
                 {
-                  "id": "part1-N",
-                  "text": "① N極"
+                  "id": "A",
+                  "text": "①N極　②エ"
                 },
                 {
-                  "id": "part1-S",
-                  "text": "① S極"
+                  "id": "B",
+                  "text": "①N極　②ア"
                 },
                 {
-                  "id": "part2-ア",
-                  "text": "② ア"
+                  "id": "C",
+                  "text": "①S極　②ウ"
                 },
                 {
-                  "id": "part2-イ",
-                  "text": "② イ"
-                },
-                {
-                  "id": "part2-ウ",
-                  "text": "② ウ"
-                },
-                {
-                  "id": "part2-エ",
-                  "text": "② エ"
+                  "id": "D",
+                  "text": "①S極　②エ"
                 }
               ],
               "correctChoiceIds": [
-                "part1-N",
-                "part2-エ"
+                "A"
               ],
-              "acceptedAnswers": [
-                "n極エ",
-                "n極,エ",
-                "n極②エ",
-                "①n極②エ",
-                "n極え",
-                "①N極　②エ"
-              ],
+              "acceptedAnswers": [],
               "answer": "①N極　②エ",
               "hints": [
                 "コイルの巻き方と電流の向きから、右手でN極の向きを考えます。",
@@ -238,7 +186,7 @@
               "sourceQuestionNumber": 4,
               "sourceDifficulty": "基本",
               "diagramHtml": "<div class=\"source-figures\"><img src=\"assets/science16-q04-coil.png\" alt=\"コイルと乾電池の図4\" class=\"source-diagram\"><p class=\"source-choice-label\">方位磁針の選択肢（左から ア・イ・ウ・エ）</p><img src=\"assets/science16-q04-compass-options.png\" alt=\"Aの方向に対する方位磁針の選択肢\" class=\"source-diagram\"></div>",
-              "selectionInstruction": "①と②について、それぞれ1つずつ選んでください。"
+              "selectionInstruction": "正しい組み合わせを1つ選んでください。"
             },
             {
               "id": "sci16-q05",
@@ -783,17 +731,30 @@
             },
             {
               "id": "sci16-q17",
-              "type": "text",
-              "question": "永久磁石と電磁石のちがいを、電磁石の磁極または磁力の変化にふれて説明しなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "電流の向きで磁極が変わり電流の大きさで磁力が変わる",
-                "磁極や磁力を変えられる",
-                "電流で磁極と磁力を変えられる",
-                "磁極を変えられる",
-                "電磁石は電流の向きや大きさを変えると、磁極や磁力を変えられる。"
+              "type": "choice",
+              "question": "永久磁石と電磁石のちがいについて、正しい説明を選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "電磁石は、電流の向きで磁極を、電流の大きさで磁力を変えられる。"
+                },
+                {
+                  "id": "B",
+                  "text": "電磁石は、電流を切っても永久磁石と同じ強さの磁力が残る。"
+                },
+                {
+                  "id": "C",
+                  "text": "永久磁石は、電流の向きを変えるとN極とS極が入れかわる。"
+                },
+                {
+                  "id": "D",
+                  "text": "永久磁石も電磁石も、磁力の強さや磁極を自由に変えられない。"
+                }
               ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
               "answer": "電磁石は電流の向きや大きさを変えると、磁極や磁力を変えられる。",
               "hints": [
                 "電磁石は電流を利用して磁石のはたらきをつくります。",
@@ -811,18 +772,31 @@
             },
             {
               "id": "sci16-q18",
-              "type": "text",
-              "question": "電磁石に鉄心として軟鉄を使うのはなぜですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "電流を切ると磁力が残らない",
-                "電流を切ると磁力がほとんど残らない",
-                "電流を流したときだけ磁石になる",
-                "磁力が残りにくい",
-                "電流を切ると磁力がほとんど残らず、電流を流したときに磁石になるから。"
+              "type": "choice",
+              "question": "電磁石の鉄心に軟鉄を使う理由として、正しいものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "電流を切ると磁力がほとんど残らず、電流を流すと磁石になるから。"
+                },
+                {
+                  "id": "B",
+                  "text": "電流を切っても強い磁力が長く残り続けるから。"
+                },
+                {
+                  "id": "C",
+                  "text": "電流を流さなくても、いつもN極とS極がはっきり現れるから。"
+                },
+                {
+                  "id": "D",
+                  "text": "電流を流すと、コイルに電流が流れなくなるから。"
+                }
               ],
-              "answer": "電流を切ると磁力がほとんど残らず、電流を流したときに磁石になるから。",
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "電流を切ると磁力がほとんど残らず、電流を流したときに磁石になる。",
               "hints": [
                 "鋼鉄は電流を切ったあとも磁力が長く残ります。",
                 "軟鉄と鋼鉄では、電流を切った後に磁力が残るかどうかが異なります。"
@@ -839,17 +813,30 @@
             },
             {
               "id": "sci16-q19",
-              "type": "text",
-              "question": "ブザーは、電磁石が鉄片を引き寄せたあと、接点が離れて電流が流れなくなります。その後、鉄片がもとに戻ると何が起こり、このくり返しで音が出ますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "接点がつながり電流が流れる",
-                "接点が再びつながる",
-                "再び電流が流れる",
-                "電流が流れて電磁石が鉄片を引き寄せる",
-                "接点が再びつながって電流が流れ、電磁石が鉄片を引き寄せる。"
+              "type": "choice",
+              "question": "ブザーで、鉄片がもとに戻ると次に何が起こりますか。正しい説明を選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "接点が再びつながり、電流が流れて電磁石が鉄片を引き寄せる。"
+                },
+                {
+                  "id": "B",
+                  "text": "接点が離れたままになり、電磁石の磁力がさらに強くなる。"
+                },
+                {
+                  "id": "C",
+                  "text": "電池の向きが自動的に変わり、電流が反対向きに流れる。"
+                },
+                {
+                  "id": "D",
+                  "text": "鉄片が永久磁石になり、電流を流さなくても振動し続ける。"
+                }
               ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
               "answer": "接点が再びつながって電流が流れ、電磁石が鉄片を引き寄せる。",
               "hints": [
                 "ばねの力で鉄片がもとに戻ったときの接点に注目します。",
@@ -867,17 +854,30 @@
             },
             {
               "id": "sci16-q20",
-              "type": "text",
-              "question": "直流モーターで、整流子はどのようなはたらきをしていますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "半回転ごとに電流の向きを変える",
-                "電機子に流れる電流の向きを半回転ごとに変える",
-                "電流の向きを変える",
-                "半回転ごとに電流を反対向きにする",
-                "半回転ごとに電機子に流れる電流の向きを変える。"
+              "type": "choice",
+              "question": "直流モーターで、整流子のはたらきとして正しいものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "半回転ごとに電機子に流れる電流の向きを変える。"
+                },
+                {
+                  "id": "B",
+                  "text": "1回転ごとに電機子に流れる電流の向きを変える。"
+                },
+                {
+                  "id": "C",
+                  "text": "半回転ごとに電池の＋極と－極そのものを入れかえる。"
+                },
+                {
+                  "id": "D",
+                  "text": "電流の向きを変えず、電機子の回転を止める。"
+                }
               ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
               "answer": "半回転ごとに電機子に流れる電流の向きを変える。",
               "hints": [
                 "電機子が半回転したあとも回転を続けるためのしくみです。",
