@@ -169,3 +169,24 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
 .home-hero>img{display:none!important}
 .home-brand-large{z-index:2}
 @media(max-width:760px){header.topbar .top-bones{min-width:54px;min-height:34px;padding:3px 7px}header.topbar .top-bones img.bone-icon-top{width:22px!important;height:22px!important;min-width:22px!important;min-height:22px!important;max-width:22px!important;max-height:22px!important;flex-basis:22px!important}}
+
+
+/* V18.2: full-screen home artwork, outlined subject tiles and clearer mode backdrop */
+.app-shell.on-home{position:relative;isolation:isolate;background:transparent}
+.app-shell.on-home::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,17,36,.16),rgba(5,17,36,.36)),url("assets/home-hero-bg.png") center center / cover no-repeat}
+.app-shell.on-home .topbar{border-bottom-color:rgba(231,211,164,.55)}
+.app-shell.on-home main{background:transparent}
+.app-shell.on-home .home-screen{background:transparent}
+.app-shell.on-home .home-hero{height:clamp(145px,27vh,285px);background:transparent!important;border:0;box-shadow:none}
+.app-shell.on-home .home-hero{background-image:none!important}
+.app-shell.on-home .home-brand-large{top:clamp(8px,2vh,22px)}
+.app-shell.on-home .subjects .subject{background:rgba(7,21,43,.12)!important;border:1px solid rgba(235,215,170,.78);box-shadow:0 2px 12px rgba(0,0,0,.08);backdrop-filter:blur(1px)}
+.app-shell.on-home .subject-icon{filter:grayscale(1) brightness(1.7);opacity:.82;text-shadow:0 0 1px rgba(255,255,255,.7)}
+.app-shell.on-home .message{background:rgba(7,21,43,.12)!important;border-color:rgba(235,215,170,.78);backdrop-filter:blur(1px)}
+.app-shell.on-home .message img{filter:grayscale(1) brightness(1.45);opacity:.86}
+.app-shell.on-home .home-tools .tool-button{background:rgba(7,21,43,.22)}
+.top-bones .bone-multiply{font-size:13px;line-height:1;color:var(--gold);font-weight:900;margin:0 -2px}
+.mode-panel{background-color:rgba(13,34,62,.28)!important;background-image:linear-gradient(90deg,rgba(16,36,66,.70),rgba(16,36,66,.48)),url('assets/collie-watermark.svg')!important;background-repeat:no-repeat;background-position:center,right -25px bottom -55px;background-size:auto,min(72%,680px)!important;backdrop-filter:blur(0)}
+.mode-panel .mode{background:rgba(24,49,79,.60)!important;border-color:rgba(217,189,123,.42);backdrop-filter:blur(1px)}
+.mode-panel .muted{color:#d1dbea}
+@media(max-width:760px){.app-shell.on-home::before{background-position:center center}.app-shell.on-home .home-hero{height:clamp(120px,22vh,185px)}.app-shell.on-home .subjects .subject{background:rgba(7,21,43,.18)!important}.mode-panel{background-image:linear-gradient(90deg,rgba(16,36,66,.68),rgba(16,36,66,.50)),url('assets/collie-watermark.svg')!important;background-size:auto,min(95%,430px)!important}}
