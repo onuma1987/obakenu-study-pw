@@ -159,3 +159,13 @@
 .source-figures{display:flex;flex-direction:column;align-items:center;gap:4px}.source-choice-label{margin:0;color:#24364a;font-size:12px;font-weight:700}.source-figures .source-diagram{max-width:100%;max-height:22vh}
 
 .stamp-day:not(.stamped) .bone-icon-stamp{opacity:.22;filter:grayscale(1)}.stamp-day.stamped .bone-icon-stamp{opacity:1;filter:drop-shadow(0 0 4px rgba(217,189,123,.45))}
+
+
+/* V18.1.1 hotfix: constrain bone badge and make the approved home hero a true full-bleed background */
+header.topbar .top-bones{position:relative;display:inline-flex!important;align-items:center!important;justify-content:center;gap:7px;flex:0 0 auto;min-width:62px;min-height:38px;overflow:hidden}
+header.topbar .top-bones img.bone-icon-top{display:block!important;position:static!important;inset:auto!important;width:25px!important;height:25px!important;min-width:25px!important;min-height:25px!important;max-width:25px!important;max-height:25px!important;flex:0 0 25px!important;object-fit:contain!important;transform:rotate(0deg)!important;filter:none!important}
+header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
+.home-hero{position:relative!important;isolation:isolate;display:flex;align-items:flex-start;justify-content:center;overflow:hidden;background-color:#0b1c33!important;background-image:linear-gradient(180deg,rgba(7,21,43,.16),rgba(7,21,43,.24)),url('assets/home-hero-bg.png')!important;background-size:cover!important;background-position:center 48%!important;background-repeat:no-repeat!important}
+.home-hero>img{display:none!important}
+.home-brand-large{z-index:2}
+@media(max-width:760px){header.topbar .top-bones{min-width:54px;min-height:34px;padding:3px 7px}header.topbar .top-bones img.bone-icon-top{width:22px!important;height:22px!important;min-width:22px!important;min-height:22px!important;max-width:22px!important;max-height:22px!important;flex-basis:22px!important}}

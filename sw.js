@@ -1,4 +1,4 @@
-const CACHE='obakenu-study-pwa-v18-1-final';
+const CACHE='obakenu-study-pwa-v18-1-1-hotfix';
 const FILES=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./icons/icon-source.png','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png','./assets/home-hero.png','./assets/home-hero-bg.png','./assets/bone-original.png','./assets/collie-watermark.svg','./assets/science16-q04-coil.png','./assets/science16-q04-compass-options.png','./assets/message-icon.png','./assets/opening.mp4','./content/catalog.json','./content/README.txt'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('obakenu-study-pwa-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
