@@ -280,3 +280,28 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
  .home-brand-large img{width:clamp(250px,76vw,440px);max-height:80%}
  .app-shell.on-home .subject-icon{min-width:50px;min-height:46px;font-size:34px}
 }
+
+
+/* V18.2.3: requested plain backgrounds for study-mode and question screens. */
+.mode-panel{
+  background-color:#102442!important;
+  background-image:none!important;
+  background:none!important;
+}
+.mode-panel::before,.mode-panel::after{
+  background-image:none!important;
+  display:none!important;
+  content:none!important;
+}
+.mode-panel .mode{
+  background:rgba(20,45,77,.96)!important;
+}
+.quiz-layout,.quiz-main{
+  background:#102442!important;
+  background-image:none!important;
+}
+.quiz-layout::before,.quiz-layout::after,.quiz-main::before,.quiz-main::after{
+  background-image:none!important;
+  display:none!important;
+  content:none!important;
+}
