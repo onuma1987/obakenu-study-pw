@@ -173,7 +173,7 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
 
 /* V18.2: full-screen home artwork, outlined subject tiles and clearer mode backdrop */
 .app-shell.on-home{position:relative;isolation:isolate;background:transparent}
-.app-shell.on-home::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,17,36,.16),rgba(5,17,36,.36)),url("assets/home-hero-bg.png") center center / cover no-repeat}
+.app-shell.on-home::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,17,36,.16),rgba(5,17,36,.36)),url("assets/home-hero-bg-logo.png") center center / cover no-repeat}
 .app-shell.on-home .topbar{border-bottom-color:rgba(231,211,164,.55)}
 .app-shell.on-home main{background:transparent}
 .app-shell.on-home .home-screen{background:transparent}
@@ -304,4 +304,28 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
   background-image:none!important;
   display:none!important;
   content:none!important;
+}
+
+
+/* V18.2.4: logo is baked into the full-screen home artwork; subject icons float transparently. */
+.app-shell.on-home .home-brand-large{display:none!important}
+.app-shell.on-home .subjects .subject-icon{
+  min-width:0!important;min-height:0!important;padding:0!important;
+  border:0!important;border-radius:0!important;background:transparent!important;
+  box-shadow:none!important;backdrop-filter:none!important;
+  font-size:clamp(36px,3.8vw,52px)!important;
+  filter:drop-shadow(0 3px 5px rgba(0,0,0,.72))!important;
+}
+/* Paw stamp covers the bone completely on days already claimed. */
+.stamp-day .stamp-mark{overflow:hidden!important}
+.stamp-day .stamp-mark i{
+  inset:0!important;display:none;place-items:center;
+  width:100%;height:100%;font-size:48px!important;line-height:1;
+  transform:none!important;filter:drop-shadow(0 1px 2px rgba(0,0,0,.65));
+}
+.stamp-day.stamped .stamp-mark i{display:grid!important}
+.stamp-day.stamped .bone-icon-stamp{opacity:0!important;visibility:hidden!important}
+@media(max-width:760px){
+ .app-shell.on-home .subjects .subject-icon{font-size:40px!important}
+ .stamp-day .stamp-mark i{font-size:38px!important}
 }
