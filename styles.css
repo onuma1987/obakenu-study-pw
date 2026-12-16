@@ -412,3 +412,6 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
  .app-shell.on-home .home-tools .tool-button{min-height:66px!important;padding:10px 8px!important}
  .app-shell.on-home .home-tools .tool-button img{width:27px!important;height:27px!important}
 }
+
+/* V1: multiple-answer selection support */
+.selection-instruction{margin:0 0 8px;color:var(--gold);font-weight:700;font-size:14px}.multiple-choice-wrap{min-height:0}.choice{touch-action:manipulation}

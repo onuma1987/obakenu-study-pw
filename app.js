@@ -51,8 +51,9 @@ function answerLabel(q,answer){
 }
 function renderChoice(q,c,i){
  const id=String(c.id??i), picked=Array.isArray(selected)?selected.includes(id):String(selected)===id;
- const correct=selected!==null&&correctIds(q).includes(id);
- return `<button class="choice ${picked?'selected':''} ${selected!==null&&correct?'correct':''} ${selected!==null&&picked&&!correct?'wrong':''}" data-choice="${esc(id)}" ${selected!==null?'disabled':''}><b>${String.fromCharCode(65+i)}</b>${esc(c.text)}${selected!==null&&correct?'<strong>✓</strong>':''}</button>`;
+ const correct=answerConfirmed&&correctIds(q).includes(id);
+ const wrong=answerConfirmed&&picked&&!correctIds(q).includes(id);
+ return `<button class="choice ${picked?'selected':''} ${correct?'correct':''} ${wrong?'wrong':''}" data-choice="${esc(id)}" ${answerConfirmed?'disabled':''}><b>${String.fromCharCode(65+i)}</b>${esc(c.text)}${correct?'<strong>✓</strong>':''}</button>`;
 }
 function quiz(){
  document.querySelector('.app-shell')?.classList.remove('on-home');
@@ -60,9 +61,10 @@ function quiz(){
  const explanation=q.explanation||{correctReason:q.explain||'',keyPoint:q.point||'',wrongReason:''};
  const answered=answerConfirmed;
  const correct=answered&&isCorrect(q,selected);
+ const isMultiple=q.type==='multiple'||q.type==='true_false_combo';
  let answerUI=isText
   ? `<input id="textAnswer" class="text-answer" type="text" autocomplete="off" placeholder="答えを入力" value="${esc(selected??'')}" ${answered?'disabled':''}>`
-  : `<div class="choices">${choices.map(renderChoice.bind(null,q)).join('')}</div>`;
+  : `<div class="${isMultiple?'multiple-choice-wrap':''}">${isMultiple?`<p class="selection-instruction">${esc(q.selectionInstruction||'正しい選択肢をすべて選んでください。')}</p>`:''}<div class="choices">${choices.map(renderChoice.bind(null,q)).join('')}</div></div>`;
  root.innerHTML=`<section class="quiz-layout"><div class="quiz-main"><div class="bilingual-heading question-title"><h1>問題に挑戦</h1><span>QUESTION</span></div><div class="q-meta"><span>${subject}　｜　問題 ${index+1} / ${activeQuestions.length}</span><span>正解 ${answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length} 問</span></div><div class="progress"><span style="width:${((index+(answered?1:0))/activeQuestions.length)*100}%"></span></div><h1 class="question">${esc(q.question||q.q)}</h1>${q.diagramHtml?`<div class="question-diagram">${q.diagramHtml}</div>`:''}${answerUI}
  ${!answered&&isText?'<div class="quiz-actions"><span></span><button class="primary" id="submitText">回答を確定</button></div>':''}
  <div id="feedback">${answered?`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p><b>正解の理由：</b>${esc(explanation.correctReason||'解答を確認しましょう。')}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||'')}</p><p><b>間違いの理由：</b>${esc(explanation.wrongReason||'自分の回答と正解を比べ、どの考え方が違ったか確認しましょう。')}</p>${!correct?`<p><b>正解：</b>${esc(q.type==='text'?(q.answer||''):answerLabel(q,correctIds(q)))}</p>`:''}</div>`:''}</div>
@@ -71,7 +73,7 @@ function quiz(){
  if(!answered&&!isText){
   root.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{
    const id=b.dataset.choice;
-   if(q.type==='multiple'||q.type==='true_false_combo'){
+   if(isMultiple){
     selected=Array.isArray(selected)?selected:[];
     selected=selected.includes(id)?selected.filter(x=>x!==id):[...selected,id];
     quiz();
