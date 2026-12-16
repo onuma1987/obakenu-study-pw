@@ -27,12 +27,12 @@
                   "text": "A：東、B：西"
                 },
                 {
-                  "id": "C",
-                  "text": "A：西、B：西"
-                },
-                {
                   "id": "D",
                   "text": "A：東、B：東"
+                },
+                {
+                  "id": "C",
+                  "text": "A：西、B：西"
                 }
               ],
               "correctChoiceIds": [
@@ -53,7 +53,7 @@
               "important": false,
               "sourceQuestionNumber": 1,
               "sourceDifficulty": "基本",
-              "diagramHtml": "<svg viewBox='0 0 320 145' role='img' aria-label='南北方向の導線AとB'><text x='22' y='18' font-size='13'>北</text><path d='M35 28v20m-8-12 8-8 8 8' stroke='currentColor' fill='none'/><g stroke='#333' stroke-width='5'><path d='M105 35v85'/><path d='M225 35v85'/></g><g fill='none' stroke='#24618a' stroke-width='2'><circle cx='105' cy='78' r='24'/><circle cx='225' cy='78' r='24'/></g><g fill='#24618a' font-size='15' font-weight='bold'><text x='98' y='22'>A</text><text x='218' y='22'>B</text><text x='94' y='83'>N</text><text x='214' y='83'>N</text></g><g stroke='#c45b27' stroke-width='2' fill='none'><path d='M105 78h-32m0 0 7-5m-7 5 7 5'/><path d='M225 78h32m0 0-7-5m7 5-7 5'/></g><text x='68' y='118' font-size='12'>西</text><text x='257' y='118' font-size='12'>東</text></svg>",
+              "diagramHtml": "<img src=\"assets/science16-q01-from-pdf.png\" alt=\"理科第16回 問1の原資料図\" class=\"source-diagram\">",
               "selectionInstruction": "正しい組み合わせを1つ選んでください。"
             },
             {
@@ -62,20 +62,20 @@
               "question": "図2のように、東西方向に置いた導線の真下に方位磁針を置き、導線に電流を流しました。方位磁針のN極はどうなりますか。",
               "choices": [
                 {
-                  "id": "A",
-                  "text": "ふれない"
+                  "id": "C",
+                  "text": "東にふれる"
                 },
                 {
                   "id": "B",
                   "text": "西にふれる"
                 },
                 {
-                  "id": "C",
-                  "text": "東にふれる"
-                },
-                {
                   "id": "D",
                   "text": "南にふれる"
+                },
+                {
+                  "id": "A",
+                  "text": "ふれない"
                 }
               ],
               "correctChoiceIds": [
@@ -100,7 +100,8 @@
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 2,
-              "sourceDifficulty": "基本"
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science16-q02-from-pdf.png\" alt=\"理科第16回 問2の原資料図\" class=\"source-diagram\">"
             },
             {
               "id": "sci16-q03",
@@ -108,20 +109,20 @@
               "question": "図3のように、導線のまわりに置いた方位磁針A～Dがあります。AのN極が下向きにふれるとき、B・C・DのN極がふれる向きの組み合わせを選びなさい。",
               "choices": [
                 {
-                  "id": "A",
-                  "text": "B：左、C：上、D：右"
-                },
-                {
-                  "id": "B",
-                  "text": "B：右、C：下、D：左"
+                  "id": "D",
+                  "text": "B：右、C：上、D：左"
                 },
                 {
                   "id": "C",
                   "text": "B：左、C：下、D：右"
                 },
                 {
-                  "id": "D",
-                  "text": "B：右、C：上、D：左"
+                  "id": "B",
+                  "text": "B：右、C：下、D：左"
+                },
+                {
+                  "id": "A",
+                  "text": "B：左、C：上、D：右"
                 }
               ],
               "correctChoiceIds": [
@@ -142,7 +143,7 @@
               "important": false,
               "sourceQuestionNumber": 3,
               "sourceDifficulty": "基本",
-              "diagramHtml": "<svg viewBox='0 0 320 210' role='img' aria-label='導線のまわりの方位磁針AからD'><rect x='18' y='15' width='284' height='180' rx='8' fill='#f7f9fb' stroke='#9aaab5'/><path d='M160 28v154' stroke='#333' stroke-width='5'/><path d='M151 43l9-16 9 16' fill='none' stroke='#333' stroke-width='2'/><text x='173' y='30' font-size='12'>導線</text><g fill='white' stroke='#24618a' stroke-width='2'><circle cx='85' cy='105' r='22'/><circle cx='160' cy='62' r='22'/><circle cx='235' cy='105' r='22'/><circle cx='160' cy='153' r='22'/></g><g stroke='#c45b27' stroke-width='3' fill='none'><path d='M85 89v31m0 0-6-8m6 8 6-8'/><path d='M144 62h32m0 0-8-6m8 6-8 6'/><path d='M235 121V89m0 0-6 8m6-8 6 8'/><path d='M176 153h-32m0 0 8-6m-8 6 8 6'/></g><g font-size='15' font-weight='bold' fill='#17324d'><text x='78' y='72'>A</text><text x='153' y='28'>B</text><text x='242' y='72'>C</text><text x='153' y='190'>D</text></g></svg>",
+              "diagramHtml": "<img src=\"assets/science16-q03-from-pdf.png\" alt=\"理科第16回 問3の原資料図\" class=\"source-diagram\">",
               "selectionInstruction": "正しい組み合わせを1つ選んでください。"
             },
             {
@@ -155,16 +156,16 @@
                   "text": "①N極　②エ"
                 },
                 {
-                  "id": "B",
-                  "text": "①N極　②ア"
-                },
-                {
                   "id": "C",
                   "text": "①S極　②ウ"
                 },
                 {
                   "id": "D",
                   "text": "①S極　②エ"
+                },
+                {
+                  "id": "B",
+                  "text": "①N極　②ア"
                 }
               ],
               "correctChoiceIds": [
@@ -185,7 +186,7 @@
               "important": false,
               "sourceQuestionNumber": 4,
               "sourceDifficulty": "基本",
-              "diagramHtml": "<div class=\"source-figures\"><img src=\"assets/science16-q04-coil.png\" alt=\"コイルと乾電池の図4\" class=\"source-diagram\"><p class=\"source-choice-label\">方位磁針の選択肢（左から ア・イ・ウ・エ）</p><img src=\"assets/science16-q04-compass-options.png\" alt=\"Aの方向に対する方位磁針の選択肢\" class=\"source-diagram\"></div>",
+              "diagramHtml": "<img src=\"assets/science16-q04-from-pdf.png\" alt=\"理科第16回 図4（コイル・乾電池・方位磁針の選択肢）\" class=\"source-diagram\">",
               "selectionInstruction": "正しい組み合わせを1つ選んでください。"
             },
             {
@@ -198,16 +199,16 @@
                   "text": "N極"
                 },
                 {
-                  "id": "B",
-                  "text": "S極"
-                },
-                {
                   "id": "C",
                   "text": "磁極は変わらない"
                 },
                 {
                   "id": "D",
                   "text": "磁石ではなくなる"
+                },
+                {
+                  "id": "B",
+                  "text": "S極"
                 }
               ],
               "correctChoiceIds": [
@@ -231,7 +232,8 @@
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 5,
-              "sourceDifficulty": "基本"
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science16-q04-from-pdf.png\" alt=\"理科第16回 図4（コイル・乾電池・方位磁針の選択肢）\" class=\"source-diagram\">"
             },
             {
               "id": "sci16-q06",
@@ -239,20 +241,20 @@
               "question": "コイルの導線の巻き数を多くして、図4と同じように電流を流すと、磁力はどうなりますか。",
               "choices": [
                 {
-                  "id": "A",
-                  "text": "強くなる"
-                },
-                {
-                  "id": "B",
-                  "text": "弱くなる"
+                  "id": "D",
+                  "text": "磁力がなくなる"
                 },
                 {
                   "id": "C",
                   "text": "変わらない"
                 },
                 {
-                  "id": "D",
-                  "text": "磁力がなくなる"
+                  "id": "A",
+                  "text": "強くなる"
+                },
+                {
+                  "id": "B",
+                  "text": "弱くなる"
                 }
               ],
               "correctChoiceIds": [
@@ -276,7 +278,8 @@
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 6,
-              "sourceDifficulty": "基本"
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science16-q04-from-pdf.png\" alt=\"理科第16回 図4（コイル・乾電池・方位磁針の選択肢）\" class=\"source-diagram\">"
             },
             {
               "id": "sci16-q07",
@@ -284,8 +287,8 @@
               "question": "コイルに軟鉄心を入れて磁力を強くしたものを何といいますか。",
               "choices": [
                 {
-                  "id": "A",
-                  "text": "永久磁石"
+                  "id": "D",
+                  "text": "磁力線"
                 },
                 {
                   "id": "B",
@@ -296,8 +299,8 @@
                   "text": "方位磁針"
                 },
                 {
-                  "id": "D",
-                  "text": "磁力線"
+                  "id": "A",
+                  "text": "永久磁石"
                 }
               ],
               "correctChoiceIds": [
@@ -320,7 +323,8 @@
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 7,
-              "sourceDifficulty": "基本"
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science16-q04-from-pdf.png\" alt=\"理科第16回 図4（コイル・乾電池・方位磁針の選択肢）\" class=\"source-diagram\">"
             },
             {
               "id": "sci16-q08",
@@ -328,20 +332,20 @@
               "question": "磁力がはたらくまわりの空間を何といいますか。",
               "choices": [
                 {
-                  "id": "A",
-                  "text": "磁界"
+                  "id": "D",
+                  "text": "電磁石"
                 },
                 {
                   "id": "B",
                   "text": "電流"
                 },
                 {
-                  "id": "C",
-                  "text": "磁力線"
+                  "id": "A",
+                  "text": "磁界"
                 },
                 {
-                  "id": "D",
-                  "text": "電磁石"
+                  "id": "C",
+                  "text": "磁力線"
                 }
               ],
               "correctChoiceIds": [
@@ -376,16 +380,16 @@
                   "text": "電流の向き"
                 },
                 {
+                  "id": "D",
+                  "text": "磁極の数"
+                },
+                {
                   "id": "B",
                   "text": "磁界の向き"
                 },
                 {
                   "id": "C",
                   "text": "磁力の大きさ"
-                },
-                {
-                  "id": "D",
-                  "text": "磁極の数"
                 }
               ],
               "correctChoiceIds": [
@@ -417,20 +421,20 @@
               "question": "磁界の向きをなめらかにつないだ線を何といいますか。",
               "choices": [
                 {
-                  "id": "A",
-                  "text": "電流線"
-                },
-                {
                   "id": "B",
                   "text": "磁力線"
                 },
                 {
-                  "id": "C",
-                  "text": "回路図"
+                  "id": "A",
+                  "text": "電流線"
                 },
                 {
                   "id": "D",
                   "text": "導線"
+                },
+                {
+                  "id": "C",
+                  "text": "回路図"
                 }
               ],
               "correctChoiceIds": [
@@ -461,20 +465,20 @@
               "question": "磁力線が集まっているところでは、磁界はどうなっていますか。",
               "choices": [
                 {
-                  "id": "A",
-                  "text": "弱くなっている"
-                },
-                {
-                  "id": "B",
-                  "text": "強くなっている"
+                  "id": "D",
+                  "text": "磁界がなくなる"
                 },
                 {
                   "id": "C",
                   "text": "変化しない"
                 },
                 {
-                  "id": "D",
-                  "text": "磁界がなくなる"
+                  "id": "B",
+                  "text": "強くなっている"
+                },
+                {
+                  "id": "A",
+                  "text": "弱くなっている"
                 }
               ],
               "correctChoiceIds": [
@@ -507,20 +511,20 @@
               "question": "導線に流す電流を大きくすると、導線の上下に置いた方位磁針のふれ角度はどうなりますか。",
               "choices": [
                 {
-                  "id": "A",
-                  "text": "小さくなる"
+                  "id": "D",
+                  "text": "0度になる"
                 },
                 {
                   "id": "B",
                   "text": "大きくなる"
                 },
                 {
-                  "id": "C",
-                  "text": "変わらない"
+                  "id": "A",
+                  "text": "小さくなる"
                 },
                 {
-                  "id": "D",
-                  "text": "0度になる"
+                  "id": "C",
+                  "text": "変わらない"
                 }
               ],
               "correctChoiceIds": [
@@ -552,20 +556,20 @@
               "question": "方位磁針に導線を巻きつけるとき、巻き数を多くするほど磁針のふれはどうなりますか。",
               "choices": [
                 {
-                  "id": "A",
-                  "text": "小さくなる"
+                  "id": "C",
+                  "text": "変わらない"
                 },
                 {
                   "id": "B",
                   "text": "大きくなる"
                 },
                 {
-                  "id": "C",
-                  "text": "変わらない"
-                },
-                {
                   "id": "D",
                   "text": "反対向きになる"
+                },
+                {
+                  "id": "A",
+                  "text": "小さくなる"
                 }
               ],
               "correctChoiceIds": [
@@ -605,12 +609,12 @@
                   "text": "磁極がなくなる"
                 },
                 {
-                  "id": "C",
-                  "text": "磁力が必ず0になる"
-                },
-                {
                   "id": "D",
                   "text": "磁極は変化しない"
+                },
+                {
+                  "id": "C",
+                  "text": "磁力が必ず0になる"
                 }
               ],
               "correctChoiceIds": [
@@ -643,12 +647,12 @@
               "question": "導線を方位磁針の真上に置く場合と、真下に置く場合では、同じ向きに電流を流しても磁針のふれ方はどう違いますか。",
               "choices": [
                 {
-                  "id": "A",
-                  "text": "同じ向きにふれる"
-                },
-                {
                   "id": "B",
                   "text": "反対向きにふれる"
+                },
+                {
+                  "id": "A",
+                  "text": "同じ向きにふれる"
                 },
                 {
                   "id": "C",
@@ -689,20 +693,20 @@
               "question": "方位磁針の上に東西方向の導線を置き、電流を流さない状態から大きな電流を流すと、方位磁針はどうなりますか。",
               "choices": [
                 {
-                  "id": "A",
-                  "text": "90度回転する"
+                  "id": "D",
+                  "text": "回転しない"
                 },
                 {
                   "id": "B",
                   "text": "180度回転する"
                 },
                 {
-                  "id": "C",
-                  "text": "270度回転する"
+                  "id": "A",
+                  "text": "90度回転する"
                 },
                 {
-                  "id": "D",
-                  "text": "回転しない"
+                  "id": "C",
+                  "text": "270度回転する"
                 }
               ],
               "correctChoiceIds": [
@@ -735,20 +739,20 @@
               "question": "永久磁石と電磁石のちがいについて、正しい説明を選びなさい。",
               "choices": [
                 {
-                  "id": "A",
-                  "text": "電磁石は、電流の向きで磁極を、電流の大きさで磁力を変えられる。"
+                  "id": "C",
+                  "text": "永久磁石は、電流の向きを変えるとN極とS極が入れかわる。"
                 },
                 {
                   "id": "B",
                   "text": "電磁石は、電流を切っても永久磁石と同じ強さの磁力が残る。"
                 },
                 {
-                  "id": "C",
-                  "text": "永久磁石は、電流の向きを変えるとN極とS極が入れかわる。"
-                },
-                {
                   "id": "D",
                   "text": "永久磁石も電磁石も、磁力の強さや磁極を自由に変えられない。"
+                },
+                {
+                  "id": "A",
+                  "text": "電磁石は、電流の向きで磁極を、電流の大きさで磁力を変えられる。"
                 }
               ],
               "correctChoiceIds": [
@@ -776,20 +780,20 @@
               "question": "電磁石の鉄心に軟鉄を使う理由として、正しいものを選びなさい。",
               "choices": [
                 {
-                  "id": "A",
-                  "text": "電流を切ると磁力がほとんど残らず、電流を流すと磁石になるから。"
-                },
-                {
-                  "id": "B",
-                  "text": "電流を切っても強い磁力が長く残り続けるから。"
-                },
-                {
                   "id": "C",
                   "text": "電流を流さなくても、いつもN極とS極がはっきり現れるから。"
                 },
                 {
+                  "id": "A",
+                  "text": "電流を切ると磁力がほとんど残らず、電流を流すと磁石になるから。"
+                },
+                {
                   "id": "D",
                   "text": "電流を流すと、コイルに電流が流れなくなるから。"
+                },
+                {
+                  "id": "B",
+                  "text": "電流を切っても強い磁力が長く残り続けるから。"
                 }
               ],
               "correctChoiceIds": [
@@ -817,20 +821,20 @@
               "question": "ブザーで、鉄片がもとに戻ると次に何が起こりますか。正しい説明を選びなさい。",
               "choices": [
                 {
-                  "id": "A",
-                  "text": "接点が再びつながり、電流が流れて電磁石が鉄片を引き寄せる。"
-                },
-                {
-                  "id": "B",
-                  "text": "接点が離れたままになり、電磁石の磁力がさらに強くなる。"
-                },
-                {
                   "id": "C",
                   "text": "電池の向きが自動的に変わり、電流が反対向きに流れる。"
                 },
                 {
                   "id": "D",
                   "text": "鉄片が永久磁石になり、電流を流さなくても振動し続ける。"
+                },
+                {
+                  "id": "B",
+                  "text": "接点が離れたままになり、電磁石の磁力がさらに強くなる。"
+                },
+                {
+                  "id": "A",
+                  "text": "接点が再びつながり、電流が流れて電磁石が鉄片を引き寄せる。"
                 }
               ],
               "correctChoiceIds": [
@@ -858,20 +862,20 @@
               "question": "直流モーターで、整流子のはたらきとして正しいものを選びなさい。",
               "choices": [
                 {
-                  "id": "A",
-                  "text": "半回転ごとに電機子に流れる電流の向きを変える。"
-                },
-                {
-                  "id": "B",
-                  "text": "1回転ごとに電機子に流れる電流の向きを変える。"
+                  "id": "D",
+                  "text": "電流の向きを変えず、電機子の回転を止める。"
                 },
                 {
                   "id": "C",
                   "text": "半回転ごとに電池の＋極と－極そのものを入れかえる。"
                 },
                 {
-                  "id": "D",
-                  "text": "電流の向きを変えず、電機子の回転を止める。"
+                  "id": "A",
+                  "text": "半回転ごとに電機子に流れる電流の向きを変える。"
+                },
+                {
+                  "id": "B",
+                  "text": "1回転ごとに電機子に流れる電流の向きを変える。"
                 }
               ],
               "correctChoiceIds": [
