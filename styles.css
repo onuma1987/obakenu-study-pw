@@ -190,3 +190,93 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
 .mode-panel .mode{background:rgba(24,49,79,.60)!important;border-color:rgba(217,189,123,.42);backdrop-filter:blur(1px)}
 .mode-panel .muted{color:#d1dbea}
 @media(max-width:760px){.app-shell.on-home::before{background-position:center center}.app-shell.on-home .home-hero{height:clamp(120px,22vh,185px)}.app-shell.on-home .subjects .subject{background:rgba(7,21,43,.18)!important}.mode-panel{background-image:linear-gradient(90deg,rgba(16,36,66,.68),rgba(16,36,66,.50)),url('assets/collie-watermark.svg')!important;background-size:auto,min(95%,430px)!important}}
+
+/* V18.2.1 visual refinement requested from screenshots */
+/* Home: preserve full-bleed artwork while restoring clear foreground contrast. */
+.app-shell.on-home .subjects .subject{
+  background:linear-gradient(145deg,rgba(8,27,51,.78),rgba(8,27,51,.68))!important;
+  border:1px solid rgba(235,215,170,.92);
+  box-shadow:0 5px 18px rgba(0,0,0,.28);
+  backdrop-filter:blur(3px);
+}
+.app-shell.on-home .subject-icon{
+  filter:drop-shadow(0 2px 5px rgba(0,0,0,.75)) brightness(1.18)!important;
+  opacity:1!important;
+}
+.app-shell.on-home .subject b,.app-shell.on-home .subject small,.app-shell.on-home .subject i{
+  text-shadow:0 2px 5px rgba(0,0,0,.85);
+}
+.app-shell.on-home .message{
+  background:linear-gradient(100deg,rgba(8,27,51,.82),rgba(8,27,51,.72))!important;
+  box-shadow:0 5px 18px rgba(0,0,0,.24);
+  backdrop-filter:blur(3px);
+}
+.app-shell.on-home .message img{filter:drop-shadow(0 2px 4px rgba(0,0,0,.65))!important;opacity:1!important}
+.app-shell.on-home .home-tools .tool-button{background:rgba(7,21,43,.72);box-shadow:0 3px 12px rgba(0,0,0,.22)}
+
+/* Mode: watermark is intentionally visible behind readable cards. */
+.mode-panel{
+ background-color:rgba(13,34,62,.62)!important;
+ background-image:linear-gradient(90deg,rgba(10,29,54,.68),rgba(10,29,54,.48)),url('assets/collie-watermark.svg')!important;
+ background-repeat:no-repeat!important;
+ background-position:center,right -18px bottom -30px!important;
+ background-size:auto,min(76%,700px)!important;
+}
+.mode-panel .mode{background:rgba(20,45,77,.78)!important;border-color:rgba(217,189,123,.62)}
+
+/* Quiz screen: plain, distraction-free background; retain diagram cards. */
+.quiz-main{background:#102442!important;background-image:none!important}
+.quiz-main::after{display:none!important;content:none!important}
+
+/* Bone ledger: icon × quantity and weekly paw-print login stamps. */
+.bone-total{display:flex;align-items:center;justify-content:center;gap:9px;font-size:clamp(30px,4vw,48px);margin:12px 0;color:var(--gold)}
+.bone-total .bone-icon-total{width:38px;height:34px;margin:0;transform:rotate(-24deg)}
+.bone-total .bone-multiply{font-size:.72em;font-weight:900}
+.bone-total strong{font-size:1em}
+.weekly-stamps{grid-template-columns:repeat(7,minmax(0,1fr));gap:9px}
+.stamp-day{padding:12px 4px 10px;background:rgba(8,27,51,.78);border:1px solid rgba(217,189,123,.38);border-radius:14px;gap:7px}
+.stamp-day>span{font-size:clamp(15px,1.6vw,20px);font-weight:900;color:var(--cream)}
+.stamp-day .stamp-mark{position:relative;width:54px;height:54px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;background:#0b1c33;overflow:visible}
+.stamp-day .bone-icon-stamp{width:31px;height:31px;opacity:.9;filter:none;transform:rotate(-24deg)}
+.stamp-day .stamp-mark i{display:none;position:absolute;inset:-7px -8px auto auto;font-style:normal;font-size:31px;line-height:1;transform:rotate(-18deg);filter:drop-shadow(0 1px 2px #07152b)}
+.stamp-day.stamped .stamp-mark i{display:block}
+.stamp-day.stamped .stamp-mark{border:2px solid var(--gold);box-shadow:0 0 0 3px rgba(217,189,123,.16)}
+.stamp-day small{font-size:clamp(10px,1vw,13px);font-weight:800;color:var(--cream)}
+@media(max-width:760px){
+ .weekly-stamps{gap:4px}
+ .stamp-day{padding:8px 1px}
+ .stamp-day .stamp-mark{width:38px;height:38px}
+ .stamp-day .bone-icon-stamp{width:24px;height:24px}
+ .stamp-day .stamp-mark i{font-size:23px;inset:-5px -6px auto auto}
+ .stamp-day small{font-size:9px}
+}
+
+
+/* V18.2.2: match the home title to the official OP animation logo. */
+.home-brand-large{
+  top:clamp(2px,1vh,12px)!important;
+  left:0;right:0;display:flex;justify-content:center;align-items:flex-start;
+  width:100%;pointer-events:none;
+}
+.home-brand-large img{
+  display:block;width:clamp(280px,48vw,620px);height:auto;max-height:82%;
+  object-fit:contain;filter:drop-shadow(0 3px 10px rgba(0,0,0,.34));
+}
+.app-shell.on-home .subjects .subject{
+  background:linear-gradient(145deg,rgba(8,27,51,.88),rgba(8,27,51,.80))!important;
+  border-color:rgba(235,215,170,.96);
+}
+.app-shell.on-home .subject-icon{
+  display:grid;place-items:center;min-width:58px;min-height:54px;padding:4px 10px;
+  border:1px solid rgba(235,215,170,.68);border-radius:15px;
+  background:linear-gradient(145deg,rgba(31,70,108,.96),rgba(10,30,56,.96));
+  box-shadow:0 3px 12px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.18);
+  font-size:clamp(32px,3.3vw,46px);filter:drop-shadow(0 2px 3px rgba(0,0,0,.65))!important;
+}
+/* Keep question surfaces plain and free of decorative background art. */
+.quiz-layout,.quiz-main{background:#102442!important;background-image:none!important}
+.quiz-main::before,.quiz-main::after{background-image:none!important;display:none!important;content:none!important}
+@media(max-width:760px){
+ .home-brand-large img{width:clamp(250px,76vw,440px);max-height:80%}
+ .app-shell.on-home .subject-icon{min-width:50px;min-height:46px;font-size:34px}
+}
