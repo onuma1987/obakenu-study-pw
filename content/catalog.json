@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "17.2.0",
+  "contentVersion": "18.0.0",
   "subjects": [
     {
       "id": "science",
@@ -1740,14 +1740,30 @@
           "questions": [
             {
               "id": "soc16-q01",
-              "type": "text",
+              "type": "single_choice",
               "question": "1871年、不平等条約を改正する目的で欧米に派遣された使節団の代表者は誰ですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "岩倉具視",
-                "いわくらともみ"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "岩倉具視"
+                },
+                {
+                  "id": "B",
+                  "text": "大久保利通"
+                },
+                {
+                  "id": "C",
+                  "text": "木戸孝允"
+                },
+                {
+                  "id": "D",
+                  "text": "伊藤博文"
+                }
               ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
               "answer": "岩倉具視",
               "hints": [
                 "使節団の名前にもなっている人物です。",
@@ -1756,7 +1772,7 @@
               "explanation": {
                 "correctReason": "1871年、政府は不平等条約の改正をめざして岩倉具視らを欧米に派遣しました。",
                 "keyPoint": "明治初期の外交",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "basic",
               "important": false,
@@ -1766,13 +1782,30 @@
             },
             {
               "id": "soc16-q02",
-              "type": "text",
+              "type": "single_choice",
               "question": "西郷隆盛らが主張した、武力を用いてでも朝鮮を開国させようという考えを何といいますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "征韓論"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "富国強兵"
+                },
+                {
+                  "id": "B",
+                  "text": "殖産興業"
+                },
+                {
+                  "id": "C",
+                  "text": "征韓論"
+                },
+                {
+                  "id": "D",
+                  "text": "文明開化"
+                }
               ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
               "answer": "征韓論",
               "hints": [
                 "「朝鮮に出兵して開国をせまる」という主張です。",
@@ -1781,7 +1814,7 @@
               "explanation": {
                 "correctReason": "西郷隆盛らが主張した考えは征韓論です。",
                 "keyPoint": "明治初期の外交",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "basic",
               "important": false,
@@ -1791,14 +1824,30 @@
             },
             {
               "id": "soc16-q03",
-              "type": "text",
+              "type": "single_choice",
               "question": "ノルマントン号事件をきっかけに、条約改正を求める声が高まりました。このとき廃止が求められたものは何ですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "領事裁判権",
-                "治外法権"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "関税自主権"
+                },
+                {
+                  "id": "B",
+                  "text": "最恵国待遇"
+                },
+                {
+                  "id": "C",
+                  "text": "治外法権の撤廃"
+                },
+                {
+                  "id": "D",
+                  "text": "領事裁判権"
+                }
               ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
               "answer": "領事裁判権",
               "hints": [
                 "外国人を日本の法律で裁けない権利です。",
@@ -1807,7 +1856,7 @@
               "explanation": {
                 "correctReason": "不平等条約に含まれていた領事裁判権（治外法権）の廃止が求められました。",
                 "keyPoint": "条約改正",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "basic",
               "important": false,
@@ -1817,14 +1866,30 @@
             },
             {
               "id": "soc16-q04",
-              "type": "text",
+              "type": "single_choice",
               "question": "1894年、イギリスと交渉して領事裁判権（治外法権）の廃止を実現した外務大臣は誰ですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "陸奥宗光",
-                "むつむねみつ"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "大隈重信"
+                },
+                {
+                  "id": "B",
+                  "text": "陸奥宗光"
+                },
+                {
+                  "id": "C",
+                  "text": "小村寿太郎"
+                },
+                {
+                  "id": "D",
+                  "text": "井上馨"
+                }
               ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
               "answer": "陸奥宗光",
               "hints": [
                 "明治時代の外務大臣です。",
@@ -1833,7 +1898,7 @@
               "explanation": {
                 "correctReason": "1894年、外務大臣の陸奥宗光がイギリスと交渉し、領事裁判権の廃止を実現しました。",
                 "keyPoint": "条約改正",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "basic",
               "important": false,
@@ -1843,15 +1908,30 @@
             },
             {
               "id": "soc16-q05",
-              "type": "text",
+              "type": "single_choice",
               "question": "1894年、朝鮮で起こった農民の大規模な反乱をきっかけに始まった戦争は何ですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "甲午農民戦争",
-                "東学党の乱",
-                "東学農民戦争"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "甲申事変"
+                },
+                {
+                  "id": "B",
+                  "text": "義和団事件"
+                },
+                {
+                  "id": "C",
+                  "text": "甲午農民戦争"
+                },
+                {
+                  "id": "D",
+                  "text": "壬午軍乱"
+                }
               ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
               "answer": "甲午農民戦争",
               "hints": [
                 "朝鮮で起こった農民の反乱の名称です。",
@@ -1860,7 +1940,7 @@
               "explanation": {
                 "correctReason": "甲午農民戦争（東学党の乱）をきっかけに、日清戦争が始まりました。",
                 "keyPoint": "日清戦争",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "basic",
               "important": false,
@@ -1870,13 +1950,30 @@
             },
             {
               "id": "soc16-q06",
-              "type": "text",
+              "type": "single_choice",
               "question": "日清戦争の講和条約の名前を答えなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "下関条約"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "下関条約"
+                },
+                {
+                  "id": "B",
+                  "text": "ポーツマス条約"
+                },
+                {
+                  "id": "C",
+                  "text": "日英同盟"
+                },
+                {
+                  "id": "D",
+                  "text": "北京議定書"
+                }
               ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
               "answer": "下関条約",
               "hints": [
                 "山口県の下関市で結ばれました。",
@@ -1885,7 +1982,7 @@
               "explanation": {
                 "correctReason": "1895年、下関市で講和会議が開かれ、下関条約が結ばれました。",
                 "keyPoint": "日清戦争",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "basic",
               "important": false,
@@ -1895,13 +1992,30 @@
             },
             {
               "id": "soc16-q07",
-              "type": "text",
+              "type": "single_choice",
               "question": "下関条約のあと、ロシア・フランス・ドイツの要求を受けて、日本が遼東半島を清に返したできごとを何といいますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "三国干渉"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "日英同盟"
+                },
+                {
+                  "id": "B",
+                  "text": "日独伊三国同盟"
+                },
+                {
+                  "id": "C",
+                  "text": "ワシントン会議"
+                },
+                {
+                  "id": "D",
+                  "text": "三国干渉"
+                }
               ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
               "answer": "三国干渉",
               "hints": [
                 "3か国が日本に返還を求めました。",
@@ -1910,7 +2024,7 @@
               "explanation": {
                 "correctReason": "ロシア・フランス・ドイツによる遼東半島返還の要求を三国干渉といいます。",
                 "keyPoint": "日清戦争",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "basic",
               "important": false,
@@ -1920,14 +2034,30 @@
             },
             {
               "id": "soc16-q08",
-              "type": "text",
+              "type": "single_choice",
               "question": "ロシアの南下に対抗するため、日本が1902年に同盟を結んだ国はどこですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "イギリス",
-                "英国"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "アメリカ"
+                },
+                {
+                  "id": "B",
+                  "text": "イギリス"
+                },
+                {
+                  "id": "C",
+                  "text": "フランス"
+                },
+                {
+                  "id": "D",
+                  "text": "ロシア"
+                }
               ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
               "answer": "イギリス",
               "hints": [
                 "ヨーロッパの島国です。",
@@ -1936,7 +2066,7 @@
               "explanation": {
                 "correctReason": "日本は1902年、ロシアに対抗するためイギリスと日英同盟を結びました。",
                 "keyPoint": "日露戦争",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "basic",
               "important": false,
@@ -1946,14 +2076,30 @@
             },
             {
               "id": "soc16-q09",
-              "type": "text",
+              "type": "single_choice",
               "question": "日本海海戦で、日本の艦隊を率いてロシアの艦隊を破った人物は誰ですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "東郷平八郎",
-                "とうごうへいはちろう"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "秋山真之"
+                },
+                {
+                  "id": "B",
+                  "text": "山本権兵衛"
+                },
+                {
+                  "id": "C",
+                  "text": "東郷平八郎"
+                },
+                {
+                  "id": "D",
+                  "text": "乃木希典"
+                }
               ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
               "answer": "東郷平八郎",
               "hints": [
                 "日本海軍の司令長官です。",
@@ -1962,7 +2108,7 @@
               "explanation": {
                 "correctReason": "日本海海戦では、東郷平八郎が率いる艦隊がロシア艦隊を破りました。",
                 "keyPoint": "日露戦争",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "basic",
               "important": false,
@@ -1972,13 +2118,30 @@
             },
             {
               "id": "soc16-q10",
-              "type": "text",
+              "type": "single_choice",
               "question": "1905年、アメリカの仲介で結ばれた日露戦争の講和条約は何ですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "ポーツマス条約"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "下関条約"
+                },
+                {
+                  "id": "B",
+                  "text": "日英同盟"
+                },
+                {
+                  "id": "C",
+                  "text": "北京議定書"
+                },
+                {
+                  "id": "D",
+                  "text": "ポーツマス条約"
+                }
               ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
               "answer": "ポーツマス条約",
               "hints": [
                 "アメリカの都市名に由来します。",
@@ -1987,7 +2150,7 @@
               "explanation": {
                 "correctReason": "1905年、アメリカの仲介でポーツマス条約が結ばれました。",
                 "keyPoint": "日露戦争",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "basic",
               "important": false,
@@ -1997,14 +2160,30 @@
             },
             {
               "id": "soc16-q11",
-              "type": "text",
+              "type": "single_choice",
               "question": "ポーツマス条約の講和を仲介した国はどこですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "アメリカ",
-                "米国"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "アメリカ"
+                },
+                {
+                  "id": "B",
+                  "text": "イギリス"
+                },
+                {
+                  "id": "C",
+                  "text": "フランス"
+                },
+                {
+                  "id": "D",
+                  "text": "ドイツ"
+                }
               ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
               "answer": "アメリカ",
               "hints": [
                 "セオドア・ルーズベルト大統領の国です。",
@@ -2013,7 +2192,7 @@
               "explanation": {
                 "correctReason": "日本はアメリカ大統領セオドア・ルーズベルトに講和の仲介を求めました。",
                 "keyPoint": "日露戦争",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "basic",
               "important": false,
@@ -2023,13 +2202,30 @@
             },
             {
               "id": "soc16-q12",
-              "type": "text",
+              "type": "single_choice",
               "question": "1911年、小村寿太郎が交渉して回復した権利は何ですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "関税自主権"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "最恵国待遇"
+                },
+                {
+                  "id": "B",
+                  "text": "関税自主権"
+                },
+                {
+                  "id": "C",
+                  "text": "領事裁判権"
+                },
+                {
+                  "id": "D",
+                  "text": "治外法権"
+                }
               ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
               "answer": "関税自主権",
               "hints": [
                 "輸入品にかける税を自分で決める権利です。",
@@ -2038,7 +2234,7 @@
               "explanation": {
                 "correctReason": "1911年、外務大臣の小村寿太郎がアメリカと交渉し、関税自主権が回復されました。",
                 "keyPoint": "条約改正",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "basic",
               "important": false,
@@ -2048,14 +2244,30 @@
             },
             {
               "id": "soc16-q13",
-              "type": "text",
+              "type": "single_choice",
               "question": "韓国統監府の初代統監を務め、1909年に暗殺された人物は誰ですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "伊藤博文",
-                "いとうひろぶみ"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "大隈重信"
+                },
+                {
+                  "id": "B",
+                  "text": "板垣退助"
+                },
+                {
+                  "id": "C",
+                  "text": "井上馨"
+                },
+                {
+                  "id": "D",
+                  "text": "伊藤博文"
+                }
               ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
               "answer": "伊藤博文",
               "hints": [
                 "初代内閣総理大臣でもあります。",
@@ -2064,7 +2276,7 @@
               "explanation": {
                 "correctReason": "初代統監の伊藤博文は、1909年に安重根に暗殺されました。",
                 "keyPoint": "韓国併合",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "basic",
               "important": false,
@@ -2074,13 +2286,30 @@
             },
             {
               "id": "soc16-q14",
-              "type": "text",
+              "type": "single_choice",
               "question": "1910年、日本が韓国を植民地にしたできごとを何といいますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "韓国併合"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "日韓協約"
+                },
+                {
+                  "id": "B",
+                  "text": "韓国保護国化"
+                },
+                {
+                  "id": "C",
+                  "text": "韓国併合"
+                },
+                {
+                  "id": "D",
+                  "text": "日韓議定書"
+                }
               ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
               "answer": "韓国併合",
               "hints": [
                 "日本が韓国を併合したことです。",
@@ -2089,7 +2318,7 @@
               "explanation": {
                 "correctReason": "1910年、日本政府は韓国を併合し、日本の植民地にしました。",
                 "keyPoint": "韓国併合",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "basic",
               "important": false,
@@ -2099,14 +2328,30 @@
             },
             {
               "id": "soc16-q15",
-              "type": "text",
+              "type": "single_choice",
               "question": "明治時代、日本の生糸が主に輸出された国はどこですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "アメリカ",
-                "米国"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "アメリカ"
+                },
+                {
+                  "id": "B",
+                  "text": "イギリス"
+                },
+                {
+                  "id": "C",
+                  "text": "フランス"
+                },
+                {
+                  "id": "D",
+                  "text": "清（中国）"
+                }
               ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
               "answer": "アメリカ",
               "hints": [
                 "教科書151ページの貿易資料と本文を確認しましょう。",
@@ -2115,7 +2360,7 @@
               "explanation": {
                 "correctReason": "日本の生糸は、おもにアメリカに輸出されました。",
                 "keyPoint": "近代産業の発達",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "applied",
               "important": false,
@@ -2125,14 +2370,30 @@
             },
             {
               "id": "soc16-q16",
-              "type": "text",
+              "type": "single_choice",
               "question": "日本で最初の銀行をつくったほか、多くの会社をおこし、近代日本の経済の発展に大きな役割を果たした人物は誰ですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "渋沢栄一",
-                "しぶさわえいいち"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "大隈重信"
+                },
+                {
+                  "id": "B",
+                  "text": "渋沢栄一"
+                },
+                {
+                  "id": "C",
+                  "text": "岩崎弥太郎"
+                },
+                {
+                  "id": "D",
+                  "text": "五代友厚"
+                }
               ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
               "answer": "渋沢栄一",
               "hints": [
                 "新しい一万円札の肖像になった人物です。",
@@ -2141,7 +2402,7 @@
               "explanation": {
                 "correctReason": "渋沢栄一は銀行や多くの会社を設立し、近代日本の経済の基礎を築きました。",
                 "keyPoint": "近代産業の発達",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "applied",
               "important": false,
@@ -2151,13 +2412,30 @@
             },
             {
               "id": "soc16-q17",
-              "type": "text",
+              "type": "single_choice",
               "question": "1901年、福岡県に建設され、鉄鋼の生産を始めた官営の製鉄所は何ですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "八幡製鉄所"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "富岡製糸場"
+                },
+                {
+                  "id": "B",
+                  "text": "官営長崎造船所"
+                },
+                {
+                  "id": "C",
+                  "text": "足尾銅山"
+                },
+                {
+                  "id": "D",
+                  "text": "八幡製鉄所"
+                }
               ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
               "answer": "八幡製鉄所",
               "hints": [
                 "福岡県の地名がついています。",
@@ -2166,7 +2444,7 @@
               "explanation": {
                 "correctReason": "1901年、官営の八幡製鉄所が生産を開始しました。",
                 "keyPoint": "近代産業の発達",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "applied",
               "important": false,
@@ -2176,13 +2454,30 @@
             },
             {
               "id": "soc16-q18",
-              "type": "text",
+              "type": "single_choice",
               "question": "工業の発達にともない、労働者が団結してつくり、賃金や労働時間などの改善を求めた団体を何といいますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "労働組合"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "農会"
+                },
+                {
+                  "id": "B",
+                  "text": "会社組合"
+                },
+                {
+                  "id": "C",
+                  "text": "労働組合"
+                },
+                {
+                  "id": "D",
+                  "text": "政党"
+                }
               ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
               "answer": "労働組合",
               "hints": [
                 "労働者が団結してつくる組織です。",
@@ -2191,7 +2486,7 @@
               "explanation": {
                 "correctReason": "労働者は労働組合をつくり、労働条件の改善を求めました。",
                 "keyPoint": "都市の労働運動",
-                "wrongReason": ""
+                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
               },
               "difficulty": "applied",
               "important": false,
@@ -2201,17 +2496,31 @@
             },
             {
               "id": "soc16-q19",
-              "type": "text",
+              "type": "single_choice",
               "question": "1894年の条約改正と1911年の条約改正について、それぞれ実現した内容を答えなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "領事裁判権の廃止／関税自主権の回復",
-                "領事裁判権の廃止 関税自主権の回復",
-                "領事裁判権廃止／関税自主権回復",
-                "治外法権の廃止／関税自主権の回復"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "1894年：領事裁判権の廃止／1911年：関税自主権の回復"
+                },
+                {
+                  "id": "B",
+                  "text": "1894年：関税自主権の回復／1911年：領事裁判権の廃止"
+                },
+                {
+                  "id": "C",
+                  "text": "1894年：最恵国待遇の撤廃／1911年：領事裁判権の廃止"
+                },
+                {
+                  "id": "D",
+                  "text": "1894年：領事裁判権の廃止／1911年：最恵国待遇の撤廃"
+                }
               ],
-              "answer": "領事裁判権の廃止／関税自主権の回復",
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "1894年：領事裁判権の廃止／1911年：関税自主権の回復",
               "hints": [
                 "陸奥宗光と小村寿太郎の成果を比べましょう。",
                 ""
@@ -2219,7 +2528,7 @@
               "explanation": {
                 "correctReason": "1894年に陸奥宗光が領事裁判権の廃止を実現し、1911年に小村寿太郎が関税自主権を回復しました。",
                 "keyPoint": "条約改正",
-                "wrongReason": ""
+                "wrongReason": "1894年には陸奥宗光の交渉で領事裁判権が廃止され、1911年には小村寿太郎の交渉で関税自主権が回復しました。年代と内容の組み合わせに注意しましょう。"
               },
               "difficulty": "advanced",
               "important": true,
@@ -2229,16 +2538,31 @@
             },
             {
               "id": "soc16-q20",
-              "type": "text",
+              "type": "single_choice",
               "question": "日清戦争後と日露戦争後に結ばれた講和条約を、古い順に答えなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "下関条約／ポーツマス条約",
-                "下関条約 ポーツマス条約",
-                "下関条約、ポーツマス条約"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "下関条約 → ポーツマス条約"
+                },
+                {
+                  "id": "B",
+                  "text": "ポーツマス条約 → 下関条約"
+                },
+                {
+                  "id": "C",
+                  "text": "下関条約 → 日英同盟"
+                },
+                {
+                  "id": "D",
+                  "text": "天津条約 → ポーツマス条約"
+                }
               ],
-              "answer": "下関条約／ポーツマス条約",
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "下関条約 → ポーツマス条約",
               "hints": [
                 "日清戦争は1894～95年、日露戦争は1904～05年です。",
                 ""
@@ -2246,13 +2570,1039 @@
               "explanation": {
                 "correctReason": "日清戦争後の1895年に下関条約、日露戦争後の1905年にポーツマス条約が結ばれました。",
                 "keyPoint": "日清・日露戦争",
-                "wrongReason": ""
+                "wrongReason": "日清戦争の講和条約が下関条約、日露戦争の講和条約がポーツマス条約です。戦争と条約の対応、締結順を確認しましょう。"
               },
               "difficulty": "advanced",
               "important": true,
               "sourceQuestionNumber": 20,
               "sourceDifficulty": "発展",
               "source": "社会_第16回_明治時代（2）_V2.html"
+            }
+          ]
+        },
+        {
+          "id": "social-17-taisho",
+          "name": "第17回 大正時代",
+          "lessonNumber": 17,
+          "sourceStatus": "verified-answer-key",
+          "source": "予習シリーズ社会5年下・要点チェック（問題ページ170/180）および予シリ社会解答(5).pdf（解答ページ15/16）",
+          "questions": [
+            {
+              "id": "soc17-q01",
+              "type": "single_choice",
+              "question": "第一次世界大戦のきっかけとなった事件は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "柳条湖事件"
+                },
+                {
+                  "id": "B",
+                  "text": "盧溝橋事件"
+                },
+                {
+                  "id": "C",
+                  "text": "五・一五事件"
+                },
+                {
+                  "id": "D",
+                  "text": "サラエボ事件"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "サラエボ事件",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1914年、オーストリア皇太子夫妻がサラエボで暗殺された事件をきっかけに第一次世界大戦が始まりました。",
+                "keyPoint": "大正時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q02",
+              "type": "single_choice",
+              "question": "日本が1915年に中国につきつけた要求を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "日米中立条約"
+                },
+                {
+                  "id": "B",
+                  "text": "五か条の御誓文"
+                },
+                {
+                  "id": "C",
+                  "text": "二十一か条の要求"
+                },
+                {
+                  "id": "D",
+                  "text": "ポツダム宣言"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "二十一か条の要求",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "日本は第一次世界大戦中の1915年、中国に二十一か条の要求をつきつけました。",
+                "keyPoint": "大正時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q03",
+              "type": "single_choice",
+              "question": "1917年のロシア革命を失敗させようと、日本やイギリス・アメリカなどがロシアに軍隊を送ったできごとは何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "第一次世界大戦"
+                },
+                {
+                  "id": "B",
+                  "text": "シベリア出兵"
+                },
+                {
+                  "id": "C",
+                  "text": "満州事変"
+                },
+                {
+                  "id": "D",
+                  "text": "日中戦争"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "シベリア出兵",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "日本やイギリス・アメリカなどは、ロシア革命への干渉としてシベリア出兵を行いました。",
+                "keyPoint": "大正時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q04",
+              "type": "single_choice",
+              "question": "第一次世界大戦の講和会議が開かれた都市と、結ばれた講和条約の組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "パリ／ベルサイユ条約"
+                },
+                {
+                  "id": "B",
+                  "text": "ロンドン／ポーツマス条約"
+                },
+                {
+                  "id": "C",
+                  "text": "ワシントン／下関条約"
+                },
+                {
+                  "id": "D",
+                  "text": "ジュネーブ／サンフランシスコ平和条約"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "パリ／ベルサイユ条約",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1919年、パリ講和会議が開かれ、ベルサイユ条約が結ばれました。",
+                "keyPoint": "大正時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q05",
+              "type": "single_choice",
+              "question": "1919年に朝鮮で起こった独立運動は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "五・四運動"
+                },
+                {
+                  "id": "B",
+                  "text": "米騒動"
+                },
+                {
+                  "id": "C",
+                  "text": "護憲運動"
+                },
+                {
+                  "id": "D",
+                  "text": "三・一独立運動"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "三・一独立運動",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1919年3月1日、朝鮮で日本からの独立を求める運動が起こりました。",
+                "keyPoint": "大正時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q06",
+              "type": "single_choice",
+              "question": "第一次世界大戦中の好景気で、急に大金持ちとなった人々は何とよばれましたか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "地主"
+                },
+                {
+                  "id": "B",
+                  "text": "労働者"
+                },
+                {
+                  "id": "C",
+                  "text": "成金"
+                },
+                {
+                  "id": "D",
+                  "text": "財閥"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "成金",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "大戦景気で急に大きな利益を得た人々は成金とよばれました。",
+                "keyPoint": "大正時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q07",
+              "type": "single_choice",
+              "question": "護憲運動で活躍し、「憲政の神様」とよばれた人物の組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "西園寺公望・桂太郎"
+                },
+                {
+                  "id": "B",
+                  "text": "尾崎行雄・犬養毅"
+                },
+                {
+                  "id": "C",
+                  "text": "原敬・吉野作造"
+                },
+                {
+                  "id": "D",
+                  "text": "加藤高明・伊藤博文"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "尾崎行雄・犬養毅",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "尾崎行雄と犬養毅は護憲運動をすすめ、「憲政の神様」とよばれました。",
+                "keyPoint": "大正時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q08",
+              "type": "single_choice",
+              "question": "最初の本格的な政党内閣を組織し、平民宰相ともよばれた人物は誰ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "原敬"
+                },
+                {
+                  "id": "B",
+                  "text": "加藤高明"
+                },
+                {
+                  "id": "C",
+                  "text": "桂太郎"
+                },
+                {
+                  "id": "D",
+                  "text": "伊藤博文"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "原敬",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "原敬は立憲政友会を中心とする本格的な政党内閣を組織し、平民宰相とよばれました。",
+                "keyPoint": "大正時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q09",
+              "type": "single_choice",
+              "question": "1925年に満25歳以上のすべての男子に選挙権をあたえた法律と、同じ年に定められた法律の組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "公職選挙法・国家総動員法"
+                },
+                {
+                  "id": "B",
+                  "text": "治安維持法・普通選挙法"
+                },
+                {
+                  "id": "C",
+                  "text": "大日本帝国憲法・治安警察法"
+                },
+                {
+                  "id": "D",
+                  "text": "普通選挙法・治安維持法"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "普通選挙法・治安維持法",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1925年に普通選挙法と治安維持法が定められました。",
+                "keyPoint": "大正時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q10",
+              "type": "single_choice",
+              "question": "1922年、差別に苦しんできた人々が京都で創立した組織は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "全国農民組合"
+                },
+                {
+                  "id": "B",
+                  "text": "日本社会党"
+                },
+                {
+                  "id": "C",
+                  "text": "全国水平社"
+                },
+                {
+                  "id": "D",
+                  "text": "日本労働総同盟"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "全国水平社",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1922年、差別をなくそうと全国水平社が結成されました。",
+                "keyPoint": "大正時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
+            }
+          ]
+        },
+        {
+          "id": "social-18-showa1",
+          "name": "第18回 昭和時代（1）",
+          "lessonNumber": 18,
+          "sourceStatus": "verified-answer-key",
+          "source": "予習シリーズ社会5年下・要点チェック（問題ページ170/180）および予シリ社会解答(5).pdf（解答ページ15/16）",
+          "questions": [
+            {
+              "id": "soc18-q01",
+              "type": "single_choice",
+              "question": "1929年にアメリカから始まった世界的な不景気を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "大戦景気"
+                },
+                {
+                  "id": "B",
+                  "text": "米騒動"
+                },
+                {
+                  "id": "C",
+                  "text": "オイルショック"
+                },
+                {
+                  "id": "D",
+                  "text": "世界恐慌"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "世界恐慌",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1929年にアメリカで始まった深刻な不景気は世界各国に広がりました。",
+                "keyPoint": "大正時代・昭和時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
+            },
+            {
+              "id": "soc18-q02",
+              "type": "single_choice",
+              "question": "1931年、関東軍が鉄道を爆破した事件は、奉天郊外の何というところで起きましたか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "サラエボ"
+                },
+                {
+                  "id": "B",
+                  "text": "ポーツマス"
+                },
+                {
+                  "id": "C",
+                  "text": "柳条湖"
+                },
+                {
+                  "id": "D",
+                  "text": "盧溝橋"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "柳条湖",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1931年、奉天郊外の柳条湖で南満州鉄道の線路が爆破され、満州事変のきっかけとなりました。",
+                "keyPoint": "大正時代・昭和時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
+            },
+            {
+              "id": "soc18-q03",
+              "type": "single_choice",
+              "question": "満州事変がきっかけとなって、日本が脱退した国際的な組織は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ワシントン会議"
+                },
+                {
+                  "id": "B",
+                  "text": "国際連盟"
+                },
+                {
+                  "id": "C",
+                  "text": "国際連合"
+                },
+                {
+                  "id": "D",
+                  "text": "三国同盟"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "国際連盟",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "国際連盟は満州国を認めず、日本はこれを不服として1933年に脱退しました。",
+                "keyPoint": "大正時代・昭和時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
+            },
+            {
+              "id": "soc18-q04",
+              "type": "single_choice",
+              "question": "1932年と1936年に青年将校らが起こした事件の組み合わせとして正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "五・一五事件／二・二六事件"
+                },
+                {
+                  "id": "B",
+                  "text": "二・二六事件／五・一五事件"
+                },
+                {
+                  "id": "C",
+                  "text": "柳条湖事件／盧溝橋事件"
+                },
+                {
+                  "id": "D",
+                  "text": "満州事変／日中戦争"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "五・一五事件／二・二六事件",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1932年は五・一五事件、1936年は二・二六事件です。",
+                "keyPoint": "大正時代・昭和時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
+            },
+            {
+              "id": "soc18-q05",
+              "type": "single_choice",
+              "question": "1937年、北京近くで日本と中国の軍隊が衝突し、日中戦争のきっかけとなった場所はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "柳条湖"
+                },
+                {
+                  "id": "B",
+                  "text": "南京"
+                },
+                {
+                  "id": "C",
+                  "text": "奉天"
+                },
+                {
+                  "id": "D",
+                  "text": "盧溝橋"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "盧溝橋",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1937年7月7日の盧溝橋事件をきっかけに、全面的な日中戦争となりました。",
+                "keyPoint": "大正時代・昭和時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
+            },
+            {
+              "id": "soc18-q06",
+              "type": "single_choice",
+              "question": "1938年、政府が議会の承認なしに戦争に必要な人や物資を利用できるようにした法律は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "普通選挙法"
+                },
+                {
+                  "id": "B",
+                  "text": "国家公務員法"
+                },
+                {
+                  "id": "C",
+                  "text": "国家総動員法"
+                },
+                {
+                  "id": "D",
+                  "text": "治安維持法"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "国家総動員法",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "国家総動員法によって、政府は議会の承認なしに人や物資を戦争に動員できるようになりました。",
+                "keyPoint": "大正時代・昭和時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
+            },
+            {
+              "id": "soc18-q07",
+              "type": "single_choice",
+              "question": "1940年、日本が同盟を結んだ国を2つ選んだ組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "フランス・イギリス"
+                },
+                {
+                  "id": "B",
+                  "text": "ドイツ・イタリア"
+                },
+                {
+                  "id": "C",
+                  "text": "アメリカ・イギリス"
+                },
+                {
+                  "id": "D",
+                  "text": "中国・ソ連"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ドイツ・イタリア",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1940年、日本はドイツ・イタリアと三国同盟を結びました。",
+                "keyPoint": "大正時代・昭和時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
+            },
+            {
+              "id": "soc18-q08",
+              "type": "single_choice",
+              "question": "1941年12月8日、日本の海軍が攻撃したハワイの地名は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "真珠湾"
+                },
+                {
+                  "id": "B",
+                  "text": "ミッドウェー"
+                },
+                {
+                  "id": "C",
+                  "text": "グアム"
+                },
+                {
+                  "id": "D",
+                  "text": "サイパン"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "真珠湾",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "日本海軍はハワイの真珠湾にあるアメリカ海軍基地を攻撃し、太平洋戦争が始まりました。",
+                "keyPoint": "大正時代・昭和時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
+            },
+            {
+              "id": "soc18-q09",
+              "type": "single_choice",
+              "question": "1945年3月10日に大空襲を受け、焼け野原となった都市はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "大阪"
+                },
+                {
+                  "id": "B",
+                  "text": "広島"
+                },
+                {
+                  "id": "C",
+                  "text": "長崎"
+                },
+                {
+                  "id": "D",
+                  "text": "東京"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "東京",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1945年3月10日、東京大空襲によって東京の広い範囲が焼失しました。",
+                "keyPoint": "大正時代・昭和時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
+            },
+            {
+              "id": "soc18-q10",
+              "type": "single_choice",
+              "question": "空襲が激しくなると、都市部の小学生が親元を離れて地方などに集団で避難しました。これを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "勤労動員"
+                },
+                {
+                  "id": "B",
+                  "text": "徴兵制"
+                },
+                {
+                  "id": "C",
+                  "text": "学童疎開（集団疎開）"
+                },
+                {
+                  "id": "D",
+                  "text": "学徒出陣"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "学童疎開（集団疎開）",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "空襲を避けるため、都市部の小学生は地方へ集団疎開しました。",
+                "keyPoint": "大正時代・昭和時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
+            },
+            {
+              "id": "soc18-q11",
+              "type": "single_choice",
+              "question": "1945年6月までに、沖縄戦で12万人以上の県民が犠牲となった県はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "鹿児島県"
+                },
+                {
+                  "id": "B",
+                  "text": "沖縄県"
+                },
+                {
+                  "id": "C",
+                  "text": "広島県"
+                },
+                {
+                  "id": "D",
+                  "text": "長崎県"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "沖縄県",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "沖縄戦では多くの住民が戦闘に巻き込まれ、沖縄県民に大きな犠牲が出ました。",
+                "keyPoint": "大正時代・昭和時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
+            },
+            {
+              "id": "soc18-q12",
+              "type": "single_choice",
+              "question": "1945年7月、連合国が日本に無条件降伏を求めた宣言は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ポツダム宣言"
+                },
+                {
+                  "id": "B",
+                  "text": "カイロ宣言"
+                },
+                {
+                  "id": "C",
+                  "text": "大西洋憲章"
+                },
+                {
+                  "id": "D",
+                  "text": "日独伊三国同盟"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ポツダム宣言",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "ポツダム宣言は日本に無条件降伏を求めたもので、日本は8月14日に受け入れを決めました。",
+                "keyPoint": "大正時代・昭和時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
+            },
+            {
+              "id": "soc18-q13",
+              "type": "single_choice",
+              "question": "アメリカ軍が原子爆弾を投下した日本の都市はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "東京・大阪"
+                },
+                {
+                  "id": "B",
+                  "text": "京都・奈良"
+                },
+                {
+                  "id": "C",
+                  "text": "横浜・神戸"
+                },
+                {
+                  "id": "D",
+                  "text": "広島市・長崎市"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "広島市・長崎市",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "原子爆弾は1945年8月6日に広島、8月9日に長崎へ投下されました。",
+                "keyPoint": "大正時代・昭和時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
+            },
+            {
+              "id": "soc18-q14",
+              "type": "single_choice",
+              "question": "1945年8月8日に日本へ宣戦布告した国はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "イタリア"
+                },
+                {
+                  "id": "B",
+                  "text": "フランス"
+                },
+                {
+                  "id": "C",
+                  "text": "ソ連（ソビエト社会主義共和国連邦）"
+                },
+                {
+                  "id": "D",
+                  "text": "ドイツ"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ソ連（ソビエト社会主義共和国連邦）",
+              "hints": [
+                "教科書の重要語句と年代を思い出しましょう。",
+                "出来事の背景と結果を結びつけて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "ソ連は1945年8月8日に日本へ宣戦布告し、満州などへ侵攻しました。",
+                "keyPoint": "大正時代・昭和時代の重要事項",
+                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
             }
           ]
         }

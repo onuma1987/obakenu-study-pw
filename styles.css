@@ -635,3 +635,11 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
  .q4-pdf-figures img.q4-coil{max-height:22vh!important}
  .q4-pdf-figures img.q4-compass{max-height:15vh!important}
 }
+
+/* V1.2.9: scrollable record screens; preserve the home and opening design */
+.history-panel{min-height:0;max-height:100%;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;justify-content:flex-start}
+.history-panel .actions{position:static;flex:none;margin-top:18px;padding-bottom:8px}
+.bone-conditions{flex:none}
+.weekly-stamps{flex:none}
+.history-list{min-height:80px;max-height:34vh;flex:0 1 auto}
+@media(max-width:760px){.history-panel{padding:16px}.bone-conditions{padding:12px}.weekly-stamps{gap:3px}.stamp-day{padding:7px 1px}.stamp-day .stamp-mark{width:34px;height:34px}.stamp-day .bone-icon-stamp{width:22px;height:22px}.history-list{max-height:38vh}}
