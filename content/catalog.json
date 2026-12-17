@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "18.0.0",
+  "contentVersion": "social-20q-20261217-1",
   "subjects": [
     {
       "id": "science",
@@ -2584,8 +2584,8 @@
           "id": "social-17-taisho",
           "name": "第17回 大正時代",
           "lessonNumber": 17,
-          "sourceStatus": "verified-answer-key",
-          "source": "予習シリーズ社会5年下・要点チェック（問題ページ170/180）および予シリ社会解答(5).pdf（解答ページ15/16）",
+          "sourceStatus": "verified-20-questions",
+          "source": "予習シリーズ社会5年下・要点チェック（問題ページ170/180）および予シリ社会解答(5).pdf（解答ページ15/16）／補充10問（教科書本文に基づく）",
           "questions": [
             {
               "id": "soc17-q01",
@@ -3006,6 +3006,426 @@
               "sourceQuestionNumber": 10,
               "sourceDifficulty": "基本",
               "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q11",
+              "type": "single_choice",
+              "question": "第一次世界大戦で、ドイツ・オーストリア側の国々は何とよばれましたか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "中立国"
+                },
+                {
+                  "id": "B",
+                  "text": "国際連盟加盟国"
+                },
+                {
+                  "id": "C",
+                  "text": "同盟国"
+                },
+                {
+                  "id": "D",
+                  "text": "連合国"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "同盟国",
+              "hints": [
+                "教科書の該当する時代・出来事を思い出しましょう。",
+                "人物・年代・出来事の関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "ドイツ・オーストリアなどは同盟国側、イギリス・フランス・ロシアなどは連合国側として戦いました。",
+                "keyPoint": "第一次世界大戦の対立は同盟国と連合国。",
+                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q12",
+              "type": "single_choice",
+              "question": "第一次世界大戦が始まったあと、日本軍が中国で占領したドイツの拠点はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "北京"
+                },
+                {
+                  "id": "B",
+                  "text": "上海"
+                },
+                {
+                  "id": "C",
+                  "text": "南京"
+                },
+                {
+                  "id": "D",
+                  "text": "青島"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "青島",
+              "hints": [
+                "教科書の該当する時代・出来事を思い出しましょう。",
+                "人物・年代・出来事の関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "日本は日英同盟を口実に連合国側についてドイツに宣戦し、中国の青島を占領しました。",
+                "keyPoint": "日本の参戦と中国・青島の占領。",
+                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q13",
+              "type": "single_choice",
+              "question": "アメリカ大統領ウィルソンの提案をもとに、世界平和を守るためにつくられた組織は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "国際連盟"
+                },
+                {
+                  "id": "B",
+                  "text": "国際連合"
+                },
+                {
+                  "id": "C",
+                  "text": "三国同盟"
+                },
+                {
+                  "id": "D",
+                  "text": "ワシントン会議"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "国際連盟",
+              "hints": [
+                "教科書の該当する時代・出来事を思い出しましょう。",
+                "人物・年代・出来事の関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "パリ講和会議で国際連盟の設立が決まり、1920年に発足しました。",
+                "keyPoint": "国際連盟は第一次世界大戦後に設立。",
+                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q14",
+              "type": "single_choice",
+              "question": "1919年、中国で二十一か条の要求やパリ講和会議の決定に反対して起こった運動は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "米騒動"
+                },
+                {
+                  "id": "B",
+                  "text": "五・四運動"
+                },
+                {
+                  "id": "C",
+                  "text": "三・一独立運動"
+                },
+                {
+                  "id": "D",
+                  "text": "護憲運動"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "五・四運動",
+              "hints": [
+                "教科書の該当する時代・出来事を思い出しましょう。",
+                "人物・年代・出来事の関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "中国では1919年5月4日、パリ講和会議の決定などに抗議する五・四運動が起こりました。",
+                "keyPoint": "朝鮮の三・一独立運動と中国の五・四運動を区別。",
+                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q15",
+              "type": "single_choice",
+              "question": "第一次世界大戦中、日本の輸出が大きく増えて景気がよくなったことを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "昭和恐慌"
+                },
+                {
+                  "id": "B",
+                  "text": "バブル景気"
+                },
+                {
+                  "id": "C",
+                  "text": "大戦景気"
+                },
+                {
+                  "id": "D",
+                  "text": "世界恐慌"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "大戦景気",
+              "hints": [
+                "教科書の該当する時代・出来事を思い出しましょう。",
+                "人物・年代・出来事の関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "ヨーロッパの国々に代わって日本がアジアなどへ製品を輸出し、輸出が増えて好景気となりました。",
+                "keyPoint": "第一次世界大戦中の輸出増加と大戦景気。",
+                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q16",
+              "type": "single_choice",
+              "question": "米の値上がりなどを背景に、1918年に富山県から全国へ広がった騒動は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "五・四運動"
+                },
+                {
+                  "id": "B",
+                  "text": "護憲運動"
+                },
+                {
+                  "id": "C",
+                  "text": "二・二六事件"
+                },
+                {
+                  "id": "D",
+                  "text": "米騒動"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "米騒動",
+              "hints": [
+                "教科書の該当する時代・出来事を思い出しましょう。",
+                "人物・年代・出来事の関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "米の価格が大きく上がり、米の安売りなどを求める騒動が富山県から全国へ広がりました。",
+                "keyPoint": "1918年の米騒動の原因と広がり。",
+                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q17",
+              "type": "single_choice",
+              "question": "平塚らいてうらが1911年に創刊し、女性の新しい生き方を主張した雑誌は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "青鞜"
+                },
+                {
+                  "id": "B",
+                  "text": "赤旗"
+                },
+                {
+                  "id": "C",
+                  "text": "白樺"
+                },
+                {
+                  "id": "D",
+                  "text": "改造"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "青鞜",
+              "hints": [
+                "教科書の該当する時代・出来事を思い出しましょう。",
+                "人物・年代・出来事の関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "平塚らいてうは1911年に雑誌「青鞜」を創刊し、女性の新しい生き方を主張しました。",
+                "keyPoint": "女性解放運動と平塚らいてう・青鞜。",
+                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q18",
+              "type": "single_choice",
+              "question": "1920年に東京で初めて行われた、労働者が権利や要求を主張するために集まる行事は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "護憲運動"
+                },
+                {
+                  "id": "B",
+                  "text": "メーデー"
+                },
+                {
+                  "id": "C",
+                  "text": "文化祭"
+                },
+                {
+                  "id": "D",
+                  "text": "国際連盟会議"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "メーデー",
+              "hints": [
+                "教科書の該当する時代・出来事を思い出しましょう。",
+                "人物・年代・出来事の関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "日本で初めてのメーデーは1920年5月2日に東京で行われました。",
+                "keyPoint": "労働運動の高まりとメーデー。",
+                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q19",
+              "type": "single_choice",
+              "question": "1922年に結成され、小作料の引き下げなどを求める農民運動の中心となった団体は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "日本労働総同盟"
+                },
+                {
+                  "id": "B",
+                  "text": "立憲政友会"
+                },
+                {
+                  "id": "C",
+                  "text": "日本農民組合"
+                },
+                {
+                  "id": "D",
+                  "text": "全国水平社"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "日本農民組合",
+              "hints": [
+                "教科書の該当する時代・出来事を思い出しましょう。",
+                "人物・年代・出来事の関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1922年に日本農民組合がつくられ、農民運動の中心となりました。",
+                "keyPoint": "小作争議と日本農民組合。",
+                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc17-q20",
+              "type": "single_choice",
+              "question": "第一次世界大戦後、工業の発達や都市人口の増加にともない、会社や工場に勤める人々は何とよばれましたか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "地主"
+                },
+                {
+                  "id": "B",
+                  "text": "財閥"
+                },
+                {
+                  "id": "C",
+                  "text": "小作人"
+                },
+                {
+                  "id": "D",
+                  "text": "サラリーマン"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "サラリーマン",
+              "hints": [
+                "教科書の該当する時代・出来事を思い出しましょう。",
+                "人物・年代・出来事の関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "都市に集まった人々の多くは会社や工場に勤め、サラリーマンとよばれるようになりました。",
+                "keyPoint": "大正時代の都市化と市民生活の変化。",
+                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
             }
           ]
         },
@@ -3013,8 +3433,8 @@
           "id": "social-18-showa1",
           "name": "第18回 昭和時代（1）",
           "lessonNumber": 18,
-          "sourceStatus": "verified-answer-key",
-          "source": "予習シリーズ社会5年下・要点チェック（問題ページ170/180）および予シリ社会解答(5).pdf（解答ページ15/16）",
+          "sourceStatus": "verified-20-questions",
+          "source": "予習シリーズ社会5年下・要点チェック（問題ページ170/180）および予シリ社会解答(5).pdf（解答ページ15/16）／補充6問（教科書本文に基づく）",
           "questions": [
             {
               "id": "soc18-q01",
@@ -3603,6 +4023,258 @@
               "sourceQuestionNumber": 14,
               "sourceDifficulty": "基本",
               "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
+            },
+            {
+              "id": "soc18-q15",
+              "type": "single_choice",
+              "question": "1932年、日本が中国東北部につくった国の名前は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "中華民国"
+                },
+                {
+                  "id": "B",
+                  "text": "満州国"
+                },
+                {
+                  "id": "C",
+                  "text": "中華人民共和国"
+                },
+                {
+                  "id": "D",
+                  "text": "蒙古国"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "満州国",
+              "hints": [
+                "教科書の該当する時代・出来事を思い出しましょう。",
+                "人物・年代・出来事の関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "日本は満州事変のあと、1932年に満州を中国から切りはなして満州国として独立させました。",
+                "keyPoint": "満州事変後の満州国建国。",
+                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc18-q16",
+              "type": "single_choice",
+              "question": "満州国を認めなかった国際連盟が派遣し、満州の調査を行った調査団の団長は誰ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ルーズベルト"
+                },
+                {
+                  "id": "B",
+                  "text": "チャーチル"
+                },
+                {
+                  "id": "C",
+                  "text": "リットン"
+                },
+                {
+                  "id": "D",
+                  "text": "ウィルソン"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "リットン",
+              "hints": [
+                "教科書の該当する時代・出来事を思い出しましょう。",
+                "人物・年代・出来事の関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "国際連盟はリットン調査団を派遣し、その報告などをもとに満州国を認めないことを決めました。",
+                "keyPoint": "リットン調査団と日本の国際連盟脱退。",
+                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc18-q17",
+              "type": "single_choice",
+              "question": "1940年、政府の方針に協力するためにつくられ、政党を解散して結成された組織は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "国際連盟"
+                },
+                {
+                  "id": "B",
+                  "text": "全国水平社"
+                },
+                {
+                  "id": "C",
+                  "text": "立憲政友会"
+                },
+                {
+                  "id": "D",
+                  "text": "大政翼賛会"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "大政翼賛会",
+              "hints": [
+                "教科書の該当する時代・出来事を思い出しましょう。",
+                "人物・年代・出来事の関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1940年に政党が解散し、政府の方針に協力するための大政翼賛会がつくられました。",
+                "keyPoint": "戦時体制下の政治と大政翼賛会。",
+                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc18-q18",
+              "type": "single_choice",
+              "question": "戦争中、砂糖やマッチなどの日用品が自由に買えず、数量を決めて配られた制度を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "配給制"
+                },
+                {
+                  "id": "B",
+                  "text": "普通選挙制"
+                },
+                {
+                  "id": "C",
+                  "text": "自由貿易"
+                },
+                {
+                  "id": "D",
+                  "text": "株式制度"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "配給制",
+              "hints": [
+                "教科書の該当する時代・出来事を思い出しましょう。",
+                "人物・年代・出来事の関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "戦争が長引くと生活物資が統制され、砂糖やマッチなどの日用品も配給制になりました。",
+                "keyPoint": "戦時下の国民生活と物資の配給。",
+                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc18-q19",
+              "type": "single_choice",
+              "question": "戦争中、国内の労働力不足を補うため、中学生や女学生などが農村や工場で働かされたことを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "徴兵制"
+                },
+                {
+                  "id": "B",
+                  "text": "勤労動員"
+                },
+                {
+                  "id": "C",
+                  "text": "学童疎開"
+                },
+                {
+                  "id": "D",
+                  "text": "学徒出陣"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "勤労動員",
+              "hints": [
+                "教科書の該当する時代・出来事を思い出しましょう。",
+                "人物・年代・出来事の関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "働き手が不足したため、中学生や女学生なども勉強をやめて農村や工場で働きました。",
+                "keyPoint": "勤労動員と学徒出陣の違い。",
+                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
+            },
+            {
+              "id": "soc18-q20",
+              "type": "single_choice",
+              "question": "戦争中、大学生が兵士として戦場に送られたことを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "学童疎開"
+                },
+                {
+                  "id": "B",
+                  "text": "徴兵検査"
+                },
+                {
+                  "id": "C",
+                  "text": "学徒出陣"
+                },
+                {
+                  "id": "D",
+                  "text": "勤労動員"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "学徒出陣",
+              "hints": [
+                "教科書の該当する時代・出来事を思い出しましょう。",
+                "人物・年代・出来事の関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "戦争が長引くと大学生も戦場に送られるようになり、これを学徒出陣といいます。",
+                "keyPoint": "大学生の学徒出陣と中学生などの勤労動員を区別。",
+                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "基本",
+              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
             }
           ]
         }

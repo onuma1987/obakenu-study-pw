@@ -1,6 +1,6 @@
-const CACHE='obakenu-v1-2-9';
+const CACHE='obakenu-v1-2-9-social20';
 const PREFIX='obakenu-';
-const CORE=['./','./index.html','./styles.css?v=18.0.0','./app.js?v=18.0.0','./content/catalog.json?v=18.0.0','./manifest.webmanifest','./assets/bone-original.png','./assets/home-hero-bg.png','./assets/home-hero-bg-logo.png','./assets/brand-logo-op.png','./assets/opening.mp4','./assets/message-icon.png','./icons/apple-touch-icon.png','./icons/icon-192.png','./icons/icon-512.png'];
+const CORE=['./','./index.html','./styles.css?v=18.0.0','./app.js?v=18.0.0','./content/catalog.json?v=social-20q-20261217-1','./manifest.webmanifest','./assets/bone-original.png','./assets/home-hero-bg.png','./assets/home-hero-bg-logo.png','./assets/brand-logo-op.png','./assets/opening.mp4','./assets/message-icon.png','./icons/apple-touch-icon.png','./icons/icon-192.png','./icons/icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);for(const u of CORE){try{const r=await fetch(new Request(u,{cache:'reload'}));if(r.ok)await c.put(u,r)}catch(err){if(u==='./'||u==='./index.html')throw err}}await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(PREFIX)&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;const u=new URL(e.request.url);if(u.origin!==self.location.origin)return;e.respondWith((async()=>{const c=await caches.open(CACHE);const hit=await c.match(e.request);if(hit)return hit;try{const r=await fetch(e.request);if(r.ok)await c.put(e.request,r.clone());return r}catch(err){return (await c.match('./index.html'))||Response.error()}})())});
