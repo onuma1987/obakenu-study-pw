@@ -1,5 +1,5 @@
-const CACHE='obakenu-study-pwa-rika-v1-2-5';
-const PREFIX='obakenu-study-pwa-';
+const CACHE='obakenu-v1-2-6';
+const PREFIX='obakenu-v1-2-6';
 const UPDATED=[
  './','./index.html',
  './styles.css?v=rika-v1.2.5',

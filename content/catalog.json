@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "17.1.0",
+  "contentVersion": "17.2.0",
   "subjects": [
     {
       "id": "science",
@@ -1730,7 +1730,533 @@
     {
       "id": "social",
       "name": "社会",
-      "units": []
+      "units": [
+        {
+          "id": "social-16-meiji-2",
+          "name": "第16回 明治時代（2）",
+          "lessonNumber": 16,
+          "sourceStatus": "html_verified_pdf_crosscheck",
+          "source": "社会_第16回_明治時代（2）_V2.html／予習シリーズ社会5年下・第16回",
+          "questions": [
+            {
+              "id": "soc16-q01",
+              "type": "text",
+              "question": "1871年、不平等条約を改正する目的で欧米に派遣された使節団の代表者は誰ですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "岩倉具視",
+                "いわくらともみ"
+              ],
+              "answer": "岩倉具視",
+              "hints": [
+                "使節団の名前にもなっている人物です。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "1871年、政府は不平等条約の改正をめざして岩倉具視らを欧米に派遣しました。",
+                "keyPoint": "明治初期の外交",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q02",
+              "type": "text",
+              "question": "西郷隆盛らが主張した、武力を用いてでも朝鮮を開国させようという考えを何といいますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "征韓論"
+              ],
+              "answer": "征韓論",
+              "hints": [
+                "「朝鮮に出兵して開国をせまる」という主張です。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "西郷隆盛らが主張した考えは征韓論です。",
+                "keyPoint": "明治初期の外交",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q03",
+              "type": "text",
+              "question": "ノルマントン号事件をきっかけに、条約改正を求める声が高まりました。このとき廃止が求められたものは何ですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "領事裁判権",
+                "治外法権"
+              ],
+              "answer": "領事裁判権",
+              "hints": [
+                "外国人を日本の法律で裁けない権利です。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "不平等条約に含まれていた領事裁判権（治外法権）の廃止が求められました。",
+                "keyPoint": "条約改正",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q04",
+              "type": "text",
+              "question": "1894年、イギリスと交渉して領事裁判権（治外法権）の廃止を実現した外務大臣は誰ですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "陸奥宗光",
+                "むつむねみつ"
+              ],
+              "answer": "陸奥宗光",
+              "hints": [
+                "明治時代の外務大臣です。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "1894年、外務大臣の陸奥宗光がイギリスと交渉し、領事裁判権の廃止を実現しました。",
+                "keyPoint": "条約改正",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q05",
+              "type": "text",
+              "question": "1894年、朝鮮で起こった農民の大規模な反乱をきっかけに始まった戦争は何ですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "甲午農民戦争",
+                "東学党の乱",
+                "東学農民戦争"
+              ],
+              "answer": "甲午農民戦争",
+              "hints": [
+                "朝鮮で起こった農民の反乱の名称です。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "甲午農民戦争（東学党の乱）をきっかけに、日清戦争が始まりました。",
+                "keyPoint": "日清戦争",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q06",
+              "type": "text",
+              "question": "日清戦争の講和条約の名前を答えなさい。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "下関条約"
+              ],
+              "answer": "下関条約",
+              "hints": [
+                "山口県の下関市で結ばれました。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "1895年、下関市で講和会議が開かれ、下関条約が結ばれました。",
+                "keyPoint": "日清戦争",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q07",
+              "type": "text",
+              "question": "下関条約のあと、ロシア・フランス・ドイツの要求を受けて、日本が遼東半島を清に返したできごとを何といいますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "三国干渉"
+              ],
+              "answer": "三国干渉",
+              "hints": [
+                "3か国が日本に返還を求めました。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "ロシア・フランス・ドイツによる遼東半島返還の要求を三国干渉といいます。",
+                "keyPoint": "日清戦争",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q08",
+              "type": "text",
+              "question": "ロシアの南下に対抗するため、日本が1902年に同盟を結んだ国はどこですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "イギリス",
+                "英国"
+              ],
+              "answer": "イギリス",
+              "hints": [
+                "ヨーロッパの島国です。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "日本は1902年、ロシアに対抗するためイギリスと日英同盟を結びました。",
+                "keyPoint": "日露戦争",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "基本",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q09",
+              "type": "text",
+              "question": "日本海海戦で、日本の艦隊を率いてロシアの艦隊を破った人物は誰ですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "東郷平八郎",
+                "とうごうへいはちろう"
+              ],
+              "answer": "東郷平八郎",
+              "hints": [
+                "日本海軍の司令長官です。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "日本海海戦では、東郷平八郎が率いる艦隊がロシア艦隊を破りました。",
+                "keyPoint": "日露戦争",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "基本",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q10",
+              "type": "text",
+              "question": "1905年、アメリカの仲介で結ばれた日露戦争の講和条約は何ですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "ポーツマス条約"
+              ],
+              "answer": "ポーツマス条約",
+              "hints": [
+                "アメリカの都市名に由来します。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "1905年、アメリカの仲介でポーツマス条約が結ばれました。",
+                "keyPoint": "日露戦争",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "基本",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q11",
+              "type": "text",
+              "question": "ポーツマス条約の講和を仲介した国はどこですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "アメリカ",
+                "米国"
+              ],
+              "answer": "アメリカ",
+              "hints": [
+                "セオドア・ルーズベルト大統領の国です。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "日本はアメリカ大統領セオドア・ルーズベルトに講和の仲介を求めました。",
+                "keyPoint": "日露戦争",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "基本",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q12",
+              "type": "text",
+              "question": "1911年、小村寿太郎が交渉して回復した権利は何ですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "関税自主権"
+              ],
+              "answer": "関税自主権",
+              "hints": [
+                "輸入品にかける税を自分で決める権利です。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "1911年、外務大臣の小村寿太郎がアメリカと交渉し、関税自主権が回復されました。",
+                "keyPoint": "条約改正",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "基本",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q13",
+              "type": "text",
+              "question": "韓国統監府の初代統監を務め、1909年に暗殺された人物は誰ですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "伊藤博文",
+                "いとうひろぶみ"
+              ],
+              "answer": "伊藤博文",
+              "hints": [
+                "初代内閣総理大臣でもあります。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "初代統監の伊藤博文は、1909年に安重根に暗殺されました。",
+                "keyPoint": "韓国併合",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "基本",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q14",
+              "type": "text",
+              "question": "1910年、日本が韓国を植民地にしたできごとを何といいますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "韓国併合"
+              ],
+              "answer": "韓国併合",
+              "hints": [
+                "日本が韓国を併合したことです。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "1910年、日本政府は韓国を併合し、日本の植民地にしました。",
+                "keyPoint": "韓国併合",
+                "wrongReason": ""
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "基本",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q15",
+              "type": "text",
+              "question": "明治時代、日本の生糸が主に輸出された国はどこですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "アメリカ",
+                "米国"
+              ],
+              "answer": "アメリカ",
+              "hints": [
+                "教科書151ページの貿易資料と本文を確認しましょう。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "日本の生糸は、おもにアメリカに輸出されました。",
+                "keyPoint": "近代産業の発達",
+                "wrongReason": ""
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "応用",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q16",
+              "type": "text",
+              "question": "日本で最初の銀行をつくったほか、多くの会社をおこし、近代日本の経済の発展に大きな役割を果たした人物は誰ですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "渋沢栄一",
+                "しぶさわえいいち"
+              ],
+              "answer": "渋沢栄一",
+              "hints": [
+                "新しい一万円札の肖像になった人物です。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "渋沢栄一は銀行や多くの会社を設立し、近代日本の経済の基礎を築きました。",
+                "keyPoint": "近代産業の発達",
+                "wrongReason": ""
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "応用",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q17",
+              "type": "text",
+              "question": "1901年、福岡県に建設され、鉄鋼の生産を始めた官営の製鉄所は何ですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "八幡製鉄所"
+              ],
+              "answer": "八幡製鉄所",
+              "hints": [
+                "福岡県の地名がついています。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "1901年、官営の八幡製鉄所が生産を開始しました。",
+                "keyPoint": "近代産業の発達",
+                "wrongReason": ""
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "応用",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q18",
+              "type": "text",
+              "question": "工業の発達にともない、労働者が団結してつくり、賃金や労働時間などの改善を求めた団体を何といいますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "労働組合"
+              ],
+              "answer": "労働組合",
+              "hints": [
+                "労働者が団結してつくる組織です。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "労働者は労働組合をつくり、労働条件の改善を求めました。",
+                "keyPoint": "都市の労働運動",
+                "wrongReason": ""
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "応用",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q19",
+              "type": "text",
+              "question": "1894年の条約改正と1911年の条約改正について、それぞれ実現した内容を答えなさい。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "領事裁判権の廃止／関税自主権の回復",
+                "領事裁判権の廃止 関税自主権の回復",
+                "領事裁判権廃止／関税自主権回復",
+                "治外法権の廃止／関税自主権の回復"
+              ],
+              "answer": "領事裁判権の廃止／関税自主権の回復",
+              "hints": [
+                "陸奥宗光と小村寿太郎の成果を比べましょう。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "1894年に陸奥宗光が領事裁判権の廃止を実現し、1911年に小村寿太郎が関税自主権を回復しました。",
+                "keyPoint": "条約改正",
+                "wrongReason": ""
+              },
+              "difficulty": "advanced",
+              "important": true,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "発展",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            },
+            {
+              "id": "soc16-q20",
+              "type": "text",
+              "question": "日清戦争後と日露戦争後に結ばれた講和条約を、古い順に答えなさい。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "下関条約／ポーツマス条約",
+                "下関条約 ポーツマス条約",
+                "下関条約、ポーツマス条約"
+              ],
+              "answer": "下関条約／ポーツマス条約",
+              "hints": [
+                "日清戦争は1894～95年、日露戦争は1904～05年です。",
+                ""
+              ],
+              "explanation": {
+                "correctReason": "日清戦争後の1895年に下関条約、日露戦争後の1905年にポーツマス条約が結ばれました。",
+                "keyPoint": "日清・日露戦争",
+                "wrongReason": ""
+              },
+              "difficulty": "advanced",
+              "important": true,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "発展",
+              "source": "社会_第16回_明治時代（2）_V2.html"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "math",
