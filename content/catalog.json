@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "18.1.2",
+  "contentVersion": "17.0.0",
   "subjects": [
     {
       "id": "science",
@@ -910,6 +910,340 @@
             154
           ],
           "sourceNote": "問題文・正解は既存HTML版を基礎とし、要点チェック問1〜7を解答PDF第16回と照合。問4の図は教科書写真154ページから切り出し。"
+        },
+        {
+          "id": "science-17-sun-motion",
+          "name": "第17回 太陽の動き",
+          "lessonNumber": 17,
+          "sourceStatus": "official",
+          "source": "17スキャン画像.pdf（164ページ）／予習シリーズ理科5年下・第17回、予シリ理科解答(4).pdf",
+          "questions": [
+            {
+              "id": "sci17-q01",
+              "type": "choice",
+              "question": "地球から太陽までの距離は約何kmですか。また、太陽の直径は地球の約何倍ありますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "約1億5000万km・約109倍"
+                },
+                {
+                  "id": "B",
+                  "text": "約1500万km・約109倍"
+                },
+                {
+                  "id": "C",
+                  "text": "約1億5000万km・約11倍"
+                },
+                {
+                  "id": "D",
+                  "text": "約15億km・約11倍"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "約1億5000万km・約109倍",
+              "hints": [
+                "太陽までの距離と、太陽の直径を地球と比べた値を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "地球から太陽までの距離は約1億5000万km、太陽の直径は地球の約109倍です。",
+                "keyPoint": "太陽の大きさと距離",
+                "wrongReason": "選択肢と正解を比べ、どの知識や条件を取り違えたか確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci17-q02",
+              "type": "choice",
+              "question": "太陽の表面にあり、ほかの部分より温度が低いため暗く見える部分を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "プロミネンス"
+                },
+                {
+                  "id": "B",
+                  "text": "黒点"
+                },
+                {
+                  "id": "C",
+                  "text": "コロナ"
+                },
+                {
+                  "id": "D",
+                  "text": "光球"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "黒点",
+              "hints": [
+                "太陽の表面に見える、周囲より暗い斑点の名称です。"
+              ],
+              "explanation": {
+                "correctReason": "黒点は太陽の表面に見える、周囲より温度が低い部分です。",
+                "keyPoint": "太陽の表面",
+                "wrongReason": "選択肢と正解を比べ、どの知識や条件を取り違えたか確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci17-q03",
+              "type": "choice",
+              "question": "太陽の位置を点として透明半球上に記録するとき、ペンの先の影がどの位置にくるようにして点を記録しますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "透明半球のふち"
+                },
+                {
+                  "id": "B",
+                  "text": "円の中心"
+                },
+                {
+                  "id": "C",
+                  "text": "太陽の方向を向く位置"
+                },
+                {
+                  "id": "D",
+                  "text": "円の外側"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "円の中心",
+              "hints": [
+                "透明半球にペンを垂直に立てたとき、ペン先の影の位置を考えます。"
+              ],
+              "explanation": {
+                "correctReason": "ペン先の影が透明半球の円の中心にくる位置に、太陽の位置を記録します。",
+                "keyPoint": "太陽の1日の動き",
+                "wrongReason": "選択肢と正解を比べ、どの知識や条件を取り違えたか確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci17-q04",
+              "type": "choice",
+              "question": "春分の日に、太陽が真東から出て天頂を通り、真西にしずむのはどの地点ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "北極"
+                },
+                {
+                  "id": "B",
+                  "text": "北緯36度"
+                },
+                {
+                  "id": "C",
+                  "text": "赤道"
+                },
+                {
+                  "id": "D",
+                  "text": "南緯36度"
+                },
+                {
+                  "id": "E",
+                  "text": "南極"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "赤道",
+              "hints": [
+                "春分の日の太陽は赤道上で天頂を通ります。"
+              ],
+              "explanation": {
+                "correctReason": "春分・秋分の日は、赤道上で太陽が天頂を通ります。",
+                "keyPoint": "太陽の南中高度",
+                "wrongReason": "選択肢と正解を比べ、どの知識や条件を取り違えたか確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci17-q05",
+              "type": "choice",
+              "question": "地球は、北極側から見ると、1日に1回、（①）まわりに自転しながら、太陽のまわりを1年で1回、（②）まわりに公転しています。このとき自転軸は、公転面に垂直な方向に対して（③）度かたむいています。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "①時計回り ②時計回り ③23.4"
+                },
+                {
+                  "id": "B",
+                  "text": "①反時計回り ②反時計回り ③23.4"
+                },
+                {
+                  "id": "C",
+                  "text": "①時計回り ②反時計回り ③66.6"
+                },
+                {
+                  "id": "D",
+                  "text": "①反時計回り ②時計回り ③66.6"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "①反時計回り　②反時計回り　③23.4度",
+              "hints": [
+                "北極側から見た地球の自転・公転の向きと、地軸の傾きを整理しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "北極側から見ると自転・公転はいずれも反時計回りで、自転軸は公転面に垂直な方向から23.4度傾いています。",
+                "keyPoint": "地球の自転と公転",
+                "wrongReason": "選択肢と正解を比べ、どの知識や条件を取り違えたか確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci17-q06",
+              "type": "choice",
+              "question": "日本で、太陽の南中高度が最も高くなるのはいつですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "春分の日"
+                },
+                {
+                  "id": "B",
+                  "text": "夏至の日"
+                },
+                {
+                  "id": "C",
+                  "text": "秋分の日"
+                },
+                {
+                  "id": "D",
+                  "text": "冬至の日"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "夏至の日",
+              "hints": [
+                "日本は北半球にあります。季節による南中高度の変化を思い出しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "北半球では夏至の日に太陽の南中高度が最も高くなります。",
+                "keyPoint": "太陽の南中高度",
+                "wrongReason": "選択肢と正解を比べ、どの知識や条件を取り違えたか確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci17-q07",
+              "type": "choice",
+              "question": "春分・夏至・冬至の日の太陽の南中高度を求める式の組み合わせとして正しいものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "春分：90°−緯度／夏至：春分＋23.4°／冬至：春分−23.4°"
+                },
+                {
+                  "id": "B",
+                  "text": "春分：90°＋緯度／夏至：春分−23.4°／冬至：春分＋23.4°"
+                },
+                {
+                  "id": "C",
+                  "text": "春分：緯度／夏至：春分＋23.4°／冬至：春分＋23.4°"
+                },
+                {
+                  "id": "D",
+                  "text": "春分：90°−緯度／夏至：春分−23.4°／冬至：春分＋23.4°"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "春分：90°−その土地の緯度、夏至：春分の南中高度＋23.4°、冬至：春分の南中高度−23.4°",
+              "hints": [
+                "春分を基準に、夏至は高く、冬至は低くなることを確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "春分の南中高度は90°−緯度。夏至はそこから23.4°高く、冬至は23.4°低くなります。",
+                "keyPoint": "季節と南中高度",
+                "wrongReason": "選択肢と正解を比べ、どの知識や条件を取り違えたか確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci17-q08",
+              "type": "choice",
+              "question": "図は、東京で春分の日、夏至の日、冬至の日に、地面に垂直に立てた棒の影の先の動きを記録したものです。次の問いに答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "①北・②西／X：夏至の日／Yの影の先：イの向き"
+                },
+                {
+                  "id": "B",
+                  "text": "①南・②東／X：冬至の日／Yの影の先：アの向き"
+                },
+                {
+                  "id": "C",
+                  "text": "①北・②東／X：春分の日／Yの影の先：アの向き"
+                },
+                {
+                  "id": "D",
+                  "text": "①南・②西／X：夏至の日／Yの影の先：イの向き"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "(1) ①北、②西　(2) 夏至の日　(3) イ",
+              "hints": [
+                "図の方位と、季節による太陽の通り道・影の長さの違いを整理して読み取りましょう。"
+              ],
+              "explanation": {
+                "correctReason": "(1) ①は北、②は西です。(2) Xは夏至の日の影の曲線です。(3) Yの影の先はイの向きに動きます。",
+                "keyPoint": "日影曲線",
+                "wrongReason": "選択肢と正解を比べ、どの知識や条件を取り違えたか確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science17-q08-from-pdf.png\" alt=\"第17回 問8の日影曲線図（PDFから切り抜き）\" class=\"source-diagram\">"
+            }
+          ]
         }
       ]
     },
