@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "17.0.0",
+  "contentVersion": "17.1.0",
   "subjects": [
     {
       "id": "science",
@@ -1242,6 +1242,486 @@
               "sourceQuestionNumber": 8,
               "sourceDifficulty": "基本",
               "diagramHtml": "<img src=\"assets/science17-q08-from-pdf.png\" alt=\"第17回 問8の日影曲線図（PDFから切り抜き）\" class=\"source-diagram\">"
+            },
+            {
+              "id": "sci17-q09",
+              "type": "choice",
+              "question": "太陽の表面温度は約何℃ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "約600℃"
+                },
+                {
+                  "id": "B",
+                  "text": "約6000℃"
+                },
+                {
+                  "id": "C",
+                  "text": "約6万℃"
+                },
+                {
+                  "id": "D",
+                  "text": "約1600万℃"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "約6000℃",
+              "hints": [
+                "太陽の表面は「光球」とよばれます。中心部の温度とは区別しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "太陽の表面（光球）の温度は約6000℃です。",
+                "keyPoint": "太陽のようす",
+                "wrongReason": "中心部やコロナなど、太陽の別の部分の温度と混同しないようにしましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci17-q10",
+              "type": "choice",
+              "question": "太陽の大気の外側に広がり、皆既日食のときに白く見える部分を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "黒点"
+                },
+                {
+                  "id": "B",
+                  "text": "光球"
+                },
+                {
+                  "id": "C",
+                  "text": "コロナ"
+                },
+                {
+                  "id": "D",
+                  "text": "彩層"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "コロナ",
+              "hints": [
+                "皆既日食の写真で、太陽のまわりに広がる白い部分です。"
+              ],
+              "explanation": {
+                "correctReason": "コロナは太陽の大気の外側に広がる部分で、皆既日食のときに観察できます。",
+                "keyPoint": "太陽の構造",
+                "wrongReason": "黒点は光球に見える暗い部分、光球は太陽の表面です。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci17-q11",
+              "type": "choice",
+              "question": "太陽が東から西へ動いて見えるのは、地球がどのように運動しているためですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "地球が西から東へ自転しているため"
+                },
+                {
+                  "id": "B",
+                  "text": "地球が東から西へ自転しているため"
+                },
+                {
+                  "id": "C",
+                  "text": "太陽が地球のまわりを公転しているため"
+                },
+                {
+                  "id": "D",
+                  "text": "地球が太陽のまわりを公転しているため"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "地球が西から東へ自転しているため",
+              "hints": [
+                "太陽の日周運動は、地球のどの運動による見かけの動きでしょう。"
+              ],
+              "explanation": {
+                "correctReason": "地球が西から東へ自転しているため、太陽は東から西へ動いて見えます。",
+                "keyPoint": "太陽の1日の動き",
+                "wrongReason": "公転は季節による太陽の見える位置の変化など、1年の動きに関係します。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci17-q12",
+              "type": "choice",
+              "question": "日本で太陽が南中するのは、太陽がどの方角に見えるときですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "東"
+                },
+                {
+                  "id": "B",
+                  "text": "南"
+                },
+                {
+                  "id": "C",
+                  "text": "西"
+                },
+                {
+                  "id": "D",
+                  "text": "北"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "南",
+              "hints": [
+                "日本は北半球にあります。太陽が最も高くなるときの方角を考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "日本では太陽は南の空を通り、最も高くなるときに南中します。",
+                "keyPoint": "太陽の1日の動き",
+                "wrongReason": "南中は日の出や日の入りの方角ではありません。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci17-q13",
+              "type": "choice",
+              "question": "春分の日と秋分の日の昼と夜の長さは、ほぼどうなっていますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "昼が夜より長い"
+                },
+                {
+                  "id": "B",
+                  "text": "夜が昼より長い"
+                },
+                {
+                  "id": "C",
+                  "text": "昼と夜がほぼ同じ長さ"
+                },
+                {
+                  "id": "D",
+                  "text": "昼が24時間続く"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "昼と夜がほぼ同じ長さ",
+              "hints": [
+                "春分・秋分は、昼と夜の長さがほぼ等しくなる日です。"
+              ],
+              "explanation": {
+                "correctReason": "春分の日と秋分の日は、昼と夜の長さがほぼ同じになります。",
+                "keyPoint": "季節と太陽",
+                "wrongReason": "夏至は昼が最も長く、冬至は昼が最も短い日です。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci17-q14",
+              "type": "choice",
+              "question": "北半球で、昼の長さが1年で最も長くなるのはいつですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "春分の日"
+                },
+                {
+                  "id": "B",
+                  "text": "夏至の日"
+                },
+                {
+                  "id": "C",
+                  "text": "秋分の日"
+                },
+                {
+                  "id": "D",
+                  "text": "冬至の日"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "夏至の日",
+              "hints": [
+                "太陽の南中高度が最も高く、日の出から日の入りまでが最も長い日です。"
+              ],
+              "explanation": {
+                "correctReason": "北半球では夏至の日に昼の長さが最も長くなります。",
+                "keyPoint": "太陽の1年の動き",
+                "wrongReason": "冬至の日は昼の長さが最も短くなります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci17-q15",
+              "type": "choice",
+              "question": "北緯36度の地点で、春分の日の太陽の南中高度は何度ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "36°"
+                },
+                {
+                  "id": "B",
+                  "text": "54°"
+                },
+                {
+                  "id": "C",
+                  "text": "66.6°"
+                },
+                {
+                  "id": "D",
+                  "text": "90°"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "54°",
+              "hints": [
+                "春分・秋分の日の南中高度は、90°からその土地の緯度を引いて求めます。"
+              ],
+              "explanation": {
+                "correctReason": "90°−36°＝54°です。",
+                "keyPoint": "南中高度の計算",
+                "wrongReason": "緯度36°をそのまま答えず、90°から引きます。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci17-q16",
+              "type": "choice",
+              "question": "北緯36度の地点で、夏至の日の太陽の南中高度は何度ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "30.6°"
+                },
+                {
+                  "id": "B",
+                  "text": "54°"
+                },
+                {
+                  "id": "C",
+                  "text": "77.4°"
+                },
+                {
+                  "id": "D",
+                  "text": "90°"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "77.4°",
+              "hints": [
+                "まず春分の日の南中高度を求め、夏至はそこに23.4°を足します。"
+              ],
+              "explanation": {
+                "correctReason": "春分の日は90°−36°＝54°。夏至は54°＋23.4°＝77.4°です。",
+                "keyPoint": "季節による南中高度の変化",
+                "wrongReason": "夏至は春分より南中高度が23.4°高くなります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci17-q17",
+              "type": "choice",
+              "question": "北緯36度の地点で、冬至の日の太陽の南中高度は何度ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "30.6°"
+                },
+                {
+                  "id": "B",
+                  "text": "54°"
+                },
+                {
+                  "id": "C",
+                  "text": "66.6°"
+                },
+                {
+                  "id": "D",
+                  "text": "77.4°"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "30.6°",
+              "hints": [
+                "春分の日の南中高度から23.4°を引きます。"
+              ],
+              "explanation": {
+                "correctReason": "春分の日は54°。冬至は54°−23.4°＝30.6°です。",
+                "keyPoint": "季節による南中高度の変化",
+                "wrongReason": "冬至は春分より南中高度が23.4°低くなります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci17-q18",
+              "type": "choice",
+              "question": "東京で、夏至の日と冬至の日を比べたとき、正午ごろの棒の影の長さはどうなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "夏至の日の影のほうが長い"
+                },
+                {
+                  "id": "B",
+                  "text": "冬至の日の影のほうが長い"
+                },
+                {
+                  "id": "C",
+                  "text": "どちらも同じ長さ"
+                },
+                {
+                  "id": "D",
+                  "text": "どちらも影はできない"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "冬至の日の影のほうが長い",
+              "hints": [
+                "太陽の南中高度が低いほど、地面にできる影は長くなります。"
+              ],
+              "explanation": {
+                "correctReason": "冬至は夏至より南中高度が低いため、正午ごろの影は長くなります。",
+                "keyPoint": "太陽高度と影の長さ",
+                "wrongReason": "太陽の高度が高い夏至のほうが、正午ごろの影は短くなります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci17-q19",
+              "type": "choice",
+              "question": "北半球で、夏至の日に太陽が最も高くなる理由として正しいものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "地球の自転軸が公転面に垂直だから"
+                },
+                {
+                  "id": "B",
+                  "text": "地球の自転軸が傾いたまま太陽のまわりを公転しているから"
+                },
+                {
+                  "id": "C",
+                  "text": "太陽が夏だけ地球に近づくから"
+                },
+                {
+                  "id": "D",
+                  "text": "地球の自転が夏だけ速くなるから"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "地球の自転軸が傾いたまま太陽のまわりを公転しているから",
+              "hints": [
+                "季節の変化は、地球の自転軸の傾きと公転に関係します。"
+              ],
+              "explanation": {
+                "correctReason": "地球は自転軸を約23.4°傾けたまま公転しているため、季節によって太陽の南中高度が変わります。",
+                "keyPoint": "地球の公転と季節",
+                "wrongReason": "季節の変化は、地球と太陽の距離の変化や自転速度によるものではありません。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "発展"
+            },
+            {
+              "id": "sci17-q20",
+              "type": "choice",
+              "question": "東京で記録した日影曲線について、春分・秋分の日の影の先の動きの特徴として正しいものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "北側に大きく弓なりの曲線をえがく"
+                },
+                {
+                  "id": "B",
+                  "text": "棒のまわりを円形に動く"
+                },
+                {
+                  "id": "C",
+                  "text": "東西方向にほぼ一直線に動く"
+                },
+                {
+                  "id": "D",
+                  "text": "一日中、同じ場所にとどまる"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "東西方向にほぼ一直線に動く",
+              "hints": [
+                "春分・秋分の日は、太陽が真東から昇り真西に沈みます。影の動きは太陽と反対向きです。"
+              ],
+              "explanation": {
+                "correctReason": "春分・秋分の日は太陽が真東から昇り真西に沈むため、影の先は東西方向にほぼ一直線に動きます。",
+                "keyPoint": "日影曲線",
+                "wrongReason": "夏至・冬至では、季節によって太陽の通り道が変わるため影の曲線も変化します。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "発展"
             }
           ]
         }
