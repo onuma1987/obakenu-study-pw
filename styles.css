@@ -542,3 +542,96 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
  .question-diagram{max-height:20vh!important;min-height:80px}
  #feedback{max-height:17vh}
 }
+
+
+/* Rika V1.2.3: unified question layout and complete source-figure visibility */
+.question{
+  text-align:left!important;
+  align-self:stretch!important;
+  margin:clamp(14px,2.2vh,24px) 0!important;
+  line-height:1.32!important;
+}
+.progress{
+  margin:8px 0 8px!important;
+}
+.choices{
+  margin-top:clamp(8px,1.4vh,14px)!important;
+}
+.question-diagram{
+  box-sizing:border-box;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  max-height:30vh!important;
+  min-height:0!important;
+  margin:clamp(8px,1.3vh,14px) 0!important;
+  padding:4px!important;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden!important;
+  background:#f4f7fa;
+}
+.question-diagram img.source-diagram{
+  display:block;
+  width:auto!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:28vh!important;
+  object-fit:contain!important;
+  margin:auto!important;
+}
+.q4-pdf-figures{
+  width:100%!important;
+  height:100%!important;
+  max-height:28vh!important;
+  display:grid!important;
+  grid-template-columns:minmax(0,0.85fr) minmax(0,1.65fr)!important;
+  align-items:center!important;
+  justify-items:center!important;
+  gap:clamp(8px,1.4vw,18px)!important;
+  overflow:hidden!important;
+}
+.q4-pdf-figures img.q4-coil{
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  max-height:27vh!important;
+  object-fit:contain!important;
+}
+.q4-pdf-figures img.q4-compass{
+  width:100%!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:18vh!important;
+  object-fit:contain!important;
+}
+@media (min-width:761px) and (orientation:landscape){
+ .quiz-main{
+   gap:clamp(8px,1.15vh,14px)!important;
+ }
+ .question-title{margin-bottom:2px!important}
+ .progress{margin:8px 0 9px!important}
+ .question{margin:clamp(13px,2vh,22px) 0!important}
+ .question-diagram{max-height:30vh!important;margin:10px 0!important}
+ .question-diagram img.source-diagram{max-height:28vh!important}
+ .choices{margin-top:10px!important;gap:10px!important}
+ .choice{min-height:54px}
+}
+@media (min-width:761px) and (max-height:760px) and (orientation:landscape){
+ .question-diagram{max-height:26vh!important}
+ .question-diagram img.source-diagram{max-height:24vh!important}
+ .q4-pdf-figures{max-height:26vh!important}
+ .q4-pdf-figures img.q4-coil{max-height:25vh!important}
+ .q4-pdf-figures img.q4-compass{max-height:17vh!important}
+}
+@media(max-width:760px){
+ .question{text-align:left!important;margin:12px 0!important}
+ .progress{margin:8px 0!important}
+ .choices{margin-top:10px!important}
+ .question-diagram{max-height:24vh!important;margin:8px 0!important}
+ .question-diagram img.source-diagram{max-height:22vh!important}
+ .q4-pdf-figures{grid-template-columns:minmax(0,0.85fr) minmax(0,1.65fr)!important;max-height:23vh!important}
+ .q4-pdf-figures img.q4-coil{max-height:22vh!important}
+ .q4-pdf-figures img.q4-compass{max-height:15vh!important}
+}
