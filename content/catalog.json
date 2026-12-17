@@ -233,7 +233,7 @@
               "important": false,
               "sourceQuestionNumber": 5,
               "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science16-q04-from-pdf.png\" alt=\"理科第16回 図4（コイル・乾電池・方位磁針の選択肢）\" class=\"source-diagram\">"
+              "diagramHtml": "<img src=\"assets/science16-q04-coil-from-pdf.png\" alt=\"PDFから切り出した図4のコイルと電池\" class=\"source-diagram\">"
             },
             {
               "id": "sci16-q06",
@@ -279,7 +279,7 @@
               "important": false,
               "sourceQuestionNumber": 6,
               "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science16-q04-from-pdf.png\" alt=\"理科第16回 図4（コイル・乾電池・方位磁針の選択肢）\" class=\"source-diagram\">"
+              "diagramHtml": "<img src=\"assets/science16-q04-coil-from-pdf.png\" alt=\"PDFから切り出した図4のコイルと電池\" class=\"source-diagram\">"
             },
             {
               "id": "sci16-q07",
@@ -324,7 +324,7 @@
               "important": false,
               "sourceQuestionNumber": 7,
               "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science16-q04-from-pdf.png\" alt=\"理科第16回 図4（コイル・乾電池・方位磁針の選択肢）\" class=\"source-diagram\">"
+              "diagramHtml": "<img src=\"assets/science16-q04-coil-from-pdf.png\" alt=\"PDFから切り出した図4のコイルと電池\" class=\"source-diagram\">"
             },
             {
               "id": "sci16-q08",
