@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "science18-19-20261218-1",
+  "contentVersion": "science18-20q-20261218-2",
   "subjects": [
     {
       "id": "science",
@@ -1729,8 +1729,8 @@
           "id": "science-18-sun-earth",
           "name": "第18回 太陽と地球",
           "lessonNumber": 18,
-          "sourceStatus": "transcribed",
-          "source": "提供画像 p.177・第18回／解答資料",
+          "sourceStatus": "20-questions-expanded-from-verified-material",
+          "source": "予習シリーズ理科5年下・第18回「太陽と地球」要点チェック・練習問題（提供画像）および第19回解答資料の関連解説。既存掲載問題＋同単元の確認・応用問題。",
           "questions": [
             {
               "id": "sci18-q01",
@@ -1893,15 +1893,687 @@
                 "解答資料では地温の方が日較差が大きいとされています。"
               ],
               "explanation": {
-                "correctReason": "地温",
-                "keyPoint": "最高値だけでなく最低値も含めて差を比べます。",
-                "wrongReason": 2
+                "correctReason": "地温のほうが、最高値と最低値の差（日較差）が大きくなります。",
+                "keyPoint": "日較差は、最高値から最低値を引いて比べます。",
+                "wrongReason": "最高値だけでなく、最低値も確認して差を比べます。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 1,
               "sourceDifficulty": "基本",
               "diagramHtml": "<img src=\"assets/science19-p178.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q05",
+              "type": "choice",
+              "question": "地球は西から東へ自転しています。太陽は空をどの向きに動いて見えますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "東から西"
+                },
+                {
+                  "id": "B",
+                  "text": "西から東"
+                },
+                {
+                  "id": "C",
+                  "text": "南から北"
+                },
+                {
+                  "id": "D",
+                  "text": "北から南"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "東から西",
+              "hints": [
+                "太陽が朝に見え始める方角を思い出しましょう。",
+                "地球の自転と、太陽の見かけの動きは反対向きです。"
+              ],
+              "explanation": {
+                "correctReason": "太陽は東からのぼり、西へしずんで見えます。",
+                "keyPoint": "地球の自転と日周運動",
+                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q06",
+              "type": "choice",
+              "question": "太陽が1日のうちで最も高くなるのは、ふつう何時ごろですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "日の出ごろ"
+                },
+                {
+                  "id": "B",
+                  "text": "正午ごろ"
+                },
+                {
+                  "id": "C",
+                  "text": "午後3時ごろ"
+                },
+                {
+                  "id": "D",
+                  "text": "日没ごろ"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "正午ごろ",
+              "hints": [
+                "南中する時刻を考えましょう。",
+                "太陽が南中するとき、太陽高度は最も高くなります。"
+              ],
+              "explanation": {
+                "correctReason": "太陽は南中する正午ごろに最も高くなります。",
+                "keyPoint": "南中と太陽高度",
+                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q07",
+              "type": "choice",
+              "question": "地球の公転によって、主に何が起こりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "昼と夜のくり返し"
+                },
+                {
+                  "id": "B",
+                  "text": "季節の変化"
+                },
+                {
+                  "id": "C",
+                  "text": "太陽が東から西へ動いて見えること"
+                },
+                {
+                  "id": "D",
+                  "text": "月の満ち欠け"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "季節の変化",
+              "hints": [
+                "地球が太陽のまわりを回る運動です。",
+                "公転によって、季節ごとの太陽の高さや昼の長さが変わります。"
+              ],
+              "explanation": {
+                "correctReason": "地球の公転によって季節が変化します。",
+                "keyPoint": "地球の公転",
+                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q08",
+              "type": "choice",
+              "question": "日本で、太陽の南中高度が最も高くなる季節はいつですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "春"
+                },
+                {
+                  "id": "B",
+                  "text": "夏"
+                },
+                {
+                  "id": "C",
+                  "text": "秋"
+                },
+                {
+                  "id": "D",
+                  "text": "冬"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "夏",
+              "hints": [
+                "夏と冬の太陽の高さを比べましょう。",
+                "日本では夏至のころ、太陽の南中高度が最も高くなります。"
+              ],
+              "explanation": {
+                "correctReason": "日本では夏に太陽の南中高度が最も高くなります。",
+                "keyPoint": "季節と南中高度",
+                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q09",
+              "type": "choice",
+              "question": "日本で、昼の長さが最も長くなるのはいつごろですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "春分の日ごろ"
+                },
+                {
+                  "id": "B",
+                  "text": "夏至の日ごろ"
+                },
+                {
+                  "id": "C",
+                  "text": "秋分の日ごろ"
+                },
+                {
+                  "id": "D",
+                  "text": "冬至の日ごろ"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "夏至の日ごろ",
+              "hints": [
+                "昼の長さが最も長い日を考えましょう。",
+                "夏至の日は、太陽が出ている時間が1年で最も長くなります。"
+              ],
+              "explanation": {
+                "correctReason": "昼の長さは夏至の日ごろに最も長くなります。",
+                "keyPoint": "季節と昼の長さ",
+                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q10",
+              "type": "choice",
+              "question": "日本で、太陽の南中高度が最も低くなる季節はいつですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "春"
+                },
+                {
+                  "id": "B",
+                  "text": "夏"
+                },
+                {
+                  "id": "C",
+                  "text": "秋"
+                },
+                {
+                  "id": "D",
+                  "text": "冬"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "冬",
+              "hints": [
+                "夏と冬の太陽の高さを比べましょう。",
+                "冬至のころ、太陽の南中高度は最も低くなります。"
+              ],
+              "explanation": {
+                "correctReason": "日本では冬に太陽の南中高度が最も低くなります。",
+                "keyPoint": "季節と南中高度",
+                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q11",
+              "type": "choice",
+              "question": "日本で、昼の長さが最も短くなるのはいつごろですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "春分の日ごろ"
+                },
+                {
+                  "id": "B",
+                  "text": "夏至の日ごろ"
+                },
+                {
+                  "id": "C",
+                  "text": "秋分の日ごろ"
+                },
+                {
+                  "id": "D",
+                  "text": "冬至の日ごろ"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "冬至の日ごろ",
+              "hints": [
+                "昼の長さが最も短い日を考えましょう。",
+                "冬至の日は、太陽が出ている時間が1年で最も短くなります。"
+              ],
+              "explanation": {
+                "correctReason": "昼の長さは冬至の日ごろに最も短くなります。",
+                "keyPoint": "季節と昼の長さ",
+                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q12",
+              "type": "choice",
+              "question": "東経135度の地点と東経136度の地点では、太陽が南中する時刻はどちらが早いですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "東経135度"
+                },
+                {
+                  "id": "B",
+                  "text": "東経136度"
+                },
+                {
+                  "id": "C",
+                  "text": "同じ時刻"
+                },
+                {
+                  "id": "D",
+                  "text": "季節によって必ず逆になる"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "東経136度",
+              "hints": [
+                "東にある地点と西にある地点の時刻を比べます。",
+                "東にある地点ほど、太陽は早く南中します。"
+              ],
+              "explanation": {
+                "correctReason": "東経136度のほうが東にあるため、南中が早くなります。",
+                "keyPoint": "経度と南中時刻",
+                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q13",
+              "type": "choice",
+              "question": "経度が1度ちがうと、太陽が南中する時刻には何分の差ができますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "1分"
+                },
+                {
+                  "id": "B",
+                  "text": "2分"
+                },
+                {
+                  "id": "C",
+                  "text": "4分"
+                },
+                {
+                  "id": "D",
+                  "text": "10分"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "4分",
+              "hints": [
+                "地球は24時間で360度自転します。",
+                "360度を24時間で割って、1度あたりの時間を求めます。"
+              ],
+              "explanation": {
+                "correctReason": "24時間÷360度＝4分なので、1度につき4分です。",
+                "keyPoint": "経度と時刻の計算",
+                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q14",
+              "type": "choice",
+              "question": "東経135度で正午に太陽が南中するとき、東経130度では何時何分に南中しますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "午前11時40分"
+                },
+                {
+                  "id": "B",
+                  "text": "午前11時20分"
+                },
+                {
+                  "id": "C",
+                  "text": "午後0時20分"
+                },
+                {
+                  "id": "D",
+                  "text": "午後0時40分"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "午後0時20分",
+              "hints": [
+                "経度差は5度です。1度につき4分で計算します。",
+                "西に5度なので、南中は20分遅くなります。"
+              ],
+              "explanation": {
+                "correctReason": "5度×4分＝20分。東経130度では午後0時20分です。",
+                "keyPoint": "経度と南中時刻",
+                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q15",
+              "type": "choice",
+              "question": "東経135度で正午に太陽が南中するとき、東経140度では何時何分に南中しますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "午前11時40分"
+                },
+                {
+                  "id": "B",
+                  "text": "午前11時20分"
+                },
+                {
+                  "id": "C",
+                  "text": "午後0時20分"
+                },
+                {
+                  "id": "D",
+                  "text": "午後0時40分"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "午前11時40分",
+              "hints": [
+                "経度差は5度です。1度につき4分で計算します。",
+                "東に5度なので、南中は20分早くなります。"
+              ],
+              "explanation": {
+                "correctReason": "5度×4分＝20分。東経140度では午前11時40分です。",
+                "keyPoint": "経度と南中時刻",
+                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q16",
+              "type": "choice",
+              "question": "太陽高度が最も高くなったあと、気温が最も高くなる時刻が少し遅れる主な理由は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "太陽が午後に東へ戻るから"
+                },
+                {
+                  "id": "B",
+                  "text": "地面があたためられ、その熱で空気があたたまるまで時間がかかるから"
+                },
+                {
+                  "id": "C",
+                  "text": "地球の自転が午後に遅くなるから"
+                },
+                {
+                  "id": "D",
+                  "text": "雲が必ず午後にできるから"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "地面があたためられ、その熱で空気があたたまるまで時間がかかるから",
+              "hints": [
+                "太陽の光を受けた地面と空気の温まり方を考えましょう。",
+                "地面が先に温まり、その熱が空気に伝わるため時間差ができます。"
+              ],
+              "explanation": {
+                "correctReason": "地面が温まり、その熱で空気が温まるまでに時間がかかるためです。",
+                "keyPoint": "太陽高度と気温の時間差",
+                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q17",
+              "type": "choice",
+              "question": "春分の日と秋分の日の昼と夜の長さは、どのような関係ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "昼のほうが長い"
+                },
+                {
+                  "id": "B",
+                  "text": "夜のほうが長い"
+                },
+                {
+                  "id": "C",
+                  "text": "昼と夜の長さがほぼ同じ"
+                },
+                {
+                  "id": "D",
+                  "text": "昼が夜の2倍"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "昼と夜の長さがほぼ同じ",
+              "hints": [
+                "春分・秋分は季節の変わり目です。",
+                "このころは昼と夜の長さがほぼ等しくなります。"
+              ],
+              "explanation": {
+                "correctReason": "春分の日と秋分の日は、昼と夜の長さがほぼ同じです。",
+                "keyPoint": "春分・秋分と昼夜",
+                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q18",
+              "type": "choice",
+              "question": "太陽の南中高度が高い季節には、地面に垂直に立てた棒の影はどうなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "長くなる"
+                },
+                {
+                  "id": "B",
+                  "text": "短くなる"
+                },
+                {
+                  "id": "C",
+                  "text": "長さは変わらない"
+                },
+                {
+                  "id": "D",
+                  "text": "影が必ず北向きになる"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "短くなる",
+              "hints": [
+                "太陽が高いときと低いときの影を比べましょう。",
+                "太陽高度が高いほど、影は短くなります。"
+              ],
+              "explanation": {
+                "correctReason": "太陽の南中高度が高い夏は、棒の影が短くなります。",
+                "keyPoint": "太陽高度と影",
+                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q19",
+              "type": "choice",
+              "question": "同じ時刻・同じ場所で、夏と冬の太陽の南中高度を比べると、どちらが高いですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "夏"
+                },
+                {
+                  "id": "B",
+                  "text": "冬"
+                },
+                {
+                  "id": "C",
+                  "text": "同じ"
+                },
+                {
+                  "id": "D",
+                  "text": "天気によって決まる"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "夏",
+              "hints": [
+                "日本で太陽が高くなる季節を考えましょう。",
+                "夏至のころは冬至のころより南中高度が高くなります。"
+              ],
+              "explanation": {
+                "correctReason": "夏のほうが太陽の南中高度は高くなります。",
+                "keyPoint": "季節と南中高度",
+                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q20",
+              "type": "choice",
+              "question": "太陽の南中高度が高いとき、同じ面積の地面が受ける太陽の熱はどうなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "少なくなる"
+                },
+                {
+                  "id": "B",
+                  "text": "多くなる"
+                },
+                {
+                  "id": "C",
+                  "text": "変わらない"
+                },
+                {
+                  "id": "D",
+                  "text": "この条件だけでは必ず決まらない"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "多くなる",
+              "hints": [
+                "太陽の光が地面に当たる角度を考えましょう。",
+                "光がより垂直に近く当たると、同じ面積に受ける熱は大きくなります。"
+              ],
+              "explanation": {
+                "correctReason": "太陽高度が高いほど、同じ面積の地面が受ける太陽の熱は多くなります。",
+                "keyPoint": "太陽高度と受ける熱",
+                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "応用",
               "selectionInstruction": "正しいものを1つ選んでください。"
             }
           ]
