@@ -1,6 +1,58 @@
-const CACHE='obakenu-v1-3-2-science18';
-const PREFIX='obakenu-';
-const CORE=['./','./index.html','./styles.css?v=18.0.0','./app.js?v=18.0.0','./content/catalog.json?v=science18-20q-20261218-2','./manifest.webmanifest','./assets/bone-original.png','./assets/home-hero-bg.png','./assets/home-hero-bg-logo.png','./assets/brand-logo-op.png','./assets/opening.mp4','./assets/message-icon.png','./icons/apple-touch-icon.png','./icons/icon-192.png','./icons/icon-512.png'];
-self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);for(const u of CORE){try{const r=await fetch(new Request(u,{cache:'reload'}));if(r.ok)await c.put(u,r)}catch(err){if(u==='./'||u==='./index.html')throw err}}await self.skipWaiting()})()));
-self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(PREFIX)&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;const u=new URL(e.request.url);if(u.origin!==self.location.origin)return;e.respondWith((async()=>{const c=await caches.open(CACHE);const hit=await c.match(e.request);if(hit)return hit;try{const r=await fetch(e.request);if(r.ok)await c.put(e.request,r.clone());return r}catch(err){return (await c.match('./index.html'))||Response.error()}})())});
+const CACHE='obakenu-study-pwa-rika-v1-2-6';
+const PREFIX='obakenu-study-pwa-';
+const UPDATED=[
+ './','./index.html',
+ './styles.css?v=rika-v1.2.6',
+ './app.js?v=rika-v1.2.6',
+ './content/catalog.json?v=rika-v1.2.6',
+ './assets/science16-q04-coil-from-pdf.png',
+ './assets/science16-q04-compass-options-from-pdf.png',
+ './assets/science17-q08-from-pdf.png'
+];
+self.addEventListener('install',event=>{
+ event.waitUntil((async()=>{
+  const cache=await caches.open(CACHE);
+  const oldNames=(await caches.keys()).filter(k=>k.startsWith(PREFIX)&&k!==CACHE);
+  for(const oldName of oldNames){
+   const oldCache=await caches.open(oldName);
+   for(const request of await oldCache.keys()){
+    if(await cache.match(request)) continue;
+    const response=await oldCache.match(request);
+    if(response) await cache.put(request,response);
+   }
+  }
+  for(const url of UPDATED){
+   const request=new Request(url,{cache:'reload'});
+   const response=await fetch(request);
+   if(!response.ok) throw new Error('更新ファイルを取得できません: '+url);
+   await cache.put(request,response);
+  }
+  await self.skipWaiting();
+ })());
+});
+self.addEventListener('activate',event=>{
+ event.waitUntil((async()=>{
+  await self.clients.claim();
+  const names=await caches.keys();
+  await Promise.all(names.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)));
+ })());
+});
+self.addEventListener('fetch',event=>{
+ if(event.request.method!=='GET') return;
+ const url=new URL(event.request.url);
+ if(url.origin!==self.location.origin) return;
+ event.respondWith((async()=>{
+  const cache=await caches.open(CACHE);
+  const hit=await cache.match(event.request);
+  if(hit) return hit;
+  try{
+   const response=await fetch(event.request);
+   if(response.ok) await cache.put(event.request,response.clone());
+   return response;
+  }catch(error){
+   const fallback=await cache.match('./index.html')||await cache.match('./');
+   if(fallback) return fallback;
+   throw error;
+  }
+ })());
+});

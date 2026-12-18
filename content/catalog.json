@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "science18-only-20q-20261218-v132",
+  "contentVersion": "18.0.0",
   "subjects": [
     {
       "id": "science",
@@ -1726,230 +1726,303 @@
           ]
         },
         {
-          "id": "science-18-sun-earth",
+          "id": "science-18-sun-and-earth",
           "name": "第18回 太陽と地球",
           "lessonNumber": 18,
-          "sourceStatus": "textbook-derived",
-          "source": "第18回「太陽と地球」教科書165～173ページ、要点チェック174ページ、対応する解答資料のみ。第19回資料は使用していない。",
+          "sourceStatus": "official",
+          "source": "ユーザー提供資料：予習シリーズ理科5年下・第18回「太陽と地球」（解答資料、要点チェック、本文165～173ページ）",
           "questions": [
             {
               "id": "sci18-q01",
               "type": "choice",
-              "question": "東経135度の地点で太陽が南中する時刻を正午とします。東経139度の東京では、太陽が南中する時刻は何時何分ですか。",
+              "question": "春分や秋分の日について、昼の長さと夜の長さの説明として正しいものはどれですか。",
               "choices": [
                 {
                   "id": "A",
-                  "text": "午前11時44分"
+                  "text": "昼が約6時間、夜が約18時間"
                 },
                 {
                   "id": "B",
-                  "text": "午前11時48分"
+                  "text": "昼と夜がほぼ12時間ずつ"
                 },
                 {
                   "id": "C",
-                  "text": "午後0時16分"
+                  "text": "昼が約18時間、夜が約6時間"
                 },
                 {
                   "id": "D",
-                  "text": "正午"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "午前11時44分",
-              "hints": [
-                "経度1度の差は時間に直すと4分です。",
-                "東京は東経135度より東にあるため、太陽は先に南中します。"
-              ],
-              "explanation": {
-                "correctReason": "東経139度は135度より4度東です。4度×4分＝16分早くなり、11時44分です。",
-                "keyPoint": "経度と南中時刻",
-                "wrongReason": "東西の位置関係と時刻の前後を逆にしないようにします。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 1,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci18-q02",
-              "type": "choice",
-              "question": "太陽の南中高度が最も高くなるのは、1日のうちいつごろですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "日の出ごろ"
-                },
-                {
-                  "id": "B",
-                  "text": "南中する正午ごろ"
-                },
-                {
-                  "id": "C",
-                  "text": "午後3時ごろ"
-                },
-                {
-                  "id": "D",
-                  "text": "日の入りごろ"
+                  "text": "地球上の場所によって昼の長さが大きく異なる"
                 }
               ],
               "correctChoiceIds": [
                 "B"
               ],
               "acceptedAnswers": [],
-              "answer": "南中する正午ごろ",
+              "answer": "昼と夜がほぼ12時間ずつ",
               "hints": [
-                "太陽が真南にくる時刻を考えます。",
-                "太陽が南中するころ、太陽高度はその日の最大になります。"
+                "春分・秋分の日は太陽が赤道の真上の方向から照らすため、昼と夜の長さがほぼ等しくなります。",
+                "昼と夜が同じ長さになる日と、夏至・冬至の特徴を区別しましょう。"
               ],
               "explanation": {
-                "correctReason": "太陽は南中する正午ごろに最も高くなります。",
-                "keyPoint": "太陽の南中と高度",
-                "wrongReason": "日の出・日の入りでは太陽高度は低く、南中時に最も高くなります。"
+                "correctReason": "春分・秋分の日は、地球上のどの場所でも昼と夜の長さがほぼ12時間ずつになります。",
+                "keyPoint": "春分・秋分の日",
+                "wrongReason": "昼と夜が同じ長さになる日と、夏至・冬至の特徴を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci18-q02",
+              "type": "choice",
+              "question": "夏至の日、経度が同じ場所どうしを比べたとき、日の出が早いのはどの地方ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "南の地方"
+                },
+                {
+                  "id": "B",
+                  "text": "北の地方"
+                },
+                {
+                  "id": "C",
+                  "text": "東の地方"
+                },
+                {
+                  "id": "D",
+                  "text": "西の地方"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "北の地方",
+              "hints": [
+                "夏至の日は北の地方ほど昼が長く、経度が同じなら日の出も早くなります。",
+                "夏至と冬至では、北と南のどちらで昼が長くなるかが反対になります。"
+              ],
+              "explanation": {
+                "correctReason": "夏至のころは、経度が同じ場所では北の地方ほど日の出が早くなります。",
+                "keyPoint": "夏至の日の出",
+                "wrongReason": "夏至と冬至では、北と南のどちらで昼が長くなるかが反対になります。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 2,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science19-p178.webp\" alt=\"原資料図\" class=\"source-diagram\">",
-              "selectionInstruction": "正しいものを1つ選んでください。"
+              "sourceDifficulty": "基本"
             },
             {
               "id": "sci18-q03",
               "type": "choice",
-              "question": "太陽の南中高度が高いとき、地面が受ける太陽の光の強さはどうなりますか。",
+              "question": "冬至の日、経度が同じ場所どうしを比べたとき、日の出が早いのはどの地方ですか。",
               "choices": [
                 {
                   "id": "A",
-                  "text": "弱くなる"
+                  "text": "北の地方"
                 },
                 {
                   "id": "B",
-                  "text": "変わらない"
+                  "text": "南の地方"
                 },
                 {
                   "id": "C",
-                  "text": "強くなる"
+                  "text": "赤道に近い地方だけ"
                 },
                 {
                   "id": "D",
-                  "text": "太陽光は地面に届かなくなる"
+                  "text": "どの地方も同じ"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "南の地方",
+              "hints": [
+                "冬至の日は南の地方ほど昼が長く、経度が同じなら日の出が早くなります。",
+                "冬至は北半球で昼が最も短くなるころです。"
+              ],
+              "explanation": {
+                "correctReason": "冬至のころは、経度が同じ場所では南の地方ほど日の出が早くなります。",
+                "keyPoint": "冬至の日の出",
+                "wrongReason": "冬至は北半球で昼が最も短くなるころです。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci18-q04",
+              "type": "choice",
+              "question": "日の出が午前5時46分、日の入りが午後5時52分のとき、昼の長さと南中時刻の組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "昼12時間6分・南中11時49分"
+                },
+                {
+                  "id": "B",
+                  "text": "昼11時間6分・南中12時6分"
+                },
+                {
+                  "id": "C",
+                  "text": "昼12時間6分・南中12時6分"
+                },
+                {
+                  "id": "D",
+                  "text": "昼13時間6分・南中11時49分"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "昼12時間6分・南中11時49分",
+              "hints": [
+                "昼の長さは日の入り－日の出で求めます。南中時刻は（日の出＋日の入り）÷2で求められます。",
+                "時刻の引き算と、日の出・日の入りの中間を求める計算を分けて行いましょう。"
+              ],
+              "explanation": {
+                "correctReason": "昼の長さは17時52分－5時46分＝12時間6分です。南中時刻は日の出と日の入りの時刻の中間なので、11時49分です。",
+                "keyPoint": "昼の長さと南中時刻の計算",
+                "wrongReason": "時刻の引き算と、日の出・日の入りの中間を求める計算を分けて行いましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci18-q05",
+              "type": "choice",
+              "question": "春分の日の太陽の南中時、最も太陽から熱を受け取っている場所はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "北極"
+                },
+                {
+                  "id": "B",
+                  "text": "北緯66.6度の場所"
+                },
+                {
+                  "id": "C",
+                  "text": "北緯23.4度の場所"
+                },
+                {
+                  "id": "D",
+                  "text": "赤道上"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "赤道上",
+              "hints": [
+                "春分・秋分の日は太陽が赤道の真上の方向から照らします。",
+                "北緯23.4度は北回帰線で、夏至の日の太陽の位置と関係します。"
+              ],
+              "explanation": {
+                "correctReason": "春分の日は太陽が赤道上の場所の真上にくるため、赤道上の場所が最も熱を受け取ります。",
+                "keyPoint": "春分の日の太陽高度",
+                "wrongReason": "北緯23.4度は北回帰線で、夏至の日の太陽の位置と関係します。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci18-q06",
+              "type": "choice",
+              "question": "地面が太陽から受ける熱と、地面から放射される熱の関係について、地面の温度が上がり続ける時間帯はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "日の出ごろから午後1時ごろ"
+                },
+                {
+                  "id": "B",
+                  "text": "午後1時ごろだけ"
+                },
+                {
+                  "id": "C",
+                  "text": "午後1時ごろから翌日の日の出まで"
+                },
+                {
+                  "id": "D",
+                  "text": "真夜中から日の出まで"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "日の出ごろから午後1時ごろ",
+              "hints": [
+                "地面が受け取る熱が放射する熱を上回ると、地面の温度は上がります。",
+                "気温の最高時刻ではなく、地面の温度が上がる時間帯を考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "日の出から午後1時ごろまでは、太陽から受ける熱の方が地面から放射される熱より大きく、地面の温度は上がり続けます。",
+                "keyPoint": "地温の日変化",
+                "wrongReason": "気温の最高時刻ではなく、地面の温度が上がる時間帯を考えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci18-q07",
+              "type": "choice",
+              "question": "地面の温度が最も高くなるころ、太陽から受ける熱と地面から放射される熱の関係はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "太陽から受ける熱の方が大きい"
+                },
+                {
+                  "id": "B",
+                  "text": "地面から放射される熱の方が大きい"
+                },
+                {
+                  "id": "C",
+                  "text": "2つの熱の量が等しい"
+                },
+                {
+                  "id": "D",
+                  "text": "どちらの熱もなくなる"
                 }
               ],
               "correctChoiceIds": [
                 "C"
               ],
               "acceptedAnswers": [],
-              "answer": "強くなる",
+              "answer": "2つの熱の量が等しい",
               "hints": [
-                "太陽の光が地面に当たる角度に注目します。",
-                "太陽高度が高いほど、光は狭い面積に集中します。"
+                "地面の温度は、受け取る熱と放射する熱がつり合うころに最高になります。",
+                "温度が最高になる瞬間は、受け取る熱が放射熱を上回っている状態ではありません。"
               ],
               "explanation": {
-                "correctReason": "太陽高度が高いほど、同じ面積が受ける太陽エネルギーは大きくなります。",
-                "keyPoint": "太陽高度と受熱量",
-                "wrongReason": "太陽高度が低いと光が斜めに広がり、同じ面積あたりの受熱量は小さくなります。"
+                "correctReason": "午後1時ごろ、地面の温度の上昇が止まり最高になるころには、太陽から受ける熱と地面からの放射熱が等しくなります。",
+                "keyPoint": "地温の最高",
+                "wrongReason": "温度が最高になる瞬間は、受け取る熱が放射熱を上回っている状態ではありません。"
               },
               "difficulty": "basic",
               "important": false,
-              "sourceQuestionNumber": 2,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science19-p178.webp\" alt=\"原資料図\" class=\"source-diagram\">",
-              "selectionInstruction": "正しいものを1つ選んでください。"
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本"
             },
             {
-              "id": "sci18-q04",
+              "id": "sci18-q08",
               "type": "choice",
-              "question": "地温と気温では、日較差（最高値と最低値の差）が大きいのはどちらですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "地温"
-                },
-                {
-                  "id": "B",
-                  "text": "気温"
-                },
-                {
-                  "id": "C",
-                  "text": "同じ"
-                },
-                {
-                  "id": "D",
-                  "text": "このグラフからは判断できない"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "地温",
-              "hints": [
-                "最高値と最低値の差をそれぞれ比べます。",
-                "解答資料では地温の方が日較差が大きいとされています。"
-              ],
-              "explanation": {
-                "correctReason": "地温のほうが、最高値と最低値の差（日較差）が大きくなります。",
-                "keyPoint": "日較差は、最高値から最低値を引いて比べます。",
-                "wrongReason": "最高値だけでなく、最低値も確認して差を比べます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 1,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science19-p178.webp\" alt=\"原資料図\" class=\"source-diagram\">",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci18-q05",
-              "type": "choice",
-              "question": "地球は西から東へ自転しています。太陽は空をどの向きに動いて見えますか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "東から西"
-                },
-                {
-                  "id": "B",
-                  "text": "西から東"
-                },
-                {
-                  "id": "C",
-                  "text": "南から北"
-                },
-                {
-                  "id": "D",
-                  "text": "北から南"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "東から西",
-              "hints": [
-                "地球の自転と太陽の日周運動に注目しましょう。",
-                "地球は西から東へ自転するため、太陽は東から西へ動いて見えます。"
-              ],
-              "explanation": {
-                "correctReason": "地球は西から東へ自転するため、太陽は東から西へ動いて見えます。",
-                "keyPoint": "地球の自転と太陽の日周運動",
-                "wrongReason": "地球の自転方向と、空での太陽の見かけの動きは反対です。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 5,
-              "sourceDifficulty": "基本",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci18-q06",
-              "type": "choice",
-              "question": "太陽が1日のうちで最も高くなるのは、ふつう何時ごろですか。",
+              "question": "晴れた日の気温が最も高くなる時刻として、教材に示されているものはどれですか。",
               "choices": [
                 {
                   "id": "A",
@@ -1961,1489 +2034,523 @@
                 },
                 {
                   "id": "C",
-                  "text": "午後3時ごろ"
+                  "text": "午後1時ごろ"
                 },
                 {
                   "id": "D",
-                  "text": "日没ごろ"
+                  "text": "午後2時ごろ"
                 }
               ],
               "correctChoiceIds": [
-                "B"
+                "D"
               ],
               "acceptedAnswers": [],
-              "answer": "正午ごろ",
+              "answer": "午後2時ごろ",
               "hints": [
-                "南中と太陽高度に注目しましょう。",
-                "太陽は南中する正午ごろに最も高くなります。"
+                "地面が温まってから空気が温まるため、気温の最高は地温の最高より遅れます。",
+                "地温の最高は午後1時ごろ、気温の最高は午後2時ごろです。"
               ],
               "explanation": {
-                "correctReason": "太陽は南中する正午ごろに最も高くなります。",
-                "keyPoint": "南中と太陽高度",
-                "wrongReason": "日の出・日の入りでは太陽高度は低くなります。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 6,
-              "sourceDifficulty": "基本",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci18-q07",
-              "type": "choice",
-              "question": "地球の公転によって、主に何が起こりますか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "昼と夜のくり返し"
-                },
-                {
-                  "id": "B",
-                  "text": "季節の変化"
-                },
-                {
-                  "id": "C",
-                  "text": "太陽が東から西へ動いて見えること"
-                },
-                {
-                  "id": "D",
-                  "text": "月の満ち欠け"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "季節の変化",
-              "hints": [
-                "地球の公転と季節に注目しましょう。",
-                "地球の公転と地軸の傾きによって、季節が移り変わります。"
-              ],
-              "explanation": {
-                "correctReason": "地球の公転と地軸の傾きによって、季節が移り変わります。",
-                "keyPoint": "地球の公転と季節",
-                "wrongReason": "昼夜のくり返しは主に地球の自転によって起こります。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 7,
-              "sourceDifficulty": "基本",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci18-q08",
-              "type": "choice",
-              "question": "日本で、太陽の南中高度が最も高くなる季節はいつですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "春"
-                },
-                {
-                  "id": "B",
-                  "text": "夏"
-                },
-                {
-                  "id": "C",
-                  "text": "秋"
-                },
-                {
-                  "id": "D",
-                  "text": "冬"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "夏",
-              "hints": [
-                "季節と南中高度に注目しましょう。",
-                "日本では夏至ごろに太陽の南中高度が最も高くなります。"
-              ],
-              "explanation": {
-                "correctReason": "日本では夏至ごろに太陽の南中高度が最も高くなります。",
-                "keyPoint": "季節と南中高度",
-                "wrongReason": "日本の季節ごとの太陽高度を比べます。"
+                "correctReason": "晴れた日の気温は、午後2時ごろに最も高くなります。",
+                "keyPoint": "気温の日変化",
+                "wrongReason": "地温の最高は午後1時ごろ、気温の最高は午後2時ごろです。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 8,
-              "sourceDifficulty": "基本",
-              "selectionInstruction": "正しいものを1つ選んでください。"
+              "sourceDifficulty": "基本"
             },
             {
               "id": "sci18-q09",
               "type": "choice",
-              "question": "日本で、昼の長さが最も長くなるのはいつごろですか。",
+              "question": "地温と気温の1日の変化について、正しい説明はどれですか。",
               "choices": [
                 {
                   "id": "A",
-                  "text": "春分の日ごろ"
+                  "text": "気温は地温より先に変化する"
                 },
                 {
                   "id": "B",
-                  "text": "夏至の日ごろ"
+                  "text": "地温の変化が先で、気温の変化は遅れる"
                 },
                 {
                   "id": "C",
-                  "text": "秋分の日ごろ"
+                  "text": "地温と気温は常に同じ温度になる"
                 },
                 {
                   "id": "D",
-                  "text": "冬至の日ごろ"
+                  "text": "気温は太陽から直接受ける熱だけで決まる"
                 }
               ],
               "correctChoiceIds": [
                 "B"
               ],
               "acceptedAnswers": [],
-              "answer": "夏至の日ごろ",
+              "answer": "地温の変化が先で、気温の変化は遅れる",
               "hints": [
-                "季節と昼の長さに注目しましょう。",
-                "日本では夏至ごろに昼の長さが最も長くなります。"
+                "太陽の熱でまず地面が温まり、地面からの熱で空気が温まります。",
+                "地面と空気が温まる順序を確認しましょう。"
               ],
               "explanation": {
-                "correctReason": "日本では夏至ごろに昼の長さが最も長くなります。",
-                "keyPoint": "季節と昼の長さ",
-                "wrongReason": "春分・秋分は昼夜がほぼ同じで、冬至は昼が最も短くなります。"
+                "correctReason": "地面が太陽からの熱で温まり、その熱で空気が温まるため、気温の変化は地温の変化より遅れます。",
+                "keyPoint": "地温と気温の関係",
+                "wrongReason": "地面と空気が温まる順序を確認しましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 9,
-              "sourceDifficulty": "基本",
-              "selectionInstruction": "正しいものを1つ選んでください。"
+              "sourceDifficulty": "基本"
             },
             {
               "id": "sci18-q10",
               "type": "choice",
-              "question": "日本で、太陽の南中高度が最も低くなる季節はいつですか。",
+              "question": "くもりや雨の日の地温・気温の日較差について、正しいものはどれですか。",
               "choices": [
                 {
                   "id": "A",
-                  "text": "春"
+                  "text": "晴れの日より大きくなる"
                 },
                 {
                   "id": "B",
-                  "text": "夏"
+                  "text": "晴れの日と同じになる"
                 },
                 {
                   "id": "C",
-                  "text": "秋"
+                  "text": "晴れの日より小さくなる"
                 },
                 {
                   "id": "D",
-                  "text": "冬"
+                  "text": "必ず0℃になる"
                 }
               ],
               "correctChoiceIds": [
-                "D"
+                "C"
               ],
               "acceptedAnswers": [],
-              "answer": "冬",
+              "answer": "晴れの日より小さくなる",
               "hints": [
-                "季節と南中高度に注目しましょう。",
-                "日本では冬に太陽の南中高度が低くなります。"
+                "日較差は1日の最高と最低の差です。くもりや雨の日は日射の影響が小さく、温度差も小さくなります。",
+                "日較差は平均気温ではなく、最高と最低の差です。"
               ],
               "explanation": {
-                "correctReason": "日本では冬に太陽の南中高度が低くなります。",
-                "keyPoint": "季節と南中高度",
-                "wrongReason": "夏と冬の太陽の通り道の高さを比べます。"
+                "correctReason": "くもりや雨の日は、地温・気温ともに日較差が小さくなります。",
+                "keyPoint": "日較差",
+                "wrongReason": "日較差は平均気温ではなく、最高と最低の差です。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 10,
-              "sourceDifficulty": "基本",
-              "selectionInstruction": "正しいものを1つ選んでください。"
+              "sourceDifficulty": "基本"
             },
             {
               "id": "sci18-q11",
               "type": "choice",
-              "question": "日本で、昼の長さが最も短くなるのはいつごろですか。",
+              "question": "1年のうち、太陽の南中高度が最も高くなるのはいつごろですか。",
               "choices": [
                 {
                   "id": "A",
-                  "text": "春分の日ごろ"
+                  "text": "春分の日"
                 },
                 {
                   "id": "B",
-                  "text": "夏至の日ごろ"
+                  "text": "夏至の日"
                 },
                 {
                   "id": "C",
-                  "text": "秋分の日ごろ"
+                  "text": "秋分の日"
                 },
                 {
                   "id": "D",
-                  "text": "冬至の日ごろ"
+                  "text": "冬至の日"
                 }
               ],
               "correctChoiceIds": [
-                "D"
+                "B"
               ],
               "acceptedAnswers": [],
-              "answer": "冬至の日ごろ",
+              "answer": "夏至の日",
               "hints": [
-                "季節と昼の長さに注目しましょう。",
-                "日本では冬至ごろに昼の長さが最も短くなります。"
+                "夏至は北半球で太陽の南中高度が最も高くなるころです。",
+                "地温や気温の最高時期とは少しずれることに注意しましょう。"
               ],
               "explanation": {
-                "correctReason": "日本では冬至ごろに昼の長さが最も短くなります。",
-                "keyPoint": "季節と昼の長さ",
-                "wrongReason": "冬至は太陽が出ている時間が最も短いころです。"
+                "correctReason": "太陽の南中高度は夏至の日に最も高くなります。",
+                "keyPoint": "太陽高度の年変化",
+                "wrongReason": "地温や気温の最高時期とは少しずれることに注意しましょう。"
               },
-              "difficulty": "applied",
+              "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 11,
-              "sourceDifficulty": "基本",
-              "selectionInstruction": "正しいものを1つ選んでください。"
+              "sourceDifficulty": "基本"
             },
             {
               "id": "sci18-q12",
               "type": "choice",
-              "question": "東経135度の地点と東経136度の地点では、太陽が南中する時刻はどちらが早いですか。",
+              "question": "1年のうち、地温が最も高くなる時期として正しいものはどれですか。",
               "choices": [
                 {
                   "id": "A",
-                  "text": "東経135度"
+                  "text": "6月下旬"
                 },
                 {
                   "id": "B",
-                  "text": "東経136度"
+                  "text": "7月中旬から7月下旬"
                 },
                 {
                   "id": "C",
-                  "text": "同じ時刻"
+                  "text": "7月下旬から8月中旬"
                 },
                 {
                   "id": "D",
-                  "text": "季節によって必ず逆になる"
+                  "text": "12月下旬"
                 }
               ],
               "correctChoiceIds": [
                 "B"
               ],
               "acceptedAnswers": [],
-              "answer": "東経136度",
+              "answer": "7月中旬から7月下旬",
               "hints": [
-                "経度と南中時刻に注目しましょう。",
-                "東経136度は東経135度より東にあるため、太陽が先に南中します。"
+                "太陽の南中高度が最も高い夏至のあとも地面は熱を受け続けるため、地温の最高は少し遅れます。",
+                "太陽の南中高度の最高時期と、地温の最高時期は同じではありません。"
               ],
               "explanation": {
-                "correctReason": "東経136度は東経135度より東にあるため、太陽が先に南中します。",
-                "keyPoint": "経度と南中時刻",
-                "wrongReason": "東にある地点ほど、太陽の南中時刻は早くなります。"
+                "correctReason": "教材では、地温の最高は7月中旬から7月下旬ごろとされています。",
+                "keyPoint": "地温の年変化",
+                "wrongReason": "太陽の南中高度の最高時期と、地温の最高時期は同じではありません。"
               },
-              "difficulty": "applied",
+              "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 12,
-              "sourceDifficulty": "基本",
-              "selectionInstruction": "正しいものを1つ選んでください。"
+              "sourceDifficulty": "基本"
             },
             {
               "id": "sci18-q13",
               "type": "choice",
-              "question": "経度が1度ちがうと、太陽が南中する時刻には何分の差ができますか。",
+              "question": "1年のうち、気温が最も高くなる時期として正しいものはどれですか。",
               "choices": [
                 {
                   "id": "A",
-                  "text": "1分"
+                  "text": "6月21日ごろ"
                 },
                 {
                   "id": "B",
-                  "text": "2分"
+                  "text": "7月中旬から7月下旬"
                 },
                 {
                   "id": "C",
-                  "text": "4分"
+                  "text": "7月下旬から8月中旬"
                 },
                 {
                   "id": "D",
-                  "text": "10分"
+                  "text": "12月下旬から1月上旬"
                 }
               ],
               "correctChoiceIds": [
                 "C"
               ],
               "acceptedAnswers": [],
-              "answer": "4分",
+              "answer": "7月下旬から8月中旬",
               "hints": [
-                "経度と時刻の関係に注目しましょう。",
-                "地球は360度を24時間で1回転するので、1度あたり4分です。"
+                "地面から空気へ熱が伝わるまでに時間がかかるため、気温の最高は地温の最高よりさらに遅れます。",
+                "地温の最高時期より後になることを確認しましょう。"
               ],
               "explanation": {
-                "correctReason": "地球は360度を24時間で1回転するので、1度あたり4分です。",
-                "keyPoint": "経度と時刻の関係",
-                "wrongReason": "24時間を360度で割って求めます。"
+                "correctReason": "教材では、気温の最高は7月下旬から8月中旬ごろとされています。",
+                "keyPoint": "気温の年変化",
+                "wrongReason": "地温の最高時期より後になることを確認しましょう。"
               },
-              "difficulty": "applied",
+              "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 13,
-              "sourceDifficulty": "基本",
-              "selectionInstruction": "正しいものを1つ選んでください。"
+              "sourceDifficulty": "基本"
             },
             {
               "id": "sci18-q14",
               "type": "choice",
-              "question": "東経135度で正午に太陽が南中するとき、東経130度では何時何分に南中しますか。",
+              "question": "地面の温度が季節によって大きく変わる一方、地下深くの温度が1年を通してあまり変わらない理由はどれですか。",
               "choices": [
                 {
                   "id": "A",
-                  "text": "午前11時40分"
+                  "text": "地下深くには太陽の光が直接届くから"
                 },
                 {
                   "id": "B",
-                  "text": "午前11時20分"
+                  "text": "地下深くの温度は太陽の影響をあまり受けないから"
                 },
                 {
                   "id": "C",
-                  "text": "午後0時20分"
+                  "text": "地下深くでは空気が動かないから"
                 },
                 {
                   "id": "D",
-                  "text": "午後0時40分"
+                  "text": "地下深くでは熱が発生し続けるから"
                 }
               ],
               "correctChoiceIds": [
-                "C"
+                "B"
               ],
               "acceptedAnswers": [],
-              "answer": "午後0時20分",
+              "answer": "地下深くの温度は太陽の影響をあまり受けないから",
               "hints": [
-                "経度と南中時刻の計算に注目しましょう。",
-                "東経130度は135度より西に5度あるため、南中は20分遅れます。"
+                "地表の温度は季節で大きく変わりますが、その影響は地下深くまで伝わりにくくなります。",
+                "地下深くの温度が一定に近いのは、太陽の影響を受けにくいためです。"
               ],
               "explanation": {
-                "correctReason": "東経130度は135度より西に5度あるため、南中は20分遅れます。",
-                "keyPoint": "経度と南中時刻の計算",
-                "wrongReason": "西にある地点ほど南中時刻は遅くなります。"
+                "correctReason": "地下深くの温度は太陽の影響をあまり受けないため、1年を通してそれほど変わりません。",
+                "keyPoint": "地下深くの温度",
+                "wrongReason": "地下深くの温度が一定に近いのは、太陽の影響を受けにくいためです。"
               },
-              "difficulty": "applied",
+              "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 14,
-              "sourceDifficulty": "応用",
-              "selectionInstruction": "正しいものを1つ選んでください。"
+              "sourceDifficulty": "基本"
             },
             {
               "id": "sci18-q15",
               "type": "choice",
-              "question": "東経135度で正午に太陽が南中するとき、東経140度では何時何分に南中しますか。",
+              "question": "東京（東経139度）の南中時刻は、日本標準時の基準である東経135度より何分早くなりますか。",
               "choices": [
                 {
                   "id": "A",
-                  "text": "午前11時40分"
+                  "text": "4分"
                 },
                 {
                   "id": "B",
-                  "text": "午前11時20分"
+                  "text": "8分"
                 },
                 {
                   "id": "C",
-                  "text": "午後0時20分"
+                  "text": "16分"
                 },
                 {
                   "id": "D",
-                  "text": "午後0時40分"
+                  "text": "24分"
                 }
               ],
               "correctChoiceIds": [
-                "A"
+                "B"
               ],
               "acceptedAnswers": [],
-              "answer": "午前11時40分",
+              "answer": "8分",
               "hints": [
-                "経度と南中時刻の計算に注目しましょう。",
-                "東経140度は135度より東に5度あるため、南中は20分早くなります。"
+                "地球は24時間で360度回転するので、経度15度で1時間、1度で4分の差になります。東京は東経139度で、135度より4度東です。",
+                "1度あたり4分です。4度分を計算し、東の地点は南中が早いことを確認しましょう。"
               ],
               "explanation": {
-                "correctReason": "東経140度は135度より東に5度あるため、南中は20分早くなります。",
-                "keyPoint": "経度と南中時刻の計算",
-                "wrongReason": "東にある地点ほど南中時刻は早くなります。"
+                "correctReason": "経度が1度違うと南中時刻は4分違います。東京は東経135度より東へ4度なので、4分×4度＝16分早くなります。",
+                "keyPoint": "経度と南中時刻",
+                "wrongReason": "1度あたり4分です。4度分を計算し、東の地点は南中が早いことを確認しましょう。"
               },
               "difficulty": "applied",
               "important": false,
               "sourceQuestionNumber": 15,
-              "sourceDifficulty": "応用",
-              "selectionInstruction": "正しいものを1つ選んでください。"
+              "sourceDifficulty": "応用"
             },
             {
               "id": "sci18-q16",
               "type": "choice",
-              "question": "太陽高度が最も高くなったあと、気温が最も高くなる時刻が少し遅れる主な理由は何ですか。",
+              "question": "東京（東経139度）で太陽が南中する時刻は何時何分ですか。日本標準時の基準である東経135度では正午に南中します。",
               "choices": [
                 {
                   "id": "A",
-                  "text": "太陽が午後に東へ戻るから"
+                  "text": "11時44分"
                 },
                 {
                   "id": "B",
-                  "text": "地面があたためられ、その熱で空気があたたまるまで時間がかかるから"
+                  "text": "11時56分"
                 },
                 {
                   "id": "C",
-                  "text": "地球の自転が午後に遅くなるから"
+                  "text": "12時16分"
                 },
                 {
                   "id": "D",
-                  "text": "雲が必ず午後にできるから"
+                  "text": "12時20分"
                 }
               ],
               "correctChoiceIds": [
-                "B"
+                "A"
               ],
               "acceptedAnswers": [],
-              "answer": "地面があたためられ、その熱で空気があたたまるまで時間がかかるから",
+              "answer": "11時44分",
               "hints": [
-                "地温と気温の時間差に注目しましょう。",
-                "地面が太陽の熱で温まり、その熱が空気に伝わるまで時間がかかるためです。"
+                "東経135度より東の地点では南中時刻が早くなります。4度の差は16分です。",
+                "東経135度より東なので、正午より遅くではなく早くなります。"
               ],
               "explanation": {
-                "correctReason": "地面が太陽の熱で温まり、その熱が空気に伝わるまで時間がかかるためです。",
-                "keyPoint": "地温と気温の時間差",
-                "wrongReason": "太陽高度の最大時刻と、気温の最大時刻は同じではありません。"
+                "correctReason": "東経139度は東経135度より4度東です。東の地点は4分×4度＝16分早く南中するため、11時44分です。",
+                "keyPoint": "経度と南中時刻",
+                "wrongReason": "東経135度より東なので、正午より遅くではなく早くなります。"
               },
               "difficulty": "applied",
               "important": false,
               "sourceQuestionNumber": 16,
-              "sourceDifficulty": "応用",
-              "selectionInstruction": "正しいものを1つ選んでください。"
+              "sourceDifficulty": "応用"
             },
             {
               "id": "sci18-q17",
               "type": "choice",
-              "question": "春分の日と秋分の日の昼と夜の長さは、どのような関係ですか。",
+              "question": "次の時刻を、太陽の南中高度が高くなる順に並べたものはどれですか。ア：気温が最高になるころ、イ：地温が最高になるころ、ウ：太陽の南中高度が最高になるころ。",
               "choices": [
                 {
                   "id": "A",
-                  "text": "昼のほうが長い"
+                  "text": "ア→イ→ウ"
                 },
                 {
                   "id": "B",
-                  "text": "夜のほうが長い"
+                  "text": "イ→ア→ウ"
                 },
                 {
                   "id": "C",
-                  "text": "昼と夜の長さがほぼ同じ"
+                  "text": "ウ→イ→ア"
                 },
                 {
                   "id": "D",
-                  "text": "昼が夜の2倍"
+                  "text": "ウ→ア→イ"
                 }
               ],
               "correctChoiceIds": [
                 "C"
               ],
               "acceptedAnswers": [],
-              "answer": "昼と夜の長さがほぼ同じ",
+              "answer": "ウ→イ→ア",
               "hints": [
-                "春分・秋分と昼夜の長さに注目しましょう。",
-                "春分・秋分の日は、昼と夜の長さがほぼ同じになります。"
+                "太陽高度の最高が先で、地温、気温の順に最高時刻が遅れます。",
+                "地面が先に温まり、その後に空気が温まる順序を使いましょう。"
               ],
               "explanation": {
-                "correctReason": "春分・秋分の日は、昼と夜の長さがほぼ同じになります。",
-                "keyPoint": "春分・秋分と昼夜の長さ",
-                "wrongReason": "「ほぼ同じ」であり、厳密に完全一致するとは限りません。"
+                "correctReason": "太陽の南中高度は正午ごろに最高となり、地温は午後1時ごろ、気温は午後2時ごろに最高になります。したがって、ウ→イ→アです。",
+                "keyPoint": "地温・気温と太陽高度",
+                "wrongReason": "地面が先に温まり、その後に空気が温まる順序を使いましょう。"
               },
-              "difficulty": "advanced",
+              "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 17,
-              "sourceDifficulty": "基本",
-              "selectionInstruction": "正しいものを1つ選んでください。"
+              "sourceDifficulty": "基本"
             },
             {
               "id": "sci18-q18",
               "type": "choice",
-              "question": "太陽の南中高度が高い季節には、地面に垂直に立てた棒の影はどうなりますか。",
+              "question": "ある地点の日の出が6時20分、日の入りが17時40分でした。昼の長さと南中時刻の組み合わせはどれですか。",
               "choices": [
                 {
                   "id": "A",
-                  "text": "長くなる"
+                  "text": "昼11時間20分・南中12時00分"
                 },
                 {
                   "id": "B",
-                  "text": "短くなる"
+                  "text": "昼12時間20分・南中12時00分"
                 },
                 {
                   "id": "C",
-                  "text": "長さは変わらない"
+                  "text": "昼11時間20分・南中11時50分"
                 },
                 {
                   "id": "D",
-                  "text": "影が必ず北向きになる"
+                  "text": "昼12時間00分・南中12時20分"
                 }
               ],
               "correctChoiceIds": [
-                "B"
+                "A"
               ],
               "acceptedAnswers": [],
-              "answer": "短くなる",
+              "answer": "昼11時間20分・南中12時00分",
               "hints": [
-                "太陽高度と影の長さに注目しましょう。",
-                "太陽高度が高いほど、棒の影は短くなります。"
+                "昼の長さは日の入りから日の出を引き、南中時刻は日の出と日の入りの中間です。",
+                "分を含む時刻の計算では、時間と分を整理してから計算しましょう。"
               ],
               "explanation": {
-                "correctReason": "太陽高度が高いほど、棒の影は短くなります。",
-                "keyPoint": "太陽高度と影の長さ",
-                "wrongReason": "太陽が高い位置にあると、影は短くなります。"
+                "correctReason": "昼の長さは17時40分－6時20分＝11時間20分です。南中時刻は（6時20分＋17時40分）÷2＝12時00分です。",
+                "keyPoint": "昼の長さと南中時刻",
+                "wrongReason": "分を含む時刻の計算では、時間と分を整理してから計算しましょう。"
               },
-              "difficulty": "advanced",
+              "difficulty": "applied",
               "important": false,
               "sourceQuestionNumber": 18,
-              "sourceDifficulty": "基本",
-              "selectionInstruction": "正しいものを1つ選んでください。"
+              "sourceDifficulty": "応用"
             },
             {
               "id": "sci18-q19",
               "type": "choice",
-              "question": "同じ時刻・同じ場所で、夏と冬の太陽の南中高度を比べると、どちらが高いですか。",
+              "question": "地温・気温の年間変化について、太陽の南中高度が最も高くなる夏至のあとに、地温と気温が最高になる順序として正しいものはどれですか。",
               "choices": [
                 {
                   "id": "A",
-                  "text": "夏"
+                  "text": "気温が先、地温が後"
                 },
                 {
                   "id": "B",
-                  "text": "冬"
+                  "text": "地温が先、気温が後"
                 },
                 {
                   "id": "C",
-                  "text": "同じ"
+                  "text": "地温と気温は夏至と同じ日に最高"
                 },
                 {
                   "id": "D",
-                  "text": "天気によって決まる"
+                  "text": "気温が先に最低になり、地温が後に最高"
                 }
               ],
               "correctChoiceIds": [
-                "A"
+                "B"
               ],
               "acceptedAnswers": [],
-              "answer": "夏",
+              "answer": "地温が先、気温が後",
               "hints": [
-                "季節による南中高度の違いに注目しましょう。",
-                "同じ場所・同じ時刻で比べると、夏の南中高度は冬より高くなります。"
+                "太陽高度の変化による地面の温まり方と、地面から空気へ熱が伝わる時間差によって、最高になる時期がずれます。",
+                "太陽高度、地温、気温の順に最高になる時期が遅れることを押さえましょう。"
               ],
               "explanation": {
-                "correctReason": "同じ場所・同じ時刻で比べると、夏の南中高度は冬より高くなります。",
-                "keyPoint": "季節による南中高度の違い",
-                "wrongReason": "季節によって太陽の通り道の高さが変わります。"
+                "correctReason": "太陽の南中高度は夏至ごろに最高となり、その後、地温は7月中旬～下旬ごろ、気温は7月下旬～8月中旬ごろに最高になります。",
+                "keyPoint": "地温・気温の年変化",
+                "wrongReason": "太陽高度、地温、気温の順に最高になる時期が遅れることを押さえましょう。"
               },
               "difficulty": "advanced",
               "important": false,
               "sourceQuestionNumber": 19,
-              "sourceDifficulty": "基本",
-              "selectionInstruction": "正しいものを1つ選んでください。"
+              "sourceDifficulty": "発展"
             },
             {
               "id": "sci18-q20",
               "type": "choice",
-              "question": "太陽の南中高度が高いとき、同じ面積の地面が受ける太陽の熱はどうなりますか。",
+              "question": "夏至の日と冬至の日の昼の長さの差について、正しい説明はどれですか。",
               "choices": [
                 {
                   "id": "A",
-                  "text": "少なくなる"
+                  "text": "緯度が高い場所ほど差が大きい"
                 },
                 {
                   "id": "B",
-                  "text": "多くなる"
+                  "text": "緯度が低い場所ほど差が大きい"
                 },
                 {
                   "id": "C",
-                  "text": "変わらない"
+                  "text": "どの緯度でも差は同じ"
                 },
                 {
                   "id": "D",
-                  "text": "この条件だけでは必ず決まらない"
+                  "text": "経度だけで差が決まる"
                 }
               ],
               "correctChoiceIds": [
-                "B"
+                "A"
               ],
               "acceptedAnswers": [],
-              "answer": "多くなる",
+              "answer": "緯度が高い場所ほど差が大きい",
               "hints": [
-                "太陽高度と受熱量に注目しましょう。",
-                "太陽高度が高いほど、同じ面積の地面が受ける太陽の熱は多くなります。"
+                "緯度が高いほど季節による太陽の当たり方の違いが大きくなり、昼の長さの差も大きくなります。",
+                "経度は主に日の出・日の入りや南中時刻のずれに関係し、昼の長さの季節差は緯度に関係します。"
               ],
               "explanation": {
-                "correctReason": "太陽高度が高いほど、同じ面積の地面が受ける太陽の熱は多くなります。",
-                "keyPoint": "太陽高度と受熱量",
-                "wrongReason": "太陽光がより垂直に近い角度で当たると、同じ面積に熱が集まります。"
+                "correctReason": "教材の要点では、緯度が高い場所ほど夏至の日と冬至の日の昼の長さの差が大きくなります。",
+                "keyPoint": "緯度と昼の長さの季節差",
+                "wrongReason": "経度は主に日の出・日の入りや南中時刻のずれに関係し、昼の長さの季節差は緯度に関係します。"
               },
               "difficulty": "advanced",
               "important": false,
               "sourceQuestionNumber": 20,
-              "sourceDifficulty": "応用",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            }
-          ]
-        },
-        {
-          "id": "science-19-review",
-          "name": "第19回 総合",
-          "lessonNumber": 19,
-          "sourceStatus": "transcribed",
-          "source": "提供画像 p.175〜180・解答資料",
-          "questions": [
-            {
-              "id": "sci19-q01",
-              "type": "choice",
-              "question": "導線に流れる電流の向きが同じとき、方位磁針のふれが大きくなるのはどちらですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "A"
-                },
-                {
-                  "id": "B",
-                  "text": "B"
-                },
-                {
-                  "id": "C",
-                  "text": "同じ"
-                },
-                {
-                  "id": "D",
-                  "text": "条件からは判断できない"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "B",
-              "hints": [
-                "電流の大きさが同じでも、導線の形や方位磁針との位置関係が影響します。",
-                "解答資料の要点チェック第16回・問1を確認します。"
-              ],
-              "explanation": {
-                "correctReason": "Bの方が大きくふれます。",
-                "keyPoint": "電流と磁界",
-                "wrongReason": "電流の向きだけでなく、導線の配置も確認します。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 1,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q02",
-              "type": "choice",
-              "question": "要点チェック第16回・問2で、最も明るく光る豆電球はどれですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "あ"
-                },
-                {
-                  "id": "B",
-                  "text": "い"
-                },
-                {
-                  "id": "C",
-                  "text": "う"
-                },
-                {
-                  "id": "D",
-                  "text": "え"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "あ",
-              "hints": [
-                "回路全体の電流と、豆電球のつなぎ方を考えます。",
-                "直列・並列の違いを図から読み取ります。"
-              ],
-              "explanation": {
-                "correctReason": "解答資料では「あ」です。",
-                "keyPoint": "直列回路と並列回路",
-                "wrongReason": "豆電球の数だけで明るさを判断しないようにします。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 2,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science19-p176.webp\" alt=\"原資料図\" class=\"source-diagram\">",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q03",
-              "type": "choice",
-              "question": "要点チェック第16回・問2で、方位磁針AのN極はどちらにふれますか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "東"
-                },
-                {
-                  "id": "B",
-                  "text": "西"
-                },
-                {
-                  "id": "C",
-                  "text": "南"
-                },
-                {
-                  "id": "D",
-                  "text": "北"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "東",
-              "hints": [
-                "電流の向きから磁界の向きを考えます。",
-                "解答資料ではAは東です。"
-              ],
-              "explanation": {
-                "correctReason": "右ねじの法則で導線のまわりの磁界を考えます。",
-                "keyPoint": "右ねじの法則",
-                "wrongReason": "磁針の位置が導線の上か下かに注意します。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 2,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science19-p176.webp\" alt=\"原資料図\" class=\"source-diagram\">",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q04",
-              "type": "choice",
-              "question": "要点チェック第16回・問2で、方位磁針EのN極はどうなりますか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "東にふれる"
-                },
-                {
-                  "id": "B",
-                  "text": "西にふれる"
-                },
-                {
-                  "id": "C",
-                  "text": "南にふれる"
-                },
-                {
-                  "id": "D",
-                  "text": "ふれない"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "ふれない",
-              "hints": [
-                "磁界の向きと方位磁針の向きを比べます。",
-                "解答資料ではEは×、つまりふれません。"
-              ],
-              "explanation": {
-                "correctReason": "この配置ではN極はふれません。",
-                "keyPoint": "方位磁針と磁界",
-                "wrongReason": "「ふれない」と「南北どちらかにふれる」を区別します。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 2,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science19-p176.webp\" alt=\"原資料図\" class=\"source-diagram\">",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q05",
-              "type": "choice",
-              "question": "第17回の地球の図で、太陽の光が右側から当たるとき、Aの地点は何時ごろですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "明け方"
-                },
-                {
-                  "id": "B",
-                  "text": "正午"
-                },
-                {
-                  "id": "C",
-                  "text": "夕方"
-                },
-                {
-                  "id": "D",
-                  "text": "真夜中"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "正午",
-              "hints": [
-                "太陽の光が当たる側が昼です。",
-                "Aは昼の側の中央付近にあります。"
-              ],
-              "explanation": {
-                "correctReason": "Aは正午です。",
-                "keyPoint": "地球の自転と時刻",
-                "wrongReason": "昼側か夜側か、さらに昼側のどの位置かを見ます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 1,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science19-p176.webp\" alt=\"原資料図\" class=\"source-diagram\">",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q06",
-              "type": "choice",
-              "question": "第17回の地球の図で、Cの地点は1日のうち何時ごろですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "明け方"
-                },
-                {
-                  "id": "B",
-                  "text": "正午"
-                },
-                {
-                  "id": "C",
-                  "text": "夕方"
-                },
-                {
-                  "id": "D",
-                  "text": "真夜中"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "真夜中",
-              "hints": [
-                "太陽の光が当たらない側が夜です。",
-                "Cは夜側の中央付近にあります。"
-              ],
-              "explanation": {
-                "correctReason": "Cは真夜中です。",
-                "keyPoint": "地球の自転と時刻",
-                "wrongReason": "昼夜の境界と夜側の中央を区別します。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 1,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science19-p176.webp\" alt=\"原資料図\" class=\"source-diagram\">",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q07",
-              "type": "choice",
-              "question": "地球の公転の向きは、図の「あ」「い」のどちらですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "あ"
-                },
-                {
-                  "id": "B",
-                  "text": "い"
-                },
-                {
-                  "id": "C",
-                  "text": "どちらでもない"
-                },
-                {
-                  "id": "D",
-                  "text": "図からは判断できない"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "い",
-              "hints": [
-                "地球は北極側から見て反時計回りに公転します。",
-                "図の位置関係と矢印の向きを照らし合わせます。"
-              ],
-              "explanation": {
-                "correctReason": "解答資料では「い」です。",
-                "keyPoint": "地球の公転",
-                "wrongReason": "自転の向きと公転の向きを混同しないようにします。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 2,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science19-p177.webp\" alt=\"原資料図\" class=\"source-diagram\">",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q08",
-              "type": "choice",
-              "question": "Aの位置に地球があるときが春分の日です。Bの位置は何ごろですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "春分"
-                },
-                {
-                  "id": "B",
-                  "text": "夏至"
-                },
-                {
-                  "id": "C",
-                  "text": "秋分"
-                },
-                {
-                  "id": "D",
-                  "text": "冬至"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "夏至",
-              "hints": [
-                "公転による季節の変化を考えます。",
-                "春分から公転の向きに進んだ位置がBです。"
-              ],
-              "explanation": {
-                "correctReason": "Bは夏至です。",
-                "keyPoint": "地球の公転と季節",
-                "wrongReason": "図の公転方向を先に確認します。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 2,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science19-p177.webp\" alt=\"原資料図\" class=\"source-diagram\">",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q09",
-              "type": "choice",
-              "question": "北緯36度の東京で、Aの位置に地球があるときの太陽の南中高度は何度ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "54度"
-                },
-                {
-                  "id": "B",
-                  "text": "60度"
-                },
-                {
-                  "id": "C",
-                  "text": "66度"
-                },
-                {
-                  "id": "D",
-                  "text": "90度"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "54度",
-              "hints": [
-                "春分の日の南中高度は90度から緯度を引きます。",
-                "90度−36度で求めます。"
-              ],
-              "explanation": {
-                "correctReason": "90−36＝54度です。",
-                "keyPoint": "南中高度",
-                "wrongReason": "緯度と南中高度の関係を使います。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 3,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q10",
-              "type": "choice",
-              "question": "東経135度の地点で太陽が南中する時刻を正午とすると、長崎（東経130度）では何時何分ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "午前11時40分"
-                },
-                {
-                  "id": "B",
-                  "text": "午前11時20分"
-                },
-                {
-                  "id": "C",
-                  "text": "午後0時20分"
-                },
-                {
-                  "id": "D",
-                  "text": "午後0時40分"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "午後0時20分",
-              "hints": [
-                "経度1度の差は4分です。",
-                "長崎は東経135度より西なので、南中は遅くなります。"
-              ],
-              "explanation": {
-                "correctReason": "5度×4分＝20分遅く、午後0時20分です。",
-                "keyPoint": "経度と南中時刻",
-                "wrongReason": "東にある地点ほど南中時刻は早くなります。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 1,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q11",
-              "type": "choice",
-              "question": "第18回のグラフで、太陽高度を表す曲線はどれですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "A"
-                },
-                {
-                  "id": "B",
-                  "text": "B"
-                },
-                {
-                  "id": "C",
-                  "text": "C"
-                },
-                {
-                  "id": "D",
-                  "text": "AとC"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "B",
-              "hints": [
-                "太陽高度は正午ごろに最大になります。",
-                "右側の太陽高度の目盛りを使う曲線です。"
-              ],
-              "explanation": {
-                "correctReason": "太陽高度はBです。",
-                "keyPoint": "太陽高度のグラフ",
-                "wrongReason": "温度の曲線と取り違えないようにします。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 2,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science19-p178.webp\" alt=\"原資料図\" class=\"source-diagram\">",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q12",
-              "type": "choice",
-              "question": "第18回のグラフで、気温を表す曲線はどれですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "A"
-                },
-                {
-                  "id": "B",
-                  "text": "B"
-                },
-                {
-                  "id": "C",
-                  "text": "C"
-                },
-                {
-                  "id": "D",
-                  "text": "BとC"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "A",
-              "hints": [
-                "気温は左側の温度目盛りで読みます。",
-                "気温の最高は太陽高度の最高より遅れます。"
-              ],
-              "explanation": {
-                "correctReason": "気温はAです。",
-                "keyPoint": "気温の変化",
-                "wrongReason": "左右の縦軸の意味を確認します。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 2,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science19-p178.webp\" alt=\"原資料図\" class=\"source-diagram\">",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q13",
-              "type": "choice",
-              "question": "地温と気温では、日較差が大きいのはどちらですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "地温"
-                },
-                {
-                  "id": "B",
-                  "text": "気温"
-                },
-                {
-                  "id": "C",
-                  "text": "同じ"
-                },
-                {
-                  "id": "D",
-                  "text": "判断できない"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "地温",
-              "hints": [
-                "最高値と最低値の差を比べます。",
-                "解答資料では地温の方が大きいとされています。"
-              ],
-              "explanation": {
-                "correctReason": "地温の方が日較差が大きいです。",
-                "keyPoint": "日較差",
-                "wrongReason": "最高値だけで比較しないようにします。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 2,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science19-p178.webp\" alt=\"原資料図\" class=\"source-diagram\">",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q14",
-              "type": "choice",
-              "question": "太陽高度が最高になる時刻と気温が最高になる時刻がずれるのはなぜですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "地面が太陽の熱で温まり、その熱が空気に伝わるため"
-                },
-                {
-                  "id": "B",
-                  "text": "太陽が午後に西から東へ動くため"
-                },
-                {
-                  "id": "C",
-                  "text": "地球の自転が止まるため"
-                },
-                {
-                  "id": "D",
-                  "text": "雲が必ず発生するため"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "地面が太陽の熱で温まり、その熱が空気に伝わるため",
-              "hints": [
-                "太陽の熱はまず地面を温めます。",
-                "地面から空気へ熱が伝わるため、気温の最高は遅れます。"
-              ],
-              "explanation": {
-                "correctReason": "地面の熱が空気を温めるためです。",
-                "keyPoint": "気温の時間変化",
-                "wrongReason": "太陽高度と気温のピークは同時ではありません。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 3,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q15",
-              "type": "choice",
-              "question": "3月2日の横浜での日の出・日の入りの時刻について、春分の日までの日の出はどう変化しますか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "しだいに早くなる"
-                },
-                {
-                  "id": "B",
-                  "text": "しだいにおそくなる"
-                },
-                {
-                  "id": "C",
-                  "text": "変わらない"
-                },
-                {
-                  "id": "D",
-                  "text": "日によって不規則に変わる"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "しだいに早くなる",
-              "hints": [
-                "春分に近づくにつれて昼の時間が長くなります。",
-                "解答資料では「しだいに早くなる」です。"
-              ],
-              "explanation": {
-                "correctReason": "日の出・日の入り",
-                "keyPoint": "日の出と日の入りの変化を分けて考えます。",
-                "wrongReason": 1
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 1,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q16",
-              "type": "choice",
-              "question": "横浜より日の出が早い場所はどこですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "名古屋"
-                },
-                {
-                  "id": "B",
-                  "text": "大阪"
-                },
-                {
-                  "id": "C",
-                  "text": "福岡"
-                },
-                {
-                  "id": "D",
-                  "text": "根室"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "根室",
-              "hints": [
-                "地球は西から東へ自転しています。",
-                "横浜より東にある場所では日の出が早くなります。"
-              ],
-              "explanation": {
-                "correctReason": "選択肢では最も東にある根室です。",
-                "keyPoint": "経度と日の出",
-                "wrongReason": "地図上の東西の位置を確認します。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 2,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science19-p179.webp\" alt=\"原資料図\" class=\"source-diagram\">",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q17",
-              "type": "choice",
-              "question": "3月2日に横浜で太陽が最も高くなるのは何時何分ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "午前11時54分"
-                },
-                {
-                  "id": "B",
-                  "text": "正午"
-                },
-                {
-                  "id": "C",
-                  "text": "午後0時6分"
-                },
-                {
-                  "id": "D",
-                  "text": "午後0時54分"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "午前11時54分",
-              "hints": [
-                "日の出から日の入りまでの時間の中央が南中時刻です。",
-                "(6時11分＋17時37分)÷2で求めます。"
-              ],
-              "explanation": {
-                "correctReason": "合計23時48分を2で割ると11時54分です。",
-                "keyPoint": "南中時刻の求め方",
-                "wrongReason": "単純に正午と決めず、日の出・日の入りから計算します。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 3,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q18",
-              "type": "choice",
-              "question": "3月2日に横浜より南にある場所で、太陽の南中高度が大きい場所はどこですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "札幌"
-                },
-                {
-                  "id": "B",
-                  "text": "仙台"
-                },
-                {
-                  "id": "C",
-                  "text": "秋田"
-                },
-                {
-                  "id": "D",
-                  "text": "鹿児島"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "鹿児島",
-              "hints": [
-                "同じ日なら、緯度が低いほど南中高度は高くなります。",
-                "選択肢の中で最も南にある場所を選びます。"
-              ],
-              "explanation": {
-                "correctReason": "鹿児島です。",
-                "keyPoint": "緯度と南中高度",
-                "wrongReason": "経度ではなく緯度を比べます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 2,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science19-p179.webp\" alt=\"原資料図\" class=\"source-diagram\">",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q19",
-              "type": "choice",
-              "question": "冬より夏の方が、部屋の奥まで太陽の光が差しこむのはなぜですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "夏の方が太陽高度が高く、日差しが強く差しこむため"
-                },
-                {
-                  "id": "B",
-                  "text": "冬の方が太陽高度が高いため"
-                },
-                {
-                  "id": "C",
-                  "text": "夏は太陽が北から昇るため"
-                },
-                {
-                  "id": "D",
-                  "text": "春と秋だけ太陽高度が高いため"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "夏の方が太陽高度が高く、日差しが強く差しこむため",
-              "hints": [
-                "夏は太陽高度が高くなります。",
-                "太陽高度が高いと、光は部屋の奥まで届きやすくなります。"
-              ],
-              "explanation": {
-                "correctReason": "夏は太陽高度が高いためです。",
-                "keyPoint": "太陽高度と日差し",
-                "wrongReason": "季節による太陽高度の違いを考えます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 3,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "",
-              "selectionInstruction": "正しいものを1つ選んでください。"
-            },
-            {
-              "id": "sci19-q20",
-              "type": "choice",
-              "question": "春分の日に、地面に垂直に立てた棒の影の先が動く道すじはどれですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "ア"
-                },
-                {
-                  "id": "B",
-                  "text": "イ"
-                },
-                {
-                  "id": "C",
-                  "text": "ウ"
-                },
-                {
-                  "id": "D",
-                  "text": "エ"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "イ",
-              "hints": [
-                "春分の日の太陽は東から昇り、西に沈みます。",
-                "影は太陽と反対側にでき、東西方向に動きます。"
-              ],
-              "explanation": {
-                "correctReason": "解答資料ではイです。",
-                "keyPoint": "太陽の動きと影",
-                "wrongReason": "太陽の動きと影の動きは反対向きです。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 3,
-              "sourceDifficulty": "基本",
-              "diagramHtml": "<img src=\"assets/science19-p179.webp\" alt=\"原資料図\" class=\"source-diagram\">",
-              "selectionInstruction": "正しいものを1つ選んでください。"
+              "sourceDifficulty": "発展"
             }
           ]
         }
@@ -3452,2555 +2559,7 @@
     {
       "id": "social",
       "name": "社会",
-      "units": [
-        {
-          "id": "social-16-meiji-2",
-          "name": "第16回 明治時代（2）",
-          "lessonNumber": 16,
-          "sourceStatus": "html_verified_pdf_crosscheck",
-          "source": "社会_第16回_明治時代（2）_V2.html／予習シリーズ社会5年下・第16回",
-          "questions": [
-            {
-              "id": "soc16-q01",
-              "type": "single_choice",
-              "question": "1871年、不平等条約を改正する目的で欧米に派遣された使節団の代表者は誰ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "岩倉具視"
-                },
-                {
-                  "id": "B",
-                  "text": "大久保利通"
-                },
-                {
-                  "id": "C",
-                  "text": "木戸孝允"
-                },
-                {
-                  "id": "D",
-                  "text": "伊藤博文"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "岩倉具視",
-              "hints": [
-                "使節団の名前にもなっている人物です。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "1871年、政府は不平等条約の改正をめざして岩倉具視らを欧米に派遣しました。",
-                "keyPoint": "明治初期の外交",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 1,
-              "sourceDifficulty": "基本",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q02",
-              "type": "single_choice",
-              "question": "西郷隆盛らが主張した、武力を用いてでも朝鮮を開国させようという考えを何といいますか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "富国強兵"
-                },
-                {
-                  "id": "B",
-                  "text": "殖産興業"
-                },
-                {
-                  "id": "C",
-                  "text": "征韓論"
-                },
-                {
-                  "id": "D",
-                  "text": "文明開化"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "征韓論",
-              "hints": [
-                "「朝鮮に出兵して開国をせまる」という主張です。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "西郷隆盛らが主張した考えは征韓論です。",
-                "keyPoint": "明治初期の外交",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 2,
-              "sourceDifficulty": "基本",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q03",
-              "type": "single_choice",
-              "question": "ノルマントン号事件をきっかけに、条約改正を求める声が高まりました。このとき廃止が求められたものは何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "関税自主権"
-                },
-                {
-                  "id": "B",
-                  "text": "最恵国待遇"
-                },
-                {
-                  "id": "C",
-                  "text": "治外法権の撤廃"
-                },
-                {
-                  "id": "D",
-                  "text": "領事裁判権"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "領事裁判権",
-              "hints": [
-                "外国人を日本の法律で裁けない権利です。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "不平等条約に含まれていた領事裁判権（治外法権）の廃止が求められました。",
-                "keyPoint": "条約改正",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 3,
-              "sourceDifficulty": "基本",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q04",
-              "type": "single_choice",
-              "question": "1894年、イギリスと交渉して領事裁判権（治外法権）の廃止を実現した外務大臣は誰ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "大隈重信"
-                },
-                {
-                  "id": "B",
-                  "text": "陸奥宗光"
-                },
-                {
-                  "id": "C",
-                  "text": "小村寿太郎"
-                },
-                {
-                  "id": "D",
-                  "text": "井上馨"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "陸奥宗光",
-              "hints": [
-                "明治時代の外務大臣です。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "1894年、外務大臣の陸奥宗光がイギリスと交渉し、領事裁判権の廃止を実現しました。",
-                "keyPoint": "条約改正",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 4,
-              "sourceDifficulty": "基本",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q05",
-              "type": "single_choice",
-              "question": "1894年、朝鮮で起こった農民の大規模な反乱をきっかけに始まった戦争は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "甲申事変"
-                },
-                {
-                  "id": "B",
-                  "text": "義和団事件"
-                },
-                {
-                  "id": "C",
-                  "text": "甲午農民戦争"
-                },
-                {
-                  "id": "D",
-                  "text": "壬午軍乱"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "甲午農民戦争",
-              "hints": [
-                "朝鮮で起こった農民の反乱の名称です。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "甲午農民戦争（東学党の乱）をきっかけに、日清戦争が始まりました。",
-                "keyPoint": "日清戦争",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 5,
-              "sourceDifficulty": "基本",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q06",
-              "type": "single_choice",
-              "question": "日清戦争の講和条約の名前を答えなさい。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "下関条約"
-                },
-                {
-                  "id": "B",
-                  "text": "ポーツマス条約"
-                },
-                {
-                  "id": "C",
-                  "text": "日英同盟"
-                },
-                {
-                  "id": "D",
-                  "text": "北京議定書"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "下関条約",
-              "hints": [
-                "山口県の下関市で結ばれました。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "1895年、下関市で講和会議が開かれ、下関条約が結ばれました。",
-                "keyPoint": "日清戦争",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 6,
-              "sourceDifficulty": "基本",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q07",
-              "type": "single_choice",
-              "question": "下関条約のあと、ロシア・フランス・ドイツの要求を受けて、日本が遼東半島を清に返したできごとを何といいますか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "日英同盟"
-                },
-                {
-                  "id": "B",
-                  "text": "日独伊三国同盟"
-                },
-                {
-                  "id": "C",
-                  "text": "ワシントン会議"
-                },
-                {
-                  "id": "D",
-                  "text": "三国干渉"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "三国干渉",
-              "hints": [
-                "3か国が日本に返還を求めました。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "ロシア・フランス・ドイツによる遼東半島返還の要求を三国干渉といいます。",
-                "keyPoint": "日清戦争",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 7,
-              "sourceDifficulty": "基本",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q08",
-              "type": "single_choice",
-              "question": "ロシアの南下に対抗するため、日本が1902年に同盟を結んだ国はどこですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "アメリカ"
-                },
-                {
-                  "id": "B",
-                  "text": "イギリス"
-                },
-                {
-                  "id": "C",
-                  "text": "フランス"
-                },
-                {
-                  "id": "D",
-                  "text": "ロシア"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "イギリス",
-              "hints": [
-                "ヨーロッパの島国です。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "日本は1902年、ロシアに対抗するためイギリスと日英同盟を結びました。",
-                "keyPoint": "日露戦争",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 8,
-              "sourceDifficulty": "基本",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q09",
-              "type": "single_choice",
-              "question": "日本海海戦で、日本の艦隊を率いてロシアの艦隊を破った人物は誰ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "秋山真之"
-                },
-                {
-                  "id": "B",
-                  "text": "山本権兵衛"
-                },
-                {
-                  "id": "C",
-                  "text": "東郷平八郎"
-                },
-                {
-                  "id": "D",
-                  "text": "乃木希典"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "東郷平八郎",
-              "hints": [
-                "日本海軍の司令長官です。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "日本海海戦では、東郷平八郎が率いる艦隊がロシア艦隊を破りました。",
-                "keyPoint": "日露戦争",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 9,
-              "sourceDifficulty": "基本",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q10",
-              "type": "single_choice",
-              "question": "1905年、アメリカの仲介で結ばれた日露戦争の講和条約は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "下関条約"
-                },
-                {
-                  "id": "B",
-                  "text": "日英同盟"
-                },
-                {
-                  "id": "C",
-                  "text": "北京議定書"
-                },
-                {
-                  "id": "D",
-                  "text": "ポーツマス条約"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "ポーツマス条約",
-              "hints": [
-                "アメリカの都市名に由来します。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "1905年、アメリカの仲介でポーツマス条約が結ばれました。",
-                "keyPoint": "日露戦争",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 10,
-              "sourceDifficulty": "基本",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q11",
-              "type": "single_choice",
-              "question": "ポーツマス条約の講和を仲介した国はどこですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "アメリカ"
-                },
-                {
-                  "id": "B",
-                  "text": "イギリス"
-                },
-                {
-                  "id": "C",
-                  "text": "フランス"
-                },
-                {
-                  "id": "D",
-                  "text": "ドイツ"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "アメリカ",
-              "hints": [
-                "セオドア・ルーズベルト大統領の国です。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "日本はアメリカ大統領セオドア・ルーズベルトに講和の仲介を求めました。",
-                "keyPoint": "日露戦争",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 11,
-              "sourceDifficulty": "基本",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q12",
-              "type": "single_choice",
-              "question": "1911年、小村寿太郎が交渉して回復した権利は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "最恵国待遇"
-                },
-                {
-                  "id": "B",
-                  "text": "関税自主権"
-                },
-                {
-                  "id": "C",
-                  "text": "領事裁判権"
-                },
-                {
-                  "id": "D",
-                  "text": "治外法権"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "関税自主権",
-              "hints": [
-                "輸入品にかける税を自分で決める権利です。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "1911年、外務大臣の小村寿太郎がアメリカと交渉し、関税自主権が回復されました。",
-                "keyPoint": "条約改正",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 12,
-              "sourceDifficulty": "基本",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q13",
-              "type": "single_choice",
-              "question": "韓国統監府の初代統監を務め、1909年に暗殺された人物は誰ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "大隈重信"
-                },
-                {
-                  "id": "B",
-                  "text": "板垣退助"
-                },
-                {
-                  "id": "C",
-                  "text": "井上馨"
-                },
-                {
-                  "id": "D",
-                  "text": "伊藤博文"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "伊藤博文",
-              "hints": [
-                "初代内閣総理大臣でもあります。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "初代統監の伊藤博文は、1909年に安重根に暗殺されました。",
-                "keyPoint": "韓国併合",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 13,
-              "sourceDifficulty": "基本",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q14",
-              "type": "single_choice",
-              "question": "1910年、日本が韓国を植民地にしたできごとを何といいますか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "日韓協約"
-                },
-                {
-                  "id": "B",
-                  "text": "韓国保護国化"
-                },
-                {
-                  "id": "C",
-                  "text": "韓国併合"
-                },
-                {
-                  "id": "D",
-                  "text": "日韓議定書"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "韓国併合",
-              "hints": [
-                "日本が韓国を併合したことです。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "1910年、日本政府は韓国を併合し、日本の植民地にしました。",
-                "keyPoint": "韓国併合",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 14,
-              "sourceDifficulty": "基本",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q15",
-              "type": "single_choice",
-              "question": "明治時代、日本の生糸が主に輸出された国はどこですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "アメリカ"
-                },
-                {
-                  "id": "B",
-                  "text": "イギリス"
-                },
-                {
-                  "id": "C",
-                  "text": "フランス"
-                },
-                {
-                  "id": "D",
-                  "text": "清（中国）"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "アメリカ",
-              "hints": [
-                "教科書151ページの貿易資料と本文を確認しましょう。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "日本の生糸は、おもにアメリカに輸出されました。",
-                "keyPoint": "近代産業の発達",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "applied",
-              "important": false,
-              "sourceQuestionNumber": 15,
-              "sourceDifficulty": "応用",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q16",
-              "type": "single_choice",
-              "question": "日本で最初の銀行をつくったほか、多くの会社をおこし、近代日本の経済の発展に大きな役割を果たした人物は誰ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "大隈重信"
-                },
-                {
-                  "id": "B",
-                  "text": "渋沢栄一"
-                },
-                {
-                  "id": "C",
-                  "text": "岩崎弥太郎"
-                },
-                {
-                  "id": "D",
-                  "text": "五代友厚"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "渋沢栄一",
-              "hints": [
-                "新しい一万円札の肖像になった人物です。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "渋沢栄一は銀行や多くの会社を設立し、近代日本の経済の基礎を築きました。",
-                "keyPoint": "近代産業の発達",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "applied",
-              "important": false,
-              "sourceQuestionNumber": 16,
-              "sourceDifficulty": "応用",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q17",
-              "type": "single_choice",
-              "question": "1901年、福岡県に建設され、鉄鋼の生産を始めた官営の製鉄所は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "富岡製糸場"
-                },
-                {
-                  "id": "B",
-                  "text": "官営長崎造船所"
-                },
-                {
-                  "id": "C",
-                  "text": "足尾銅山"
-                },
-                {
-                  "id": "D",
-                  "text": "八幡製鉄所"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "八幡製鉄所",
-              "hints": [
-                "福岡県の地名がついています。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "1901年、官営の八幡製鉄所が生産を開始しました。",
-                "keyPoint": "近代産業の発達",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "applied",
-              "important": false,
-              "sourceQuestionNumber": 17,
-              "sourceDifficulty": "応用",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q18",
-              "type": "single_choice",
-              "question": "工業の発達にともない、労働者が団結してつくり、賃金や労働時間などの改善を求めた団体を何といいますか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "農会"
-                },
-                {
-                  "id": "B",
-                  "text": "会社組合"
-                },
-                {
-                  "id": "C",
-                  "text": "労働組合"
-                },
-                {
-                  "id": "D",
-                  "text": "政党"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "労働組合",
-              "hints": [
-                "労働者が団結してつくる組織です。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "労働者は労働組合をつくり、労働条件の改善を求めました。",
-                "keyPoint": "都市の労働運動",
-                "wrongReason": "ほかの選択肢も明治時代に関係する人物・制度・事件などですが、問題文の年代や内容に当てはまるものを選びます。"
-              },
-              "difficulty": "applied",
-              "important": false,
-              "sourceQuestionNumber": 18,
-              "sourceDifficulty": "応用",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q19",
-              "type": "single_choice",
-              "question": "1894年の条約改正と1911年の条約改正について、それぞれ実現した内容を答えなさい。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "1894年：領事裁判権の廃止／1911年：関税自主権の回復"
-                },
-                {
-                  "id": "B",
-                  "text": "1894年：関税自主権の回復／1911年：領事裁判権の廃止"
-                },
-                {
-                  "id": "C",
-                  "text": "1894年：最恵国待遇の撤廃／1911年：領事裁判権の廃止"
-                },
-                {
-                  "id": "D",
-                  "text": "1894年：領事裁判権の廃止／1911年：最恵国待遇の撤廃"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "1894年：領事裁判権の廃止／1911年：関税自主権の回復",
-              "hints": [
-                "陸奥宗光と小村寿太郎の成果を比べましょう。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "1894年に陸奥宗光が領事裁判権の廃止を実現し、1911年に小村寿太郎が関税自主権を回復しました。",
-                "keyPoint": "条約改正",
-                "wrongReason": "1894年には陸奥宗光の交渉で領事裁判権が廃止され、1911年には小村寿太郎の交渉で関税自主権が回復しました。年代と内容の組み合わせに注意しましょう。"
-              },
-              "difficulty": "advanced",
-              "important": true,
-              "sourceQuestionNumber": 19,
-              "sourceDifficulty": "発展",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            },
-            {
-              "id": "soc16-q20",
-              "type": "single_choice",
-              "question": "日清戦争後と日露戦争後に結ばれた講和条約を、古い順に答えなさい。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "下関条約 → ポーツマス条約"
-                },
-                {
-                  "id": "B",
-                  "text": "ポーツマス条約 → 下関条約"
-                },
-                {
-                  "id": "C",
-                  "text": "下関条約 → 日英同盟"
-                },
-                {
-                  "id": "D",
-                  "text": "天津条約 → ポーツマス条約"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "下関条約 → ポーツマス条約",
-              "hints": [
-                "日清戦争は1894～95年、日露戦争は1904～05年です。",
-                ""
-              ],
-              "explanation": {
-                "correctReason": "日清戦争後の1895年に下関条約、日露戦争後の1905年にポーツマス条約が結ばれました。",
-                "keyPoint": "日清・日露戦争",
-                "wrongReason": "日清戦争の講和条約が下関条約、日露戦争の講和条約がポーツマス条約です。戦争と条約の対応、締結順を確認しましょう。"
-              },
-              "difficulty": "advanced",
-              "important": true,
-              "sourceQuestionNumber": 20,
-              "sourceDifficulty": "発展",
-              "source": "社会_第16回_明治時代（2）_V2.html"
-            }
-          ]
-        },
-        {
-          "id": "social-17-taisho",
-          "name": "第17回 大正時代",
-          "lessonNumber": 17,
-          "sourceStatus": "verified-20-questions",
-          "source": "予習シリーズ社会5年下・要点チェック（問題ページ170/180）および予シリ社会解答(5).pdf（解答ページ15/16）／補充10問（教科書本文に基づく）",
-          "questions": [
-            {
-              "id": "soc17-q01",
-              "type": "single_choice",
-              "question": "第一次世界大戦のきっかけとなった事件は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "柳条湖事件"
-                },
-                {
-                  "id": "B",
-                  "text": "盧溝橋事件"
-                },
-                {
-                  "id": "C",
-                  "text": "五・一五事件"
-                },
-                {
-                  "id": "D",
-                  "text": "サラエボ事件"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "サラエボ事件",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "1914年、オーストリア皇太子夫妻がサラエボで暗殺された事件をきっかけに第一次世界大戦が始まりました。",
-                "keyPoint": "大正時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 1,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q02",
-              "type": "single_choice",
-              "question": "日本が1915年に中国につきつけた要求を何といいますか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "日米中立条約"
-                },
-                {
-                  "id": "B",
-                  "text": "五か条の御誓文"
-                },
-                {
-                  "id": "C",
-                  "text": "二十一か条の要求"
-                },
-                {
-                  "id": "D",
-                  "text": "ポツダム宣言"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "二十一か条の要求",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "日本は第一次世界大戦中の1915年、中国に二十一か条の要求をつきつけました。",
-                "keyPoint": "大正時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 2,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q03",
-              "type": "single_choice",
-              "question": "1917年のロシア革命を失敗させようと、日本やイギリス・アメリカなどがロシアに軍隊を送ったできごとは何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "第一次世界大戦"
-                },
-                {
-                  "id": "B",
-                  "text": "シベリア出兵"
-                },
-                {
-                  "id": "C",
-                  "text": "満州事変"
-                },
-                {
-                  "id": "D",
-                  "text": "日中戦争"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "シベリア出兵",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "日本やイギリス・アメリカなどは、ロシア革命への干渉としてシベリア出兵を行いました。",
-                "keyPoint": "大正時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 3,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q04",
-              "type": "single_choice",
-              "question": "第一次世界大戦の講和会議が開かれた都市と、結ばれた講和条約の組み合わせはどれですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "パリ／ベルサイユ条約"
-                },
-                {
-                  "id": "B",
-                  "text": "ロンドン／ポーツマス条約"
-                },
-                {
-                  "id": "C",
-                  "text": "ワシントン／下関条約"
-                },
-                {
-                  "id": "D",
-                  "text": "ジュネーブ／サンフランシスコ平和条約"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "パリ／ベルサイユ条約",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "1919年、パリ講和会議が開かれ、ベルサイユ条約が結ばれました。",
-                "keyPoint": "大正時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 4,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q05",
-              "type": "single_choice",
-              "question": "1919年に朝鮮で起こった独立運動は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "五・四運動"
-                },
-                {
-                  "id": "B",
-                  "text": "米騒動"
-                },
-                {
-                  "id": "C",
-                  "text": "護憲運動"
-                },
-                {
-                  "id": "D",
-                  "text": "三・一独立運動"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "三・一独立運動",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "1919年3月1日、朝鮮で日本からの独立を求める運動が起こりました。",
-                "keyPoint": "大正時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 5,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q06",
-              "type": "single_choice",
-              "question": "第一次世界大戦中の好景気で、急に大金持ちとなった人々は何とよばれましたか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "地主"
-                },
-                {
-                  "id": "B",
-                  "text": "労働者"
-                },
-                {
-                  "id": "C",
-                  "text": "成金"
-                },
-                {
-                  "id": "D",
-                  "text": "財閥"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "成金",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "大戦景気で急に大きな利益を得た人々は成金とよばれました。",
-                "keyPoint": "大正時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 6,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q07",
-              "type": "single_choice",
-              "question": "護憲運動で活躍し、「憲政の神様」とよばれた人物の組み合わせはどれですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "西園寺公望・桂太郎"
-                },
-                {
-                  "id": "B",
-                  "text": "尾崎行雄・犬養毅"
-                },
-                {
-                  "id": "C",
-                  "text": "原敬・吉野作造"
-                },
-                {
-                  "id": "D",
-                  "text": "加藤高明・伊藤博文"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "尾崎行雄・犬養毅",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "尾崎行雄と犬養毅は護憲運動をすすめ、「憲政の神様」とよばれました。",
-                "keyPoint": "大正時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 7,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q08",
-              "type": "single_choice",
-              "question": "最初の本格的な政党内閣を組織し、平民宰相ともよばれた人物は誰ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "原敬"
-                },
-                {
-                  "id": "B",
-                  "text": "加藤高明"
-                },
-                {
-                  "id": "C",
-                  "text": "桂太郎"
-                },
-                {
-                  "id": "D",
-                  "text": "伊藤博文"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "原敬",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "原敬は立憲政友会を中心とする本格的な政党内閣を組織し、平民宰相とよばれました。",
-                "keyPoint": "大正時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 8,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q09",
-              "type": "single_choice",
-              "question": "1925年に満25歳以上のすべての男子に選挙権をあたえた法律と、同じ年に定められた法律の組み合わせはどれですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "公職選挙法・国家総動員法"
-                },
-                {
-                  "id": "B",
-                  "text": "治安維持法・普通選挙法"
-                },
-                {
-                  "id": "C",
-                  "text": "大日本帝国憲法・治安警察法"
-                },
-                {
-                  "id": "D",
-                  "text": "普通選挙法・治安維持法"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "普通選挙法・治安維持法",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "1925年に普通選挙法と治安維持法が定められました。",
-                "keyPoint": "大正時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 9,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q10",
-              "type": "single_choice",
-              "question": "1922年、差別に苦しんできた人々が京都で創立した組織は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "全国農民組合"
-                },
-                {
-                  "id": "B",
-                  "text": "日本社会党"
-                },
-                {
-                  "id": "C",
-                  "text": "全国水平社"
-                },
-                {
-                  "id": "D",
-                  "text": "日本労働総同盟"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "全国水平社",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "1922年、差別をなくそうと全国水平社が結成されました。",
-                "keyPoint": "大正時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 10,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回 要点チェック／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q11",
-              "type": "single_choice",
-              "question": "第一次世界大戦で、ドイツ・オーストリア側の国々は何とよばれましたか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "中立国"
-                },
-                {
-                  "id": "B",
-                  "text": "国際連盟加盟国"
-                },
-                {
-                  "id": "C",
-                  "text": "同盟国"
-                },
-                {
-                  "id": "D",
-                  "text": "連合国"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "同盟国",
-              "hints": [
-                "教科書の該当する時代・出来事を思い出しましょう。",
-                "人物・年代・出来事の関係を確認しましょう。"
-              ],
-              "explanation": {
-                "correctReason": "ドイツ・オーストリアなどは同盟国側、イギリス・フランス・ロシアなどは連合国側として戦いました。",
-                "keyPoint": "第一次世界大戦の対立は同盟国と連合国。",
-                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 11,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q12",
-              "type": "single_choice",
-              "question": "第一次世界大戦が始まったあと、日本軍が中国で占領したドイツの拠点はどこですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "北京"
-                },
-                {
-                  "id": "B",
-                  "text": "上海"
-                },
-                {
-                  "id": "C",
-                  "text": "南京"
-                },
-                {
-                  "id": "D",
-                  "text": "青島"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "青島",
-              "hints": [
-                "教科書の該当する時代・出来事を思い出しましょう。",
-                "人物・年代・出来事の関係を確認しましょう。"
-              ],
-              "explanation": {
-                "correctReason": "日本は日英同盟を口実に連合国側についてドイツに宣戦し、中国の青島を占領しました。",
-                "keyPoint": "日本の参戦と中国・青島の占領。",
-                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 12,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q13",
-              "type": "single_choice",
-              "question": "アメリカ大統領ウィルソンの提案をもとに、世界平和を守るためにつくられた組織は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "国際連盟"
-                },
-                {
-                  "id": "B",
-                  "text": "国際連合"
-                },
-                {
-                  "id": "C",
-                  "text": "三国同盟"
-                },
-                {
-                  "id": "D",
-                  "text": "ワシントン会議"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "国際連盟",
-              "hints": [
-                "教科書の該当する時代・出来事を思い出しましょう。",
-                "人物・年代・出来事の関係を確認しましょう。"
-              ],
-              "explanation": {
-                "correctReason": "パリ講和会議で国際連盟の設立が決まり、1920年に発足しました。",
-                "keyPoint": "国際連盟は第一次世界大戦後に設立。",
-                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 13,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q14",
-              "type": "single_choice",
-              "question": "1919年、中国で二十一か条の要求やパリ講和会議の決定に反対して起こった運動は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "米騒動"
-                },
-                {
-                  "id": "B",
-                  "text": "五・四運動"
-                },
-                {
-                  "id": "C",
-                  "text": "三・一独立運動"
-                },
-                {
-                  "id": "D",
-                  "text": "護憲運動"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "五・四運動",
-              "hints": [
-                "教科書の該当する時代・出来事を思い出しましょう。",
-                "人物・年代・出来事の関係を確認しましょう。"
-              ],
-              "explanation": {
-                "correctReason": "中国では1919年5月4日、パリ講和会議の決定などに抗議する五・四運動が起こりました。",
-                "keyPoint": "朝鮮の三・一独立運動と中国の五・四運動を区別。",
-                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 14,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q15",
-              "type": "single_choice",
-              "question": "第一次世界大戦中、日本の輸出が大きく増えて景気がよくなったことを何といいますか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "昭和恐慌"
-                },
-                {
-                  "id": "B",
-                  "text": "バブル景気"
-                },
-                {
-                  "id": "C",
-                  "text": "大戦景気"
-                },
-                {
-                  "id": "D",
-                  "text": "世界恐慌"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "大戦景気",
-              "hints": [
-                "教科書の該当する時代・出来事を思い出しましょう。",
-                "人物・年代・出来事の関係を確認しましょう。"
-              ],
-              "explanation": {
-                "correctReason": "ヨーロッパの国々に代わって日本がアジアなどへ製品を輸出し、輸出が増えて好景気となりました。",
-                "keyPoint": "第一次世界大戦中の輸出増加と大戦景気。",
-                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 15,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q16",
-              "type": "single_choice",
-              "question": "米の値上がりなどを背景に、1918年に富山県から全国へ広がった騒動は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "五・四運動"
-                },
-                {
-                  "id": "B",
-                  "text": "護憲運動"
-                },
-                {
-                  "id": "C",
-                  "text": "二・二六事件"
-                },
-                {
-                  "id": "D",
-                  "text": "米騒動"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "米騒動",
-              "hints": [
-                "教科書の該当する時代・出来事を思い出しましょう。",
-                "人物・年代・出来事の関係を確認しましょう。"
-              ],
-              "explanation": {
-                "correctReason": "米の価格が大きく上がり、米の安売りなどを求める騒動が富山県から全国へ広がりました。",
-                "keyPoint": "1918年の米騒動の原因と広がり。",
-                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 16,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q17",
-              "type": "single_choice",
-              "question": "平塚らいてうらが1911年に創刊し、女性の新しい生き方を主張した雑誌は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "青鞜"
-                },
-                {
-                  "id": "B",
-                  "text": "赤旗"
-                },
-                {
-                  "id": "C",
-                  "text": "白樺"
-                },
-                {
-                  "id": "D",
-                  "text": "改造"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "青鞜",
-              "hints": [
-                "教科書の該当する時代・出来事を思い出しましょう。",
-                "人物・年代・出来事の関係を確認しましょう。"
-              ],
-              "explanation": {
-                "correctReason": "平塚らいてうは1911年に雑誌「青鞜」を創刊し、女性の新しい生き方を主張しました。",
-                "keyPoint": "女性解放運動と平塚らいてう・青鞜。",
-                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 17,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q18",
-              "type": "single_choice",
-              "question": "1920年に東京で初めて行われた、労働者が権利や要求を主張するために集まる行事は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "護憲運動"
-                },
-                {
-                  "id": "B",
-                  "text": "メーデー"
-                },
-                {
-                  "id": "C",
-                  "text": "文化祭"
-                },
-                {
-                  "id": "D",
-                  "text": "国際連盟会議"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "メーデー",
-              "hints": [
-                "教科書の該当する時代・出来事を思い出しましょう。",
-                "人物・年代・出来事の関係を確認しましょう。"
-              ],
-              "explanation": {
-                "correctReason": "日本で初めてのメーデーは1920年5月2日に東京で行われました。",
-                "keyPoint": "労働運動の高まりとメーデー。",
-                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 18,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q19",
-              "type": "single_choice",
-              "question": "1922年に結成され、小作料の引き下げなどを求める農民運動の中心となった団体は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "日本労働総同盟"
-                },
-                {
-                  "id": "B",
-                  "text": "立憲政友会"
-                },
-                {
-                  "id": "C",
-                  "text": "日本農民組合"
-                },
-                {
-                  "id": "D",
-                  "text": "全国水平社"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "日本農民組合",
-              "hints": [
-                "教科書の該当する時代・出来事を思い出しましょう。",
-                "人物・年代・出来事の関係を確認しましょう。"
-              ],
-              "explanation": {
-                "correctReason": "1922年に日本農民組合がつくられ、農民運動の中心となりました。",
-                "keyPoint": "小作争議と日本農民組合。",
-                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 19,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc17-q20",
-              "type": "single_choice",
-              "question": "第一次世界大戦後、工業の発達や都市人口の増加にともない、会社や工場に勤める人々は何とよばれましたか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "地主"
-                },
-                {
-                  "id": "B",
-                  "text": "財閥"
-                },
-                {
-                  "id": "C",
-                  "text": "小作人"
-                },
-                {
-                  "id": "D",
-                  "text": "サラリーマン"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "サラリーマン",
-              "hints": [
-                "教科書の該当する時代・出来事を思い出しましょう。",
-                "人物・年代・出来事の関係を確認しましょう。"
-              ],
-              "explanation": {
-                "correctReason": "都市に集まった人々の多くは会社や工場に勤め、サラリーマンとよばれるようになりました。",
-                "keyPoint": "大正時代の都市化と市民生活の変化。",
-                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 20,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
-            }
-          ]
-        },
-        {
-          "id": "social-18-showa1",
-          "name": "第18回 昭和時代（1）",
-          "lessonNumber": 18,
-          "sourceStatus": "verified-20-questions",
-          "source": "予習シリーズ社会5年下・要点チェック（問題ページ170/180）および予シリ社会解答(5).pdf（解答ページ15/16）／補充6問（教科書本文に基づく）",
-          "questions": [
-            {
-              "id": "soc18-q01",
-              "type": "single_choice",
-              "question": "1929年にアメリカから始まった世界的な不景気を何といいますか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "大戦景気"
-                },
-                {
-                  "id": "B",
-                  "text": "米騒動"
-                },
-                {
-                  "id": "C",
-                  "text": "オイルショック"
-                },
-                {
-                  "id": "D",
-                  "text": "世界恐慌"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "世界恐慌",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "1929年にアメリカで始まった深刻な不景気は世界各国に広がりました。",
-                "keyPoint": "大正時代・昭和時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 1,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
-            },
-            {
-              "id": "soc18-q02",
-              "type": "single_choice",
-              "question": "1931年、関東軍が鉄道を爆破した事件は、奉天郊外の何というところで起きましたか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "サラエボ"
-                },
-                {
-                  "id": "B",
-                  "text": "ポーツマス"
-                },
-                {
-                  "id": "C",
-                  "text": "柳条湖"
-                },
-                {
-                  "id": "D",
-                  "text": "盧溝橋"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "柳条湖",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "1931年、奉天郊外の柳条湖で南満州鉄道の線路が爆破され、満州事変のきっかけとなりました。",
-                "keyPoint": "大正時代・昭和時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 2,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
-            },
-            {
-              "id": "soc18-q03",
-              "type": "single_choice",
-              "question": "満州事変がきっかけとなって、日本が脱退した国際的な組織は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "ワシントン会議"
-                },
-                {
-                  "id": "B",
-                  "text": "国際連盟"
-                },
-                {
-                  "id": "C",
-                  "text": "国際連合"
-                },
-                {
-                  "id": "D",
-                  "text": "三国同盟"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "国際連盟",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "国際連盟は満州国を認めず、日本はこれを不服として1933年に脱退しました。",
-                "keyPoint": "大正時代・昭和時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 3,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
-            },
-            {
-              "id": "soc18-q04",
-              "type": "single_choice",
-              "question": "1932年と1936年に青年将校らが起こした事件の組み合わせとして正しいものはどれですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "五・一五事件／二・二六事件"
-                },
-                {
-                  "id": "B",
-                  "text": "二・二六事件／五・一五事件"
-                },
-                {
-                  "id": "C",
-                  "text": "柳条湖事件／盧溝橋事件"
-                },
-                {
-                  "id": "D",
-                  "text": "満州事変／日中戦争"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "五・一五事件／二・二六事件",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "1932年は五・一五事件、1936年は二・二六事件です。",
-                "keyPoint": "大正時代・昭和時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 4,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
-            },
-            {
-              "id": "soc18-q05",
-              "type": "single_choice",
-              "question": "1937年、北京近くで日本と中国の軍隊が衝突し、日中戦争のきっかけとなった場所はどこですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "柳条湖"
-                },
-                {
-                  "id": "B",
-                  "text": "南京"
-                },
-                {
-                  "id": "C",
-                  "text": "奉天"
-                },
-                {
-                  "id": "D",
-                  "text": "盧溝橋"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "盧溝橋",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "1937年7月7日の盧溝橋事件をきっかけに、全面的な日中戦争となりました。",
-                "keyPoint": "大正時代・昭和時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 5,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
-            },
-            {
-              "id": "soc18-q06",
-              "type": "single_choice",
-              "question": "1938年、政府が議会の承認なしに戦争に必要な人や物資を利用できるようにした法律は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "普通選挙法"
-                },
-                {
-                  "id": "B",
-                  "text": "国家公務員法"
-                },
-                {
-                  "id": "C",
-                  "text": "国家総動員法"
-                },
-                {
-                  "id": "D",
-                  "text": "治安維持法"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "国家総動員法",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "国家総動員法によって、政府は議会の承認なしに人や物資を戦争に動員できるようになりました。",
-                "keyPoint": "大正時代・昭和時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 6,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
-            },
-            {
-              "id": "soc18-q07",
-              "type": "single_choice",
-              "question": "1940年、日本が同盟を結んだ国を2つ選んだ組み合わせはどれですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "フランス・イギリス"
-                },
-                {
-                  "id": "B",
-                  "text": "ドイツ・イタリア"
-                },
-                {
-                  "id": "C",
-                  "text": "アメリカ・イギリス"
-                },
-                {
-                  "id": "D",
-                  "text": "中国・ソ連"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "ドイツ・イタリア",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "1940年、日本はドイツ・イタリアと三国同盟を結びました。",
-                "keyPoint": "大正時代・昭和時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 7,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
-            },
-            {
-              "id": "soc18-q08",
-              "type": "single_choice",
-              "question": "1941年12月8日、日本の海軍が攻撃したハワイの地名は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "真珠湾"
-                },
-                {
-                  "id": "B",
-                  "text": "ミッドウェー"
-                },
-                {
-                  "id": "C",
-                  "text": "グアム"
-                },
-                {
-                  "id": "D",
-                  "text": "サイパン"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "真珠湾",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "日本海軍はハワイの真珠湾にあるアメリカ海軍基地を攻撃し、太平洋戦争が始まりました。",
-                "keyPoint": "大正時代・昭和時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 8,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
-            },
-            {
-              "id": "soc18-q09",
-              "type": "single_choice",
-              "question": "1945年3月10日に大空襲を受け、焼け野原となった都市はどこですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "大阪"
-                },
-                {
-                  "id": "B",
-                  "text": "広島"
-                },
-                {
-                  "id": "C",
-                  "text": "長崎"
-                },
-                {
-                  "id": "D",
-                  "text": "東京"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "東京",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "1945年3月10日、東京大空襲によって東京の広い範囲が焼失しました。",
-                "keyPoint": "大正時代・昭和時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 9,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
-            },
-            {
-              "id": "soc18-q10",
-              "type": "single_choice",
-              "question": "空襲が激しくなると、都市部の小学生が親元を離れて地方などに集団で避難しました。これを何といいますか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "勤労動員"
-                },
-                {
-                  "id": "B",
-                  "text": "徴兵制"
-                },
-                {
-                  "id": "C",
-                  "text": "学童疎開（集団疎開）"
-                },
-                {
-                  "id": "D",
-                  "text": "学徒出陣"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "学童疎開（集団疎開）",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "空襲を避けるため、都市部の小学生は地方へ集団疎開しました。",
-                "keyPoint": "大正時代・昭和時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 10,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
-            },
-            {
-              "id": "soc18-q11",
-              "type": "single_choice",
-              "question": "1945年6月までに、沖縄戦で12万人以上の県民が犠牲となった県はどこですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "鹿児島県"
-                },
-                {
-                  "id": "B",
-                  "text": "沖縄県"
-                },
-                {
-                  "id": "C",
-                  "text": "広島県"
-                },
-                {
-                  "id": "D",
-                  "text": "長崎県"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "沖縄県",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "沖縄戦では多くの住民が戦闘に巻き込まれ、沖縄県民に大きな犠牲が出ました。",
-                "keyPoint": "大正時代・昭和時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 11,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
-            },
-            {
-              "id": "soc18-q12",
-              "type": "single_choice",
-              "question": "1945年7月、連合国が日本に無条件降伏を求めた宣言は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "ポツダム宣言"
-                },
-                {
-                  "id": "B",
-                  "text": "カイロ宣言"
-                },
-                {
-                  "id": "C",
-                  "text": "大西洋憲章"
-                },
-                {
-                  "id": "D",
-                  "text": "日独伊三国同盟"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "ポツダム宣言",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "ポツダム宣言は日本に無条件降伏を求めたもので、日本は8月14日に受け入れを決めました。",
-                "keyPoint": "大正時代・昭和時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 12,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
-            },
-            {
-              "id": "soc18-q13",
-              "type": "single_choice",
-              "question": "アメリカ軍が原子爆弾を投下した日本の都市はどこですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "東京・大阪"
-                },
-                {
-                  "id": "B",
-                  "text": "京都・奈良"
-                },
-                {
-                  "id": "C",
-                  "text": "横浜・神戸"
-                },
-                {
-                  "id": "D",
-                  "text": "広島市・長崎市"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "広島市・長崎市",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "原子爆弾は1945年8月6日に広島、8月9日に長崎へ投下されました。",
-                "keyPoint": "大正時代・昭和時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 13,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
-            },
-            {
-              "id": "soc18-q14",
-              "type": "single_choice",
-              "question": "1945年8月8日に日本へ宣戦布告した国はどこですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "イタリア"
-                },
-                {
-                  "id": "B",
-                  "text": "フランス"
-                },
-                {
-                  "id": "C",
-                  "text": "ソ連（ソビエト社会主義共和国連邦）"
-                },
-                {
-                  "id": "D",
-                  "text": "ドイツ"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "ソ連（ソビエト社会主義共和国連邦）",
-              "hints": [
-                "教科書の重要語句と年代を思い出しましょう。",
-                "出来事の背景と結果を結びつけて考えましょう。"
-              ],
-              "explanation": {
-                "correctReason": "ソ連は1945年8月8日に日本へ宣戦布告し、満州などへ侵攻しました。",
-                "keyPoint": "大正時代・昭和時代の重要事項",
-                "wrongReason": "年代・場所・人物・出来事の組み合わせを確認しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 14,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 要点チェック／解答と解説"
-            },
-            {
-              "id": "soc18-q15",
-              "type": "single_choice",
-              "question": "1932年、日本が中国東北部につくった国の名前は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "中華民国"
-                },
-                {
-                  "id": "B",
-                  "text": "満州国"
-                },
-                {
-                  "id": "C",
-                  "text": "中華人民共和国"
-                },
-                {
-                  "id": "D",
-                  "text": "蒙古国"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "満州国",
-              "hints": [
-                "教科書の該当する時代・出来事を思い出しましょう。",
-                "人物・年代・出来事の関係を確認しましょう。"
-              ],
-              "explanation": {
-                "correctReason": "日本は満州事変のあと、1932年に満州を中国から切りはなして満州国として独立させました。",
-                "keyPoint": "満州事変後の満州国建国。",
-                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 15,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc18-q16",
-              "type": "single_choice",
-              "question": "満州国を認めなかった国際連盟が派遣し、満州の調査を行った調査団の団長は誰ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "ルーズベルト"
-                },
-                {
-                  "id": "B",
-                  "text": "チャーチル"
-                },
-                {
-                  "id": "C",
-                  "text": "リットン"
-                },
-                {
-                  "id": "D",
-                  "text": "ウィルソン"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "リットン",
-              "hints": [
-                "教科書の該当する時代・出来事を思い出しましょう。",
-                "人物・年代・出来事の関係を確認しましょう。"
-              ],
-              "explanation": {
-                "correctReason": "国際連盟はリットン調査団を派遣し、その報告などをもとに満州国を認めないことを決めました。",
-                "keyPoint": "リットン調査団と日本の国際連盟脱退。",
-                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 16,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc18-q17",
-              "type": "single_choice",
-              "question": "1940年、政府の方針に協力するためにつくられ、政党を解散して結成された組織は何ですか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "国際連盟"
-                },
-                {
-                  "id": "B",
-                  "text": "全国水平社"
-                },
-                {
-                  "id": "C",
-                  "text": "立憲政友会"
-                },
-                {
-                  "id": "D",
-                  "text": "大政翼賛会"
-                }
-              ],
-              "correctChoiceIds": [
-                "D"
-              ],
-              "acceptedAnswers": [],
-              "answer": "大政翼賛会",
-              "hints": [
-                "教科書の該当する時代・出来事を思い出しましょう。",
-                "人物・年代・出来事の関係を確認しましょう。"
-              ],
-              "explanation": {
-                "correctReason": "1940年に政党が解散し、政府の方針に協力するための大政翼賛会がつくられました。",
-                "keyPoint": "戦時体制下の政治と大政翼賛会。",
-                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 17,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc18-q18",
-              "type": "single_choice",
-              "question": "戦争中、砂糖やマッチなどの日用品が自由に買えず、数量を決めて配られた制度を何といいますか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "配給制"
-                },
-                {
-                  "id": "B",
-                  "text": "普通選挙制"
-                },
-                {
-                  "id": "C",
-                  "text": "自由貿易"
-                },
-                {
-                  "id": "D",
-                  "text": "株式制度"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
-              "acceptedAnswers": [],
-              "answer": "配給制",
-              "hints": [
-                "教科書の該当する時代・出来事を思い出しましょう。",
-                "人物・年代・出来事の関係を確認しましょう。"
-              ],
-              "explanation": {
-                "correctReason": "戦争が長引くと生活物資が統制され、砂糖やマッチなどの日用品も配給制になりました。",
-                "keyPoint": "戦時下の国民生活と物資の配給。",
-                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 18,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc18-q19",
-              "type": "single_choice",
-              "question": "戦争中、国内の労働力不足を補うため、中学生や女学生などが農村や工場で働かされたことを何といいますか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "徴兵制"
-                },
-                {
-                  "id": "B",
-                  "text": "勤労動員"
-                },
-                {
-                  "id": "C",
-                  "text": "学童疎開"
-                },
-                {
-                  "id": "D",
-                  "text": "学徒出陣"
-                }
-              ],
-              "correctChoiceIds": [
-                "B"
-              ],
-              "acceptedAnswers": [],
-              "answer": "勤労動員",
-              "hints": [
-                "教科書の該当する時代・出来事を思い出しましょう。",
-                "人物・年代・出来事の関係を確認しましょう。"
-              ],
-              "explanation": {
-                "correctReason": "働き手が不足したため、中学生や女学生なども勉強をやめて農村や工場で働きました。",
-                "keyPoint": "勤労動員と学徒出陣の違い。",
-                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 19,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
-            },
-            {
-              "id": "soc18-q20",
-              "type": "single_choice",
-              "question": "戦争中、大学生が兵士として戦場に送られたことを何といいますか。",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "学童疎開"
-                },
-                {
-                  "id": "B",
-                  "text": "徴兵検査"
-                },
-                {
-                  "id": "C",
-                  "text": "学徒出陣"
-                },
-                {
-                  "id": "D",
-                  "text": "勤労動員"
-                }
-              ],
-              "correctChoiceIds": [
-                "C"
-              ],
-              "acceptedAnswers": [],
-              "answer": "学徒出陣",
-              "hints": [
-                "教科書の該当する時代・出来事を思い出しましょう。",
-                "人物・年代・出来事の関係を確認しましょう。"
-              ],
-              "explanation": {
-                "correctReason": "戦争が長引くと大学生も戦場に送られるようになり、これを学徒出陣といいます。",
-                "keyPoint": "大学生の学徒出陣と中学生などの勤労動員を区別。",
-                "wrongReason": "似た時代の出来事や制度と混同しないよう、年代と内容を整理しましょう。"
-              },
-              "difficulty": "basic",
-              "important": false,
-              "sourceQuestionNumber": 20,
-              "sourceDifficulty": "基本",
-              "source": "予習シリーズ社会5年下 第17回・第18回 教科書本文・今回アップロード画像／予シリ社会解答(5).pdf"
-            }
-          ]
-        }
-      ]
+      "units": []
     },
     {
       "id": "math",
