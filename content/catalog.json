@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "18.0.1",
+  "contentVersion": "rika-v1.2.10",
   "subjects": [
     {
       "id": "science",
@@ -2546,6 +2546,844 @@
                 "correctReason": "教材の要点では、緯度が高い場所ほど夏至の日と冬至の日の昼の長さの差が大きくなります。",
                 "keyPoint": "緯度と昼の長さの季節差",
                 "wrongReason": "経度は主に日の出・日の入りや南中時刻のずれに関係し、昼の長さの季節差は緯度に関係します。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "発展"
+            }
+          ]
+        },
+        {
+          "id": "science-19-comprehensive",
+          "name": "第19回 総合",
+          "lessonNumber": 19,
+          "sourceStatus": "user-material-reviewed",
+          "source": "ユーザー提供資料：第19回総合 学習のまとめ・要点チェック・練習問題・解答資料（175～180ページ相当）",
+          "sourcePages": [
+            175,
+            176,
+            177,
+            178,
+            179,
+            180
+          ],
+          "sourceNote": "第16回「電流と磁界」、第17回「太陽の動き」、第18回「太陽と地球」の総合復習。原資料の図表問題の知識・考え方を、iPadで解答しやすい選択式に再構成したオリジナル設問を含む。",
+          "questions": [
+            {
+              "id": "sci19-q01",
+              "type": "choice",
+              "question": "電流が流れる導線のまわりにできる磁界の向きは、何の法則で判断しますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "フレミングの左手の法則"
+                },
+                {
+                  "id": "B",
+                  "text": "右ねじの法則"
+                },
+                {
+                  "id": "C",
+                  "text": "慣性の法則"
+                },
+                {
+                  "id": "D",
+                  "text": "反射の法則"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "右ねじの法則",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "右手の親指を電流の向きに向けたとき、ほかの指が曲がる向きが磁界の向きです。"
+              ],
+              "explanation": {
+                "correctReason": "右手の親指を電流の向きに向けたとき、ほかの指が曲がる向きが磁界の向きです。",
+                "keyPoint": "電流と磁界",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci19-q02",
+              "type": "choice",
+              "question": "コイルに流す電流を大きくすると、コイルのまわりの磁界はどうなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "弱くなる"
+                },
+                {
+                  "id": "B",
+                  "text": "変わらない"
+                },
+                {
+                  "id": "C",
+                  "text": "強くなる"
+                },
+                {
+                  "id": "D",
+                  "text": "なくなる"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "強くなる",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "電流が大きいほど、コイルがつくる磁界は強くなります。"
+              ],
+              "explanation": {
+                "correctReason": "電流が大きいほど、コイルがつくる磁界は強くなります。",
+                "keyPoint": "電流と磁界",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci19-q03",
+              "type": "choice",
+              "question": "電磁石の磁力を強くする方法として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "コイルの巻き数を減らす"
+                },
+                {
+                  "id": "B",
+                  "text": "電流を小さくする"
+                },
+                {
+                  "id": "C",
+                  "text": "鉄しんを取り除く"
+                },
+                {
+                  "id": "D",
+                  "text": "コイルの巻き数を増やす"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "コイルの巻き数を増やす",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "電磁石は、電流を大きくする、コイルの巻き数を増やす、鉄しんを入れることで強くできます。"
+              ],
+              "explanation": {
+                "correctReason": "電磁石は、電流を大きくする、コイルの巻き数を増やす、鉄しんを入れることで強くできます。",
+                "keyPoint": "電流と磁界",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci19-q04",
+              "type": "choice",
+              "question": "電磁石のN極とS極を入れ替える方法として正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "電流の向きを逆にする"
+                },
+                {
+                  "id": "B",
+                  "text": "電流を止めるだけ"
+                },
+                {
+                  "id": "C",
+                  "text": "コイルを長くする"
+                },
+                {
+                  "id": "D",
+                  "text": "鉄しんを太くする"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "電流の向きを逆にする",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "コイルに流れる電流の向きを逆にすると、電磁石の極も入れ替わります。"
+              ],
+              "explanation": {
+                "correctReason": "コイルに流れる電流の向きを逆にすると、電磁石の極も入れ替わります。",
+                "keyPoint": "電流と磁界",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci19-q05",
+              "type": "choice",
+              "question": "電磁石を利用した機器の組み合わせとして正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "望遠鏡と温度計"
+                },
+                {
+                  "id": "B",
+                  "text": "ブザーとモーター"
+                },
+                {
+                  "id": "C",
+                  "text": "鏡とレンズ"
+                },
+                {
+                  "id": "D",
+                  "text": "方位磁針と日時計"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ブザーとモーター",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "ブザーやモーターなどには、電磁石のはたらきが利用されています。"
+              ],
+              "explanation": {
+                "correctReason": "ブザーやモーターなどには、電磁石のはたらきが利用されています。",
+                "keyPoint": "電流と磁界",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci19-q06",
+              "type": "choice",
+              "question": "北半球で、太陽は1日のうちどの方角から昇り、どの方角に沈みますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "西から昇り東に沈む"
+                },
+                {
+                  "id": "B",
+                  "text": "北から昇り南に沈む"
+                },
+                {
+                  "id": "C",
+                  "text": "東から昇り西に沈む"
+                },
+                {
+                  "id": "D",
+                  "text": "南から昇り北に沈む"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "東から昇り西に沈む",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "地球の自転によって、太陽は東から西へ動いて見えます。"
+              ],
+              "explanation": {
+                "correctReason": "地球の自転によって、太陽は東から西へ動いて見えます。",
+                "keyPoint": "太陽の動き",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci19-q07",
+              "type": "choice",
+              "question": "太陽が1日のうち最も高くなるときの時刻を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "日の出"
+                },
+                {
+                  "id": "B",
+                  "text": "日没"
+                },
+                {
+                  "id": "C",
+                  "text": "真夜中"
+                },
+                {
+                  "id": "D",
+                  "text": "南中"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "南中",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "太陽がその日の空で最も高くなるときを南中といい、そのときの高度を南中高度といいます。"
+              ],
+              "explanation": {
+                "correctReason": "太陽がその日の空で最も高くなるときを南中といい、そのときの高度を南中高度といいます。",
+                "keyPoint": "太陽の動き",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci19-q08",
+              "type": "choice",
+              "question": "夏至の日の日本では、昼の長さと太陽の南中高度はどうなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "昼が最も長く、南中高度も高い"
+                },
+                {
+                  "id": "B",
+                  "text": "昼が最も短く、南中高度も低い"
+                },
+                {
+                  "id": "C",
+                  "text": "昼と夜がほぼ同じ"
+                },
+                {
+                  "id": "D",
+                  "text": "南中高度が一年で最も低い"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "昼が最も長く、南中高度も高い",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "日本では夏至のころ、昼が最も長く、太陽の南中高度が最も高くなります。"
+              ],
+              "explanation": {
+                "correctReason": "日本では夏至のころ、昼が最も長く、太陽の南中高度が最も高くなります。",
+                "keyPoint": "太陽の動き",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci19-q09",
+              "type": "choice",
+              "question": "太陽の動きにともなう棒の影の長さは、一般にいつ最も短くなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "日の出ごろ"
+                },
+                {
+                  "id": "B",
+                  "text": "南中ごろ"
+                },
+                {
+                  "id": "C",
+                  "text": "日没ごろ"
+                },
+                {
+                  "id": "D",
+                  "text": "真夜中"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "南中ごろ",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "太陽高度が高いほど影は短くなるため、南中ごろに最も短くなります。"
+              ],
+              "explanation": {
+                "correctReason": "太陽高度が高いほど影は短くなるため、南中ごろに最も短くなります。",
+                "keyPoint": "太陽の動き",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci19-q10",
+              "type": "choice",
+              "question": "春分・秋分の日の昼と夜の長さについて、正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "昼が夜の2倍"
+                },
+                {
+                  "id": "B",
+                  "text": "夜が昼の2倍"
+                },
+                {
+                  "id": "C",
+                  "text": "昼と夜がほぼ同じ長さ"
+                },
+                {
+                  "id": "D",
+                  "text": "昼が24時間"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "昼と夜がほぼ同じ長さ",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "春分・秋分の日は、昼と夜の長さがほぼ等しくなります。"
+              ],
+              "explanation": {
+                "correctReason": "春分・秋分の日は、昼と夜の長さがほぼ等しくなります。",
+                "keyPoint": "太陽の動き",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci19-q11",
+              "type": "choice",
+              "question": "地球が地軸を中心に回転する運動を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "公転"
+                },
+                {
+                  "id": "B",
+                  "text": "反射"
+                },
+                {
+                  "id": "C",
+                  "text": "南中"
+                },
+                {
+                  "id": "D",
+                  "text": "自転"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "自転",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "地球が地軸を中心に1日で約1回転する運動が自転です。"
+              ],
+              "explanation": {
+                "correctReason": "地球が地軸を中心に1日で約1回転する運動が自転です。",
+                "keyPoint": "太陽と地球",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci19-q12",
+              "type": "choice",
+              "question": "地球が太陽のまわりを1年かけて回る運動を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "公転"
+                },
+                {
+                  "id": "B",
+                  "text": "自転"
+                },
+                {
+                  "id": "C",
+                  "text": "日周運動"
+                },
+                {
+                  "id": "D",
+                  "text": "月周運動"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "公転",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "地球が太陽のまわりを約1年かけて回る運動を公転といいます。"
+              ],
+              "explanation": {
+                "correctReason": "地球が太陽のまわりを約1年かけて回る運動を公転といいます。",
+                "keyPoint": "太陽と地球",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci19-q13",
+              "type": "choice",
+              "question": "同じ日に太陽が南中する時刻を比べると、東経の大きい地点ほどどうなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "遅くなる"
+                },
+                {
+                  "id": "B",
+                  "text": "早くなる"
+                },
+                {
+                  "id": "C",
+                  "text": "同じになる"
+                },
+                {
+                  "id": "D",
+                  "text": "季節で必ず逆転する"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "早くなる",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "地球は西から東へ自転するため、東にある地点ほど太陽の南中が早くなります。"
+              ],
+              "explanation": {
+                "correctReason": "地球は西から東へ自転するため、東にある地点ほど太陽の南中が早くなります。",
+                "keyPoint": "太陽と地球",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci19-q14",
+              "type": "choice",
+              "question": "経度が15度違う地点どうしの時刻の差は、およそ何時間ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "15時間"
+                },
+                {
+                  "id": "B",
+                  "text": "30分"
+                },
+                {
+                  "id": "C",
+                  "text": "1時間"
+                },
+                {
+                  "id": "D",
+                  "text": "4時間"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "1時間",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "地球は24時間で360度自転するので、15度の差は1時間に相当します。"
+              ],
+              "explanation": {
+                "correctReason": "地球は24時間で360度自転するので、15度の差は1時間に相当します。",
+                "keyPoint": "太陽と地球",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci19-q15",
+              "type": "choice",
+              "question": "太陽高度が高いほど、同じ面積の地面が受ける太陽の光はどうなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "弱くなる"
+                },
+                {
+                  "id": "B",
+                  "text": "変わらない"
+                },
+                {
+                  "id": "C",
+                  "text": "必ずゼロになる"
+                },
+                {
+                  "id": "D",
+                  "text": "強くなる"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "強くなる",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "太陽高度が高いと光がせまい範囲に集中し、地面が受けるエネルギーが大きくなります。"
+              ],
+              "explanation": {
+                "correctReason": "太陽高度が高いと光がせまい範囲に集中し、地面が受けるエネルギーが大きくなります。",
+                "keyPoint": "太陽と地球",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci19-q16",
+              "type": "choice",
+              "question": "地温と気温が1日の中で最も高くなる時刻の関係として一般的に正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "地温が先に高くなり、その後に気温が高くなる"
+                },
+                {
+                  "id": "B",
+                  "text": "気温が必ず日の出に最高になる"
+                },
+                {
+                  "id": "C",
+                  "text": "両方とも正午ちょうどに最高になる"
+                },
+                {
+                  "id": "D",
+                  "text": "地温は一日中変化しない"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "地温が先に高くなり、その後に気温が高くなる",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "地面は太陽に温められて先に高温になり、その熱で空気が温まるため気温の最高は遅れます。"
+              ],
+              "explanation": {
+                "correctReason": "地面は太陽に温められて先に高温になり、その熱で空気が温まるため気温の最高は遅れます。",
+                "keyPoint": "太陽と地球",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci19-q17",
+              "type": "choice",
+              "question": "地球の地軸が傾いたまま公転していることによって起こることはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "毎日同じ季節になる"
+                },
+                {
+                  "id": "B",
+                  "text": "季節によって太陽高度や昼の長さが変わる"
+                },
+                {
+                  "id": "C",
+                  "text": "地球の自転が止まる"
+                },
+                {
+                  "id": "D",
+                  "text": "太陽までの距離が毎日大きく変わる"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "季節によって太陽高度や昼の長さが変わる",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "地軸が傾いたまま公転するため、季節によって太陽高度や昼の長さが変化します。"
+              ],
+              "explanation": {
+                "correctReason": "地軸が傾いたまま公転するため、季節によって太陽高度や昼の長さが変化します。",
+                "keyPoint": "太陽と地球",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci19-q18",
+              "type": "choice",
+              "question": "春分・秋分の日の太陽の南中高度は、北緯36度の地点では何度ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "36度"
+                },
+                {
+                  "id": "B",
+                  "text": "90度"
+                },
+                {
+                  "id": "C",
+                  "text": "54度"
+                },
+                {
+                  "id": "D",
+                  "text": "144度"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "54度",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "春分・秋分の日の南中高度は、90度からその地点の緯度を引いて求めます。90−36＝54度です。"
+              ],
+              "explanation": {
+                "correctReason": "春分・秋分の日の南中高度は、90度からその地点の緯度を引いて求めます。90−36＝54度です。",
+                "keyPoint": "太陽と地球",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci19-q19",
+              "type": "choice",
+              "question": "日の出・日の入りの時刻が季節によって変化する主な理由はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "地軸が傾いたまま地球が公転するから"
+                },
+                {
+                  "id": "B",
+                  "text": "太陽が地球のまわりを回るから"
+                },
+                {
+                  "id": "C",
+                  "text": "月の満ち欠けが変わるから"
+                },
+                {
+                  "id": "D",
+                  "text": "地球の自転が季節ごとに止まるから"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "地軸が傾いたまま地球が公転するから",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "地軸の傾きと公転によって、太陽の通り道や昼の長さが季節ごとに変わります。"
+              ],
+              "explanation": {
+                "correctReason": "地軸の傾きと公転によって、太陽の通り道や昼の長さが季節ごとに変わります。",
+                "keyPoint": "太陽と地球",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "発展"
+            },
+            {
+              "id": "sci19-q20",
+              "type": "choice",
+              "question": "同じ日の日本で、太陽が南中する時刻が最も早い地点を選ぶとき、基準にするものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "緯度が最も高い地点"
+                },
+                {
+                  "id": "B",
+                  "text": "標高が最も高い地点"
+                },
+                {
+                  "id": "C",
+                  "text": "海岸に近い地点"
+                },
+                {
+                  "id": "D",
+                  "text": "経度が最も東の地点"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "経度が最も東の地点",
+              "hints": [
+                "第16回～第18回で学習した用語や規則を思い出し、問題文の条件を整理しましょう。",
+                "同じ標準時で比べると、経度が東にある地点ほど太陽の南中時刻は早くなります。"
+              ],
+              "explanation": {
+                "correctReason": "同じ標準時で比べると、経度が東にある地点ほど太陽の南中時刻は早くなります。",
+                "keyPoint": "太陽と地球",
+                "wrongReason": "似た用語や現象を混同しないように、原因と結果を整理して覚えましょう。"
               },
               "difficulty": "advanced",
               "important": false,

@@ -1,32 +1,25 @@
-const CACHE='obakenu-study-pwa-rika-v1-2-7';
+const CACHE='obakenu-study-pwa-rika-v1-2-10';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=rika-v1.2.7',
- './app.js?v=rika-v1.2.7',
- './content/catalog.json?v=rika-v1.2.7',
- './assets/science16-q04-coil-from-pdf.png',
- './assets/science16-q04-compass-options-from-pdf.png',
- './assets/science17-q08-from-pdf.png'
+ './styles.css?v=rika-v1.2.10',
+ './app.js?v=rika-v1.2.10',
+ './content/catalog.json?v=rika-v1.2.10',
+ './assets/bone-original.png',
+ './assets/opening.mp4',
+ './assets/opening-poster.webp',
+ './assets/bone-100-achievement.png'
 ];
 self.addEventListener('install',event=>{
  event.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
-  const oldNames=(await caches.keys()).filter(k=>k.startsWith(PREFIX)&&k!==CACHE);
-  for(const oldName of oldNames){
-   const oldCache=await caches.open(oldName);
-   for(const request of await oldCache.keys()){
-    if(await cache.match(request)) continue;
-    const response=await oldCache.match(request);
-    if(response) await cache.put(request,response);
-   }
-  }
-  for(const url of UPDATED){
-   const request=new Request(url,{cache:'reload'});
-   const response=await fetch(request);
-   if(!response.ok) throw new Error('更新ファイルを取得できません: '+url);
-   await cache.put(request,response);
-  }
+  await Promise.all(UPDATED.map(async url=>{
+   try{
+    const request=new Request(url,{cache:'reload'});
+    const response=await fetch(request);
+    if(response.ok) await cache.put(request,response);
+   }catch(e){console.warn('precache skipped:',url,e);}
+  }));
   await self.skipWaiting();
  })());
 });
@@ -47,7 +40,9 @@ self.addEventListener('fetch',event=>{
   if(hit) return hit;
   try{
    const response=await fetch(event.request);
-   if(response.ok) await cache.put(event.request,response.clone());
+   if(response.ok && /\\.(?:js|css|json|png|webp|mp4|svg|woff2?)$/i.test(url.pathname)){
+    await cache.put(event.request,response.clone());
+   }
    return response;
   }catch(error){
    const fallback=await cache.match('./index.html')||await cache.match('./');

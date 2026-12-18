@@ -10,3 +10,5 @@ hints: 1・2段階
 difficulty: basic / applied / advanced
 
 問題IDは単元内で一意にし、統計保存キーは教科ID・単元ID・問題IDの組み合わせです。
+
+第19回「総合」を追加（rika-v1.2.10）。

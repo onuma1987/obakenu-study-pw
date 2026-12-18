@@ -6,7 +6,7 @@ function subjectQuestions(){const s=catalog.subjects.find(x=>x.name===subject);r
 let selectedUnitId=null;
 
 const messages=['一意専心 — 一つのことに集中して取り組もう！','初志貫徹 — 決めた目標を最後までやり抜こう！','七転八起 — 失敗しても、何度でも挑戦しよう！','日進月歩 — 少しずつでも、毎日成長していこう！','温故知新 — 復習から新しい発見を見つけよう！','切磋琢磨 — 努力を重ねて、さらに成長しよう！','千里の道も一歩から — まずは今日の一問から！'];
-let subject='理科',mode='all',index=0,selected=null,answerConfirmed=false,answers=[],processedAnswers=new Set(),activeQuestions=[],hintLevel=0,startedAt=0,elapsed=0,reviewQueue=[],currentRecord=null,settings={opening:true,bgm:true};
+let subject='理科',mode='all',index=0,selected=null,answerConfirmed=false,answers=[],processedAnswers=new Set(),activeQuestions=[],hintLevel=0,startedAt=0,elapsed=0,reviewQueue=[],currentRecord=null,settings={opening:true,bgm:true},sessionBoneStart=0;
 let db;let sessionBonusLabels=[];let sessionHintsUsed=false;
 function updateConnection(){connection.textContent=navigator.onLine?'オンライン':'オフライン';}
 window.addEventListener('online',updateConnection);window.addEventListener('offline',updateConnection);updateConnection();
@@ -27,7 +27,7 @@ function unitsPage(){
 }
 
 function modes(){document.querySelector('.app-shell')?.classList.remove('on-home');root.innerHTML=`<section class="panel mode-panel"><div class="bilingual-heading mode-title"><h1>${subject}の学習モード</h1><span>STUDY MODE</span></div><p class="muted">取り組み方を選んでください。</p><div class="mode-list"><button class="mode" id="start"><span>📖</span><div><b>最初から</b><small>単元の問題を順番にすべて解く</small><em class="mode-bone-reward">骨 +1（総合回は+2）</em></div><i>›</i></button><button class="mode" id="random"><span>🔀</span><div><b>ランダム</b><small>最大10問。順番を入れ替えて出題</small></div><i>›</i></button><button class="mode" id="wrong"><span>🎯</span><div><b>間違えた問題だけ</b><small>これまでに間違えた問題を復習</small><em class="mode-bone-reward">ヒントなし全問正解で骨 +2（総合回は+4）</em></div><i>›</i></button><button class="mode" id="check"><span>🧭</span><div><b>理解度確認</b><small>最大5問で理解度をチェック</small></div><i>›</i></button></div><div class="actions"><button class="secondary" id="back">教科選択に戻る</button></div></section>`;document.getElementById('start').onclick=()=>begin('all');document.getElementById('random').onclick=()=>begin('random');document.getElementById('wrong').onclick=()=>begin('wrong');document.getElementById('check').onclick=()=>begin('check');document.getElementById('back').onclick=unitsPage;}
-async function begin(which){mode=which;sessionBonusLabels=[];sessionHintsUsed=false;sample=subjectQuestions();if(!sample.length){alert('この教科には、まだ教材が登録されていません。教材データの移植後に利用できます。');return;}let stats=await getAll('questionStats');let wrongIds=new Set(stats.filter(s=>s.status==='wrong').map(s=>s.id));let qs=[...sample];if(which==='random')qs.sort((a,b)=>{const sa=stats.find(s=>s.id===statKey(a)),sb=stats.find(s=>s.id===statKey(b));return reviewRank(sa)-reviewRank(sb)||Math.random()-.5}).splice(0,10);else if(which==='wrong')qs=qs.filter(q=>wrongIds.has(statKey(q)));else if(which==='check')qs.sort(()=>Math.random()-.5).splice(5);if(!qs.length){alert('復習対象の問題はありません。');return}activeQuestions=qs;index=0;selected=null;answerConfirmed=false;answers=[];processedAnswers=new Set();hintLevel=0;reviewQueue=[];startedAt=Date.now();elapsed=0;await saveSession();quiz();}
+async function begin(which){mode=which;sessionBonusLabels=[];sessionHintsUsed=false;sample=subjectQuestions();if(!sample.length){alert('この教科には、まだ教材が登録されていません。教材データの移植後に利用できます。');return;}let stats=await getAll('questionStats');let wrongIds=new Set(stats.filter(s=>s.status==='wrong').map(s=>s.id));let qs=[...sample];if(which==='random')qs.sort((a,b)=>{const sa=stats.find(s=>s.id===statKey(a)),sb=stats.find(s=>s.id===statKey(b));return reviewRank(sa)-reviewRank(sb)||Math.random()-.5}).splice(0,10);else if(which==='wrong')qs=qs.filter(q=>wrongIds.has(statKey(q)));else if(which==='check')qs.sort(()=>Math.random()-.5).splice(5);if(!qs.length){alert('復習対象の問題はありません。');return}activeQuestions=qs;index=0;selected=null;answerConfirmed=false;answers=[];processedAnswers=new Set();hintLevel=0;reviewQueue=[];startedAt=Date.now();elapsed=0;sessionBoneStart=(await getBoneLedger()).balance||0;await saveSession();quiz();}
 function normalizeText(v){
  return String(v??'').normalize('NFKC').toLowerCase()
  .replace(/[　\s、。，．・「」『』（）()［］\[\]{}:：;；!！?？]/g,'')
@@ -153,7 +153,7 @@ async function ensureDailyLoginBone(date=new Date()){
 }
 function totalRoundMultiplier(q){
  const n=Number(q.lessonNumber||0),name=String(q.unitName||'');
- return (([5,10,15].includes(n)||/第\s*(5|10|15)\s*回/.test(name))&&/総合/.test(name))?2:1;
+ return (([5,10,15,19].includes(n)||/第\s*(5|10|15|19)\s*回/.test(name))&&/総合/.test(name))?2:1;
 }
 async function awardBoneIfEligible(q,correct,whichMode){
  if(whichMode!=='all'||!correct)return false;
@@ -169,17 +169,31 @@ async function awardMilestoneBone(type,id,label,amount){
  ledger.balance=(ledger.balance||0)+amount;ledger.entries.push({type,amount,rewardKey,label,date:new Date().toISOString(),dateKey:localDateKey(),reason:label});await put('settings',ledger);return true;
 }
 function gaussComment(score){
- if(score===100)return '全問正解！すばらしい集中力だね。ガウスもとても誇らしいよ！';
- if(score>=80)return 'とてもいい調子！間違えた問題を確認すれば、さらに力がつくよ。';
- if(score>=50)return '着実に前進しているよ。間違えた問題を復習して、もう一度挑戦しよう！';
- return '大丈夫。失敗は学びのチャンス。少しずつ一緒に身につけていこう！';
+ const lines=score===100?[
+  '全問正解！すばらしい集中力だね。ガウスもとても誇らしいよ！',
+  'パーフェクト！ここまで身につけた力を自信にしてね。',
+  'すごい！どの問題もしっかり理解できているね。'
+ ]:score>=80?[
+  'とてもいい調子！間違えた問題を確認すれば、さらに力がつくよ。',
+  'あと少しで満点だね。まちがえたところを見直してみよう！',
+  'よくできたね！この調子で苦手なところを減らしていこう。'
+ ]:score>=50?[
+  '着実に前進しているよ。間違えた問題を復習して、もう一度挑戦しよう！',
+  'できた問題が増えているね。まちがえた理由を一つずつ確認しよう。',
+  'あせらなくて大丈夫。復習すれば、きっと次はもっと解けるよ！'
+ ]:[
+  '大丈夫。失敗は学びのチャンス。少しずつ一緒に身につけていこう！',
+  'まずは解説を読んで、基本から確認しよう。ガウスも応援しているよ。',
+  '一度でできなくても大丈夫。もう一度挑戦することが大切だよ！'
+ ];
+ return lines[Math.floor(Math.random()*lines.length)];
 }
 async function bonePage(){
  await ensureDailyLoginBone();
  const ledger=await getBoneLedger(),entries=[...(ledger.entries||[])].sort((x,y)=>new Date(y.date)-new Date(x.date));
  const week=mondayKey(),stamps=(ledger.loginWeeks||{})[week]||{};
  const days=['月','火','水','木','金','土','日'].map((name,i)=>{const d=new Date(`${week}T00:00:00`);d.setDate(d.getDate()+i);const key=localDateKey(d);return {name,key,done:Boolean(stamps[key])}});
- root.innerHTML=`<section class="panel history-panel"><div class="bilingual-heading"><h1>骨の記録</h1><span>BONE COLLECTION</span></div><div class="bone-total"><img class="bone-icon bone-icon-total" src="assets/bone-original.png" alt=""><span class="bone-multiply">×</span><strong>${ledger.balance||0}</strong></div><p class="muted">累計骨本数は、学習による獲得分とログインボーナスを合算しています。</p><div class="bone-conditions"><h3>骨の獲得条件</h3><ul><li>「最初から」で問題に初回正解すると、骨1個を獲得。</li><li>「間違えた問題だけ」でヒントを使わず全問正解すると、骨2個を獲得。</li><li>第5回・第10回・第15回の総合回では、学習による骨の獲得数が2倍になります。</li><li>月曜日から日曜日まで、ログインした日に骨1個を獲得（1日1回）。</li><li>7日間連続でスタンプを獲得すると、追加で骨3個を獲得。</li><li>週間スタンプは毎週リセットされます。累計骨本数と獲得履歴は残ります。</li><li>単元達成ボーナスは今後の教材実装後に検討します。</li></ul></div><h2 class="bone-section-title">週間ログインボーナス</h2><p class="muted">月曜日から日曜日まで、ログインした日に骨1個。7日間連続達成で追加3個！</p><div class="weekly-stamps">${days.map(d=>`<div class="stamp-day ${d.done?'stamped':''}"><span>${d.name}</span><b class="stamp-mark"><img class="bone-icon bone-icon-stamp" src="assets/bone-original.png" alt="骨"></b><small>×1個</small></div>`).join('')}</div><h2 class="bone-section-title">獲得履歴</h2><div class="history-list">${entries.length?entries.map(e=>`<div class="history-item"><span>${new Date(e.date).toLocaleString('ja-JP')}<small>${esc(e.subject||'')}　${esc(e.reason||'')}</small></span><b>+${e.amount||1}本</b></div>`).join(''):'<p class="muted">まだ骨の獲得記録はありません。</p>'}</div><div class="actions"><button class="primary" id="boneBack">ホームへ戻る</button></div></section>`;
+ root.innerHTML=`<section class="panel history-panel"><div class="bilingual-heading"><h1>骨の記録</h1><span>BONE COLLECTION</span></div><div class="bone-total"><img class="bone-icon bone-icon-total" src="assets/bone-original.png" alt=""><span class="bone-multiply">×</span><strong>${ledger.balance||0}</strong></div><p class="muted">累計骨本数は、学習による獲得分とログインボーナスを合算しています。</p><div class="bone-conditions"><h3>骨の獲得条件</h3><ul><li>「最初から」で問題に初回正解すると、骨1個を獲得。</li><li>「間違えた問題だけ」でヒントを使わず全問正解すると、骨2個を獲得。</li><li>第5回・第10回・第15回・第19回の総合回では、学習による骨の獲得数が2倍になります。</li><li>月曜日から日曜日まで、ログインした日に骨1個を獲得（1日1回）。</li><li>7日間連続でスタンプを獲得すると、追加で骨3個を獲得。</li><li>週間スタンプは毎週リセットされます。累計骨本数と獲得履歴は残ります。</li><li>単元達成ボーナスは今後の教材実装後に検討します。</li></ul></div><h2 class="bone-section-title">週間ログインボーナス</h2><p class="muted">月曜日から日曜日まで、ログインした日に骨1個。7日間連続達成で追加3個！</p><div class="weekly-stamps">${days.map(d=>`<div class="stamp-day ${d.done?'stamped':''}"><span>${d.name}</span><b class="stamp-mark"><img class="bone-icon bone-icon-stamp" src="assets/bone-original.png" alt="骨"></b><small>×1個</small></div>`).join('')}</div><h2 class="bone-section-title">獲得履歴</h2><div class="history-list">${entries.length?entries.map(e=>`<div class="history-item"><span>${new Date(e.date).toLocaleString('ja-JP')}<small>${esc(e.subject||'')}　${esc(e.reason||'')}</small></span><b>+${e.amount||1}本</b></div>`).join(''):'<p class="muted">まだ骨の獲得記録はありません。</p>'}</div><div class="actions"><button class="primary" id="boneBack">ホームへ戻る</button></div></section>`;
  document.getElementById('boneBack').onclick=home;
 }
 async function advanceAnswer(){
@@ -242,8 +256,16 @@ async function finish(){
  const details=activeQuestions.map((q,i)=>({id:q.id,question:q.question||q.q,selected:answerLabel(q,answers[i]),correct:q.type==='text'?(q.answer||''):answerLabel(q,correctIds(q)),isCorrect:isCorrect(q,answers[i])}));
  const now=new Date();const record={subject,unitId:activeQuestions[0]?.unitId||'default',unitName:activeQuestions[0]?.unitName||'教材未設定',mode,correct,total:activeQuestions.length,score,duration,hintUsedCount:sessionHintsUsed?1:0,details,date:now.toISOString(),dateKey:[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-')};
  await add('history',record);const stats=await getAll('questionStats'),mastered=stats.filter(s=>s.mastered).length,wrong=stats.filter(s=>s.status==='wrong').length;
+ const showResult=()=>{
  root.innerHTML=`<section class="panel result-panel"><span class="eyebrow">STUDY RESULT</span><div class="bilingual-heading"><h1>学習結果</h1><span>STUDY RESULT</span></div><p class="muted">${subject}　${modeLabel(mode)}</p><div class="score-main"><strong>${score}</strong><span>点</span></div><div class="result-grid"><div class="stat"><strong>${correct}</strong>正解</div><div class="stat"><strong>${activeQuestions.length-correct}</strong>不正解</div><div class="stat"><strong>${activeQuestions.length}</strong>出題数</div></div><div class="result-grid"><div class="stat"><strong>${mastered}</strong>習得済み</div><div class="stat"><strong>${wrong}</strong>復習必要</div><div class="stat"><strong>${Math.floor(duration/60)}:${String(duration%60).padStart(2,'0')}</strong>学習時間</div></div><div class="gauss-advice"><div class="gauss-avatar" aria-hidden="true">🐾</div><div><b>ガウスからのアドバイス</b><p>${gaussComment(score)}</p></div></div>${sessionBonusLabels.length?`<div class="milestone-notice">🎉 ${sessionBonusLabels.map(esc).join("／")}</div>`:""}<p class="saved">✓ 学習記録を保存しました</p><div class="actions"><button class="secondary" id="tohome">ホームへ戻る</button><button class="secondary" id="wrongAgain">間違えた問題を復習</button><button class="primary" id="again">もう一度挑戦</button></div></section>`;
  document.getElementById('tohome').onclick=home;document.getElementById('again').onclick=()=>begin('all');document.getElementById('wrongAgain').onclick=()=>begin('wrong');
+};
+const finalLedger=await getBoneLedger();
+const milestone=Math.floor((finalLedger.balance||0)/100)*100;
+if(milestone>0 && milestone>Math.floor((sessionBoneStart||0)/100)*100){
+ root.innerHTML=`<section class="panel achievement-panel"><div class="achievement-art"><img src="assets/bone-100-achievement.png" alt="骨の累計達成"><div class="achievement-headline">骨の数が ${milestone} 個に到達！</div><div class="achievement-medal">${milestone}<small>達成</small></div></div><p class="achievement-message">お父さん、お母さんにご褒美をもらおう！</p><div class="actions"><button class="primary" id="showLearningResult">学習結果</button></div></section>`;
+ document.getElementById('showLearningResult').onclick=showResult;
+}else{showResult();}
 }
 function modeLabel(m){return ({all:'最初から',random:'ランダム',wrong:'間違えた問題だけ',check:'理解度確認'})[m]||m}
 
@@ -381,13 +403,13 @@ async function opening(){
  const bgmOn=settings.bgm!==false;
  // 最初の画面タップを再生許可として利用し、動画とBGMを同時に開始する。
  // 自動再生は行わず、案内表示や追加ボタンも設けない。
- root.innerHTML=`<section class="opening-screen" aria-label="オープニング"><video id="openingVideo" playsinline webkit-playsinline preload="auto" disablepictureinpicture><source src="assets/opening.mp4" type="video/mp4"></video></section>`;
+ root.innerHTML=`<section class="opening-screen" aria-label="オープニング"><video id="openingVideo" poster="assets/opening-poster.webp" playsinline webkit-playsinline preload="metadata" disablepictureinpicture><source src="assets/opening.mp4" type="video/mp4"></video></section>`;
  const v=document.getElementById('openingVideo');
  v.controls=false;
  v.autoplay=false;
  v.muted=!bgmOn;
  v.volume=1;
- let done=false, started=false;
+ let done=false, started=false, openingTimer=0;
  const removeStartListeners=()=>{
    document.removeEventListener('pointerdown',startOpening,true);
    document.removeEventListener('touchstart',startOpening,true);
@@ -414,11 +436,14 @@ async function opening(){
    }
  }
  v.addEventListener('ended',finish,{once:true});
+ v.addEventListener('stalled',()=>{openingTimer=setTimeout(finish,12000);},{once:true});
+ v.addEventListener('playing',()=>clearTimeout(openingTimer));
+ openingTimer=setTimeout(()=>{if(!started)finish();},45000);
  v.addEventListener('error',finish,{once:true});
  document.addEventListener('pointerdown',startOpening,true);
  document.addEventListener('touchstart',startOpening,true);
  document.addEventListener('keydown',startOpening,true);
 }
-async function init(){try{await openDB();const saved=await getOne('settings','appSettings');if(saved?.value)settings={...settings,...saved.value};const response=await fetch('./content/catalog.json?v=rika-v1.2.4');if(!response.ok)throw new Error('教材カタログを読み込めません');catalog=await response.json();await opening()}catch(e){root.innerHTML=`<section class="panel"><h1>起動できませんでした</h1><p>${esc(e.message)}</p><button class="primary" onclick="location.reload()">再読み込み</button></section>`}}
+async function init(){try{await openDB();const saved=await getOne('settings','appSettings');if(saved?.value)settings={...settings,...saved.value};const response=await fetch('./content/catalog.json?v=rika-v1.2.10');if(!response.ok)throw new Error('教材カタログを読み込めません');catalog=await response.json();await opening()}catch(e){root.innerHTML=`<section class="panel"><h1>起動できませんでした</h1><p>${esc(e.message)}</p><button class="primary" onclick="location.reload()">再読み込み</button></section>`}}
 if('serviceWorker'in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(e=>console.error('SW registration failed',e)))}
 init();
