@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "social-20q-20261217-1",
+  "contentVersion": "science18-19-20261218-1",
   "subjects": [
     {
       "id": "science",
@@ -1722,6 +1722,1056 @@
               "important": false,
               "sourceQuestionNumber": 20,
               "sourceDifficulty": "発展"
+            }
+          ]
+        },
+        {
+          "id": "science-18-sun-earth",
+          "name": "第18回 太陽と地球",
+          "lessonNumber": 18,
+          "sourceStatus": "transcribed",
+          "source": "提供画像 p.177・第18回／解答資料",
+          "questions": [
+            {
+              "id": "sci18-q01",
+              "type": "choice",
+              "question": "東経135度の地点で太陽が南中する時刻を正午とします。東経139度の東京では、太陽が南中する時刻は何時何分ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "午前11時44分"
+                },
+                {
+                  "id": "B",
+                  "text": "午前11時分"
+                },
+                {
+                  "id": "C",
+                  "text": "午後0時16分"
+                },
+                {
+                  "id": "D",
+                  "text": "正午"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "午前11時44分",
+              "hints": [
+                "経度1度の差は時間に直すと4分です。",
+                "東京は東経135度より東にあるため、太陽は先に南中します。"
+              ],
+              "explanation": {
+                "correctReason": "東経139度は135度より4度東です。4度×4分＝16分早くなり、11時44分です。",
+                "keyPoint": "経度と南中時刻",
+                "wrongReason": "東西の位置関係と時刻の前後を逆にしないようにします。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q02",
+              "type": "choice",
+              "question": "ある1日のグラフで、太陽高度を表している曲線はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A"
+                },
+                {
+                  "id": "B",
+                  "text": "B"
+                },
+                {
+                  "id": "C",
+                  "text": "C"
+                },
+                {
+                  "id": "D",
+                  "text": "AとB"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "B",
+              "hints": [
+                "太陽高度は正午ごろに最も高くなります。",
+                "右側の目盛り「太陽高度（度）」に対応する曲線を見ます。"
+              ],
+              "explanation": {
+                "correctReason": "解答資料では太陽高度はBです。",
+                "keyPoint": "太陽高度のグラフ",
+                "wrongReason": "左側の温度目盛りと右側の太陽高度の目盛りを区別します。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science19-p178.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q03",
+              "type": "choice",
+              "question": "同じグラフで、気温を表している曲線はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A"
+                },
+                {
+                  "id": "B",
+                  "text": "B"
+                },
+                {
+                  "id": "C",
+                  "text": "C"
+                },
+                {
+                  "id": "D",
+                  "text": "BとC"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "A",
+              "hints": [
+                "気温は左側の温度（℃）の目盛りに対応します。",
+                "太陽高度の最高時刻より、気温の最高時刻は遅れます。"
+              ],
+              "explanation": {
+                "correctReason": "解答資料では気温はAです。",
+                "keyPoint": "気温と太陽高度の変化",
+                "wrongReason": "曲線の高さだけでなく、左右どちらの目盛りに対応するかを確認します。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science19-p178.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci18-q04",
+              "type": "choice",
+              "question": "地温と気温では、日較差（最高値と最低値の差）が大きいのはどちらですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "地温"
+                },
+                {
+                  "id": "B",
+                  "text": "気温"
+                },
+                {
+                  "id": "C",
+                  "text": "同じ"
+                },
+                {
+                  "id": "D",
+                  "text": "このグラフからは判断できない"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "地温",
+              "hints": [
+                "最高値と最低値の差をそれぞれ比べます。",
+                "解答資料では地温の方が日較差が大きいとされています。"
+              ],
+              "explanation": {
+                "correctReason": "地温",
+                "keyPoint": "最高値だけでなく最低値も含めて差を比べます。",
+                "wrongReason": 2
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science19-p178.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "science-19-review",
+          "name": "第19回 総合",
+          "lessonNumber": 19,
+          "sourceStatus": "transcribed",
+          "source": "提供画像 p.175〜180・解答資料",
+          "questions": [
+            {
+              "id": "sci19-q01",
+              "type": "choice",
+              "question": "導線に流れる電流の向きが同じとき、方位磁針のふれが大きくなるのはどちらですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A"
+                },
+                {
+                  "id": "B",
+                  "text": "B"
+                },
+                {
+                  "id": "C",
+                  "text": "同じ"
+                },
+                {
+                  "id": "D",
+                  "text": "条件からは判断できない"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "B",
+              "hints": [
+                "電流の大きさが同じでも、導線の形や方位磁針との位置関係が影響します。",
+                "解答資料の要点チェック第16回・問1を確認します。"
+              ],
+              "explanation": {
+                "correctReason": "Bの方が大きくふれます。",
+                "keyPoint": "電流と磁界",
+                "wrongReason": "電流の向きだけでなく、導線の配置も確認します。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q02",
+              "type": "choice",
+              "question": "要点チェック第16回・問2で、最も明るく光る豆電球はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "あ"
+                },
+                {
+                  "id": "B",
+                  "text": "い"
+                },
+                {
+                  "id": "C",
+                  "text": "う"
+                },
+                {
+                  "id": "D",
+                  "text": "え"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "あ",
+              "hints": [
+                "回路全体の電流と、豆電球のつなぎ方を考えます。",
+                "直列・並列の違いを図から読み取ります。"
+              ],
+              "explanation": {
+                "correctReason": "解答資料では「あ」です。",
+                "keyPoint": "直列回路と並列回路",
+                "wrongReason": "豆電球の数だけで明るさを判断しないようにします。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science19-p176.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q03",
+              "type": "choice",
+              "question": "要点チェック第16回・問2で、方位磁針AのN極はどちらにふれますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "東"
+                },
+                {
+                  "id": "B",
+                  "text": "西"
+                },
+                {
+                  "id": "C",
+                  "text": "南"
+                },
+                {
+                  "id": "D",
+                  "text": "北"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "東",
+              "hints": [
+                "電流の向きから磁界の向きを考えます。",
+                "解答資料ではAは東です。"
+              ],
+              "explanation": {
+                "correctReason": "右ねじの法則で導線のまわりの磁界を考えます。",
+                "keyPoint": "右ねじの法則",
+                "wrongReason": "磁針の位置が導線の上か下かに注意します。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science19-p176.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q04",
+              "type": "choice",
+              "question": "要点チェック第16回・問2で、方位磁針EのN極はどうなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "東にふれる"
+                },
+                {
+                  "id": "B",
+                  "text": "西にふれる"
+                },
+                {
+                  "id": "C",
+                  "text": "南にふれる"
+                },
+                {
+                  "id": "D",
+                  "text": "ふれない"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ふれない",
+              "hints": [
+                "磁界の向きと方位磁針の向きを比べます。",
+                "解答資料ではEは×、つまりふれません。"
+              ],
+              "explanation": {
+                "correctReason": "この配置ではN極はふれません。",
+                "keyPoint": "方位磁針と磁界",
+                "wrongReason": "「ふれない」と「南北どちらかにふれる」を区別します。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science19-p176.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q05",
+              "type": "choice",
+              "question": "第17回の地球の図で、太陽の光が右側から当たるとき、Aの地点は何時ごろですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "明け方"
+                },
+                {
+                  "id": "B",
+                  "text": "正午"
+                },
+                {
+                  "id": "C",
+                  "text": "夕方"
+                },
+                {
+                  "id": "D",
+                  "text": "真夜中"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "正午",
+              "hints": [
+                "太陽の光が当たる側が昼です。",
+                "Aは昼の側の中央付近にあります。"
+              ],
+              "explanation": {
+                "correctReason": "Aは正午です。",
+                "keyPoint": "地球の自転と時刻",
+                "wrongReason": "昼側か夜側か、さらに昼側のどの位置かを見ます。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science19-p176.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q06",
+              "type": "choice",
+              "question": "第17回の地球の図で、Cの地点は1日のうち何時ごろですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "明け方"
+                },
+                {
+                  "id": "B",
+                  "text": "正午"
+                },
+                {
+                  "id": "C",
+                  "text": "夕方"
+                },
+                {
+                  "id": "D",
+                  "text": "真夜中"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "真夜中",
+              "hints": [
+                "太陽の光が当たらない側が夜です。",
+                "Cは夜側の中央付近にあります。"
+              ],
+              "explanation": {
+                "correctReason": "Cは真夜中です。",
+                "keyPoint": "地球の自転と時刻",
+                "wrongReason": "昼夜の境界と夜側の中央を区別します。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science19-p176.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q07",
+              "type": "choice",
+              "question": "地球の公転の向きは、図の「あ」「い」のどちらですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "あ"
+                },
+                {
+                  "id": "B",
+                  "text": "い"
+                },
+                {
+                  "id": "C",
+                  "text": "どちらでもない"
+                },
+                {
+                  "id": "D",
+                  "text": "図からは判断できない"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "い",
+              "hints": [
+                "地球は北極側から見て反時計回りに公転します。",
+                "図の位置関係と矢印の向きを照らし合わせます。"
+              ],
+              "explanation": {
+                "correctReason": "解答資料では「い」です。",
+                "keyPoint": "地球の公転",
+                "wrongReason": "自転の向きと公転の向きを混同しないようにします。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science19-p177.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q08",
+              "type": "choice",
+              "question": "Aの位置に地球があるときが春分の日です。Bの位置は何ごろですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "春分"
+                },
+                {
+                  "id": "B",
+                  "text": "夏至"
+                },
+                {
+                  "id": "C",
+                  "text": "秋分"
+                },
+                {
+                  "id": "D",
+                  "text": "冬至"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "夏至",
+              "hints": [
+                "公転による季節の変化を考えます。",
+                "春分から公転の向きに進んだ位置がBです。"
+              ],
+              "explanation": {
+                "correctReason": "Bは夏至です。",
+                "keyPoint": "地球の公転と季節",
+                "wrongReason": "図の公転方向を先に確認します。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science19-p177.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q09",
+              "type": "choice",
+              "question": "北緯36度の東京で、Aの位置に地球があるときの太陽の南中高度は何度ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "54度"
+                },
+                {
+                  "id": "B",
+                  "text": "60度"
+                },
+                {
+                  "id": "C",
+                  "text": "66度"
+                },
+                {
+                  "id": "D",
+                  "text": "90度"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "54度",
+              "hints": [
+                "春分の日の南中高度は90度から緯度を引きます。",
+                "90度−36度で求めます。"
+              ],
+              "explanation": {
+                "correctReason": "90−36＝54度です。",
+                "keyPoint": "南中高度",
+                "wrongReason": "緯度と南中高度の関係を使います。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q10",
+              "type": "choice",
+              "question": "東経135度の地点で太陽が南中する時刻を正午とすると、長崎（東経130度）では何時何分ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "午前11時40分"
+                },
+                {
+                  "id": "B",
+                  "text": "午前11時20分"
+                },
+                {
+                  "id": "C",
+                  "text": "午後0時20分"
+                },
+                {
+                  "id": "D",
+                  "text": "午後0時40分"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "午後0時20分",
+              "hints": [
+                "経度1度の差は4分です。",
+                "長崎は東経135度より西なので、南中は遅くなります。"
+              ],
+              "explanation": {
+                "correctReason": "5度×4分＝20分遅く、午後0時20分です。",
+                "keyPoint": "経度と南中時刻",
+                "wrongReason": "東にある地点ほど南中時刻は早くなります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q11",
+              "type": "choice",
+              "question": "第18回のグラフで、太陽高度を表す曲線はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A"
+                },
+                {
+                  "id": "B",
+                  "text": "B"
+                },
+                {
+                  "id": "C",
+                  "text": "C"
+                },
+                {
+                  "id": "D",
+                  "text": "AとC"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "B",
+              "hints": [
+                "太陽高度は正午ごろに最大になります。",
+                "右側の太陽高度の目盛りを使う曲線です。"
+              ],
+              "explanation": {
+                "correctReason": "太陽高度はBです。",
+                "keyPoint": "太陽高度のグラフ",
+                "wrongReason": "温度の曲線と取り違えないようにします。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science19-p178.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q12",
+              "type": "choice",
+              "question": "第18回のグラフで、気温を表す曲線はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A"
+                },
+                {
+                  "id": "B",
+                  "text": "B"
+                },
+                {
+                  "id": "C",
+                  "text": "C"
+                },
+                {
+                  "id": "D",
+                  "text": "BとC"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "A",
+              "hints": [
+                "気温は左側の温度目盛りで読みます。",
+                "気温の最高は太陽高度の最高より遅れます。"
+              ],
+              "explanation": {
+                "correctReason": "気温はAです。",
+                "keyPoint": "気温の変化",
+                "wrongReason": "左右の縦軸の意味を確認します。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science19-p178.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q13",
+              "type": "choice",
+              "question": "地温と気温では、日較差が大きいのはどちらですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "地温"
+                },
+                {
+                  "id": "B",
+                  "text": "気温"
+                },
+                {
+                  "id": "C",
+                  "text": "同じ"
+                },
+                {
+                  "id": "D",
+                  "text": "判断できない"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "地温",
+              "hints": [
+                "最高値と最低値の差を比べます。",
+                "解答資料では地温の方が大きいとされています。"
+              ],
+              "explanation": {
+                "correctReason": "地温の方が日較差が大きいです。",
+                "keyPoint": "日較差",
+                "wrongReason": "最高値だけで比較しないようにします。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science19-p178.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q14",
+              "type": "choice",
+              "question": "太陽高度が最高になる時刻と気温が最高になる時刻がずれるのはなぜですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "地面が太陽の熱で温まり、その熱が空気に伝わるため"
+                },
+                {
+                  "id": "B",
+                  "text": "太陽が午後に西から東へ動くため"
+                },
+                {
+                  "id": "C",
+                  "text": "地球の自転が止まるため"
+                },
+                {
+                  "id": "D",
+                  "text": "雲が必ず発生するため"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "地面が太陽の熱で温まり、その熱が空気に伝わるため",
+              "hints": [
+                "太陽の熱はまず地面を温めます。",
+                "地面から空気へ熱が伝わるため、気温の最高は遅れます。"
+              ],
+              "explanation": {
+                "correctReason": "地面の熱が空気を温めるためです。",
+                "keyPoint": "気温の時間変化",
+                "wrongReason": "太陽高度と気温のピークは同時ではありません。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q15",
+              "type": "choice",
+              "question": "3月2日の横浜での日の出・日の入りの時刻について、春分の日までの日の出はどう変化しますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "しだいに早くなる"
+                },
+                {
+                  "id": "B",
+                  "text": "しだいにおそくなる"
+                },
+                {
+                  "id": "C",
+                  "text": "変わらない"
+                },
+                {
+                  "id": "D",
+                  "text": "日によって不規則に変わる"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "しだいに早くなる",
+              "hints": [
+                "春分に近づくにつれて昼の時間が長くなります。",
+                "解答資料では「しだいに早くなる」です。"
+              ],
+              "explanation": {
+                "correctReason": "日の出・日の入り",
+                "keyPoint": "日の出と日の入りの変化を分けて考えます。",
+                "wrongReason": 1
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q16",
+              "type": "choice",
+              "question": "横浜より日の出が早い場所はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "名古屋"
+                },
+                {
+                  "id": "B",
+                  "text": "大阪"
+                },
+                {
+                  "id": "C",
+                  "text": "福岡"
+                },
+                {
+                  "id": "D",
+                  "text": "根室"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "根室",
+              "hints": [
+                "地球は西から東へ自転しています。",
+                "横浜より東にある場所では日の出が早くなります。"
+              ],
+              "explanation": {
+                "correctReason": "選択肢では最も東にある根室です。",
+                "keyPoint": "経度と日の出",
+                "wrongReason": "地図上の東西の位置を確認します。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science19-p179.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q17",
+              "type": "choice",
+              "question": "3月2日に横浜で太陽が最も高くなるのは何時何分ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "午前11時54分"
+                },
+                {
+                  "id": "B",
+                  "text": "正午"
+                },
+                {
+                  "id": "C",
+                  "text": "午後0時6分"
+                },
+                {
+                  "id": "D",
+                  "text": "午後0時54分"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "午前11時54分",
+              "hints": [
+                "日の出から日の入りまでの時間の中央が南中時刻です。",
+                "(6時11分＋17時37分)÷2で求めます。"
+              ],
+              "explanation": {
+                "correctReason": "合計23時48分を2で割ると11時54分です。",
+                "keyPoint": "南中時刻の求め方",
+                "wrongReason": "単純に正午と決めず、日の出・日の入りから計算します。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q18",
+              "type": "choice",
+              "question": "3月2日に横浜より南にある場所で、太陽の南中高度が大きい場所はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "札幌"
+                },
+                {
+                  "id": "B",
+                  "text": "仙台"
+                },
+                {
+                  "id": "C",
+                  "text": "秋田"
+                },
+                {
+                  "id": "D",
+                  "text": "鹿児島"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "鹿児島",
+              "hints": [
+                "同じ日なら、緯度が低いほど南中高度は高くなります。",
+                "選択肢の中で最も南にある場所を選びます。"
+              ],
+              "explanation": {
+                "correctReason": "鹿児島です。",
+                "keyPoint": "緯度と南中高度",
+                "wrongReason": "経度ではなく緯度を比べます。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science19-p179.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q19",
+              "type": "choice",
+              "question": "冬より夏の方が、部屋の奥まで太陽の光が差しこむのはなぜですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "夏の方が太陽高度が高く、日差しが強く差しこむため"
+                },
+                {
+                  "id": "B",
+                  "text": "冬の方が太陽高度が高いため"
+                },
+                {
+                  "id": "C",
+                  "text": "夏は太陽が北から昇るため"
+                },
+                {
+                  "id": "D",
+                  "text": "春と秋だけ太陽高度が高いため"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "夏の方が太陽高度が高く、日差しが強く差しこむため",
+              "hints": [
+                "夏は太陽高度が高くなります。",
+                "太陽高度が高いと、光は部屋の奥まで届きやすくなります。"
+              ],
+              "explanation": {
+                "correctReason": "夏は太陽高度が高いためです。",
+                "keyPoint": "太陽高度と日差し",
+                "wrongReason": "季節による太陽高度の違いを考えます。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "",
+              "selectionInstruction": "正しいものを1つ選んでください。"
+            },
+            {
+              "id": "sci19-q20",
+              "type": "choice",
+              "question": "春分の日に、地面に垂直に立てた棒の影の先が動く道すじはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ア"
+                },
+                {
+                  "id": "B",
+                  "text": "イ"
+                },
+                {
+                  "id": "C",
+                  "text": "ウ"
+                },
+                {
+                  "id": "D",
+                  "text": "エ"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "イ",
+              "hints": [
+                "春分の日の太陽は東から昇り、西に沈みます。",
+                "影は太陽と反対側にでき、東西方向に動きます。"
+              ],
+              "explanation": {
+                "correctReason": "解答資料ではイです。",
+                "keyPoint": "太陽の動きと影",
+                "wrongReason": "太陽の動きと影の動きは反対向きです。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "diagramHtml": "<img src=\"assets/science19-p179.webp\" alt=\"原資料図\" class=\"source-diagram\">",
+              "selectionInstruction": "正しいものを1つ選んでください。"
             }
           ]
         }
