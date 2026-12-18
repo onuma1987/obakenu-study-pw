@@ -26,7 +26,7 @@ function unitsPage(){
  root.querySelectorAll('[data-unit]').forEach(b=>b.onclick=()=>{selectedUnitId=b.dataset.unit;modes()});document.getElementById('unitBack').onclick=home;
 }
 
-function modes(){document.querySelector('.app-shell')?.classList.remove('on-home');root.innerHTML=`<section class="panel mode-panel"><div class="bilingual-heading mode-title"><h1>${subject}の学習モード</h1><span>STUDY MODE</span></div><p class="muted">取り組み方を選んでください。</p><div class="mode-list"><button class="mode" id="start"><span>📖</span><div><b>最初から</b><small>単元の問題を順番にすべて解く</small><em class="mode-bone-reward">骨 +1（総合回は+2）</em></div><i>›</i></button><button class="mode" id="random"><span>🔀</span><div><b>ランダム</b><small>最大10問。順番を入れ替えて出題</small></div><i>›</i></button><button class="mode" id="wrong"><span>🎯</span><div><b>間違えた問題だけ</b><small>これまでに間違えた問題を復習</small><em class="mode-bone-reward">ヒントなし全問正解で骨 +2（総合回は+4）</em></div><i>›</i></button><button class="mode" id="check"><span>🧭</span><div><b>理解度確認</b><small>最大5問で理解度をチェック</small></div><i>›</i></button></div><div class="actions"><button class="secondary" id="back">教科選択に戻る</button></div></section>`;document.getElementById('start').onclick=()=>begin('all');document.getElementById('random').onclick=()=>begin('random');document.getElementById('wrong').onclick=()=>begin('wrong');document.getElementById('check').onclick=()=>begin('check');document.getElementById('back').onclick=unitsPage;}
+function modes(){document.querySelector('.app-shell')?.classList.remove('on-home');root.innerHTML=`<section class="panel mode-panel"><div class="bilingual-heading mode-title"><h1>${subject}の学習モード</h1><span>STUDY MODE</span></div><p class="muted">取り組み方を選んでください。</p><div class="mode-list"><button class="mode" id="start"><span>📖</span><div><b>最初から</b><small>単元の問題を順番にすべて解く</small><em class="mode-bone-reward">🦴 +1</em></div><i>›</i></button><button class="mode" id="random"><span>🔀</span><div><b>ランダム</b><small>最大10問。順番を入れ替えて出題</small><em class="mode-bone-reward">🦴 +1</em></div><i>›</i></button><button class="mode" id="wrong"><span>🎯</span><div><b>間違えた問題だけ</b><small>これまでに間違えた問題を復習</small><em class="mode-bone-reward">🦴 +1</em></div><i>›</i></button><button class="mode" id="check"><span>🧭</span><div><b>理解度確認</b><small>最大5問で理解度をチェック</small><em class="mode-bone-reward">🦴 +2</em></div><i>›</i></button></div><div class="actions"><button class="secondary" id="back">教科選択に戻る</button></div></section>`;document.getElementById('start').onclick=()=>begin('all');document.getElementById('random').onclick=()=>begin('random');document.getElementById('wrong').onclick=()=>begin('wrong');document.getElementById('check').onclick=()=>begin('check');document.getElementById('back').onclick=unitsPage;}
 async function begin(which){mode=which;sessionBonusLabels=[];sessionHintsUsed=false;sample=subjectQuestions();if(!sample.length){alert('この教科には、まだ教材が登録されていません。教材データの移植後に利用できます。');return;}let stats=await getAll('questionStats');let wrongIds=new Set(stats.filter(s=>s.status==='wrong').map(s=>s.id));let qs=[...sample];if(which==='random')qs.sort((a,b)=>{const sa=stats.find(s=>s.id===statKey(a)),sb=stats.find(s=>s.id===statKey(b));return reviewRank(sa)-reviewRank(sb)||Math.random()-.5}).splice(0,10);else if(which==='wrong')qs=qs.filter(q=>wrongIds.has(statKey(q)));else if(which==='check')qs.sort(()=>Math.random()-.5).splice(5);if(!qs.length){alert('復習対象の問題はありません。');return}activeQuestions=qs;index=0;selected=null;answerConfirmed=false;answers=[];processedAnswers=new Set();hintLevel=0;reviewQueue=[];startedAt=Date.now();elapsed=0;sessionBoneStart=(await getBoneLedger()).balance||0;await saveSession();quiz();}
 function normalizeText(v){
  return String(v??'').normalize('NFKC').toLowerCase()
@@ -155,14 +155,7 @@ function totalRoundMultiplier(q){
  const n=Number(q.lessonNumber||0),name=String(q.unitName||'');
  return (([5,10,15,19].includes(n)||/第\s*(5|10|15|19)\s*回/.test(name))&&/総合/.test(name))?2:1;
 }
-async function awardBoneIfEligible(q,correct,whichMode){
- if(whichMode!=='all'||!correct)return false;
- const key=statKey(q),old=await getOne('questionStats',key);
- if(old&&old.attempts>0)return false;
- const amount=totalRoundMultiplier(q),ledger=await getBoneLedger();ledger.balance=(ledger.balance||0)+amount;ledger.entries=ledger.entries||[];
- ledger.entries.push({type:'learning-first-correct',amount,questionId:q.id,subject,unitId:q.unitId||'default',date:new Date().toISOString(),dateKey:localDateKey(),reason:`最初から：初回正解${amount===2?'（総合回2倍）':''}`});
- await put('settings',ledger);return true;
-}
+async function awardBoneIfEligible(q,correct,whichMode){ return false; }
 async function awardMilestoneBone(type,id,label,amount){
  const ledger=await getBoneLedger();ledger.entries=ledger.entries||[];
  const rewardKey=`${type}:${id}`;if(ledger.entries.some(e=>e.rewardKey===rewardKey))return false;
@@ -193,14 +186,21 @@ async function bonePage(){
  const ledger=await getBoneLedger(),entries=[...(ledger.entries||[])].sort((x,y)=>new Date(y.date)-new Date(x.date));
  const week=mondayKey(),stamps=(ledger.loginWeeks||{})[week]||{};
  const days=['月','火','水','木','金','土','日'].map((name,i)=>{const d=new Date(`${week}T00:00:00`);d.setDate(d.getDate()+i);const key=localDateKey(d);return {name,key,done:Boolean(stamps[key])}});
- root.innerHTML=`<section class="panel history-panel"><div class="bilingual-heading"><h1>骨の記録</h1><span>BONE COLLECTION</span></div><div class="bone-total"><img class="bone-icon bone-icon-total" src="assets/bone-original.png" alt=""><span class="bone-multiply">×</span><strong>${ledger.balance||0}</strong></div><p class="muted">累計骨本数は、学習による獲得分とログインボーナスを合算しています。</p><div class="bone-conditions"><h3>骨の獲得条件</h3><ul><li>「最初から」で問題に初回正解すると、骨1個を獲得。</li><li>「間違えた問題だけ」でヒントを使わず全問正解すると、骨2個を獲得。</li><li>第5回・第10回・第15回・第19回の総合回では、学習による骨の獲得数が2倍になります。</li><li>月曜日から日曜日まで、ログインした日に骨1個を獲得（1日1回）。</li><li>7日間連続でスタンプを獲得すると、追加で骨3個を獲得。</li><li>週間スタンプは毎週リセットされます。累計骨本数と獲得履歴は残ります。</li><li>単元達成ボーナスは今後の教材実装後に検討します。</li></ul></div><h2 class="bone-section-title">週間ログインボーナス</h2><p class="muted">月曜日から日曜日まで、ログインした日に骨1個。7日間連続達成で追加3個！</p><div class="weekly-stamps">${days.map(d=>`<div class="stamp-day ${d.done?'stamped':''}"><span>${d.name}</span><b class="stamp-mark"><img class="bone-icon bone-icon-stamp" src="assets/bone-original.png" alt="骨"></b><small>×1個</small></div>`).join('')}</div><h2 class="bone-section-title">獲得履歴</h2><div class="history-list">${entries.length?entries.map(e=>`<div class="history-item"><span>${new Date(e.date).toLocaleString('ja-JP')}<small>${esc(e.subject||'')}　${esc(e.reason||'')}</small></span><b>+${e.amount||1}本</b></div>`).join(''):'<p class="muted">まだ骨の獲得記録はありません。</p>'}</div><div class="actions"><button class="primary" id="boneBack">ホームへ戻る</button></div></section>`;
+ root.innerHTML=`<section class="panel history-panel"><div class="bilingual-heading"><h1>骨の記録</h1><span>BONE COLLECTION</span></div><div class="bone-total"><img class="bone-icon bone-icon-total" src="assets/bone-original.png" alt=""><span class="bone-multiply">×</span><strong>${ledger.balance||0}</strong></div><p class="muted">累計骨本数は、学習による獲得分とログインボーナスを合算しています。</p><div class="bone-conditions"><h3>骨の獲得条件</h3><ul>
+<li>学習モード「最初から」を最後まで完了：🦴 1個</li>
+<li>学習モード「ランダム」を最後まで完了：🦴 1個</li>
+<li>学習モード「間違えた問題」を最後まで完了：🦴 1個</li>
+<li>学習モード「理解度確認」を最後まで完了：🦴 2個</li>
+<li>月曜日から日曜日まで、ログインした日に骨1個を獲得（1日1回）。</li>
+<li>7日間連続でスタンプを獲得すると、追加で骨3個を獲得。</li>
+<li>週間スタンプは毎週リセットされます。累計骨本数と獲得履歴は残ります。</li>
+</ul></div><h2 class="bone-section-title">週間ログインボーナス</h2><p class="muted">月曜日から日曜日まで、ログインした日に骨1個。7日間連続達成で追加3個！</p><div class="weekly-stamps">${days.map(d=>`<div class="stamp-day ${d.done?'stamped':''}"><span>${d.name}</span><b class="stamp-mark"><img class="bone-icon bone-icon-stamp" src="assets/bone-original.png" alt="骨"></b><small>×1個</small></div>`).join('')}</div><h2 class="bone-section-title">獲得履歴</h2><div class="history-list">${entries.length?entries.map(e=>`<div class="history-item"><span>${new Date(e.date).toLocaleString('ja-JP')}<small>${esc(e.subject||'')}　${esc(e.reason||'')}</small></span><b>+${e.amount||1}本</b></div>`).join(''):'<p class="muted">まだ骨の獲得記録はありません。</p>'}</div><div class="actions"><button class="primary" id="boneBack">ホームへ戻る</button></div></section>`;
  document.getElementById('boneBack').onclick=home;
 }
 async function advanceAnswer(){
  const q=activeQuestions[index];
  if(selected!==null&&!processedAnswers.has(index)){
   answers[index]=selected;
-  await awardBoneIfEligible(q,isCorrect(q,selected),mode);
   await updateQuestionStat(q,isCorrect(q,selected),hintLevel);
   processedAnswers.add(index);
  }
@@ -250,8 +250,10 @@ async function updateQuestionStat(q,correct,hints){
  await put('questionStats',old);
 }
 async function finish(){
- const perfectWrongMode=mode==='wrong'&&activeQuestions.every((q,i)=>answers[i]!==undefined&&isCorrect(q,answers[i]))&&!sessionHintsUsed;
- if(perfectWrongMode){const multiplier=totalRoundMultiplier(activeQuestions[0]||{}),amount=2*multiplier;const rewardId=String(startedAt);await awardMilestoneBone('wrong-review-perfect',rewardId,`間違えた問題だけ：ヒントなし全問正解${multiplier===2?'（総合回2倍）':''}`,amount);sessionBonusLabels.push(`復習全問正解ボーナス +${amount}本`);}
+ const sessionReward = mode==='check' ? 2 : 1;
+ const sessionLabel = mode==='all' ? '最初から' : mode==='random' ? 'ランダム' : mode==='wrong' ? '間違えた問題' : '理解度確認';
+ await awardMilestoneBone('mode-completion',String(startedAt),`${sessionLabel} 完了`,sessionReward);
+ sessionBonusLabels.push(`学習モード完了 +${sessionReward}本`);
  const correct=answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length,score=Math.round(correct/activeQuestions.length*100),duration=Math.max(1,Math.round((Date.now()-startedAt)/1000));
  const details=activeQuestions.map((q,i)=>({id:q.id,question:q.question||q.q,selected:answerLabel(q,answers[i]),correct:q.type==='text'?(q.answer||''):answerLabel(q,correctIds(q)),isCorrect:isCorrect(q,answers[i])}));
  const now=new Date();const record={subject,unitId:activeQuestions[0]?.unitId||'default',unitName:activeQuestions[0]?.unitName||'教材未設定',mode,correct,total:activeQuestions.length,score,duration,hintUsedCount:sessionHintsUsed?1:0,details,date:now.toISOString(),dateKey:[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-')};

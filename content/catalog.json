@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "social16-four-choice-v2",
+  "contentVersion": "social16-17-four-choice-v3",
   "subjects": [
     {
       "id": "science",
@@ -4258,6 +4258,845 @@
             160
           ],
           "sourceNote": "第16回「明治時代（2）」の要点チェック全20問を、関連する歴史用語・条約名・人物・出来事を選択肢にした4択形式に統一。"
+        },
+        {
+          "id": "social-17-taisho",
+          "name": "第17回 大正時代",
+          "lessonNumber": 17,
+          "sourceStatus": "reviewed-four-choice",
+          "source": "教科書161～170ページ・要点チェック（アップロード資料）",
+          "questions": [
+            {
+              "id": "soc17-q01",
+              "type": "choice",
+              "question": "1914年、第一次世界大戦が始まるきっかけとなった事件は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "サラエボ事件"
+                },
+                {
+                  "id": "B",
+                  "text": "ノルマントン号事件"
+                },
+                {
+                  "id": "C",
+                  "text": "三国干渉"
+                },
+                {
+                  "id": "D",
+                  "text": "シベリア出兵"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "サラエボ事件",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「第一次世界大戦の始まり」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "オーストリア皇太子夫妻がサラエボで殺害された事件をきっかけに、第一次世界大戦が始まりました。",
+                "keyPoint": "第一次世界大戦の始まり",
+                "wrongReason": "他の事件は別の時代・出来事に関係します。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q02",
+              "type": "choice",
+              "question": "1915年、日本が中国につきつけ、要求の大部分を認めさせたものは何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ポーツマス条約"
+                },
+                {
+                  "id": "B",
+                  "text": "二十一か条の要求"
+                },
+                {
+                  "id": "C",
+                  "text": "ベルサイユ条約"
+                },
+                {
+                  "id": "D",
+                  "text": "下関条約"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "二十一か条の要求",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「日本の中国への要求」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "日本は第一次世界大戦中、中国に二十一か条の要求をつきつけました。",
+                "keyPoint": "日本の中国への要求",
+                "wrongReason": "条約名と要求の名称を区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q03",
+              "type": "choice",
+              "question": "1917年にロシアで起こり、世界で最初の社会主義の政府がつくられるきっかけとなった出来事は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "フランス革命"
+                },
+                {
+                  "id": "B",
+                  "text": "辛亥革命"
+                },
+                {
+                  "id": "C",
+                  "text": "ロシア革命"
+                },
+                {
+                  "id": "D",
+                  "text": "名誉革命"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ロシア革命",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「ロシア革命」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "大戦中の1917年、ロシア革命が起こり、世界で最初の社会主義の政府がつくられました。",
+                "keyPoint": "ロシア革命",
+                "wrongReason": "国名と革命の名称を確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q04",
+              "type": "choice",
+              "question": "ロシア革命の影響をおそれた日本やイギリス・アメリカなどが、ロシアに軍隊を送ったできごとは何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "日清戦争"
+                },
+                {
+                  "id": "B",
+                  "text": "日露戦争"
+                },
+                {
+                  "id": "C",
+                  "text": "西南戦争"
+                },
+                {
+                  "id": "D",
+                  "text": "シベリア出兵"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "シベリア出兵",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「シベリア出兵」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "日本やイギリス・アメリカなどは、ロシア革命を失敗させようとしてシベリア出兵を行いました。",
+                "keyPoint": "シベリア出兵",
+                "wrongReason": "ロシア革命の後に行われた軍事行動です。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q05",
+              "type": "choice",
+              "question": "1918年、富山県から全国に広がった、米の価格上昇などを背景とするできごとは何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "米騒動"
+                },
+                {
+                  "id": "B",
+                  "text": "五・四運動"
+                },
+                {
+                  "id": "C",
+                  "text": "護憲運動"
+                },
+                {
+                  "id": "D",
+                  "text": "小作争議"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "米騒動",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「米騒動」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "米の価格が大きく上がり、米の安売りなどを求める騒ぎが全国に広がりました。",
+                "keyPoint": "米騒動",
+                "wrongReason": "富山県の漁村の女性たちの行動から広がりました。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q06",
+              "type": "choice",
+              "question": "第一次世界大戦後の1919年、フランスのパリで開かれた会議は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ウィーン会議"
+                },
+                {
+                  "id": "B",
+                  "text": "パリ講和会議"
+                },
+                {
+                  "id": "C",
+                  "text": "ワシントン会議"
+                },
+                {
+                  "id": "D",
+                  "text": "ベルリン会議"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "パリ講和会議",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「パリ講和会議」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "第一次世界大戦後、フランスのパリで講和会議が開かれました。",
+                "keyPoint": "パリ講和会議",
+                "wrongReason": "会議が開かれた都市名に注目しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q07",
+              "type": "choice",
+              "question": "パリ講和会議の結果、第一次世界大戦の講和条約として結ばれたものは何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "下関条約"
+                },
+                {
+                  "id": "B",
+                  "text": "ポーツマス条約"
+                },
+                {
+                  "id": "C",
+                  "text": "ベルサイユ条約"
+                },
+                {
+                  "id": "D",
+                  "text": "日米和親条約"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ベルサイユ条約",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「ベルサイユ条約」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1919年、パリ講和会議でベルサイユ条約が結ばれました。",
+                "keyPoint": "ベルサイユ条約",
+                "wrongReason": "第一次世界大戦後のドイツなどとの講和条約です。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q08",
+              "type": "choice",
+              "question": "アメリカ大統領ウィルソンの提案をもとに、世界平和を守るためにつくられた機関は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "国際連合"
+                },
+                {
+                  "id": "B",
+                  "text": "NATO"
+                },
+                {
+                  "id": "C",
+                  "text": "EU"
+                },
+                {
+                  "id": "D",
+                  "text": "国際連盟"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "国際連盟",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「国際連盟」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "ウィルソンの提案をもとに国際連盟の設立が決まり、1920年に成立しました。",
+                "keyPoint": "国際連盟",
+                "wrongReason": "国際連合は第二次世界大戦後に成立した機関です。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q09",
+              "type": "choice",
+              "question": "1919年、日本からの独立を求めて朝鮮で起こった運動は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "三・一独立運動"
+                },
+                {
+                  "id": "B",
+                  "text": "五・四運動"
+                },
+                {
+                  "id": "C",
+                  "text": "米騒動"
+                },
+                {
+                  "id": "D",
+                  "text": "護憲運動"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "三・一独立運動",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「朝鮮の独立運動」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1919年3月1日、朝鮮で独立宣言が発表され、独立運動が広がりました。",
+                "keyPoint": "朝鮮の独立運動",
+                "wrongReason": "朝鮮で起こった運動です。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q10",
+              "type": "choice",
+              "question": "1919年、中国で二十一か条の要求やパリ講和会議の決定に抗議して起こった運動は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "三・一独立運動"
+                },
+                {
+                  "id": "B",
+                  "text": "五・四運動"
+                },
+                {
+                  "id": "C",
+                  "text": "護憲運動"
+                },
+                {
+                  "id": "D",
+                  "text": "自由民権運動"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "五・四運動",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「中国の反帝国主義運動」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "中国では、日本の二十一か条の要求やパリ講和会議の決定に抗議する五・四運動が起こりました。",
+                "keyPoint": "中国の反帝国主義運動",
+                "wrongReason": "三・一独立運動は朝鮮で起こりました。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "要点チェック",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q11",
+              "type": "choice",
+              "question": "第一次世界大戦中、日本の輸出が増えて好景気となったことを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "バブル景気"
+                },
+                {
+                  "id": "B",
+                  "text": "高度経済成長"
+                },
+                {
+                  "id": "C",
+                  "text": "大戦景気"
+                },
+                {
+                  "id": "D",
+                  "text": "いざなぎ景気"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "大戦景気",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「大戦景気」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "ヨーロッパの国々に代わってアジアへ製品を輸出し、軍需品も多く輸出したため、日本は好景気になりました。",
+                "keyPoint": "大戦景気",
+                "wrongReason": "第一次世界大戦中の日本の景気です。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceDifficulty": "基本・応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q12",
+              "type": "choice",
+              "question": "第一次世界大戦中の好景気で、にわかに大金持ちとなった人々は何と呼ばれましたか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "地主"
+                },
+                {
+                  "id": "B",
+                  "text": "財閥"
+                },
+                {
+                  "id": "C",
+                  "text": "サラリーマン"
+                },
+                {
+                  "id": "D",
+                  "text": "成金"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "成金",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「成金」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "大戦景気で急に大きな利益を得て金持ちになった人々を成金と呼びました。",
+                "keyPoint": "成金",
+                "wrongReason": "急に財産を得た人々を指す言葉です。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceDifficulty": "基本・応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q13",
+              "type": "choice",
+              "question": "第一次世界大戦後、日本の輸出が減り、さらに深刻化した不景気の時期に発生した大きな地震は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "関東大震災"
+                },
+                {
+                  "id": "B",
+                  "text": "阪神・淡路大震災"
+                },
+                {
+                  "id": "C",
+                  "text": "東日本大震災"
+                },
+                {
+                  "id": "D",
+                  "text": "濃尾地震"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "関東大震災",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「関東大震災」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1923年9月1日、関東地方南部を大きな地震が襲い、火災などで大きな被害が出ました。",
+                "keyPoint": "関東大震災",
+                "wrongReason": "1923年に発生した災害です。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceDifficulty": "基本・応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q14",
+              "type": "choice",
+              "question": "大正時代に、民主主義の実現を求める動きが活発になった風潮を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ファシズム"
+                },
+                {
+                  "id": "B",
+                  "text": "デモクラシー"
+                },
+                {
+                  "id": "C",
+                  "text": "ナショナリズム"
+                },
+                {
+                  "id": "D",
+                  "text": "帝国主義"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "デモクラシー",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「大正デモクラシー」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "民主主義の実現を求める動きが活発になった風潮を大正デモクラシーといいます。",
+                "keyPoint": "大正デモクラシー",
+                "wrongReason": "英語で民主主義を意味する言葉です。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceDifficulty": "基本・応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q15",
+              "type": "choice",
+              "question": "護憲運動を進め、「憲政の神様」と呼ばれた人物の組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "原敬・吉野作造"
+                },
+                {
+                  "id": "B",
+                  "text": "平塚らいてう・市川房枝"
+                },
+                {
+                  "id": "C",
+                  "text": "尾崎行雄・犬養毅"
+                },
+                {
+                  "id": "D",
+                  "text": "大隈重信・伊藤博文"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "尾崎行雄・犬養毅",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「憲政の神様」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "尾崎行雄と犬養毅は護憲運動で活躍し、後に「憲政の神様」と呼ばれました。",
+                "keyPoint": "憲政の神様",
+                "wrongReason": "護憲運動で活躍した二人です。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceDifficulty": "基本・応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q16",
+              "type": "choice",
+              "question": "本格的な政党内閣を組織し、「平民宰相」と呼ばれた人物は誰ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "西園寺公望"
+                },
+                {
+                  "id": "B",
+                  "text": "加藤高明"
+                },
+                {
+                  "id": "C",
+                  "text": "桂太郎"
+                },
+                {
+                  "id": "D",
+                  "text": "原敬"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "原敬",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「原敬と政党内閣」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "原敬は立憲政友会を中心とする本格的な政党内閣を組織し、平民宰相と呼ばれました。",
+                "keyPoint": "原敬と政党内閣",
+                "wrongReason": "「平民宰相」と呼ばれた人物です。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceDifficulty": "基本・応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q17",
+              "type": "choice",
+              "question": "1925年に制定された普通選挙法で、選挙権が与えられたのはどのような人々ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "満25歳以上のすべての男子"
+                },
+                {
+                  "id": "B",
+                  "text": "満20歳以上のすべての男女"
+                },
+                {
+                  "id": "C",
+                  "text": "納税額に関係なく満25歳以上の男子"
+                },
+                {
+                  "id": "D",
+                  "text": "満30歳以上のすべての男女"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "満25歳以上のすべての男子",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「普通選挙法」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1925年、納税額に関係なく満25歳以上のすべての男子に選挙権が与えられました。",
+                "keyPoint": "普通選挙法",
+                "wrongReason": "当時は女性に選挙権はありませんでした。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceDifficulty": "基本・応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q18",
+              "type": "choice",
+              "question": "普通選挙法と同じ1925年に制定され、社会主義運動などを取りしまるための法律は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "労働基準法"
+                },
+                {
+                  "id": "B",
+                  "text": "治安維持法"
+                },
+                {
+                  "id": "C",
+                  "text": "大日本帝国憲法"
+                },
+                {
+                  "id": "D",
+                  "text": "国家総動員法"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "治安維持法",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「治安維持法」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "社会主義運動などを取りしまるため、普通選挙法と同じ1925年に治安維持法が定められました。",
+                "keyPoint": "治安維持法",
+                "wrongReason": "普通選挙法と同じ年に制定された法律です。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceDifficulty": "基本・応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q19",
+              "type": "choice",
+              "question": "1922年、京都で結成され、差別をなくそうと立ち上がった人々の組織は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "日本農民組合"
+                },
+                {
+                  "id": "B",
+                  "text": "日本労働総同盟"
+                },
+                {
+                  "id": "C",
+                  "text": "全国水平社"
+                },
+                {
+                  "id": "D",
+                  "text": "青鞜社"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "全国水平社",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「全国水平社」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "差別に苦しんできた人々が、1922年に京都で全国水平社を結成しました。",
+                "keyPoint": "全国水平社",
+                "wrongReason": "水平社宣言を発表しました。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceDifficulty": "基本・応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc17-q20",
+              "type": "choice",
+              "question": "女性の新しい生き方を主張する雑誌『青鞜』を創刊した人物は誰ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "市川房枝"
+                },
+                {
+                  "id": "B",
+                  "text": "与謝野晶子"
+                },
+                {
+                  "id": "C",
+                  "text": "津田梅子"
+                },
+                {
+                  "id": "D",
+                  "text": "平塚らいてう"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "平塚らいてう",
+              "hints": [
+                "教科書の第17回「大正時代」の該当箇所を確認しましょう。",
+                "重要語句「女性解放運動」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "平塚らいてうは1911年に雑誌『青鞜』を創刊し、女性の新しい生き方を主張しました。",
+                "keyPoint": "女性解放運動",
+                "wrongReason": "市川房枝も女性の政治参加や男女平等を求めて活動しました。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceDifficulty": "基本・応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            }
+          ]
         }
       ]
     },
