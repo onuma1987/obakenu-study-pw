@@ -635,3 +635,7 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
  .q4-pdf-figures img.q4-coil{max-height:22vh!important}
  .q4-pdf-figures img.q4-compass{max-height:15vh!important}
 }
+
+
+/* 理科18回V3：複数行の問題文を省略せず表示 */
+.quiz-main .question{white-space:pre-line!important;max-height:none!important;height:auto!important;overflow:visible!important;display:block!important;}
