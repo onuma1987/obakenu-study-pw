@@ -2,9 +2,9 @@ const CACHE='obakenu-study-pwa-rika-v1-2-10';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=rika-v1.2.10',
- './app.js?v=rika-v1.2.10',
- './content/catalog.json?v=rika-v1.2.10',
+ './styles.css?v=social16-v1',
+ './app.js?v=social16-v1',
+ './content/catalog.json?v=social16-v1',
  './assets/bone-original.png',
  './assets/opening.mp4',
  './assets/opening-poster.webp',

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "rika-v1.2.10",
+  "contentVersion": "social16-v1",
   "subjects": [
     {
       "id": "science",
@@ -3397,7 +3397,539 @@
     {
       "id": "social",
       "name": "社会",
-      "units": []
+      "units": [
+        {
+          "id": "social-16-meiji-2",
+          "name": "第16回 明治時代（2）",
+          "lessonNumber": 16,
+          "sourceStatus": "official",
+          "source": "社会_第16回_明治時代（2）_V2.html／教科書151～160ページ・要点チェック",
+          "questions": [
+            {
+              "id": "soc16-q01",
+              "type": "text",
+              "question": "1871年、不平等条約を改正する目的で欧米に派遣された使節団の代表者を答えなさい。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "岩倉具視"
+              ],
+              "answer": "岩倉具視",
+              "hints": [
+                "使節団の名前は、代表者の名前からつけられています。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "岩倉具視を全権大使として、木戸孝允・大久保利通らが欧米に派遣されました。条約改正交渉は失敗しましたが、欧米の政治や社会のしくみを調べました。",
+                "keyPoint": "岩倉使節団",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q02",
+              "type": "text",
+              "question": "西郷隆盛らが主張した、武力を用いてでも朝鮮を開国させようという考えを何といいますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "征韓論"
+              ],
+              "answer": "征韓論",
+              "hints": [
+                "「韓」は朝鮮を指します。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "征韓論です。岩倉使節団から帰国した大久保利通らは国内政治の整備を優先し、征韓論に反対しました。",
+                "keyPoint": "征韓論",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q03",
+              "type": "text",
+              "question": "ノルマントン号事件をきっかけに、特に改正を求める声が高まった不平等条約上の権利は何ですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "領事裁判権",
+                "治外法権"
+              ],
+              "answer": "領事裁判権",
+              "hints": [
+                "外国人が日本で罪を犯しても、日本の裁判で裁けなかった権利です。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "領事裁判権（治外法権）です。1894年、陸奥宗光がイギリスと交渉し、領事裁判権の撤廃を実現しました。",
+                "keyPoint": "条約改正",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q04",
+              "type": "text",
+              "question": "ノルマントン号事件のあと、イギリスと交渉して領事裁判権の撤廃に成功した外務大臣は誰ですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "陸奥宗光"
+              ],
+              "answer": "陸奥宗光",
+              "hints": [
+                "1894年に条約改正を実現した外務大臣です。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "陸奥宗光です。領事裁判権の撤廃は1894年に実現しました。関税自主権の回復は1911年で、小村寿太郎が交渉しました。",
+                "keyPoint": "条約改正",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q05",
+              "type": "text",
+              "question": "日清戦争のきっかけとなった、朝鮮で起こった農民の大規模な反乱を何といいますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "甲午農民戦争",
+                "東学農民戦争"
+              ],
+              "answer": "甲午農民戦争",
+              "hints": [
+                "「東学」という宗教の信者も参加した反乱です。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "甲午農民戦争（東学農民戦争）です。朝鮮政府が清に助けを求め、日本も出兵したことから日清戦争へと進みました。",
+                "keyPoint": "日清戦争",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q06",
+              "type": "text",
+              "question": "1895年、日清戦争を終わらせるために結ばれた条約を何といいますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "下関条約"
+              ],
+              "answer": "下関条約",
+              "hints": [
+                "山口県の都市の名前がついています。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "下関条約です。日本側の代表は伊藤博文と陸奥宗光、清側の代表は李鴻章でした。",
+                "keyPoint": "下関条約",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q07",
+              "type": "text",
+              "question": "下関条約のあと、ロシア・フランス・ドイツが日本に遼東半島を清に返すよう求めたことを何といいますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "三国干渉"
+              ],
+              "answer": "三国干渉",
+              "hints": [
+                "三つの国が共同で日本に要求しました。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "三国干渉です。日本は三国の軍事力に対抗できないと考え、遼東半島を清に返しました。",
+                "keyPoint": "三国干渉",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q08",
+              "type": "text",
+              "question": "ロシアの勢力拡大に対抗するため、日本が1902年に同盟を結んだ国はどこですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "イギリス",
+                "英国"
+              ],
+              "answer": "イギリス",
+              "hints": [
+                "ヨーロッパの島国で、日露戦争の前に同盟を結びました。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "イギリスです。1902年に日英同盟を結び、ロシアに対抗しました。",
+                "keyPoint": "日英同盟",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q09",
+              "type": "text",
+              "question": "1904年に始まった日露戦争で、日本海海戦の日本艦隊を率いた人物は誰ですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "東郷平八郎"
+              ],
+              "answer": "東郷平八郎",
+              "hints": [
+                "「日本海海戦」と結びつけて覚えましょう。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "東郷平八郎です。東郷平八郎が率いる日本艦隊は、ロシアのバルチック艦隊を破りました。",
+                "keyPoint": "日露戦争",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q10",
+              "type": "text",
+              "question": "1905年、アメリカの仲介で結ばれた日露戦争の講和条約を何といいますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "ポーツマス条約"
+              ],
+              "answer": "ポーツマス条約",
+              "hints": [
+                "アメリカの都市の名前がついています。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "ポーツマス条約です。日本側の代表は小村寿太郎でした。",
+                "keyPoint": "ポーツマス条約",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q11",
+              "type": "text",
+              "question": "ポーツマス条約の講和を仲介したアメリカ大統領は誰ですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "セオドア・ルーズベルト",
+                "ルーズベルト"
+              ],
+              "answer": "セオドア・ルーズベルト",
+              "hints": [
+                "1905年当時のアメリカ大統領です。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "セオドア・ルーズベルトです。仲介によってポーツマス条約が結ばれました。",
+                "keyPoint": "ポーツマス条約",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q12",
+              "type": "text",
+              "question": "日本が1910年に韓国を植民地にしたことを何といいますか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "韓国併合"
+              ],
+              "answer": "韓国併合",
+              "hints": [
+                "教科書の第5項目の見出しです。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "韓国併合です。日本は韓国統監府を置き、初代統監は伊藤博文でした。1910年に韓国を併合しました。",
+                "keyPoint": "韓国併合",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q13",
+              "type": "text",
+              "question": "1909年、日本の生糸の生産額と輸出額がともに世界一になりました。生糸が主に輸出された国はどこですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "アメリカ",
+                "米国"
+              ],
+              "answer": "アメリカ",
+              "hints": [
+                "北アメリカにある国です。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "アメリカです。生糸は日本の重要な輸出品となり、外貨を得る役割を果たしました。",
+                "keyPoint": "近代産業",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q14",
+              "type": "text",
+              "question": "1901年、官営の八幡製鉄所が生産を始めた県はどこですか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "福岡県"
+              ],
+              "answer": "福岡県",
+              "hints": [
+                "九州北部にある県です。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "福岡県です。八幡製鉄所では、中国から輸入した鉄鉱石と筑豊炭田の石炭などを使って鉄鋼を生産しました。",
+                "keyPoint": "重工業",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q15",
+              "type": "text",
+              "question": "次の人物と、実現した条約改正の内容の組み合わせとして正しいものを答えなさい。\n陸奥宗光／小村寿太郎",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "陸奥宗光：領事裁判権の撤廃、小村寿太郎：関税自主権の回復",
+                "陸奥宗光は領事裁判権の撤廃、小村寿太郎は関税自主権の回復"
+              ],
+              "answer": "陸奥宗光：領事裁判権の撤廃、小村寿太郎：関税自主権の回復",
+              "hints": [
+                "1894年と1911年の順に整理しましょう。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "陸奥宗光は1894年に領事裁判権の撤廃を実現し、小村寿太郎は1911年に関税自主権を回復しました。",
+                "keyPoint": "条約改正",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q16",
+              "type": "text",
+              "question": "次の出来事を古い順に並べたものを選びなさい。\nア：日露戦争　イ：日清戦争　ウ：韓国併合",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "イ → ア → ウ",
+                "日清戦争→日露戦争→韓国併合"
+              ],
+              "answer": "イ → ア → ウ",
+              "hints": [
+                "それぞれ1894年、1904年、1910年です。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "日清戦争（1894年）→日露戦争（1904年）→韓国併合（1910年）の順です。",
+                "keyPoint": "戦争と条約",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q17",
+              "type": "text",
+              "question": "八幡製鉄所がつくられた目的として、教科書の説明に合うものを答えなさい。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "鉄鋼を生産し、軍艦や大砲、車両などの材料をつくるため",
+                "鉄鋼生産を増やし、重工業を発達させるため"
+              ],
+              "answer": "鉄鋼を生産し、軍艦や大砲、車両などの材料をつくるため",
+              "hints": [
+                "鉄は軍事や工業に欠かせない材料です。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "鉄鋼を国内で生産し、軍艦・大砲・車両などに使うことで、重工業を発達させるためです。",
+                "keyPoint": "産業の発達",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q18",
+              "type": "text",
+              "question": "工業の発達にともなって都市に増えた労働者は、低い賃金や長時間労働を改善するために何をつくりましたか。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "労働組合"
+              ],
+              "answer": "労働組合",
+              "hints": [
+                "労働者が団結して労働条件の改善を求める団体です。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "労働組合です。労働者は労働組合をつくり、ストライキなどの労働争議を起こしました。",
+                "keyPoint": "社会の変化",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q19",
+              "type": "text",
+              "question": "日清戦争後の日本の動きについて、三国干渉から日露戦争へつながった理由を簡潔に説明しなさい。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "三国干渉で遼東半島を返還させられた日本は、ロシアへの反感を強め、ロシアの満州・朝鮮への進出を警戒したため",
+                "ロシアの勢力拡大を警戒し、対立が深まったため"
+              ],
+              "answer": "三国干渉で遼東半島を返還させられた日本は、ロシアへの反感を強め、ロシアの満州・朝鮮への進出を警戒したため",
+              "hints": [
+                "遼東半島を返すよう求めた国の一つがロシアでした。その後のロシアの動きにも注目。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "三国干渉でロシアなどに遼東半島を返還させられた日本は、ロシアへの反感を強めました。ロシアが満州や朝鮮半島へ進出したため、日本との対立が深まり、日露戦争につながりました。",
+                "keyPoint": "歴史の流れ",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "advanced",
+              "important": true,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "発展",
+              "selectionInstruction": "答えを入力してください。"
+            },
+            {
+              "id": "soc16-q20",
+              "type": "text",
+              "question": "日露戦争後、ポーツマス条約に対する不満から国内で起こった出来事を一つ答えなさい。",
+              "choices": [],
+              "correctChoiceIds": [],
+              "acceptedAnswers": [
+                "日比谷焼き打ち事件",
+                "日比谷焼打ち事件"
+              ],
+              "answer": "日比谷焼き打ち事件",
+              "hints": [
+                "東京の日比谷公園付近で起こった民衆の暴動です。",
+                "教科書の第16回「明治時代（2）」の該当箇所を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "日比谷焼き打ち事件です。賠償金が得られなかったことなどに不満を持った人々が暴動を起こしました。",
+                "keyPoint": "近代化と負担",
+                "wrongReason": "用語・人物・出来事の関係を確認し、解説と自分の答えを比べましょう。"
+              },
+              "difficulty": "advanced",
+              "important": true,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "発展",
+              "selectionInstruction": "答えを入力してください。"
+            }
+          ],
+          "sourcePages": [
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            160
+          ],
+          "sourceNote": "アップロードされた教科書画像（第16回 明治時代（2））を確認して作成。基本14問・応用4問・発展2問。"
+        }
+      ]
     },
     {
       "id": "math",
