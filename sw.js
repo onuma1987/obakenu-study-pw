@@ -1,4 +1,4 @@
-const CACHE='obakenu-v1-3-1-science18-20q';
+const CACHE='obakenu-v1-3-2-science18';
 const PREFIX='obakenu-';
 const CORE=['./','./index.html','./styles.css?v=18.0.0','./app.js?v=18.0.0','./content/catalog.json?v=science18-20q-20261218-2','./manifest.webmanifest','./assets/bone-original.png','./assets/home-hero-bg.png','./assets/home-hero-bg-logo.png','./assets/brand-logo-op.png','./assets/opening.mp4','./assets/message-icon.png','./icons/apple-touch-icon.png','./icons/icon-192.png','./icons/icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);for(const u of CORE){try{const r=await fetch(new Request(u,{cache:'reload'}));if(r.ok)await c.put(u,r)}catch(err){if(u==='./'||u==='./index.html')throw err}}await self.skipWaiting()})()));

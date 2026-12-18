@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "science18-20q-20261218-2",
+  "contentVersion": "science18-only-20q-20261218-v132",
   "subjects": [
     {
       "id": "science",
@@ -1729,8 +1729,8 @@
           "id": "science-18-sun-earth",
           "name": "第18回 太陽と地球",
           "lessonNumber": 18,
-          "sourceStatus": "20-questions-expanded-from-verified-material",
-          "source": "予習シリーズ理科5年下・第18回「太陽と地球」要点チェック・練習問題（提供画像）および第19回解答資料の関連解説。既存掲載問題＋同単元の確認・応用問題。",
+          "sourceStatus": "textbook-derived",
+          "source": "第18回「太陽と地球」教科書165～173ページ、要点チェック174ページ、対応する解答資料のみ。第19回資料は使用していない。",
           "questions": [
             {
               "id": "sci18-q01",
@@ -1743,7 +1743,7 @@
                 },
                 {
                   "id": "B",
-                  "text": "午前11時分"
+                  "text": "午前11時48分"
                 },
                 {
                   "id": "C",
@@ -1778,38 +1778,38 @@
             {
               "id": "sci18-q02",
               "type": "choice",
-              "question": "ある1日のグラフで、太陽高度を表している曲線はどれですか。",
+              "question": "太陽の南中高度が最も高くなるのは、1日のうちいつごろですか。",
               "choices": [
                 {
                   "id": "A",
-                  "text": "A"
+                  "text": "日の出ごろ"
                 },
                 {
                   "id": "B",
-                  "text": "B"
+                  "text": "南中する正午ごろ"
                 },
                 {
                   "id": "C",
-                  "text": "C"
+                  "text": "午後3時ごろ"
                 },
                 {
                   "id": "D",
-                  "text": "AとB"
+                  "text": "日の入りごろ"
                 }
               ],
               "correctChoiceIds": [
                 "B"
               ],
               "acceptedAnswers": [],
-              "answer": "B",
+              "answer": "南中する正午ごろ",
               "hints": [
-                "太陽高度は正午ごろに最も高くなります。",
-                "右側の目盛り「太陽高度（度）」に対応する曲線を見ます。"
+                "太陽が真南にくる時刻を考えます。",
+                "太陽が南中するころ、太陽高度はその日の最大になります。"
               ],
               "explanation": {
-                "correctReason": "解答資料では太陽高度はBです。",
-                "keyPoint": "太陽高度のグラフ",
-                "wrongReason": "左側の温度目盛りと右側の太陽高度の目盛りを区別します。"
+                "correctReason": "太陽は南中する正午ごろに最も高くなります。",
+                "keyPoint": "太陽の南中と高度",
+                "wrongReason": "日の出・日の入りでは太陽高度は低く、南中時に最も高くなります。"
               },
               "difficulty": "basic",
               "important": false,
@@ -1821,38 +1821,38 @@
             {
               "id": "sci18-q03",
               "type": "choice",
-              "question": "同じグラフで、気温を表している曲線はどれですか。",
+              "question": "太陽の南中高度が高いとき、地面が受ける太陽の光の強さはどうなりますか。",
               "choices": [
                 {
                   "id": "A",
-                  "text": "A"
+                  "text": "弱くなる"
                 },
                 {
                   "id": "B",
-                  "text": "B"
+                  "text": "変わらない"
                 },
                 {
                   "id": "C",
-                  "text": "C"
+                  "text": "強くなる"
                 },
                 {
                   "id": "D",
-                  "text": "BとC"
+                  "text": "太陽光は地面に届かなくなる"
                 }
               ],
               "correctChoiceIds": [
-                "A"
+                "C"
               ],
               "acceptedAnswers": [],
-              "answer": "A",
+              "answer": "強くなる",
               "hints": [
-                "気温は左側の温度（℃）の目盛りに対応します。",
-                "太陽高度の最高時刻より、気温の最高時刻は遅れます。"
+                "太陽の光が地面に当たる角度に注目します。",
+                "太陽高度が高いほど、光は狭い面積に集中します。"
               ],
               "explanation": {
-                "correctReason": "解答資料では気温はAです。",
-                "keyPoint": "気温と太陽高度の変化",
-                "wrongReason": "曲線の高さだけでなく、左右どちらの目盛りに対応するかを確認します。"
+                "correctReason": "太陽高度が高いほど、同じ面積が受ける太陽エネルギーは大きくなります。",
+                "keyPoint": "太陽高度と受熱量",
+                "wrongReason": "太陽高度が低いと光が斜めに広がり、同じ面積あたりの受熱量は小さくなります。"
               },
               "difficulty": "basic",
               "important": false,
@@ -1932,13 +1932,13 @@
               "acceptedAnswers": [],
               "answer": "東から西",
               "hints": [
-                "太陽が朝に見え始める方角を思い出しましょう。",
-                "地球の自転と、太陽の見かけの動きは反対向きです。"
+                "地球の自転と太陽の日周運動に注目しましょう。",
+                "地球は西から東へ自転するため、太陽は東から西へ動いて見えます。"
               ],
               "explanation": {
-                "correctReason": "太陽は東からのぼり、西へしずんで見えます。",
-                "keyPoint": "地球の自転と日周運動",
-                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+                "correctReason": "地球は西から東へ自転するため、太陽は東から西へ動いて見えます。",
+                "keyPoint": "地球の自転と太陽の日周運動",
+                "wrongReason": "地球の自転方向と、空での太陽の見かけの動きは反対です。"
               },
               "difficulty": "basic",
               "important": false,
@@ -1974,13 +1974,13 @@
               "acceptedAnswers": [],
               "answer": "正午ごろ",
               "hints": [
-                "南中する時刻を考えましょう。",
-                "太陽が南中するとき、太陽高度は最も高くなります。"
+                "南中と太陽高度に注目しましょう。",
+                "太陽は南中する正午ごろに最も高くなります。"
               ],
               "explanation": {
                 "correctReason": "太陽は南中する正午ごろに最も高くなります。",
                 "keyPoint": "南中と太陽高度",
-                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+                "wrongReason": "日の出・日の入りでは太陽高度は低くなります。"
               },
               "difficulty": "basic",
               "important": false,
@@ -2016,13 +2016,13 @@
               "acceptedAnswers": [],
               "answer": "季節の変化",
               "hints": [
-                "地球が太陽のまわりを回る運動です。",
-                "公転によって、季節ごとの太陽の高さや昼の長さが変わります。"
+                "地球の公転と季節に注目しましょう。",
+                "地球の公転と地軸の傾きによって、季節が移り変わります。"
               ],
               "explanation": {
-                "correctReason": "地球の公転によって季節が変化します。",
-                "keyPoint": "地球の公転",
-                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+                "correctReason": "地球の公転と地軸の傾きによって、季節が移り変わります。",
+                "keyPoint": "地球の公転と季節",
+                "wrongReason": "昼夜のくり返しは主に地球の自転によって起こります。"
               },
               "difficulty": "basic",
               "important": false,
@@ -2058,13 +2058,13 @@
               "acceptedAnswers": [],
               "answer": "夏",
               "hints": [
-                "夏と冬の太陽の高さを比べましょう。",
-                "日本では夏至のころ、太陽の南中高度が最も高くなります。"
+                "季節と南中高度に注目しましょう。",
+                "日本では夏至ごろに太陽の南中高度が最も高くなります。"
               ],
               "explanation": {
-                "correctReason": "日本では夏に太陽の南中高度が最も高くなります。",
+                "correctReason": "日本では夏至ごろに太陽の南中高度が最も高くなります。",
                 "keyPoint": "季節と南中高度",
-                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+                "wrongReason": "日本の季節ごとの太陽高度を比べます。"
               },
               "difficulty": "basic",
               "important": false,
@@ -2100,13 +2100,13 @@
               "acceptedAnswers": [],
               "answer": "夏至の日ごろ",
               "hints": [
-                "昼の長さが最も長い日を考えましょう。",
-                "夏至の日は、太陽が出ている時間が1年で最も長くなります。"
+                "季節と昼の長さに注目しましょう。",
+                "日本では夏至ごろに昼の長さが最も長くなります。"
               ],
               "explanation": {
-                "correctReason": "昼の長さは夏至の日ごろに最も長くなります。",
+                "correctReason": "日本では夏至ごろに昼の長さが最も長くなります。",
                 "keyPoint": "季節と昼の長さ",
-                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+                "wrongReason": "春分・秋分は昼夜がほぼ同じで、冬至は昼が最も短くなります。"
               },
               "difficulty": "basic",
               "important": false,
@@ -2142,13 +2142,13 @@
               "acceptedAnswers": [],
               "answer": "冬",
               "hints": [
-                "夏と冬の太陽の高さを比べましょう。",
-                "冬至のころ、太陽の南中高度は最も低くなります。"
+                "季節と南中高度に注目しましょう。",
+                "日本では冬に太陽の南中高度が低くなります。"
               ],
               "explanation": {
-                "correctReason": "日本では冬に太陽の南中高度が最も低くなります。",
+                "correctReason": "日本では冬に太陽の南中高度が低くなります。",
                 "keyPoint": "季節と南中高度",
-                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+                "wrongReason": "夏と冬の太陽の通り道の高さを比べます。"
               },
               "difficulty": "basic",
               "important": false,
@@ -2184,15 +2184,15 @@
               "acceptedAnswers": [],
               "answer": "冬至の日ごろ",
               "hints": [
-                "昼の長さが最も短い日を考えましょう。",
-                "冬至の日は、太陽が出ている時間が1年で最も短くなります。"
+                "季節と昼の長さに注目しましょう。",
+                "日本では冬至ごろに昼の長さが最も短くなります。"
               ],
               "explanation": {
-                "correctReason": "昼の長さは冬至の日ごろに最も短くなります。",
+                "correctReason": "日本では冬至ごろに昼の長さが最も短くなります。",
                 "keyPoint": "季節と昼の長さ",
-                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+                "wrongReason": "冬至は太陽が出ている時間が最も短いころです。"
               },
-              "difficulty": "basic",
+              "difficulty": "applied",
               "important": false,
               "sourceQuestionNumber": 11,
               "sourceDifficulty": "基本",
@@ -2226,15 +2226,15 @@
               "acceptedAnswers": [],
               "answer": "東経136度",
               "hints": [
-                "東にある地点と西にある地点の時刻を比べます。",
-                "東にある地点ほど、太陽は早く南中します。"
+                "経度と南中時刻に注目しましょう。",
+                "東経136度は東経135度より東にあるため、太陽が先に南中します。"
               ],
               "explanation": {
-                "correctReason": "東経136度のほうが東にあるため、南中が早くなります。",
+                "correctReason": "東経136度は東経135度より東にあるため、太陽が先に南中します。",
                 "keyPoint": "経度と南中時刻",
-                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+                "wrongReason": "東にある地点ほど、太陽の南中時刻は早くなります。"
               },
-              "difficulty": "basic",
+              "difficulty": "applied",
               "important": false,
               "sourceQuestionNumber": 12,
               "sourceDifficulty": "基本",
@@ -2268,15 +2268,15 @@
               "acceptedAnswers": [],
               "answer": "4分",
               "hints": [
-                "地球は24時間で360度自転します。",
-                "360度を24時間で割って、1度あたりの時間を求めます。"
+                "経度と時刻の関係に注目しましょう。",
+                "地球は360度を24時間で1回転するので、1度あたり4分です。"
               ],
               "explanation": {
-                "correctReason": "24時間÷360度＝4分なので、1度につき4分です。",
-                "keyPoint": "経度と時刻の計算",
-                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+                "correctReason": "地球は360度を24時間で1回転するので、1度あたり4分です。",
+                "keyPoint": "経度と時刻の関係",
+                "wrongReason": "24時間を360度で割って求めます。"
               },
-              "difficulty": "basic",
+              "difficulty": "applied",
               "important": false,
               "sourceQuestionNumber": 13,
               "sourceDifficulty": "基本",
@@ -2310,13 +2310,13 @@
               "acceptedAnswers": [],
               "answer": "午後0時20分",
               "hints": [
-                "経度差は5度です。1度につき4分で計算します。",
-                "西に5度なので、南中は20分遅くなります。"
+                "経度と南中時刻の計算に注目しましょう。",
+                "東経130度は135度より西に5度あるため、南中は20分遅れます。"
               ],
               "explanation": {
-                "correctReason": "5度×4分＝20分。東経130度では午後0時20分です。",
-                "keyPoint": "経度と南中時刻",
-                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+                "correctReason": "東経130度は135度より西に5度あるため、南中は20分遅れます。",
+                "keyPoint": "経度と南中時刻の計算",
+                "wrongReason": "西にある地点ほど南中時刻は遅くなります。"
               },
               "difficulty": "applied",
               "important": false,
@@ -2352,13 +2352,13 @@
               "acceptedAnswers": [],
               "answer": "午前11時40分",
               "hints": [
-                "経度差は5度です。1度につき4分で計算します。",
-                "東に5度なので、南中は20分早くなります。"
+                "経度と南中時刻の計算に注目しましょう。",
+                "東経140度は135度より東に5度あるため、南中は20分早くなります。"
               ],
               "explanation": {
-                "correctReason": "5度×4分＝20分。東経140度では午前11時40分です。",
-                "keyPoint": "経度と南中時刻",
-                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+                "correctReason": "東経140度は135度より東に5度あるため、南中は20分早くなります。",
+                "keyPoint": "経度と南中時刻の計算",
+                "wrongReason": "東にある地点ほど南中時刻は早くなります。"
               },
               "difficulty": "applied",
               "important": false,
@@ -2394,13 +2394,13 @@
               "acceptedAnswers": [],
               "answer": "地面があたためられ、その熱で空気があたたまるまで時間がかかるから",
               "hints": [
-                "太陽の光を受けた地面と空気の温まり方を考えましょう。",
-                "地面が先に温まり、その熱が空気に伝わるため時間差ができます。"
+                "地温と気温の時間差に注目しましょう。",
+                "地面が太陽の熱で温まり、その熱が空気に伝わるまで時間がかかるためです。"
               ],
               "explanation": {
-                "correctReason": "地面が温まり、その熱で空気が温まるまでに時間がかかるためです。",
-                "keyPoint": "太陽高度と気温の時間差",
-                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+                "correctReason": "地面が太陽の熱で温まり、その熱が空気に伝わるまで時間がかかるためです。",
+                "keyPoint": "地温と気温の時間差",
+                "wrongReason": "太陽高度の最大時刻と、気温の最大時刻は同じではありません。"
               },
               "difficulty": "applied",
               "important": false,
@@ -2436,15 +2436,15 @@
               "acceptedAnswers": [],
               "answer": "昼と夜の長さがほぼ同じ",
               "hints": [
-                "春分・秋分は季節の変わり目です。",
-                "このころは昼と夜の長さがほぼ等しくなります。"
+                "春分・秋分と昼夜の長さに注目しましょう。",
+                "春分・秋分の日は、昼と夜の長さがほぼ同じになります。"
               ],
               "explanation": {
-                "correctReason": "春分の日と秋分の日は、昼と夜の長さがほぼ同じです。",
-                "keyPoint": "春分・秋分と昼夜",
-                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+                "correctReason": "春分・秋分の日は、昼と夜の長さがほぼ同じになります。",
+                "keyPoint": "春分・秋分と昼夜の長さ",
+                "wrongReason": "「ほぼ同じ」であり、厳密に完全一致するとは限りません。"
               },
-              "difficulty": "basic",
+              "difficulty": "advanced",
               "important": false,
               "sourceQuestionNumber": 17,
               "sourceDifficulty": "基本",
@@ -2478,15 +2478,15 @@
               "acceptedAnswers": [],
               "answer": "短くなる",
               "hints": [
-                "太陽が高いときと低いときの影を比べましょう。",
-                "太陽高度が高いほど、影は短くなります。"
+                "太陽高度と影の長さに注目しましょう。",
+                "太陽高度が高いほど、棒の影は短くなります。"
               ],
               "explanation": {
-                "correctReason": "太陽の南中高度が高い夏は、棒の影が短くなります。",
-                "keyPoint": "太陽高度と影",
-                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+                "correctReason": "太陽高度が高いほど、棒の影は短くなります。",
+                "keyPoint": "太陽高度と影の長さ",
+                "wrongReason": "太陽が高い位置にあると、影は短くなります。"
               },
-              "difficulty": "basic",
+              "difficulty": "advanced",
               "important": false,
               "sourceQuestionNumber": 18,
               "sourceDifficulty": "基本",
@@ -2520,15 +2520,15 @@
               "acceptedAnswers": [],
               "answer": "夏",
               "hints": [
-                "日本で太陽が高くなる季節を考えましょう。",
-                "夏至のころは冬至のころより南中高度が高くなります。"
+                "季節による南中高度の違いに注目しましょう。",
+                "同じ場所・同じ時刻で比べると、夏の南中高度は冬より高くなります。"
               ],
               "explanation": {
-                "correctReason": "夏のほうが太陽の南中高度は高くなります。",
-                "keyPoint": "季節と南中高度",
-                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+                "correctReason": "同じ場所・同じ時刻で比べると、夏の南中高度は冬より高くなります。",
+                "keyPoint": "季節による南中高度の違い",
+                "wrongReason": "季節によって太陽の通り道の高さが変わります。"
               },
-              "difficulty": "basic",
+              "difficulty": "advanced",
               "important": false,
               "sourceQuestionNumber": 19,
               "sourceDifficulty": "基本",
@@ -2562,15 +2562,15 @@
               "acceptedAnswers": [],
               "answer": "多くなる",
               "hints": [
-                "太陽の光が地面に当たる角度を考えましょう。",
-                "光がより垂直に近く当たると、同じ面積に受ける熱は大きくなります。"
+                "太陽高度と受熱量に注目しましょう。",
+                "太陽高度が高いほど、同じ面積の地面が受ける太陽の熱は多くなります。"
               ],
               "explanation": {
                 "correctReason": "太陽高度が高いほど、同じ面積の地面が受ける太陽の熱は多くなります。",
-                "keyPoint": "太陽高度と受ける熱",
-                "wrongReason": "問題文の条件と、東西・季節・時刻の関係を整理して考えましょう。"
+                "keyPoint": "太陽高度と受熱量",
+                "wrongReason": "太陽光がより垂直に近い角度で当たると、同じ面積に熱が集まります。"
               },
-              "difficulty": "applied",
+              "difficulty": "advanced",
               "important": false,
               "sourceQuestionNumber": 20,
               "sourceDifficulty": "応用",
