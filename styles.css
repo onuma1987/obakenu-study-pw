@@ -661,12 +661,9 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
 .panel.report-panel .actions{flex:none;margin-top:18px}
 
 
-/* Home screen: reduce the six lower navigation buttons to about 2/3 height. */
+/* Home screen: reduce only the six lower navigation button frames to about 2/3 height. */
 .app-shell.on-home .home-tools .tool-button{
+  height:42px!important;
   min-height:42px!important;
-  padding:8px 10px!important;
-}
-.app-shell.on-home .home-tools .tool-button img{
-  width:20px!important;
-  height:20px!important;
+  padding:0 14px!important;
 }
