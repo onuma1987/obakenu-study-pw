@@ -297,7 +297,7 @@ async function history(){
  root.innerHTML=`<section class="panel history-panel scroll-page"><span class="eyebrow">STUDY RECORD</span><div class="bilingual-heading"><h1>学習記録</h1><span>STUDY RECORD</span></div><p class="muted">学習した日時・教科・単元・正答率・学習時間・獲得した骨を確認できます。</p><div class="history-list">${rows.length?rows.map(r=>`<div class="history-item"><span>${new Date(r.date).toLocaleString('ja-JP',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})}<small>${esc(r.subject)}／${esc(r.unitName||'教材未設定')}・${modeLabel(r.mode||'all')}・学習時間 ${Math.floor((r.duration||0)/60)}分${String((r.duration||0)%60).padStart(2,'0')}秒${r.boneEarned?`　🦴 +${r.boneEarned}`:''}</small></span><b>${r.score}%<small>${r.correct}/${r.total}問</small></b></div>`).join(''):'<p class="muted">まだ記録がありません。</p>'}</div><div class="actions"><button class="primary" id="homeback">ホームへ戻る</button></div></section>`;
  document.getElementById('homeback').onclick=home;
 }
-async function reportPage(parentPdfMode=false){
+async function reportPage(){
  const rows=(await getAll('history')).sort((a,b)=>new Date(a.date)-new Date(b.date));
  const stats=await getAll('questionStats');
  const totalSessions=rows.length,totalQuestions=rows.reduce((n,r)=>n+(r.total||0),0);
@@ -314,8 +314,8 @@ async function reportPage(parentPdfMode=false){
  const subjectHtml=subjectRows.map(x=>`<div class="report-row"><div class="report-row-head"><b>${x.s}</b><span>正答率 ${x.rate}%　・　習得 ${x.mastery}問　・　累計 ${Math.floor(x.seconds/60)}分</span></div><div class="report-bar"><i style="width:${x.rate}%"></i></div></div>`).join('');
  const recent=rows.slice(-10).reverse();
  const recentHtml=recent.length?recent.map(r=>`<div class="history-item"><span>${new Date(r.date).toLocaleDateString('ja-JP')}　${esc(r.subject)}<small>${esc(r.unitName||'教材未設定')}・${r.correct}/${r.total}問</small></span><b>${r.score}%</b></div>`).join(''):'<p class="muted">学習記録がまだありません。</p>';
- root.innerHTML=`<section class="panel report-panel scroll-page"><div class="bilingual-heading"><h1>成績・学習分析</h1><span>LEARNING REPORT</span></div><p class="muted">この端末に保存された学習記録から集計しています。</p><div class="report-summary"><div class="report-card"><strong>${totalSessions}</strong><span>学習回数</span></div><div class="report-card"><strong>${totalQuestions}</strong><span>解答数</span></div><div class="report-card"><strong>${avg}%</strong><span>総合正答率</span></div><div class="report-card"><strong>${Math.floor(totalSeconds/3600)}時間${Math.floor((totalSeconds%3600)/60)}分</strong><span>累計学習時間</span></div></div><h2>教科別の成績</h2><div class="report-subjects">${subjectHtml}</div><h2>最近の学習（最大10回）</h2><div class="history-list report-recent">${recentHtml}</div><div class="actions">${parentPdfMode?'<button class="secondary" id="printReport">印刷／PDF保存</button>':''}<button class="primary" id="reportBack">ホームへ戻る</button></div></section>`;
- document.getElementById('reportBack').onclick=home;if(parentPdfMode)document.getElementById('printReport').onclick=()=>window.print();
+ root.innerHTML=`<section class="panel report-panel scroll-page"><div class="bilingual-heading"><h1>成績・学習分析</h1><span>LEARNING REPORT</span></div><p class="muted">この端末に保存された学習記録から集計しています。</p><div class="report-summary"><div class="report-card"><strong>${totalSessions}</strong><span>学習回数</span></div><div class="report-card"><strong>${totalQuestions}</strong><span>解答数</span></div><div class="report-card"><strong>${avg}%</strong><span>総合正答率</span></div><div class="report-card"><strong>${Math.floor(totalSeconds/3600)}時間${Math.floor((totalSeconds%3600)/60)}分</strong><span>累計学習時間</span></div></div><h2>教科別の成績</h2><div class="report-subjects">${subjectHtml}</div><h2>最近の学習（最大10回）</h2><div class="history-list report-recent">${recentHtml}</div><div class="actions"><button class="primary" id="reportBack">ホームへ戻る</button></div></section>`;
+ document.getElementById('reportBack').onclick=home;
 }
 
 const GOAL_PERIODS=[{id:'1-5',label:'第5回 総合'},{id:'6-10',label:'第10回 総合'},{id:'11-15',label:'第15回 総合'}];
@@ -367,11 +367,10 @@ async function parentPinPrompt(){
  document.getElementById('cancelParentPin').onclick=settingsPage;
 }
 async function parentPage(){
- root.innerHTML=`<section class="panel history-panel"><span class="eyebrow">PARENT CONTROL</span><div class="bilingual-heading"><h1>保護者メニュー</h1><span>PARENT MENU</span></div><div class="parent-menu"><button class="mode" id="parentGoals">🎯　学習目標設定</button><button class="mode" id="parentSettings">⚙　アプリ設定</button><button class="mode" id="parentRecords">▤　成績・学習記録</button><button class="mode" id="parentPdf">▧　成績表PDF出力</button><button class="mode" id="parentData">📚　教材データ確認</button></div><div class="actions"><button class="primary" id="parentBack">ホームへ戻る</button></div></section>`;
+ root.innerHTML=`<section class="panel history-panel"><span class="eyebrow">PARENT CONTROL</span><div class="bilingual-heading"><h1>保護者メニュー</h1><span>PARENT MENU</span></div><div class="parent-menu"><button class="mode" id="parentGoals">🎯　学習目標設定</button><button class="mode" id="parentSettings">⚙　アプリ設定</button><button class="mode" id="parentRecords">▤　成績・学習記録</button><button class="mode" id="parentData">📚　教材データ確認</button></div><div class="actions"><button class="primary" id="parentBack">ホームへ戻る</button></div></section>`;
  document.getElementById('parentGoals').onclick=goalsPage;
  document.getElementById('parentSettings').onclick=settingsPage;
  document.getElementById('parentRecords').onclick=reportPage;
- document.getElementById('parentPdf').onclick=()=>reportPage(true);
  document.getElementById('parentData').onclick=()=>alert('現在の教材はcontent/catalog.jsonに登録されています。教材管理画面は後続バージョンで追加します。');
  document.getElementById('parentBack').onclick=home;
 }
