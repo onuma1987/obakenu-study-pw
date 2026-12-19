@@ -661,30 +661,12 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
 .panel.report-panel .actions{flex:none;margin-top:18px}
 
 
-/* V5: iPadの記録・骨画面を確実に縦スクロール可能にし、下部ナビゲーションを表示 */
-@media (min-width:761px) and (max-width:1366px) and (orientation:landscape){
-  #app{display:block!important;height:100%!important;min-height:0!important;overflow:hidden!important}
-  #app > .panel.scroll-page,
-  #app > .panel.bone-record-page,
-  #app > .panel.report-panel{
-    display:flex!important;box-sizing:border-box!important;width:min(100%,1100px)!important;
-    height:100%!important;min-height:0!important;max-height:100%!important;
-    margin:0 auto!important;overflow-x:hidden!important;overflow-y:auto!important;
-    overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;
-    justify-content:flex-start!important;
-  }
+/* Home screen: reduce the six lower navigation buttons to about 2/3 height. */
+.app-shell.on-home .home-tools .tool-button{
+  min-height:42px!important;
+  padding:8px 10px!important;
 }
-#app > .panel.scroll-page,
-#app > .panel.bone-record-page,
-#app > .panel.report-panel{
-  box-sizing:border-box;min-height:0;overflow-x:hidden;overflow-y:auto;
-  overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;
+.app-shell.on-home .home-tools .tool-button img{
+  width:20px!important;
+  height:20px!important;
 }
-#app > .panel.scroll-page > .actions,
-#app > .panel.bone-record-page > .actions,
-#app > .panel.report-panel > .actions{
-  position:sticky;bottom:-1px;z-index:5;flex:none;margin-top:18px;
-  padding:12px 0 max(8px,env(safe-area-inset-bottom));
-  background:linear-gradient(180deg,rgba(16,36,66,0),rgba(16,36,66,.98) 24%);
-}
-#app > .panel.scroll-page .history-list{overflow:visible;flex:none}
