@@ -652,3 +652,10 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
 .opening-screen{background:#07152b}
 #openingVideo{background:#07152b}
 @media(max-width:600px){.achievement-panel{padding:8px}.achievement-headline{left:20%;right:20%;font-size:clamp(12px,3.3vw,20px);border-width:1px}.achievement-medal{right:7%;top:40%;border-width:2px}.achievement-message{font-size:17px}}
+
+/* V4: long information screens remain vertically scrollable; navigation stays reachable */
+.panel.scroll-page,.panel.bone-record-page{height:auto;min-height:100%;max-height:none;overflow-y:auto;overscroll-behavior:contain;justify-content:flex-start;-webkit-overflow-scrolling:touch}
+.panel.scroll-page .history-list{overflow:visible;flex:none}
+.panel.scroll-page .actions,.panel.bone-record-page .actions{flex:none;margin-top:18px;padding-bottom:4px}
+.panel.report-panel{height:auto;min-height:100%;max-height:none;overflow-y:auto;justify-content:flex-start;-webkit-overflow-scrolling:touch}
+.panel.report-panel .actions{flex:none;margin-top:18px}
