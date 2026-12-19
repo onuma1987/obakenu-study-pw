@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "social16-17-four-choice-v3",
+  "contentVersion": "social16-18-four-choice-v1",
   "subjects": [
     {
       "id": "science",
@@ -5094,6 +5094,855 @@
               "difficulty": "applied",
               "important": false,
               "sourceDifficulty": "基本・応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "social-18-showa-1",
+          "name": "第18回 昭和時代（1）",
+          "lessonNumber": 18,
+          "sourceStatus": "reviewed-four-choice",
+          "source": "教科書175～180ページ・要点チェック（アップロード資料）",
+          "questions": [
+            {
+              "id": "soc18-q01",
+              "type": "choice",
+              "question": "1929年、アメリカから始まり、世界各国に広がった深刻な不景気を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "世界恐慌"
+                },
+                {
+                  "id": "B",
+                  "text": "大戦景気"
+                },
+                {
+                  "id": "C",
+                  "text": "バブル景気"
+                },
+                {
+                  "id": "D",
+                  "text": "オイルショック"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "世界恐慌",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「世界恐慌」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1929年にアメリカで始まり、世界各国に広がった深刻な不景気です。",
+                "keyPoint": "世界恐慌",
+                "wrongReason": "大戦景気は第一次世界大戦中の好景気、オイルショックは1970年代の経済危機です。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q02",
+              "type": "choice",
+              "question": "1931年、関東軍が南満州鉄道の線路を爆破した、奉天郊外の場所はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "盧溝橋"
+                },
+                {
+                  "id": "B",
+                  "text": "柳条湖"
+                },
+                {
+                  "id": "C",
+                  "text": "旅順"
+                },
+                {
+                  "id": "D",
+                  "text": "ポーツマス"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "柳条湖",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「満州事変のきっかけとなった場所」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "奉天郊外の柳条湖付近で南満州鉄道の線路が爆破され、満州事変のきっかけとなりました。",
+                "keyPoint": "満州事変のきっかけとなった場所",
+                "wrongReason": "盧溝橋は1937年の日中戦争のきっかけとなった場所です。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q03",
+              "type": "choice",
+              "question": "満州事変のあと、日本が満州国を認めない国際連盟の勧告を受け入れず、脱退した国際組織は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "国際連合"
+                },
+                {
+                  "id": "B",
+                  "text": "国際労働機関"
+                },
+                {
+                  "id": "C",
+                  "text": "国際連盟"
+                },
+                {
+                  "id": "D",
+                  "text": "世界貿易機関"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "国際連盟",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「国際連盟からの脱退」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "国際連盟はリットン調査団の報告などをもとに日本の行動を認めず、日本は1933年に国際連盟を脱退しました。",
+                "keyPoint": "国際連盟からの脱退",
+                "wrongReason": "国際連合は第二次世界大戦後に設立された組織です。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q04",
+              "type": "choice",
+              "question": "1932年に海軍の青年将校らが犬養毅首相を暗殺した事件は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "二・二六事件"
+                },
+                {
+                  "id": "B",
+                  "text": "血盟団事件"
+                },
+                {
+                  "id": "C",
+                  "text": "満州事変"
+                },
+                {
+                  "id": "D",
+                  "text": "五・一五事件"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "五・一五事件",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「五・一五事件」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1932年、海軍の青年将校らが首相官邸などを襲い、犬養毅首相を暗殺しました。",
+                "keyPoint": "五・一五事件",
+                "wrongReason": "二・二六事件は1936年に陸軍の青年将校らが起こした事件です。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q05",
+              "type": "choice",
+              "question": "1936年、陸軍の青年将校らが東京で起こしたクーデター未遂事件は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "二・二六事件"
+                },
+                {
+                  "id": "B",
+                  "text": "五・一五事件"
+                },
+                {
+                  "id": "C",
+                  "text": "血盟団事件"
+                },
+                {
+                  "id": "D",
+                  "text": "柳条湖事件"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "二・二六事件",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「二・二六事件」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1936年、陸軍の青年将校らが政府要人を襲撃した事件です。",
+                "keyPoint": "二・二六事件",
+                "wrongReason": "五・一五事件は1932年に起こりました。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q06",
+              "type": "choice",
+              "question": "1937年、北京郊外で日中両軍が衝突し、日中戦争が始まるきっかけとなった事件は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "柳条湖事件"
+                },
+                {
+                  "id": "B",
+                  "text": "盧溝橋事件"
+                },
+                {
+                  "id": "C",
+                  "text": "上海事変"
+                },
+                {
+                  "id": "D",
+                  "text": "西安事件"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "盧溝橋事件",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「日中戦争の始まり」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "北京郊外の盧溝橋付近で日中両軍が衝突し、日中戦争が始まりました。",
+                "keyPoint": "日中戦争の始まり",
+                "wrongReason": "柳条湖事件は1931年の満州事変のきっかけです。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q07",
+              "type": "choice",
+              "question": "1938年、戦争に必要な人や物資を政府が議会の承認なしに動員できるようにした法律は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "治安維持法"
+                },
+                {
+                  "id": "B",
+                  "text": "軍部大臣現役武官制"
+                },
+                {
+                  "id": "C",
+                  "text": "国家総動員法"
+                },
+                {
+                  "id": "D",
+                  "text": "国家公務員法"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "国家総動員法",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「戦時体制の強化」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "国家総動員法によって、政府は議会の承認を経ずに人や物資を戦争に動員できるようになりました。",
+                "keyPoint": "戦時体制の強化",
+                "wrongReason": "治安維持法は社会主義運動などを取りしまる法律です。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q08",
+              "type": "choice",
+              "question": "1940年、日本が同盟を結んだヨーロッパの国はドイツとどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "フランス"
+                },
+                {
+                  "id": "B",
+                  "text": "イギリス"
+                },
+                {
+                  "id": "C",
+                  "text": "ソ連"
+                },
+                {
+                  "id": "D",
+                  "text": "イタリア"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "イタリア",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「日独伊三国同盟」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "日本は1940年にドイツ・イタリアと日独伊三国同盟を結びました。",
+                "keyPoint": "日独伊三国同盟",
+                "wrongReason": "ソ連とは1941年に日ソ中立条約を結びました。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q09",
+              "type": "choice",
+              "question": "1941年12月8日、日本海軍が攻撃したハワイのアメリカ軍基地はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "真珠湾"
+                },
+                {
+                  "id": "B",
+                  "text": "ミッドウェー島"
+                },
+                {
+                  "id": "C",
+                  "text": "グアム島"
+                },
+                {
+                  "id": "D",
+                  "text": "サイパン島"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "真珠湾",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「太平洋戦争の始まり」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "日本海軍はハワイの真珠湾にあるアメリカ海軍基地を攻撃し、太平洋戦争が始まりました。",
+                "keyPoint": "太平洋戦争の始まり",
+                "wrongReason": "ミッドウェー島は1942年の海戦の場所です。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q10",
+              "type": "choice",
+              "question": "1942年のミッドウェー海戦で日本が敗れたあと、戦局はどのように変化しましたか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "日本が各地で勝ち続けた"
+                },
+                {
+                  "id": "B",
+                  "text": "日本が各地で敗退するようになった"
+                },
+                {
+                  "id": "C",
+                  "text": "ヨーロッパの戦争が終わった"
+                },
+                {
+                  "id": "D",
+                  "text": "アメリカが戦争から離脱した"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "日本が各地で敗退するようになった",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「戦局の変化」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "ミッドウェー海戦での敗北後、日本軍は各地で敗退を続けました。",
+                "keyPoint": "戦局の変化",
+                "wrongReason": "1942年以降、連合国側が反撃を強めました。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q11",
+              "type": "choice",
+              "question": "戦争中、空襲が激しくなると、都市部の小学生が親元を離れて地方へ集団で避難しました。これを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "学徒出陣"
+                },
+                {
+                  "id": "B",
+                  "text": "勤労動員"
+                },
+                {
+                  "id": "C",
+                  "text": "学童疎開"
+                },
+                {
+                  "id": "D",
+                  "text": "集団就職"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "学童疎開",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「学童疎開」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "空襲から子どもたちを守るため、都市部の小学生は地方へ集団で避難しました。",
+                "keyPoint": "学童疎開",
+                "wrongReason": "学徒出陣は大学生などが兵士として戦場へ送られたことです。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q12",
+              "type": "choice",
+              "question": "1945年3月10日、大規模な空襲で大きな被害を受けた都市はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "大阪"
+                },
+                {
+                  "id": "B",
+                  "text": "名古屋"
+                },
+                {
+                  "id": "C",
+                  "text": "広島"
+                },
+                {
+                  "id": "D",
+                  "text": "東京"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "東京",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「東京大空襲」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1945年3月10日の東京大空襲で、東京の市街地は大きな被害を受けました。",
+                "keyPoint": "東京大空襲",
+                "wrongReason": "広島と長崎には同年8月に原子爆弾が投下されました。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q13",
+              "type": "choice",
+              "question": "1945年4月にアメリカ軍が上陸し、激しい地上戦が行われた県はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "沖縄県"
+                },
+                {
+                  "id": "B",
+                  "text": "鹿児島県"
+                },
+                {
+                  "id": "C",
+                  "text": "長崎県"
+                },
+                {
+                  "id": "D",
+                  "text": "北海道"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "沖縄県",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「沖縄戦」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1945年4月、アメリカ軍が沖縄に上陸し、住民を巻き込む激しい地上戦となりました。",
+                "keyPoint": "沖縄戦",
+                "wrongReason": "沖縄戦では多くの住民が犠牲になりました。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q14",
+              "type": "choice",
+              "question": "1945年7月、連合国が日本に無条件降伏を求めて発表した宣言は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "カイロ宣言"
+                },
+                {
+                  "id": "B",
+                  "text": "ポツダム宣言"
+                },
+                {
+                  "id": "C",
+                  "text": "大西洋憲章"
+                },
+                {
+                  "id": "D",
+                  "text": "ヤルタ協定"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ポツダム宣言",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「ポツダム宣言」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "アメリカ・イギリス・中国の名でポツダム宣言が発表され、日本に無条件降伏を求めました。",
+                "keyPoint": "ポツダム宣言",
+                "wrongReason": "カイロ宣言は1943年、ヤルタ協定は1945年2月の取り決めです。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q15",
+              "type": "choice",
+              "question": "1945年8月、アメリカ軍が原子爆弾を投下した都市の組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "東京・大阪"
+                },
+                {
+                  "id": "B",
+                  "text": "長崎・沖縄"
+                },
+                {
+                  "id": "C",
+                  "text": "広島・長崎"
+                },
+                {
+                  "id": "D",
+                  "text": "広島・名古屋"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "広島・長崎",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「原子爆弾の投下」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "8月6日に広島、9日に長崎へ原子爆弾が投下されました。",
+                "keyPoint": "原子爆弾の投下",
+                "wrongReason": "東京は3月に大空襲を受けました。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q16",
+              "type": "choice",
+              "question": "1945年8月8日、日本に宣戦布告し、満州や樺太などに攻めこんだ国はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "フランス"
+                },
+                {
+                  "id": "B",
+                  "text": "中国"
+                },
+                {
+                  "id": "C",
+                  "text": "イタリア"
+                },
+                {
+                  "id": "D",
+                  "text": "ソ連"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ソ連",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「ソ連の参戦」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "ソ連は8月8日に日本へ宣戦布告し、翌日から満州などへ軍を進めました。",
+                "keyPoint": "ソ連の参戦",
+                "wrongReason": "ソ連は連合国の一員として日本との戦争に加わりました。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q17",
+              "type": "choice",
+              "question": "日本がポツダム宣言を受け入れることを決めた日はいつですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "8月14日"
+                },
+                {
+                  "id": "B",
+                  "text": "8月6日"
+                },
+                {
+                  "id": "C",
+                  "text": "8月9日"
+                },
+                {
+                  "id": "D",
+                  "text": "8月15日"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "8月14日",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「降伏の決定」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "日本政府は1945年8月14日にポツダム宣言を受け入れることを決定しました。",
+                "keyPoint": "降伏の決定",
+                "wrongReason": "8月15日は天皇が国民に降伏を伝えた日です。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q18",
+              "type": "choice",
+              "question": "1945年8月15日、昭和天皇がラジオ放送で国民に伝えたことは何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "日中戦争の開始"
+                },
+                {
+                  "id": "B",
+                  "text": "日本の降伏"
+                },
+                {
+                  "id": "C",
+                  "text": "国際連盟からの脱退"
+                },
+                {
+                  "id": "D",
+                  "text": "国家総動員法の制定"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "日本の降伏",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「終戦の日」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "8月15日、昭和天皇の玉音放送によって日本の降伏が国民に伝えられました。",
+                "keyPoint": "終戦の日",
+                "wrongReason": "ポツダム宣言の受諾決定は8月14日です。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q19",
+              "type": "choice",
+              "question": "第二次世界大戦中、ナチス・ドイツによって迫害され、多くの人々が命を奪われた民族はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "イタリア人"
+                },
+                {
+                  "id": "B",
+                  "text": "スペイン人"
+                },
+                {
+                  "id": "C",
+                  "text": "ユダヤ人"
+                },
+                {
+                  "id": "D",
+                  "text": "スウェーデン人"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ユダヤ人",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「ユダヤ人への迫害」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "ナチス・ドイツはユダヤ人を迫害し、強制収容所などで多くの命を奪いました。",
+                "keyPoint": "ユダヤ人への迫害",
+                "wrongReason": "教科書では『アンネの日記』や強制収容所について学びます。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "要点チェック・基本応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc18-q20",
+              "type": "choice",
+              "question": "第二次世界大戦で、日本が中国や東南アジア・太平洋地域で戦った戦争は何とも呼ばれますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "日清戦争"
+                },
+                {
+                  "id": "B",
+                  "text": "日露戦争"
+                },
+                {
+                  "id": "C",
+                  "text": "第一次世界大戦"
+                },
+                {
+                  "id": "D",
+                  "text": "アジア・太平洋戦争"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "アジア・太平洋戦争",
+              "hints": [
+                "教科書の第18回「昭和時代（1）」の該当箇所を確認しましょう。",
+                "重要語句「戦争の広がり」に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "日本は中国や東南アジア、太平洋の広い地域で戦争を進め、この戦争はアジア・太平洋戦争とも呼ばれます。",
+                "keyPoint": "戦争の広がり",
+                "wrongReason": "ヨーロッパで始まった第二次世界大戦は世界各地へ広がりました。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "要点チェック・基本応用",
               "selectionInstruction": "正しい答えを1つ選んでください。"
             }
           ]
