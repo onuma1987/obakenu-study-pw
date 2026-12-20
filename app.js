@@ -17,7 +17,28 @@ function getOne(store,key){return new Promise((res,rej)=>{const r=tx(store).get(
 function put(store,value){return new Promise((res,rej)=>{const t=db.transaction(store,'readwrite');t.objectStore(store).put(value);t.oncomplete=()=>res();t.onerror=()=>rej(t.error)})}
 function add(store,value){return new Promise((res,rej)=>{const t=db.transaction(store,'readwrite');t.objectStore(store).add(value);t.oncomplete=()=>res();t.onerror=()=>rej(t.error)})}
 function esc(s){return String(s??'').replace(/[&<>\"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
-function home(){document.querySelector('.app-shell')?.classList.add('on-home');ensureDailyLoginBone().then(refreshBoneBalance);const msg=messages[Math.floor(Math.random()*messages.length)];root.innerHTML=`<section class="home-screen"><div class="home-hero" aria-label="オバケーヌ Study"></div><div class="home-heading bilingual-heading"><h1>学習する教科</h1><span>LEARNING MENU</span></div><div class="home-bottom"><div class="subjects">${[['理科','⚗️','SCIENCE'],['社会','🏛️','SOCIAL STUDIES'],['算数','📐','MATHEMATICS'],['国語','📚','JAPANESE']].map(([n,i,e])=>`<button class="subject" data-s="${n}"><span class="subject-icon">${i}</span><b>${n}</b><small>${e}</small><i>›</i></button>`).join('')}</div><div class="message"><span class="message-flourish left" aria-hidden="true">❧</span><img src="assets/message-icon.png" alt=""><div><b>今日のことば</b><p>${msg}</p></div><span class="message-flourish right" aria-hidden="true">❧</span></div><div class="home-tools"><button class="tool-button" id="resumeSession" hidden>▶　続きから再開</button><button class="tool-button" id="showBones"><img class="bone-icon bone-icon-button" src="assets/bone-original.png" alt=""> 骨の記録</button><button class="tool-button" id="showHistory">▣　学習記録</button><button class="tool-button" id="showReport">▤　成績・分析</button><button class="tool-button" id="showProgress">✓　習得度・復習</button><button class="tool-button" id="settings">⚙　設定</button></div></div></section>`;root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;selectedUnitId=null;unitsPage()});document.getElementById('showBones').onclick=bonePage;refreshBoneBalance();updateResumeButton();document.getElementById('showHistory').onclick=history;document.getElementById('showReport').onclick=reportPage;document.getElementById('showProgress').onclick=()=>progressPage();document.getElementById('settings').onclick=settingsPage;}
+function home(){
+ document.querySelector('.app-shell')?.classList.add('on-home');
+ ensureDailyLoginBone().then(refreshBoneBalance);
+ const msg=messages[Math.floor(Math.random()*messages.length)];
+ root.innerHTML=`<section class="home-screen">
+  <div class="home-hero" aria-label="オバケーヌ Study"></div>
+  <div class="subjects">${[['理科','⚗️','SCIENCE'],['社会','🏛️','SOCIAL STUDIES'],['算数','📐','MATHEMATICS'],['国語','📚','JAPANESE']].map(([n,i,e])=>`<button class="subject" data-s="${n}"><span class="subject-icon">${i}</span><b>${n}</b><small>${e}</small><i>›</i></button>`).join('')}</div>
+  <div class="message home-quote"><span class="message-flourish left" aria-hidden="true">❧</span><img src="assets/message-icon.png" alt=""><div><b>今日のことば</b><p>${msg}</p></div><span class="message-flourish right" aria-hidden="true">❧</span></div>
+  <div class="home-tools">
+   <button class="tool-button" id="resumeSession" hidden>▶　続きから再開</button>
+   <button class="tool-button" id="showBones"><img class="bone-icon bone-icon-button" src="assets/bone-original.png" alt=""> 骨の記録</button>
+   <button class="tool-button" id="showHistory">▣　学習記録</button>
+   <button class="tool-button" id="showReport">▤　成績・分析</button>
+   <button class="tool-button" id="showProgress">✓　習得度・復習</button>
+   <button class="tool-button" id="settings">⚙　設定</button>
+  </div>
+ </section>`;
+ root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;selectedUnitId=null;unitsPage()});
+ document.getElementById('showBones').onclick=bonePage;refreshBoneBalance();updateResumeButton();
+ document.getElementById('showHistory').onclick=history;document.getElementById('showReport').onclick=reportPage;
+ document.getElementById('showProgress').onclick=()=>progressPage();document.getElementById('settings').onclick=settingsPage;
+}
 let unitBadgeRefreshTimer=null;
 const STUDY_MODES=['all','random','wrong','check'];
 const STUDY_MODE_LABELS={all:'最初から',random:'ランダム',wrong:'間違えた問題',check:'理解度確認'};
