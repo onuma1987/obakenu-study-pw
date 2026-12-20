@@ -803,3 +803,17 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
     padding:4px 7px!important;
   }
 }
+
+
+/* V9: show bone reward availability on each eligible unit tile. */
+.unit-choice{position:relative!important;}
+.unit-bone-badge{position:absolute;left:7px;top:7px;width:25px;height:25px;object-fit:contain;z-index:2;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35));}
+.unit-choice.has-bone-available{padding-left:38px!important;}
+
+/* V9: requested home navigation frame height. */
+.app-shell.on-home .home-tools{grid-template-rows:repeat(2,60px)!important;}
+.app-shell.on-home .home-tools .tool-button{height:60px!important;min-height:60px!important;max-height:60px!important;box-sizing:border-box!important;}
+@media(max-width:760px){
+ .app-shell.on-home .home-tools{grid-template-rows:repeat(3,60px)!important;}
+ .app-shell.on-home .home-tools .tool-button{height:60px!important;min-height:60px!important;max-height:60px!important;}
+}
