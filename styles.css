@@ -817,3 +817,61 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
  .app-shell.on-home .home-tools{grid-template-rows:repeat(3,60px)!important;}
  .app-shell.on-home .home-tools .tool-button{height:60px!important;min-height:60px!important;max-height:60px!important;}
 }
+
+/* V10: home subject tiles and daily phrase are moved into the lower menu area. */
+.app-shell.on-home .home-screen{
+  display:grid!important;
+  grid-template-rows:minmax(105px,18vh) auto minmax(0,1fr)!important;
+  gap:clamp(6px,1vh,10px)!important;
+  overflow:hidden!important;
+}
+.app-shell.on-home .home-hero{height:100%!important;min-height:0!important;}
+.app-shell.on-home .home-bottom{
+  min-height:0!important;
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  grid-template-rows:auto auto minmax(0,1fr)!important;
+  gap:6px!important;
+}
+.app-shell.on-home .home-bottom .subjects{
+  display:grid!important;
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:8px!important;
+  margin:0!important;
+}
+.app-shell.on-home .home-bottom .subject{
+  min-height:clamp(62px,9vh,88px)!important;
+  padding:5px!important;
+}
+.app-shell.on-home .home-bottom .subject-icon{font-size:clamp(23px,2.5vw,34px)!important;}
+.app-shell.on-home .home-bottom .subject b{font-size:clamp(15px,1.5vw,20px)!important;}
+.app-shell.on-home .home-bottom .subject small{font-size:9px!important;}
+.app-shell.on-home .home-bottom .message{min-height:48px!important;margin:0!important;padding:4px 10px!important;}
+.app-shell.on-home .home-bottom .message img{width:38px!important;height:38px!important;}
+.app-shell.on-home .home-tools{
+  min-height:0!important;
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  grid-template-rows:repeat(2,60px)!important;
+  gap:5px!important;
+  align-content:end!important;
+  margin:0!important;
+}
+.app-shell.on-home .home-tools .tool-button{height:60px!important;min-height:60px!important;max-height:60px!important;padding:4px 6px!important;font-size:clamp(11px,1vw,14px)!important;}
+@media(max-width:760px){
+ .app-shell.on-home .home-screen{height:100%!important;min-height:0!important;display:grid!important;grid-template-rows:minmax(95px,17vh) auto minmax(0,1fr)!important;gap:5px!important;overflow:hidden!important;}
+ .app-shell.on-home .home-bottom{display:grid!important;grid-template-rows:auto auto minmax(0,1fr)!important;gap:5px!important;}
+ .app-shell.on-home .home-bottom .subjects{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:5px!important;}
+ .app-shell.on-home .home-bottom .subject{min-height:clamp(48px,7vh,62px)!important;grid-template-columns:auto 1fr auto;grid-template-rows:1fr!important;justify-items:start!important;gap:7px;padding:5px 9px!important;}
+ .app-shell.on-home .home-bottom .subject-icon{font-size:24px!important;min-width:28px!important;min-height:0!important;}
+ .app-shell.on-home .home-bottom .subject b{font-size:15px!important;}
+ .app-shell.on-home .home-bottom .subject small{display:none!important;}
+ .app-shell.on-home .home-bottom .subject i{right:8px!important;font-size:19px!important;}
+ .app-shell.on-home .home-bottom .message{min-height:42px!important;}
+ .app-shell.on-home .home-bottom .message img{width:32px!important;height:32px!important;}
+ .app-shell.on-home .home-tools{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:repeat(3,60px)!important;gap:4px!important;}
+ .app-shell.on-home .home-tools .tool-button{height:60px!important;min-height:60px!important;max-height:60px!important;font-size:12px!important;}
+}
+.mode-choice,.unit-choice{position:relative!important;}
+.mode-bone-badge{position:absolute;left:8px;top:8px;width:25px;height:25px;object-fit:contain;z-index:2;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35));}
+.mode-choice.has-bone-available{padding-left:40px!important;}

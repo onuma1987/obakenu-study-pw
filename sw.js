@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-kokugo1-10-v9';
+const CACHE='obakenu-study-pwa-kokugo1-10-v10';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=kokugo1-10-v9',
- './app.js?v=kokugo1-10-v9',
- './content/catalog.json?v=kokugo1-10-v9',
+ './styles.css?v=kokugo1-10-v10',
+ './app.js?v=kokugo1-10-v10',
+ './content/catalog.json?v=kokugo1-10-v10',
  './assets/bone-original.png',
  './assets/opening.mp4',
  './assets/opening-poster.webp',
