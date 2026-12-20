@@ -980,3 +980,8 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
  .app-shell.on-home .home-quote{min-height:40px!important;}
  .app-shell.on-home .home-quote img{width:28px!important;height:28px!important;}
 }
+
+
+/* V13: slightly enlarge only the labels in the six home tool buttons. */
+.app-shell.on-home .home-tools .tool-button{font-size:clamp(13px,1.25vw,17px)!important;}
+@media(max-width:760px){.app-shell.on-home .home-tools .tool-button{font-size:clamp(11px,2.2vw,14px)!important;}}
