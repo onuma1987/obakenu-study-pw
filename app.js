@@ -161,6 +161,26 @@ async function awardMilestoneBone(type,id,label,amount){
  const rewardKey=`${type}:${id}`;if(ledger.entries.some(e=>e.rewardKey===rewardKey))return false;
  ledger.balance=(ledger.balance||0)+amount;ledger.entries.push({type,amount,rewardKey,label,date:new Date().toISOString(),dateKey:localDateKey(),reason:label});await put('settings',ledger);return true;
 }
+// 同じ単元の完了ボーナスは3時間に1回まで。単元ごとに独立して判定する。
+async function awardUnitCompletionBone(unitId,label,amount,subjectName=subject){
+ const ledger=await getBoneLedger();
+ ledger.entries=ledger.entries||[];
+ ledger.unitCooldowns=ledger.unitCooldowns||{};
+ const unitKey=String(unitId||'default');
+ const key=`${subjectName}:${unitKey}`;
+ const now=Date.now(),last=Number(ledger.unitCooldowns[key]||0);
+ const cooldownMs=3*60*60*1000;
+ if(last&&now-last<cooldownMs)return false;
+ ledger.unitCooldowns[key]=now;
+ ledger.balance=(ledger.balance||0)+amount;
+ ledger.entries.push({
+  type:'unit-completion',amount,unitId:unitKey,subject:subjectName,label,
+  date:new Date(now).toISOString(),dateKey:localDateKey(),
+  reason:`${label}（3時間ごとに獲得可能）`
+ });
+ await put('settings',ledger);
+ return true;
+}
 function gaussComment(score,tease80=false){
  const lines=score===100?[
   '全問正解！すばらしい集中力だね。ガウスもとても誇らしいよ！',
@@ -192,6 +212,7 @@ async function bonePage(){
 <li>学習モード「ランダム」を最後まで完了：🦴 1個</li>
 <li>学習モード「間違えた問題」を最後まで完了：🦴 1個</li>
 <li>学習モード「理解度確認」を最後まで完了：🦴 2個</li>
+<li>各単元の学習完了ボーナスは、同じ単元につき1回獲得できます。獲得後3時間で再び獲得可能になります。</li>
 <li>月曜日から日曜日まで、ログインした日に骨1個を獲得（1日1回）。</li>
 <li>7日間連続でスタンプを獲得すると、追加で骨3個を獲得。</li>
 <li>週間スタンプは毎週リセットされます。累計骨本数と獲得履歴は残ります。</li>
@@ -253,8 +274,12 @@ async function updateQuestionStat(q,correct,hints){
 async function finish(){
  const sessionReward = mode==='check' ? 2 : 1;
  const sessionLabel = mode==='all' ? '最初から' : mode==='random' ? 'ランダム' : mode==='wrong' ? '間違えた問題' : '理解度確認';
- await awardMilestoneBone('mode-completion',String(startedAt),`${sessionLabel} 完了`,sessionReward);
- sessionBonusLabels.push(`学習モード完了 +${sessionReward}本`);
+ const completedUnit=activeQuestions[0]||{};
+ const completedUnitId=completedUnit.unitId||`${completedUnit.subject||subject}:${completedUnit.unitName||'default'}`;
+ const completedUnitName=completedUnit.unitName||'選択単元';
+ const unitRewarded=await awardUnitCompletionBone(completedUnitId,`${completedUnitName}／${sessionLabel} 完了`,sessionReward,subject);
+ if(unitRewarded)sessionBonusLabels.push(`単元学習完了 +${sessionReward}本`);
+
  const correct=answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length,score=Math.round(correct/activeQuestions.length*100),duration=Math.max(1,Math.round((Date.now()-startedAt)/1000));
  const details=activeQuestions.map((q,i)=>({id:q.id,question:q.question||q.q,selected:answerLabel(q,answers[i]),correct:q.type==='text'?(q.answer||''):answerLabel(q,correctIds(q)),isCorrect:isCorrect(q,answers[i])}));
  const now=new Date();const record={boneEarned:sessionReward,subject,unitId:activeQuestions[0]?.unitId||'default',unitName:activeQuestions[0]?.unitName||'教材未設定',mode,correct,total:activeQuestions.length,score,duration,hintUsedCount:sessionHintsUsed?1:0,details,date:now.toISOString(),dateKey:[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-')};
@@ -262,13 +287,13 @@ async function finish(){
  const finalLedgerForAdvice=await getBoneLedger();
  const tease80=(Number(sessionBoneStart||0)<80 && Number(finalLedgerForAdvice.balance||0)>=80 && Number(finalLedgerForAdvice.balance||0)<100);
  const showResult=()=>{
- root.innerHTML=`<section class="panel result-panel"><span class="eyebrow">STUDY RESULT</span><div class="bilingual-heading"><h1>学習結果</h1><span>STUDY RESULT</span></div><p class="muted">${subject}　${modeLabel(mode)}</p><div class="score-main"><strong>${score}</strong><span>点</span></div><div class="result-grid"><div class="stat"><strong>${correct}</strong>正解</div><div class="stat"><strong>${activeQuestions.length-correct}</strong>不正解</div><div class="stat"><strong>${activeQuestions.length}</strong>出題数</div></div><div class="result-grid"><div class="stat"><strong>${mastered}</strong>習得済み</div><div class="stat"><strong>${wrong}</strong>復習必要</div><div class="stat"><strong>${Math.floor(duration/60)}:${String(duration%60).padStart(2,'0')}</strong>学習時間</div></div><div class="gauss-advice"><div class="gauss-avatar" aria-hidden="true">🐾</div><div><b>ガウスからのアドバイス</b><p>${gaussComment(score,tease80)}</p></div></div>${sessionBonusLabels.length?`<div class="milestone-notice">🎉 ${sessionBonusLabels.map(esc).join("／")}</div>`:""}<p class="saved">✓ 学習記録を保存しました</p><div class="actions"><button class="secondary" id="tohome">ホームへ戻る</button><button class="secondary" id="wrongAgain">間違えた問題を復習</button><button class="primary" id="again">もう一度挑戦</button></div></section>`;
+ root.innerHTML=`<section class="panel result-panel scroll-page"><span class="eyebrow">STUDY RESULT</span><div class="bilingual-heading"><h1>学習結果</h1><span>STUDY RESULT</span></div><p class="muted">${subject}　${modeLabel(mode)}</p><div class="score-main"><strong>${score}</strong><span>点</span></div><div class="result-grid"><div class="stat"><strong>${correct}</strong>正解</div><div class="stat"><strong>${activeQuestions.length-correct}</strong>不正解</div><div class="stat"><strong>${activeQuestions.length}</strong>出題数</div></div><div class="result-grid"><div class="stat"><strong>${mastered}</strong>習得済み</div><div class="stat"><strong>${wrong}</strong>復習必要</div><div class="stat"><strong>${Math.floor(duration/60)}:${String(duration%60).padStart(2,'0')}</strong>学習時間</div></div><div class="gauss-advice"><div class="gauss-avatar" aria-hidden="true">🐾</div><div><b>ガウスからのアドバイス</b><p>${gaussComment(score,tease80)}</p></div></div>${sessionBonusLabels.length?`<div class="milestone-notice">🎉 ${sessionBonusLabels.map(esc).join("／")}</div>`:""}<p class="saved">✓ 学習記録を保存しました</p><div class="actions"><button class="secondary" id="tohome">ホームへ戻る</button><button class="secondary" id="wrongAgain">間違えた問題を復習</button><button class="primary" id="again">もう一度挑戦</button></div></section>`;
  document.getElementById('tohome').onclick=home;document.getElementById('again').onclick=()=>begin('all');document.getElementById('wrongAgain').onclick=()=>begin('wrong');
 };
 const finalLedger=await getBoneLedger();
 const milestone=Math.floor((finalLedger.balance||0)/100)*100;
 if(milestone>0 && milestone>Math.floor((sessionBoneStart||0)/100)*100){
- root.innerHTML=`<section class="panel achievement-panel"><div class="achievement-art"><img src="assets/bone-100-achievement.png" alt="骨の累計達成"><div class="achievement-headline">骨の数が ${milestone} 個に到達！</div><div class="achievement-medal">${milestone}<small>達成</small></div></div><p class="achievement-message">お父さん、お母さんにご褒美をもらおう！</p><div class="actions"><button class="primary" id="showLearningResult">学習結果</button></div></section>`;
+ root.innerHTML=`<section class="panel achievement-panel scroll-page"><div class="achievement-art"><img src="assets/bone-100-achievement.png" alt="骨の累計達成"><div class="achievement-headline">骨の数が ${milestone} 個に到達！</div><div class="achievement-medal">${milestone}<small>達成</small></div></div><p class="achievement-message">お父さん、お母さんにご褒美をもらおう！</p><div class="actions"><button class="primary" id="showLearningResult">学習結果</button></div></section>`;
  document.getElementById('showLearningResult').onclick=showResult;
 }else{showResult();}
 }

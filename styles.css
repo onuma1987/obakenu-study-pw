@@ -756,3 +756,50 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
   }
   .app-shell.on-home .home-tools .tool-button img{width:17px!important;height:17px!important}
 }
+
+
+/* V8: result and achievement screens must scroll internally so the home action remains reachable. */
+.panel.result-panel.scroll-page,
+.panel.achievement-panel.scroll-page{
+  height:auto!important;
+  min-height:100%!important;
+  max-height:none!important;
+  overflow-x:hidden!important;
+  overflow-y:auto!important;
+  justify-content:flex-start!important;
+  -webkit-overflow-scrolling:touch!important;
+  overscroll-behavior-y:contain;
+  padding-bottom:max(24px,env(safe-area-inset-bottom))!important;
+}
+.panel.result-panel.scroll-page > *,
+.panel.achievement-panel.scroll-page > *{
+  flex:0 0 auto!important;
+}
+
+/* V8: compact six home navigation frames and anchor the group to the bottom. */
+.app-shell.on-home .home-tools{
+  align-content:end!important;
+  align-items:end!important;
+  margin-top:auto!important;
+  margin-bottom:0!important;
+  gap:0!important;
+  grid-template-rows:repeat(2,42px)!important;
+}
+.app-shell.on-home .home-tools .tool-button{
+  height:42px!important;
+  min-height:42px!important;
+  max-height:42px!important;
+  padding:4px 10px!important;
+  box-sizing:border-box!important;
+}
+@media(max-width:760px){
+  .app-shell.on-home .home-tools{
+    grid-template-rows:repeat(3,42px)!important;
+  }
+  .app-shell.on-home .home-tools .tool-button{
+    height:42px!important;
+    min-height:42px!important;
+    max-height:42px!important;
+    padding:4px 7px!important;
+  }
+}
