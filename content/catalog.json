@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "kokugo-1-5-v1",
+  "contentVersion": "kokugo-1-10-v6",
   "subjects": [
     {
       "id": "science",
@@ -9339,6 +9339,2151 @@
           ],
           "sourcePages": [],
           "sourceNote": "教材写真：第5回総合・練習問題。選択肢は指定方針に沿って新規作成"
+        },
+        {
+          "id": "kokugo-6",
+          "name": "第6回 和語・漢字の使い分け",
+          "lessonNumber": 6,
+          "sourceStatus": "official",
+          "source": "ユーザー提供の国語第6回問題画像・漢字と言葉解答PDF（該当ページ）",
+          "questions": [
+            {
+              "id": "kok6-q1",
+              "type": "choice",
+              "question": "「蔵書」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "図書館や個人が所蔵している本"
+                },
+                {
+                  "id": "B",
+                  "text": "食品などを低温で保存する電気器具"
+                },
+                {
+                  "id": "C",
+                  "text": "文章の内容上のまとまり"
+                },
+                {
+                  "id": "D",
+                  "text": "物事の本質を深く調べ、明らかにすること"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "図書館や個人が所蔵している本",
+              "hints": [
+                "「蔵書」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「蔵書」は、図書館や個人が所蔵している本という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok6-q2",
+              "type": "choice",
+              "question": "「冷蔵庫」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "生まれた日"
+                },
+                {
+                  "id": "B",
+                  "text": "荷物を届け先まで配達するサービス"
+                },
+                {
+                  "id": "C",
+                  "text": "相手をすぐれた人として敬うこと"
+                },
+                {
+                  "id": "D",
+                  "text": "食品などを低温で保存する電気器具"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "食品などを低温で保存する電気器具",
+              "hints": [
+                "「冷蔵庫」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「冷蔵庫」は、食品などを低温で保存する電気器具という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok6-q3",
+              "type": "choice",
+              "question": "「貯蔵」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "そのまま存在し続けること"
+                },
+                {
+                  "id": "B",
+                  "text": "食品などを低温で保存する電気器具"
+                },
+                {
+                  "id": "C",
+                  "text": "物をたくわえておくこと"
+                },
+                {
+                  "id": "D",
+                  "text": "その場から後ろへ下がる"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "物をたくわえておくこと",
+              "hints": [
+                "「貯蔵」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「貯蔵」は、物をたくわえておくことという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok6-q4",
+              "type": "choice",
+              "question": "「段落」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "物事の本質を深く調べ、明らかにすること"
+                },
+                {
+                  "id": "B",
+                  "text": "文章の内容上のまとまり"
+                },
+                {
+                  "id": "C",
+                  "text": "図書館や個人が所蔵している本"
+                },
+                {
+                  "id": "D",
+                  "text": "物をたくわえておくこと"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "文章の内容上のまとまり",
+              "hints": [
+                "「段落」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「段落」は、文章の内容上のまとまりという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok6-q5",
+              "type": "choice",
+              "question": "「誕生日」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "生まれた日"
+                },
+                {
+                  "id": "B",
+                  "text": "文章の内容上のまとまり"
+                },
+                {
+                  "id": "C",
+                  "text": "荷物を届け先まで配達するサービス"
+                },
+                {
+                  "id": "D",
+                  "text": "相手をすぐれた人として敬うこと"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "生まれた日",
+              "hints": [
+                "「誕生日」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「誕生日」は、生まれた日という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok6-q6",
+              "type": "choice",
+              "question": "「探究」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "その場から後ろへ下がる"
+                },
+                {
+                  "id": "B",
+                  "text": "そのまま存在し続けること"
+                },
+                {
+                  "id": "C",
+                  "text": "食品などを低温で保存する電気器具"
+                },
+                {
+                  "id": "D",
+                  "text": "物事の本質を深く調べ、明らかにすること"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "物事の本質を深く調べ、明らかにすること",
+              "hints": [
+                "「探究」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「探究」は、物事の本質を深く調べ、明らかにすることという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok6-q7",
+              "type": "choice",
+              "question": "「宅配便」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "物をたくわえておくこと"
+                },
+                {
+                  "id": "B",
+                  "text": "生まれた日"
+                },
+                {
+                  "id": "C",
+                  "text": "荷物を届け先まで配達するサービス"
+                },
+                {
+                  "id": "D",
+                  "text": "図書館や個人が所蔵している本"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "荷物を届け先まで配達するサービス",
+              "hints": [
+                "「宅配便」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「宅配便」は、荷物を届け先まで配達するサービスという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok6-q8",
+              "type": "choice",
+              "question": "「退く」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "相手をすぐれた人として敬うこと"
+                },
+                {
+                  "id": "B",
+                  "text": "その場から後ろへ下がる"
+                },
+                {
+                  "id": "C",
+                  "text": "文章の内容上のまとまり"
+                },
+                {
+                  "id": "D",
+                  "text": "物事の本質を深く調べ、明らかにすること"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "その場から後ろへ下がる",
+              "hints": [
+                "「退く」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「退く」は、その場から後ろへ下がるという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok6-q9",
+              "type": "choice",
+              "question": "「尊敬」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "相手をすぐれた人として敬うこと"
+                },
+                {
+                  "id": "B",
+                  "text": "荷物を届け先まで配達するサービス"
+                },
+                {
+                  "id": "C",
+                  "text": "そのまま存在し続けること"
+                },
+                {
+                  "id": "D",
+                  "text": "食品などを低温で保存する電気器具"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "相手をすぐれた人として敬うこと",
+              "hints": [
+                "「尊敬」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「尊敬」は、相手をすぐれた人として敬うことという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok6-q10",
+              "type": "choice",
+              "question": "「存続」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "図書館や個人が所蔵している本"
+                },
+                {
+                  "id": "B",
+                  "text": "物をたくわえておくこと"
+                },
+                {
+                  "id": "C",
+                  "text": "生まれた日"
+                },
+                {
+                  "id": "D",
+                  "text": "そのまま存在し続けること"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "そのまま存在し続けること",
+              "hints": [
+                "「存続」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「存続」は、そのまま存在し続けることという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "kokugo-7",
+          "name": "第7回 漢字の読みと意味",
+          "lessonNumber": 7,
+          "sourceStatus": "official",
+          "source": "ユーザー提供の国語第7回問題画像・漢字と言葉解答PDF（該当ページ）",
+          "questions": [
+            {
+              "id": "kok7-q1",
+              "type": "choice",
+              "question": "「暖める」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "冷たさをなくして温かくする"
+                },
+                {
+                  "id": "B",
+                  "text": "気候や気温が比較的暖かいこと"
+                },
+                {
+                  "id": "C",
+                  "text": "世間によく名が知られていること"
+                },
+                {
+                  "id": "D",
+                  "text": "行政機関の名称に使う語"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "冷たさをなくして温かくする",
+              "hints": [
+                "「暖める」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「暖める」は、冷たさをなくして温かくするという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok7-q2",
+              "type": "choice",
+              "question": "「温暖」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "「もらう」「食べる・飲む」の謙譲語"
+                },
+                {
+                  "id": "B",
+                  "text": "山などのいちばん高い所"
+                },
+                {
+                  "id": "C",
+                  "text": "まじめで、言われたことをよく守ること"
+                },
+                {
+                  "id": "D",
+                  "text": "気候や気温が比較的暖かいこと"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "気候や気温が比較的暖かいこと",
+              "hints": [
+                "「温暖」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「温暖」は、気候や気温が比較的暖かいことという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok7-q3",
+              "type": "choice",
+              "question": "「価値」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "物事を行うのにちょうどよい時機"
+                },
+                {
+                  "id": "B",
+                  "text": "気候や気温が比較的暖かいこと"
+                },
+                {
+                  "id": "C",
+                  "text": "物事がどれほど役立つか、値打ち"
+                },
+                {
+                  "id": "D",
+                  "text": "消化管の一部"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "物事がどれほど役立つか、値打ち",
+              "hints": [
+                "「価値」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「価値」は、物事がどれほど役立つか、値打ちという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok7-q4",
+              "type": "choice",
+              "question": "「著名」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "行政機関の名称に使う語"
+                },
+                {
+                  "id": "B",
+                  "text": "世間によく名が知られていること"
+                },
+                {
+                  "id": "C",
+                  "text": "冷たさをなくして温かくする"
+                },
+                {
+                  "id": "D",
+                  "text": "物事がどれほど役立つか、値打ち"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "世間によく名が知られていること",
+              "hints": [
+                "「著名」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「著名」は、世間によく名が知られていることという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok7-q5",
+              "type": "choice",
+              "question": "「頂く」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "「もらう」「食べる・飲む」の謙譲語"
+                },
+                {
+                  "id": "B",
+                  "text": "世間によく名が知られていること"
+                },
+                {
+                  "id": "C",
+                  "text": "山などのいちばん高い所"
+                },
+                {
+                  "id": "D",
+                  "text": "まじめで、言われたことをよく守ること"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "「もらう」「食べる・飲む」の謙譲語",
+              "hints": [
+                "「頂く」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「頂く」は、「もらう」「食べる・飲む」の謙譲語という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok7-q6",
+              "type": "choice",
+              "question": "「庁」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "消化管の一部"
+                },
+                {
+                  "id": "B",
+                  "text": "物事を行うのにちょうどよい時機"
+                },
+                {
+                  "id": "C",
+                  "text": "気候や気温が比較的暖かいこと"
+                },
+                {
+                  "id": "D",
+                  "text": "行政機関の名称に使う語"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "行政機関の名称に使う語",
+              "hints": [
+                "「庁」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「庁」は、行政機関の名称に使う語という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok7-q7",
+              "type": "choice",
+              "question": "「頂上」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "物事がどれほど役立つか、値打ち"
+                },
+                {
+                  "id": "B",
+                  "text": "「もらう」「食べる・飲む」の謙譲語"
+                },
+                {
+                  "id": "C",
+                  "text": "山などのいちばん高い所"
+                },
+                {
+                  "id": "D",
+                  "text": "冷たさをなくして温かくする"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "山などのいちばん高い所",
+              "hints": [
+                "「頂上」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「頂上」は、山などのいちばん高い所という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok7-q8",
+              "type": "choice",
+              "question": "「腸」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "まじめで、言われたことをよく守ること"
+                },
+                {
+                  "id": "B",
+                  "text": "消化管の一部"
+                },
+                {
+                  "id": "C",
+                  "text": "世間によく名が知られていること"
+                },
+                {
+                  "id": "D",
+                  "text": "行政機関の名称に使う語"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "消化管の一部",
+              "hints": [
+                "「腸」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「腸」は、消化管の一部という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok7-q9",
+              "type": "choice",
+              "question": "「忠実」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "まじめで、言われたことをよく守ること"
+                },
+                {
+                  "id": "B",
+                  "text": "山などのいちばん高い所"
+                },
+                {
+                  "id": "C",
+                  "text": "物事を行うのにちょうどよい時機"
+                },
+                {
+                  "id": "D",
+                  "text": "気候や気温が比較的暖かいこと"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "まじめで、言われたことをよく守ること",
+              "hints": [
+                "「忠実」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「忠実」は、まじめで、言われたことをよく守ることという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok7-q10",
+              "type": "choice",
+              "question": "「潮時」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "冷たさをなくして温かくする"
+                },
+                {
+                  "id": "B",
+                  "text": "物事がどれほど役立つか、値打ち"
+                },
+                {
+                  "id": "C",
+                  "text": "「もらう」「食べる・飲む」の謙譲語"
+                },
+                {
+                  "id": "D",
+                  "text": "物事を行うのにちょうどよい時機"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "物事を行うのにちょうどよい時機",
+              "hints": [
+                "「潮時」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「潮時」は、物事を行うのにちょうどよい時機という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "kokugo-8",
+          "name": "第8回 同音異義語・同訓異字",
+          "lessonNumber": 8,
+          "sourceStatus": "official",
+          "source": "ユーザー提供の国語第8回問題画像・漢字と言葉解答PDF（該当ページ）",
+          "questions": [
+            {
+              "id": "kok8-q1",
+              "type": "choice",
+              "question": "「頭痛」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "頭が痛むこと"
+                },
+                {
+                  "id": "B",
+                  "text": "身にしみて強く感じること"
+                },
+                {
+                  "id": "C",
+                  "text": "長い間、敵として争っている相手"
+                },
+                {
+                  "id": "D",
+                  "text": "一人の作者が作品を発表する展覧会"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "頭が痛むこと",
+              "hints": [
+                "「頭痛」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「頭痛」は、頭が痛むことという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok8-q2",
+              "type": "choice",
+              "question": "「痛感」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "遠くまで見渡すこと、将来の見通し"
+                },
+                {
+                  "id": "B",
+                  "text": "敵を攻めてうち負かす"
+                },
+                {
+                  "id": "C",
+                  "text": "食品などに含まれる糖の成分"
+                },
+                {
+                  "id": "D",
+                  "text": "身にしみて強く感じること"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "身にしみて強く感じること",
+              "hints": [
+                "「痛感」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「痛感」は、身にしみて強く感じることという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok8-q3",
+              "type": "choice",
+              "question": "「敵国」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "事実や存在を確かだと判断する"
+                },
+                {
+                  "id": "B",
+                  "text": "身にしみて強く感じること"
+                },
+                {
+                  "id": "C",
+                  "text": "敵対している国"
+                },
+                {
+                  "id": "D",
+                  "text": "簡単にはできない、理解しにくい"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "敵対している国",
+              "hints": [
+                "「敵国」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「敵国」は、敵対している国という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok8-q4",
+              "type": "choice",
+              "question": "「宿敵」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "一人の作者が作品を発表する展覧会"
+                },
+                {
+                  "id": "B",
+                  "text": "長い間、敵として争っている相手"
+                },
+                {
+                  "id": "C",
+                  "text": "頭が痛むこと"
+                },
+                {
+                  "id": "D",
+                  "text": "敵対している国"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "長い間、敵として争っている相手",
+              "hints": [
+                "「宿敵」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「宿敵」は、長い間、敵として争っている相手という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok8-q5",
+              "type": "choice",
+              "question": "「展望」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "遠くまで見渡すこと、将来の見通し"
+                },
+                {
+                  "id": "B",
+                  "text": "長い間、敵として争っている相手"
+                },
+                {
+                  "id": "C",
+                  "text": "敵を攻めてうち負かす"
+                },
+                {
+                  "id": "D",
+                  "text": "食品などに含まれる糖の成分"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "遠くまで見渡すこと、将来の見通し",
+              "hints": [
+                "「展望」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「展望」は、遠くまで見渡すこと、将来の見通しという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok8-q6",
+              "type": "choice",
+              "question": "「個展」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "簡単にはできない、理解しにくい"
+                },
+                {
+                  "id": "B",
+                  "text": "事実や存在を確かだと判断する"
+                },
+                {
+                  "id": "C",
+                  "text": "身にしみて強く感じること"
+                },
+                {
+                  "id": "D",
+                  "text": "一人の作者が作品を発表する展覧会"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "一人の作者が作品を発表する展覧会",
+              "hints": [
+                "「個展」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「個展」は、一人の作者が作品を発表する展覧会という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok8-q7",
+              "type": "choice",
+              "question": "「討つ」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "敵対している国"
+                },
+                {
+                  "id": "B",
+                  "text": "遠くまで見渡すこと、将来の見通し"
+                },
+                {
+                  "id": "C",
+                  "text": "敵を攻めてうち負かす"
+                },
+                {
+                  "id": "D",
+                  "text": "頭が痛むこと"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "敵を攻めてうち負かす",
+              "hints": [
+                "「討つ」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「討つ」は、敵を攻めてうち負かすという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok8-q8",
+              "type": "choice",
+              "question": "「難しい」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "食品などに含まれる糖の成分"
+                },
+                {
+                  "id": "B",
+                  "text": "簡単にはできない、理解しにくい"
+                },
+                {
+                  "id": "C",
+                  "text": "長い間、敵として争っている相手"
+                },
+                {
+                  "id": "D",
+                  "text": "一人の作者が作品を発表する展覧会"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "簡単にはできない、理解しにくい",
+              "hints": [
+                "「難しい」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「難しい」は、簡単にはできない、理解しにくいという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok8-q9",
+              "type": "choice",
+              "question": "「糖分」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "食品などに含まれる糖の成分"
+                },
+                {
+                  "id": "B",
+                  "text": "敵を攻めてうち負かす"
+                },
+                {
+                  "id": "C",
+                  "text": "事実や存在を確かだと判断する"
+                },
+                {
+                  "id": "D",
+                  "text": "身にしみて強く感じること"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "食品などに含まれる糖の成分",
+              "hints": [
+                "「糖分」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「糖分」は、食品などに含まれる糖の成分という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok8-q10",
+              "type": "choice",
+              "question": "「認める」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "頭が痛むこと"
+                },
+                {
+                  "id": "B",
+                  "text": "敵対している国"
+                },
+                {
+                  "id": "C",
+                  "text": "遠くまで見渡すこと、将来の見通し"
+                },
+                {
+                  "id": "D",
+                  "text": "事実や存在を確かだと判断する"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "事実や存在を確かだと判断する",
+              "hints": [
+                "「認める」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「認める」は、事実や存在を確かだと判断するという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "kokugo-9",
+          "name": "第9回 漢字の読みと語句",
+          "lessonNumber": 9,
+          "sourceStatus": "official",
+          "source": "ユーザー提供の国語第9回問題画像・漢字と言葉解答PDF（該当ページ）",
+          "questions": [
+            {
+              "id": "kok9-q1",
+              "type": "choice",
+              "question": "「納税」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "税金を納めること"
+                },
+                {
+                  "id": "B",
+                  "text": "金銭や品物などを渡す・収める"
+                },
+                {
+                  "id": "C",
+                  "text": "考えたり体の働きを調整したりする器官"
+                },
+                {
+                  "id": "D",
+                  "text": "同じ宗教の中で分かれた流派"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "税金を納めること",
+              "hints": [
+                "「納税」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「納税」は、税金を納めることという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok9-q2",
+              "type": "choice",
+              "question": "「納める」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "もとのものから分かれて生じること"
+                },
+                {
+                  "id": "B",
+                  "text": "背中にのせて負う"
+                },
+                {
+                  "id": "C",
+                  "text": "秋の終わりごろ"
+                },
+                {
+                  "id": "D",
+                  "text": "金銭や品物などを渡す・収める"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "金銭や品物などを渡す・収める",
+              "hints": [
+                "「納める」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「納める」は、金銭や品物などを渡す・収めるという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok9-q3",
+              "type": "choice",
+              "question": "「大脳」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "そうではないと打ち消すこと"
+                },
+                {
+                  "id": "B",
+                  "text": "金銭や品物などを渡す・収める"
+                },
+                {
+                  "id": "C",
+                  "text": "脳の大部分を占める器官"
+                },
+                {
+                  "id": "D",
+                  "text": "うしろの方"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "脳の大部分を占める器官",
+              "hints": [
+                "「大脳」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「大脳」は、脳の大部分を占める器官という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok9-q4",
+              "type": "choice",
+              "question": "「脳」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "同じ宗教の中で分かれた流派"
+                },
+                {
+                  "id": "B",
+                  "text": "考えたり体の働きを調整したりする器官"
+                },
+                {
+                  "id": "C",
+                  "text": "税金を納めること"
+                },
+                {
+                  "id": "D",
+                  "text": "脳の大部分を占める器官"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "考えたり体の働きを調整したりする器官",
+              "hints": [
+                "「脳」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「脳」は、考えたり体の働きを調整したりする器官という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok9-q5",
+              "type": "choice",
+              "question": "「派生」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "もとのものから分かれて生じること"
+                },
+                {
+                  "id": "B",
+                  "text": "考えたり体の働きを調整したりする器官"
+                },
+                {
+                  "id": "C",
+                  "text": "背中にのせて負う"
+                },
+                {
+                  "id": "D",
+                  "text": "秋の終わりごろ"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "もとのものから分かれて生じること",
+              "hints": [
+                "「派生」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「派生」は、もとのものから分かれて生じることという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok9-q6",
+              "type": "choice",
+              "question": "「宗派」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "うしろの方"
+                },
+                {
+                  "id": "B",
+                  "text": "そうではないと打ち消すこと"
+                },
+                {
+                  "id": "C",
+                  "text": "金銭や品物などを渡す・収める"
+                },
+                {
+                  "id": "D",
+                  "text": "同じ宗教の中で分かれた流派"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "同じ宗教の中で分かれた流派",
+              "hints": [
+                "「宗派」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「宗派」は、同じ宗教の中で分かれた流派という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok9-q7",
+              "type": "choice",
+              "question": "「背負う」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "脳の大部分を占める器官"
+                },
+                {
+                  "id": "B",
+                  "text": "もとのものから分かれて生じること"
+                },
+                {
+                  "id": "C",
+                  "text": "背中にのせて負う"
+                },
+                {
+                  "id": "D",
+                  "text": "税金を納めること"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "背中にのせて負う",
+              "hints": [
+                "「背負う」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「背負う」は、背中にのせて負うという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok9-q8",
+              "type": "choice",
+              "question": "「背後」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "秋の終わりごろ"
+                },
+                {
+                  "id": "B",
+                  "text": "うしろの方"
+                },
+                {
+                  "id": "C",
+                  "text": "考えたり体の働きを調整したりする器官"
+                },
+                {
+                  "id": "D",
+                  "text": "同じ宗教の中で分かれた流派"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "うしろの方",
+              "hints": [
+                "「背後」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「背後」は、うしろの方という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok9-q9",
+              "type": "choice",
+              "question": "「晩秋」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "秋の終わりごろ"
+                },
+                {
+                  "id": "B",
+                  "text": "背中にのせて負う"
+                },
+                {
+                  "id": "C",
+                  "text": "そうではないと打ち消すこと"
+                },
+                {
+                  "id": "D",
+                  "text": "金銭や品物などを渡す・収める"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "秋の終わりごろ",
+              "hints": [
+                "「晩秋」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「晩秋」は、秋の終わりごろという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok9-q10",
+              "type": "choice",
+              "question": "「否定」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "税金を納めること"
+                },
+                {
+                  "id": "B",
+                  "text": "脳の大部分を占める器官"
+                },
+                {
+                  "id": "C",
+                  "text": "もとのものから分かれて生じること"
+                },
+                {
+                  "id": "D",
+                  "text": "そうではないと打ち消すこと"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "そうではないと打ち消すこと",
+              "hints": [
+                "「否定」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「否定」は、そうではないと打ち消すことという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "kokugo-10",
+          "name": "第10回 総合",
+          "lessonNumber": 10,
+          "sourceStatus": "official",
+          "source": "ユーザー提供の国語第10回問題画像・漢字と言葉解答PDF（該当ページ）",
+          "questions": [
+            {
+              "id": "kok10-q1",
+              "type": "choice",
+              "question": "「貯蔵」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "物をたくわえておくこと"
+                },
+                {
+                  "id": "B",
+                  "text": "その場から後ろへ下がる"
+                },
+                {
+                  "id": "C",
+                  "text": "長い間、敵として争っている相手"
+                },
+                {
+                  "id": "D",
+                  "text": "けが人や病人を救護するための班"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "物をたくわえておくこと",
+              "hints": [
+                "「貯蔵」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「貯蔵」は、物をたくわえておくことという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok10-q2",
+              "type": "choice",
+              "question": "「退く」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "税金を納めること"
+                },
+                {
+                  "id": "B",
+                  "text": "体内にある臓器"
+                },
+                {
+                  "id": "C",
+                  "text": "目的を達成するための方法"
+                },
+                {
+                  "id": "D",
+                  "text": "その場から後ろへ下がる"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "その場から後ろへ下がる",
+              "hints": [
+                "「退く」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「退く」は、その場から後ろへ下がるという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok10-q3",
+              "type": "choice",
+              "question": "「官庁」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "物事がより進んだ段階へ進むこと"
+                },
+                {
+                  "id": "B",
+                  "text": "その場から後ろへ下がる"
+                },
+                {
+                  "id": "C",
+                  "text": "国や地方公共団体の行政機関"
+                },
+                {
+                  "id": "D",
+                  "text": "責任や費用などを引き受けること"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "国や地方公共団体の行政機関",
+              "hints": [
+                "「官庁」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「官庁」は、国や地方公共団体の行政機関という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok10-q4",
+              "type": "choice",
+              "question": "「宿敵」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "けが人や病人を救護するための班"
+                },
+                {
+                  "id": "B",
+                  "text": "長い間、敵として争っている相手"
+                },
+                {
+                  "id": "C",
+                  "text": "物をたくわえておくこと"
+                },
+                {
+                  "id": "D",
+                  "text": "国や地方公共団体の行政機関"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "長い間、敵として争っている相手",
+              "hints": [
+                "「宿敵」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「宿敵」は、長い間、敵として争っている相手という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok10-q5",
+              "type": "choice",
+              "question": "「納税」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "税金を納めること"
+                },
+                {
+                  "id": "B",
+                  "text": "長い間、敵として争っている相手"
+                },
+                {
+                  "id": "C",
+                  "text": "体内にある臓器"
+                },
+                {
+                  "id": "D",
+                  "text": "目的を達成するための方法"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "税金を納めること",
+              "hints": [
+                "「納税」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「納税」は、税金を納めることという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok10-q6",
+              "type": "choice",
+              "question": "「救護班」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "責任や費用などを引き受けること"
+                },
+                {
+                  "id": "B",
+                  "text": "物事がより進んだ段階へ進むこと"
+                },
+                {
+                  "id": "C",
+                  "text": "その場から後ろへ下がる"
+                },
+                {
+                  "id": "D",
+                  "text": "けが人や病人を救護するための班"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "けが人や病人を救護するための班",
+              "hints": [
+                "「救護班」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「救護班」は、けが人や病人を救護するための班という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok10-q7",
+              "type": "choice",
+              "question": "「内臓」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "国や地方公共団体の行政機関"
+                },
+                {
+                  "id": "B",
+                  "text": "税金を納めること"
+                },
+                {
+                  "id": "C",
+                  "text": "体内にある臓器"
+                },
+                {
+                  "id": "D",
+                  "text": "物をたくわえておくこと"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "体内にある臓器",
+              "hints": [
+                "「内臓」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「内臓」は、体内にある臓器という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok10-q8",
+              "type": "choice",
+              "question": "「負担」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "目的を達成するための方法"
+                },
+                {
+                  "id": "B",
+                  "text": "責任や費用などを引き受けること"
+                },
+                {
+                  "id": "C",
+                  "text": "長い間、敵として争っている相手"
+                },
+                {
+                  "id": "D",
+                  "text": "けが人や病人を救護するための班"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "責任や費用などを引き受けること",
+              "hints": [
+                "「負担」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「負担」は、責任や費用などを引き受けることという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok10-q9",
+              "type": "choice",
+              "question": "「手段」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "目的を達成するための方法"
+                },
+                {
+                  "id": "B",
+                  "text": "体内にある臓器"
+                },
+                {
+                  "id": "C",
+                  "text": "物事がより進んだ段階へ進むこと"
+                },
+                {
+                  "id": "D",
+                  "text": "その場から後ろへ下がる"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "目的を達成するための方法",
+              "hints": [
+                "「手段」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「手段」は、目的を達成するための方法という意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "kok10-q10",
+              "type": "choice",
+              "question": "「発展」の意味として最も適切なものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "物をたくわえておくこと"
+                },
+                {
+                  "id": "B",
+                  "text": "国や地方公共団体の行政機関"
+                },
+                {
+                  "id": "C",
+                  "text": "税金を納めること"
+                },
+                {
+                  "id": "D",
+                  "text": "物事がより進んだ段階へ進むこと"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "物事がより進んだ段階へ進むこと",
+              "hints": [
+                "「発展」が使われる熟語や文脈を思い出しましょう。",
+                "漢字の意味と語全体の意味を分けて考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "「発展」は、物事がより進んだ段階へ進むことという意味です。",
+                "keyPoint": "漢字の意味・熟語",
+                "wrongReason": "似た語でも意味や使い方が異なります。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
         }
       ]
     }
