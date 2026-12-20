@@ -698,3 +698,61 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
     padding:10px 8px!important;
   }
 }
+
+
+/* V3: prevent bottom clipping on all non-question content pages.
+   The quiz layout is intentionally excluded; its fixed question viewport is unchanged. */
+.panel:not(.quiz-layout){
+  box-sizing:border-box!important;
+  height:auto!important;
+  min-height:100%!important;
+  max-height:none!important;
+  overflow-x:hidden!important;
+  overflow-y:auto!important;
+  overscroll-behavior-y:contain;
+  -webkit-overflow-scrolling:touch;
+  justify-content:flex-start!important;
+  padding-bottom:max(22px,env(safe-area-inset-bottom))!important;
+}
+.panel:not(.quiz-layout) > .actions{
+  flex:0 0 auto!important;
+  margin-top:18px!important;
+  padding-bottom:6px!important;
+}
+.panel.result-panel,.panel.achievement-panel{
+  align-items:center;
+}
+.panel.result-panel > *, .panel.achievement-panel > *{
+  flex-shrink:0;
+}
+@media(max-width:760px){
+  .panel:not(.quiz-layout){
+    border-radius:16px;
+    padding:18px 14px max(24px,env(safe-area-inset-bottom))!important;
+  }
+}
+
+
+/* Home menu hierarchy: secondary tools stay quieter and shorter than subject tiles. */
+.app-shell.on-home .home-tools .tool-button{
+  min-height:52px!important;
+  padding:7px 8px!important;
+  font-size:clamp(20px,2vw,27px)!important;
+  line-height:1.15!important;
+  border:1px solid rgba(235,215,170,.48)!important;
+  background:rgba(7,21,43,.035)!important;
+  box-shadow:none!important;
+  border-radius:10px!important;
+  opacity:.82;
+}
+.app-shell.on-home .home-tools .tool-button img{
+  width:18px!important;height:18px!important;
+}
+@media(max-width:760px){
+  .app-shell.on-home .home-tools .tool-button{
+    min-height:48px!important;
+    font-size:clamp(20px,2vw,27px)!important;
+    padding:6px 7px!important;
+  }
+  .app-shell.on-home .home-tools .tool-button img{width:17px!important;height:17px!important}
+}

@@ -367,13 +367,28 @@ async function parentPinPrompt(){
  document.getElementById('cancelParentPin').onclick=settingsPage;
 }
 async function parentPage(){
- root.innerHTML=`<section class="panel history-panel"><span class="eyebrow">PARENT CONTROL</span><div class="bilingual-heading"><h1>保護者メニュー</h1><span>PARENT MENU</span></div><div class="parent-menu"><button class="mode" id="parentGoals">🎯　学習目標設定</button><button class="mode" id="parentSettings">⚙　アプリ設定</button><button class="mode" id="parentRecords">▤　成績・学習記録</button><button class="mode" id="parentPdf">▧　成績表PDF出力</button><button class="mode" id="parentData">📚　教材データ確認</button></div><div class="actions"><button class="primary" id="parentBack">ホームへ戻る</button></div></section>`;
+ root.innerHTML=`<section class="panel history-panel"><span class="eyebrow">PARENT CONTROL</span><div class="bilingual-heading"><h1>保護者メニュー</h1><span>PARENT MENU</span></div><div class="parent-menu"><button class="mode" id="parentGoals">🎯　学習目標設定</button><button class="mode" id="parentBoneCount">🦴　骨本数の手動設定</button><button class="mode" id="parentRecords">▤　成績・学習記録</button><button class="mode" id="parentPdf">▧　成績表PDF出力</button><button class="mode" id="parentBackup">💾　学習データのバックアップ</button><button class="mode" id="parentData">📚　教材データ確認</button></div><div class="actions"><button class="primary" id="parentBack">ホームへ戻る</button></div></section>`;
  document.getElementById('parentGoals').onclick=goalsPage;
- document.getElementById('parentSettings').onclick=settingsPage;
+ document.getElementById('parentBoneCount').onclick=parentBoneCountPage;
  document.getElementById('parentRecords').onclick=reportPage;
  document.getElementById('parentPdf').onclick=()=>reportPage(true);
+ document.getElementById('parentBackup').onclick=backupPage;
  document.getElementById('parentData').onclick=()=>alert('現在の教材はcontent/catalog.jsonに登録されています。教材管理画面は後続バージョンで追加します。');
  document.getElementById('parentBack').onclick=home;
+}
+
+async function parentBoneCountPage(){
+ const ledger=await getBoneLedger();
+ root.innerHTML=`<section class="panel history-panel scroll-page"><span class="eyebrow">BONE BALANCE</span><div class="bilingual-heading"><h1>骨本数の手動設定</h1><span>MANUAL BONE COUNT</span></div><p class="muted">過去の骨データが失われた場合などに、現在の累計骨本数を手動で設定できます。</p><div class="bone-total"><img class="bone-icon bone-icon-total" src="assets/bone-original.png" alt=""><span class="bone-multiply">×</span><strong id="manualBoneCurrent">${Number(ledger.balance)||0}</strong></div><label class="setting-row" for="manualBoneInput"><span><b>設定する累計骨本数</b><small class="muted" style="display:block">0以上の整数を入力してください。</small></span><input id="manualBoneInput" type="number" min="0" step="1" inputmode="numeric" value="${Number(ledger.balance)||0}" style="width:120px"></label><p class="muted">保存すると累計骨本数が入力値に置き換わります。週間ログインスタンプや過去の獲得履歴は変更しません。</p><div class="actions"><button class="primary" id="saveManualBone">この本数に設定</button><button class="secondary" id="manualBoneBack">保護者メニューへ戻る</button></div></section>`;
+ document.getElementById('manualBoneBack').onclick=parentPage;
+ document.getElementById('saveManualBone').onclick=async()=>{
+  const input=document.getElementById('manualBoneInput'),value=Number(input.value);
+  if(!Number.isSafeInteger(value)||value<0){alert('0以上の整数を入力してください。');return;}
+  const current=await getBoneLedger(),previous=Number(current.balance)||0;current.balance=value;current.entries=current.entries||[];
+  current.entries.push({type:'manual-adjustment',amount:value-previous,date:new Date().toISOString(),dateKey:localDateKey(),reason:`累計骨本数を${value}本に手動設定`});
+  await put('settings',current);await refreshBoneBalance();
+  alert(`累計骨本数を${value}本に設定しました。`);parentBoneCountPage();
+ };
 }
 
 async function backupPage(){
@@ -390,7 +405,7 @@ async function backupPage(){
   const file=e.target.files?.[0];if(!file)return;
   try{
    const data=JSON.parse(await file.text());
-   if(data.app!=='ObakenuStudy'||!data.stores||!Array.isArray(data.stores.history)||!Array.isArray(data.stores.questionStats)||!Array.isArray(data.stores.settings))throw new Error('バックアップ形式が正しくありません。');
+   if(data.app!=='ObakenuStudy'||![1,2].includes(data.schemaVersion)||!data.stores||!Array.isArray(data.stores.history)||!Array.isArray(data.stores.questionStats)||!Array.isArray(data.stores.settings)||(data.stores.contentMeta!==undefined&&!Array.isArray(data.stores.contentMeta)))throw new Error('バックアップ形式が正しくありません。');
    if(!confirm('現在の学習記録・設定をバックアップ内容で置き換えます。復元前のバックアップはありますか？'))return;
    for(const name of ['history','questionStats','settings','contentMeta']){
     const store=tx(name,'readwrite');await new Promise((resolve,reject)=>{const req=store.clear();req.onsuccess=resolve;req.onerror=()=>reject(req.error)});
