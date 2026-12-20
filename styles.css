@@ -985,3 +985,26 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
 /* V13: slightly enlarge only the labels in the six home tool buttons. */
 .app-shell.on-home .home-tools .tool-button{font-size:clamp(13px,1.25vw,17px)!important;}
 @media(max-width:760px){.app-shell.on-home .home-tools .tool-button{font-size:clamp(11px,2.2vw,14px)!important;}}
+
+
+/* V14: force the six lower home buttons into exactly three columns and two rows. */
+.app-shell.on-home .home-tools{
+ display:grid!important;
+ grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ grid-template-rows:repeat(2,60px)!important;
+ grid-auto-flow:row!important;
+ gap:8px!important;
+ align-content:end!important;
+}
+.app-shell.on-home .home-tools .tool-button{
+ grid-column:auto!important;
+ grid-row:auto!important;
+ width:100%!important;
+ height:60px!important;min-height:60px!important;max-height:60px!important;
+}
+.app-shell.on-home .home-tools .tool-button:nth-of-type(5),
+.app-shell.on-home .home-tools .tool-button:nth-of-type(6){grid-column:auto!important;grid-row:auto!important;}
+@media(max-width:760px){
+ .app-shell.on-home .home-tools{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:repeat(2,60px)!important;gap:4px!important;}
+ .app-shell.on-home .home-tools .tool-button{grid-column:auto!important;grid-row:auto!important;height:60px!important;min-height:60px!important;max-height:60px!important;}
+}
