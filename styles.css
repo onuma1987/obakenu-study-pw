@@ -1008,3 +1008,32 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
  .app-shell.on-home .home-tools{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:repeat(2,60px)!important;gap:4px!important;}
  .app-shell.on-home .home-tools .tool-button{grid-column:auto!important;grid-row:auto!important;height:60px!important;min-height:60px!important;max-height:60px!important;}
 }
+
+
+/* V1: consistent iPad/iOS scrolling for every content page; preserve home and quiz layouts. */
+html, body, button, a, input, select, textarea { touch-action: manipulation; }
+#app.is-scroll-page {
+  display:block!important; height:100%!important; min-height:0!important;
+  overflow-x:hidden!important; overflow-y:auto!important;
+  -webkit-overflow-scrolling:touch!important; overscroll-behavior-y:contain!important;
+  touch-action:pan-y pinch-zoom!important;
+  padding-bottom:max(18px, env(safe-area-inset-bottom))!important;
+}
+#app.is-scroll-page > .panel {
+  width:min(100%,1100px)!important; height:auto!important;
+  min-height:100%!important; max-height:none!important;
+  margin:0 auto!important; overflow:visible!important;
+  flex:none!important; justify-content:flex-start!important;
+}
+#app.is-scroll-page > .panel .actions {
+  flex:none!important; margin-top:18px!important;
+  padding-bottom:max(8px, env(safe-area-inset-bottom))!important;
+}
+#app.is-scroll-page > .panel .history-list,
+#app.is-scroll-page > .panel .progress-list {
+  overflow:visible!important; flex:none!important;
+}
+/* iPad landscape previously forced #app to overflow:hidden; override it for content pages only. */
+@media (min-width:761px) and (max-width:1366px) and (orientation:landscape) {
+  #app.is-scroll-page {height:100%!important; min-height:0!important; overflow-y:auto!important;}
+}

@@ -17,8 +17,20 @@ function getOne(store,key){return new Promise((res,rej)=>{const r=tx(store).get(
 function put(store,value){return new Promise((res,rej)=>{const t=db.transaction(store,'readwrite');t.objectStore(store).put(value);t.oncomplete=()=>res();t.onerror=()=>rej(t.error)})}
 function add(store,value){return new Promise((res,rej)=>{const t=db.transaction(store,'readwrite');t.objectStore(store).add(value);t.oncomplete=()=>res();t.onerror=()=>rej(t.error)})}
 function esc(s){return String(s??'').replace(/[&<>\"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+
+// V1: normalize all non-home, non-question pages to a single reliable scroll container.
+const pageScrollObserver = new MutationObserver(() => {
+ const hasPanel = !!root.querySelector('.panel');
+ const isHome = !!root.querySelector('.home-screen');
+ const isQuiz = !!root.querySelector('.quiz-layout');
+ root.classList.toggle('is-scroll-page', hasPanel && !isHome && !isQuiz);
+ if (hasPanel && !isHome && !isQuiz) root.scrollTop = 0;
+});
+pageScrollObserver.observe(root, {childList:true, subtree:false});
+
 function home(){
  document.querySelector('.app-shell')?.classList.add('on-home');
+ root.classList.remove('is-scroll-page');
  ensureDailyLoginBone().then(refreshBoneBalance);
  const msg=messages[Math.floor(Math.random()*messages.length)];
  root.innerHTML=`<section class="home-screen">
@@ -53,6 +65,7 @@ function modeCanEarn(ledger,subjectName,unitId,modeKey,now=Date.now()){
 }
 async function unitsPage(){
  document.querySelector('.app-shell')?.classList.remove('on-home');
+ root.classList.add('is-scroll-page');
  if(unitBadgeRefreshTimer){clearTimeout(unitBadgeRefreshTimer);unitBadgeRefreshTimer=null;}
  const s=catalog.subjects.find(x=>x.name===subject),units=s?.units||[];
  const ledger=await getBoneLedger(),now=Date.now();
@@ -64,6 +77,7 @@ async function unitsPage(){
 }
 async function modes(){
  document.querySelector('.app-shell')?.classList.remove('on-home');
+ root.classList.add('is-scroll-page');
  const ledger=await getBoneLedger(),unitId=selectedUnitId||'default',now=Date.now();
  const modeCards=[['all','📖','最初から','単元の問題を順番にすべて解く','+1'],['random','🔀','ランダム','最大10問。順番を入れ替えて出題','+1'],['wrong','🎯','間違えた問題だけ','これまでに間違えた問題を復習','+1'],['check','🧭','理解度確認','最大5問で理解度をチェック','+2']];
  const available=modeCards.filter(([key])=>modeCanEarn(ledger,subject,unitId,key,now));
@@ -134,6 +148,7 @@ function renderChoice(q,c,i){
 }
 function quiz(){
  document.querySelector('.app-shell')?.classList.remove('on-home');
+ root.classList.remove('is-scroll-page');
  const q=activeQuestions[index], choices=getChoices(q), isText=q.type==='text';
  const explanation=q.explanation||{correctReason:q.explain||'',keyPoint:q.point||'',wrongReason:''};
  const answered=answerConfirmed;

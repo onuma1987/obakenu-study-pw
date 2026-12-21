@@ -1,9 +1,9 @@
-const CACHE='obakenu-study-pwa-kokugo1-10-v13';
+const CACHE='obakenu-study-pwa-v1-scroll-touch';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=kokugo1-10-v13',
- './app.js?v=kokugo1-10-v13',
+ './styles.css?v=V1-scroll-touch',
+ './app.js?v=V1-scroll-touch',
  './content/catalog.json?v=kokugo1-10-v13',
  './assets/bone-original.png',
  './assets/opening.mp4',
