@@ -50,7 +50,7 @@ function home(){
    <button class="tool-button" id="showProgress">✓　習得度・復習</button>
    <button class="tool-button" id="settings">⚙　設定</button>
   </div>
-  <div class="app-version" aria-label="アプリバージョン">v1.1</div>
+  <div class="app-version" aria-label="アプリバージョン">v1.2</div>
  </section>`;
  root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;selectedUnitId=null;unitsPage()});
  document.getElementById('showBones').onclick=bonePage;refreshBoneBalance();updateResumeButton();
@@ -273,7 +273,7 @@ function gaussComment(score,tease80=false){
 }
 async function bonePage(){
  await ensureDailyLoginBone();
- const ledger=await getBoneLedger(),entries=[...(ledger.entries||[])].sort((x,y)=>new Date(y.date)-new Date(x.date));
+ const ledger=await getBoneLedger(),entries=[...(ledger.entries||[])].sort((x,y)=>new Date(y.date)-new Date(x.date)).slice(0,20);
  const week=mondayKey(),stamps=(ledger.loginWeeks||{})[week]||{};
  const days=['月','火','水','木','金','土','日'].map((name,i)=>{const d=new Date(`${week}T00:00:00`);d.setDate(d.getDate()+i);const key=localDateKey(d);return {name,key,done:Boolean(stamps[key])}});
  root.innerHTML=`<section class="panel history-panel scroll-page bone-record-page"><div class="bilingual-heading"><h1>骨の記録</h1><span>BONE COLLECTION</span></div><div class="bone-total"><img class="bone-icon bone-icon-total" src="assets/bone-original.png" alt=""><span class="bone-multiply">×</span><strong>${ledger.balance||0}</strong></div><p class="muted">累計骨本数は、学習による獲得分とログインボーナスを合算しています。</p><div class="bone-conditions"><h3>骨の獲得条件</h3><ul>
@@ -390,7 +390,7 @@ async function progressPage(){
  document.getElementById('progressBack').onclick=home;
 }
 async function history(){
- const rows=(await getAll('history')).sort((a,b)=>new Date(b.date)-new Date(a.date));
+ const rows=(await getAll('history')).sort((a,b)=>new Date(b.date)-new Date(a.date)).slice(0,20);
  root.innerHTML=`<section class="panel history-panel scroll-page"><span class="eyebrow">STUDY RECORD</span><div class="bilingual-heading"><h1>学習記録</h1><span>STUDY RECORD</span></div><p class="muted">学習した日時・教科・単元・正答率・学習時間・獲得した骨を確認できます。</p><div class="history-list">${rows.length?rows.map(r=>`<div class="history-item"><span>${new Date(r.date).toLocaleString('ja-JP',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})}<small>${esc(r.subject)}／${esc(r.unitName||'教材未設定')}・${modeLabel(r.mode||'all')}・学習時間 ${Math.floor((r.duration||0)/60)}分${String((r.duration||0)%60).padStart(2,'0')}秒${r.boneEarned?`　🦴 +${r.boneEarned}`:''}</small></span><b>${r.score}%<small>${r.correct}/${r.total}問</small></b></div>`).join(''):'<p class="muted">まだ記録がありません。</p>'}</div><div class="actions"><button class="primary" id="homeback">ホームへ戻る</button></div></section>`;
  document.getElementById('homeback').onclick=home;
 }
@@ -409,9 +409,9 @@ async function reportPage(parentPdfMode=false){
  });
  const maxTime=Math.max(1,...subjectRows.map(x=>x.seconds));
  const subjectHtml=subjectRows.map(x=>`<div class="report-row"><div class="report-row-head"><b>${x.s}</b><span>正答率 ${x.rate}%　・　習得 ${x.mastery}問　・　累計 ${Math.floor(x.seconds/60)}分</span></div><div class="report-bar"><i style="width:${x.rate}%"></i></div></div>`).join('');
- const recent=rows.slice(-10).reverse();
+ const recent=rows.slice(-20).reverse();
  const recentHtml=recent.length?recent.map(r=>`<div class="history-item"><span>${new Date(r.date).toLocaleDateString('ja-JP')}　${esc(r.subject)}<small>${esc(r.unitName||'教材未設定')}・${r.correct}/${r.total}問</small></span><b>${r.score}%</b></div>`).join(''):'<p class="muted">学習記録がまだありません。</p>';
- root.innerHTML=`<section class="panel report-panel scroll-page"><div class="bilingual-heading"><h1>成績・学習分析</h1><span>LEARNING REPORT</span></div><p class="muted">この端末に保存された学習記録から集計しています。</p><div class="report-summary"><div class="report-card"><strong>${totalSessions}</strong><span>学習回数</span></div><div class="report-card"><strong>${totalQuestions}</strong><span>解答数</span></div><div class="report-card"><strong>${avg}%</strong><span>総合正答率</span></div><div class="report-card"><strong>${Math.floor(totalSeconds/3600)}時間${Math.floor((totalSeconds%3600)/60)}分</strong><span>累計学習時間</span></div></div><h2>教科別の成績</h2><div class="report-subjects">${subjectHtml}</div><h2>最近の学習（最大10回）</h2><div class="history-list report-recent">${recentHtml}</div><div class="actions">${parentPdfMode?'<button class="secondary" id="printReport">印刷／PDF保存</button>':''}<button class="primary" id="reportBack">ホームへ戻る</button></div></section>`;
+ root.innerHTML=`<section class="panel report-panel scroll-page"><div class="bilingual-heading"><h1>成績・学習分析</h1><span>LEARNING REPORT</span></div><p class="muted">この端末に保存された学習記録から集計しています。</p><div class="report-summary"><div class="report-card"><strong>${totalSessions}</strong><span>学習回数</span></div><div class="report-card"><strong>${totalQuestions}</strong><span>解答数</span></div><div class="report-card"><strong>${avg}%</strong><span>総合正答率</span></div><div class="report-card"><strong>${Math.floor(totalSeconds/3600)}時間${Math.floor((totalSeconds%3600)/60)}分</strong><span>累計学習時間</span></div></div><h2>教科別の成績</h2><div class="report-subjects">${subjectHtml}</div><h2>最近の学習（最大20回）</h2><div class="history-list report-recent">${recentHtml}</div><div class="actions">${parentPdfMode?'<button class="secondary" id="printReport">印刷／PDF保存</button>':''}<button class="primary" id="reportBack">ホームへ戻る</button></div></section>`;
  document.getElementById('reportBack').onclick=home;if(parentPdfMode)document.getElementById('printReport').onclick=()=>window.print();
 }
 
