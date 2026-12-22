@@ -1027,19 +1027,24 @@ body { height:100vh; height:100dvh; overflow:hidden; }
 }
 /* The class is applied to every rendered .panel screen, regardless of legacy scroll-page classes. */
 #app.is-scroll-page {
-  /* #app is the main flex item: constrain it to the space below the header,
-     then let this element (and only this element) own vertical scrolling. */
-  height:0!important; min-height:0!important; max-height:none!important;
-  flex:1 1 0%!important; box-sizing:border-box;
-  overflow-x:hidden!important; overflow-y:auto!important;
-  -webkit-overflow-scrolling:touch; overscroll-behavior-y:contain;
+  /* #app is the main element itself: keep its height governed by the app-shell flex layout. */
+  display:block!important;
+  flex:1 1 auto!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  box-sizing:border-box;
+  overflow-x:hidden!important;
+  overflow-y:auto!important;
+  -webkit-overflow-scrolling:touch;
+  overscroll-behavior-y:contain;
   touch-action:pan-y pinch-zoom;
   padding:0 0 max(20px, env(safe-area-inset-bottom));
 }
 #app.is-scroll-page > .panel {
   display:flex; flex-direction:column; justify-content:flex-start;
   width:min(100%,1100px); height:auto!important; min-height:100%; max-height:none!important;
-  margin:0 auto; overflow:visible!important; flex:0 0 auto;
+  margin:0 auto; overflow:visible!important; flex:none!important;
   box-sizing:border-box;
 }
 #app.is-scroll-page > .panel .actions {
