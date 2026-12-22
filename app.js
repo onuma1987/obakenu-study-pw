@@ -21,12 +21,15 @@ function esc(s){return String(s??'').replace(/[&<>\"]/g,c=>({'&':'&amp;','<':'&l
 // V1.1: every menu/content panel uses #app as its single scroll container.
 // This avoids relying on legacy per-screen .scroll-page classes or CSS :has() support.
 const pageScrollObserver = new MutationObserver(() => {
- const panel = root.querySelector(':scope > .panel');
- const isHome = !!root.querySelector(':scope > .home-screen');
- const isQuiz = !!root.querySelector(':scope > .quiz-layout');
- const isScrollable = !!panel && !isHome && !isQuiz;
+ // Use firstElementChild/classList rather than :scope selectors for older iPad Safari.
+ const page = root.firstElementChild;
+ const isHome = !!page?.classList.contains('home-screen');
+ const isQuiz = !!page?.classList.contains('quiz-layout');
+ const isPanel = !!page?.classList.contains('panel');
+ const isScrollable = isPanel && !isHome && !isQuiz;
+ const wasScrollable = root.classList.contains('is-scroll-page');
  root.classList.toggle('is-scroll-page', isScrollable);
- if (isScrollable) root.scrollTop = 0;
+ if (isScrollable && !wasScrollable) root.scrollTop = 0;
 });
 pageScrollObserver.observe(root, {childList:true, subtree:false});
 
