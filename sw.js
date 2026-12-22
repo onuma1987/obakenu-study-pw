@@ -1,9 +1,9 @@
-const CACHE='obakenu-study-pwa-v1-2-scroll-fix';
+const CACHE='obakenu-study-pwa-v1-1-teresa-scroll-model';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=V1.2-scroll-fix',
- './app.js?v=V1.2-scroll-fix',
+ './styles.css?v=1.1',
+ './app.js?v=1.1',
  './content/catalog.json?v=kokugo1-10-v13',
  './assets/bone-original.png',
  './assets/opening.mp4',

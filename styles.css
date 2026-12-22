@@ -1071,3 +1071,48 @@ html, body, #app, #app *, button, a, input, select, textarea, label {
 @media (max-width:760px) {
   #app.is-scroll-page > .panel { width:100%; }
 }
+
+
+/* V1.1: adopt Teresa Study Standardization Model V1 scroll architecture.
+   Each menu panel is the only vertical scroll container; the app shell and main
+   remain layout containers. This supersedes legacy nested #app/panel scrolling. */
+html, body { width:100%; height:100%; min-height:100%; overflow:hidden; }
+.app-shell { height:100vh; height:100dvh; min-height:0; overflow:hidden; display:flex; flex-direction:column; }
+.app-shell > main { flex:1 1 auto; min-height:0; height:auto; display:flex; overflow:visible; }
+#app { display:flex; flex:1 1 auto; width:100%; height:auto; min-height:0; overflow:visible; }
+#app > .panel {
+  display:flex; flex:1 1 auto; flex-direction:column; justify-content:flex-start;
+  width:min(100%,1100px); height:auto!important; min-height:0!important;
+  max-height:none!important; margin:0 auto; box-sizing:border-box;
+  overflow-x:hidden!important; overflow-y:auto!important;
+  overscroll-behavior-y:contain; -webkit-overflow-scrolling:touch;
+  touch-action:pan-y; padding-bottom:max(24px,env(safe-area-inset-bottom));
+}
+#app > .panel > * { flex-shrink:0; }
+#app > .panel .history-list, #app > .panel .progress-list {
+  overflow:visible!important; max-height:none!important; flex:0 0 auto;
+}
+#app > .panel > .actions { flex:0 0 auto; margin-top:18px; padding-bottom:8px; }
+#app > .quiz-layout { flex:1 1 auto; min-height:0; overflow:hidden; }
+.app-version {
+  position:absolute; right:9px; bottom:max(5px,env(safe-area-inset-bottom));
+  z-index:8; color:rgba(255,255,255,.62); font-size:9px;
+  line-height:1; letter-spacing:.04em; pointer-events:none;
+}
+.app-shell.on-home .home-screen { position:relative; }
+@media(max-width:760px) {
+  .app-shell { padding-left:14px; padding-right:14px; }
+  .app-shell > main { padding:10px 0; }
+  #app > .panel { width:100%; min-height:0!important; padding:18px 14px max(24px,env(safe-area-inset-bottom)); border-radius:16px; }
+  #app > .quiz-layout { overflow:auto; }
+}
+
+/* V1.1 follow-up: legacy JS still toggles is-scroll-page on #app. Keep that
+   class for transition compatibility, but delegate scrolling to the panel. */
+#app.is-scroll-page { display:flex!important; overflow:visible!important; padding:0!important; }
+#app.is-scroll-page > .panel {
+  display:flex!important; flex:1 1 auto!important; height:auto!important;
+  min-height:0!important; max-height:none!important; overflow-x:hidden!important;
+  overflow-y:auto!important; -webkit-overflow-scrolling:touch!important;
+  overscroll-behavior-y:contain; justify-content:flex-start!important;
+}
