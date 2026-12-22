@@ -1010,30 +1010,55 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
 }
 
 
-/* V1: consistent iPad/iOS scrolling for every content page; preserve home and quiz layouts. */
-html, body, button, a, input, select, textarea { touch-action: manipulation; }
+/* V1.1: establish a definite viewport and one scroll owner for every content/menu page. */
+html, body { width:100%; height:100%; min-height:0; }
+body { height:100vh; height:100dvh; overflow:hidden; }
+.app-shell {
+  width:100%; height:100vh; height:100dvh; min-height:100svh;
+  overflow:hidden; display:flex; flex-direction:column;
+}
+.app-shell > main {
+  flex:1 1 auto; width:100%; min-height:0; height:auto;
+  display:flex; overflow:hidden;
+}
+#app {
+  display:block; position:relative; width:100%; height:100%; min-height:0;
+  flex:1 1 auto; overflow:hidden;
+}
+/* The class is applied to every rendered .panel screen, regardless of legacy scroll-page classes. */
 #app.is-scroll-page {
-  display:block!important; height:100%!important; min-height:0!important;
-  overflow-x:hidden!important; overflow-y:auto!important;
-  -webkit-overflow-scrolling:touch!important; overscroll-behavior-y:contain!important;
-  touch-action:pan-y pinch-zoom!important;
-  padding-bottom:max(18px, env(safe-area-inset-bottom))!important;
+  height:100%; min-height:0; overflow-x:hidden; overflow-y:auto;
+  -webkit-overflow-scrolling:touch; overscroll-behavior-y:contain;
+  touch-action:pan-y pinch-zoom;
+  padding:0 0 max(20px, env(safe-area-inset-bottom));
 }
 #app.is-scroll-page > .panel {
-  width:min(100%,1100px)!important; height:auto!important;
-  min-height:100%!important; max-height:none!important;
-  margin:0 auto!important; overflow:visible!important;
-  flex:none!important; justify-content:flex-start!important;
+  display:flex; flex-direction:column; justify-content:flex-start;
+  width:min(100%,1100px); height:auto; min-height:100%; max-height:none;
+  margin:0 auto; overflow:visible; flex:0 0 auto;
+  box-sizing:border-box;
 }
 #app.is-scroll-page > .panel .actions {
-  flex:none!important; margin-top:18px!important;
-  padding-bottom:max(8px, env(safe-area-inset-bottom))!important;
+  flex:0 0 auto; margin-top:18px; padding-bottom:8px;
 }
 #app.is-scroll-page > .panel .history-list,
 #app.is-scroll-page > .panel .progress-list {
-  overflow:visible!important; flex:none!important;
+  overflow:visible; flex:0 0 auto;
 }
-/* iPad landscape previously forced #app to overflow:hidden; override it for content pages only. */
-@media (min-width:761px) and (max-width:1366px) and (orientation:landscape) {
-  #app.is-scroll-page {height:100%!important; min-height:0!important; overflow-y:auto!important;}
+/* Disable double-tap zoom without disabling normal single taps, scrolling, or pinch zoom. */
+html, body, #app, #app *, button, a, input, select, textarea, label {
+  touch-action:manipulation;
+}
+#app.is-scroll-page { touch-action:pan-y pinch-zoom; }
+#app.is-scroll-page > .panel { touch-action:pan-y pinch-zoom; }
+#app.is-scroll-page button,
+#app.is-scroll-page a,
+#app.is-scroll-page input,
+#app.is-scroll-page select,
+#app.is-scroll-page textarea,
+#app.is-scroll-page label { touch-action:manipulation; }
+/* Home and quiz retain their approved fixed layouts and are not made scroll pages. */
+.app-shell.on-home #app { overflow:hidden; }
+@media (max-width:760px) {
+  #app.is-scroll-page > .panel { width:100%; }
 }

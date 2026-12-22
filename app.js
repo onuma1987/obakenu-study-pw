@@ -18,13 +18,15 @@ function put(store,value){return new Promise((res,rej)=>{const t=db.transaction(
 function add(store,value){return new Promise((res,rej)=>{const t=db.transaction(store,'readwrite');t.objectStore(store).add(value);t.oncomplete=()=>res();t.onerror=()=>rej(t.error)})}
 function esc(s){return String(s??'').replace(/[&<>\"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 
-// V1: normalize all non-home, non-question pages to a single reliable scroll container.
+// V1.1: every menu/content panel uses #app as its single scroll container.
+// This avoids relying on legacy per-screen .scroll-page classes or CSS :has() support.
 const pageScrollObserver = new MutationObserver(() => {
- const hasPanel = !!root.querySelector('.panel');
- const isHome = !!root.querySelector('.home-screen');
- const isQuiz = !!root.querySelector('.quiz-layout');
- root.classList.toggle('is-scroll-page', hasPanel && !isHome && !isQuiz);
- if (hasPanel && !isHome && !isQuiz) root.scrollTop = 0;
+ const panel = root.querySelector(':scope > .panel');
+ const isHome = !!root.querySelector(':scope > .home-screen');
+ const isQuiz = !!root.querySelector(':scope > .quiz-layout');
+ const isScrollable = !!panel && !isHome && !isQuiz;
+ root.classList.toggle('is-scroll-page', isScrollable);
+ if (isScrollable) root.scrollTop = 0;
 });
 pageScrollObserver.observe(root, {childList:true, subtree:false});
 
