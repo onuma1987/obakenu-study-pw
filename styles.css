@@ -1116,3 +1116,26 @@ html, body { width:100%; height:100%; min-height:100%; overflow:hidden; }
   overflow-y:auto!important; -webkit-overflow-scrolling:touch!important;
   overscroll-behavior-y:contain; justify-content:flex-start!important;
 }
+
+/* V1.3 Math: Teresa-style numeric answer keypad, adapted to Obakenu palette. */
+.numeric-keypad{width:min(100%,390px);margin:10px auto 0}
+.numeric-keys{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+.numeric-key{min-height:48px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);color:var(--cream);font:700 20px/1 inherit;touch-action:manipulation}
+.numeric-key-function{background:#263d5a;color:var(--gold)}
+.numeric-key-help{text-align:center;color:var(--muted);font-size:12px;margin:7px 0 0}
+.single-answer-label{display:block;margin-top:12px;color:var(--gold);font-weight:700}
+.single-answer-label .text-answer{display:block;width:100%;max-width:440px;text-align:center;font-size:clamp(22px,3vw,32px);font-variant-numeric:tabular-nums}
+@media(max-width:760px){.numeric-keypad{width:min(100%,360px);margin:8px auto 0}.numeric-key{min-height:42px;font-size:19px}}
+
+/* V1.4: Teresa Study inspired math answer layout */
+.numeric-keypad{width:min(100%,450px);margin:10px 0 0;text-align:left}
+.numeric-keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;max-width:450px}
+.numeric-key{min-height:48px;border:1px solid #55749b;border-radius:10px;background:linear-gradient(145deg,#315f98,#234b7e);color:#fff;font:800 20px/1 inherit;touch-action:manipulation}
+.numeric-key-function{background:#365985;color:#f4d477}
+.numeric-key-help{text-align:left;color:var(--muted);font-size:12px;margin:7px 0 0}
+.single-answer-label{display:block;margin-top:12px;color:var(--gold);font-weight:700}
+.single-answer-label .text-answer{display:block;width:100%;max-width:440px;min-height:62px;text-align:center;font-size:clamp(22px,3vw,30px);font-weight:800;border:2px solid var(--gold);border-radius:13px;background:#244a7a;color:var(--cream);padding:10px 14px;font-variant-numeric:tabular-nums}
+.multi-answer-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:12px;max-width:780px}
+.multi-answer-fields .single-answer-label{margin:0}
+.multi-answer-fields .single-answer-label span{display:block;margin:0 0 5px}
+@media(max-width:760px){.numeric-keypad{width:min(100%,390px);margin:8px 0 0}.numeric-key{min-height:44px;font-size:19px}.multi-answer-fields{grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px}}

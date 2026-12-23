@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "kokugo-1-10-v6",
+  "contentVersion": "obakenu-v1.3-math-ratio",
   "subjects": [
     {
       "id": "science",
@@ -7935,7 +7935,1376 @@
     {
       "id": "math",
       "name": "算数",
-      "units": []
+      "units": [
+        {
+          "id": "math-01-ratio-use",
+          "name": "第1回 比の利用",
+          "lessonNumber": 1,
+          "category": "unit",
+          "sourceStatus": "official",
+          "source": "算数_第1回_比の利用_V2.html",
+          "questions": [
+            {
+              "id": "math01-ratio-01",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 1,
+              "sourceLabel": "P6 例題1 (1)",
+              "question": "比を簡単にしなさい。\n① 36：27　② 0.28：0.4　③ ⅚：1⅛",
+              "answer": "①4：3　②7：10　③20：27",
+              "acceptedAnswers": [
+                "①4：3　②7：10　③20：27"
+              ],
+              "hints": [
+                "比の両方に同じ数をかけたり、同じ数で割ったりします。",
+                "小数は整数に、分数は整数に直してから簡単にします。"
+              ],
+              "explanation": {
+                "correctReason": "① 36：27＝4：3\n② 0.28：0.4＝28：40＝7：10\n③ ⅚：9/8＝20：27",
+                "keyPoint": "小数は整数に、分数は整数に直してから簡単にします。",
+                "wrongReason": "① 36と27の最大公約数。②両方を100倍。③分母の最小公倍数24をかける。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。",
+              "answerParts": [
+                "4：3",
+                "7：10",
+                "20：27"
+              ]
+            },
+            {
+              "id": "math01-ratio-02",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 2,
+              "sourceLabel": "P6 例題1 (2)",
+              "question": "A：B＝9：5、A：C＝6：1のとき、A：B：Cを求めなさい。",
+              "answer": "18：10：3",
+              "acceptedAnswers": [
+                "18：10：3"
+              ],
+              "hints": [
+                "Aの比をそろえてつなぎます。",
+                "9と6の最小公倍数にAをそろえます。"
+              ],
+              "explanation": {
+                "correctReason": "9：5を2倍して18：10。6：1を3倍して18：3。",
+                "keyPoint": "9と6の最小公倍数にAをそろえます。",
+                "wrongReason": "Aを18にすると、BとCの比も同じ倍率で変わります。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-03",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 3,
+              "sourceLabel": "P6 例題1 (3)",
+              "question": "3：□＝⅔：0.25のとき、□にあてはまる数を求めなさい。",
+              "answer": "1⅛",
+              "acceptedAnswers": [
+                "1⅛"
+              ],
+              "hints": [
+                "比の式を比例式として扱います。",
+                "外項の積＝内項の積。"
+              ],
+              "explanation": {
+                "correctReason": "□＝3×0.25÷⅔＝9/8＝1⅛",
+                "keyPoint": "外項の積＝内項の積。",
+                "wrongReason": "3×0.25＝□×⅔ の式を作ります。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-04",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 4,
+              "sourceLabel": "P6 例題1 (4)",
+              "question": "0でない2つの数A、Bについて、A×0.8＝B×⅔のとき、A：Bを求めなさい。",
+              "answer": "5：6",
+              "acceptedAnswers": [
+                "5：6"
+              ],
+              "hints": [
+                "積が等しいときの逆比を使います。",
+                "A：Bは⅔：0.8の逆比になります。"
+              ],
+              "explanation": {
+                "correctReason": "A：B＝⅔：0.8＝⅔：⅘＝10：12＝5：6",
+                "keyPoint": "A：Bは⅔：0.8の逆比になります。",
+                "wrongReason": "0.8を分数に直し、整数比にします。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-05",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 5,
+              "sourceLabel": "P8 類題1 (1)",
+              "question": "比を簡単にしなさい。\n① 42：28　② 1.2：0.45　③ 1⅙：5/9",
+              "answer": "①3：2　②8：3　③21：10",
+              "acceptedAnswers": [
+                "①3：2　②8：3　③21：10"
+              ],
+              "hints": [
+                "両方を整数に直して、共通に割れる数で割ります。",
+                "比の前後を同じ数倍・同じ数で割っても比は変わりません。"
+              ],
+              "explanation": {
+                "correctReason": "① 3：2\n② 120：45＝8：3\n③ 21：10",
+                "keyPoint": "比の前後を同じ数倍・同じ数で割っても比は変わりません。",
+                "wrongReason": "③は分母6と9の最小公倍数をかけます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。",
+              "answerParts": [
+                "3：2",
+                "8：3",
+                "21：10"
+              ]
+            },
+            {
+              "id": "math01-ratio-06",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 6,
+              "sourceLabel": "P8 類題1 (2)",
+              "question": "A：B＝1：3、B：C＝5：2のとき、A：B：Cを求めなさい。",
+              "answer": "5：15：6",
+              "acceptedAnswers": [
+                "5：15：6"
+              ],
+              "hints": [
+                "共通するBをそろえます。",
+                "3と5の最小公倍数15にそろえる。"
+              ],
+              "explanation": {
+                "correctReason": "A：B：C＝5：15：6",
+                "keyPoint": "3と5の最小公倍数15にそろえる。",
+                "wrongReason": "A：Bを5倍、B：Cを3倍します。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-07",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 7,
+              "sourceLabel": "P8 類題1 (3)",
+              "question": "4.8：1 2/7＝□：¼のとき、□にあてはまる数を求めなさい。",
+              "answer": "14/15",
+              "acceptedAnswers": [
+                "14/15"
+              ],
+              "hints": [
+                "比例式の性質で□を求めます。",
+                "外項の積＝内項の積。"
+              ],
+              "explanation": {
+                "correctReason": "□＝4.8×¼÷(9/7)＝(24/5)×¼×(7/9)＝14/15",
+                "keyPoint": "外項の積＝内項の積。",
+                "wrongReason": "4.8×¼＝1 2/7×□ とします。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-08",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 8,
+              "sourceLabel": "P8 類題1 (4)",
+              "question": "0でない2つの数A、Bについて、A×¾＝B×2.5のとき、A：Bを求めなさい。",
+              "answer": "10：3",
+              "acceptedAnswers": [
+                "10：3"
+              ],
+              "hints": [
+                "逆比を使います。",
+                "A：B＝2.5：¾。"
+              ],
+              "explanation": {
+                "correctReason": "2.5：¾＝10：3",
+                "keyPoint": "A：B＝2.5：¾。",
+                "wrongReason": "分数・小数を払って整数比にします。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-09",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 9,
+              "sourceLabel": "P8 例題2",
+              "question": "はじめ、兄は2900円、弟は2000円持っていましたが、2人が同じ金額ずつ出し合ってサッカーボールを1個買ったので、兄と弟の残りの所持金の比は5：2になりました。サッカーボールの代金は何円ですか。",
+              "answer": "2800円",
+              "acceptedAnswers": [
+                "2800円"
+              ],
+              "hints": [
+                "同じ金額を使っても、2人の所持金の差は変わりません。",
+                "所持金の差900円は、残りの比の5−2にあたります。"
+              ],
+              "explanation": {
+                "correctReason": "① 2900−2000＝900円\n② 900÷(5−2)×2＝600円（弟の残り）\n③ (2000−600)×2＝2800円",
+                "keyPoint": "所持金の差900円は、残りの比の5−2にあたります。",
+                "wrongReason": "まず残りの弟の金額を出し、それから2人が出した金額を求めます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-10",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 10,
+              "sourceLabel": "P9 類題2",
+              "question": "はじめ、姉は1800円、妹は1400円持っていましたが、2人が同じ金額ずつ出し合ってケーキを1個買ったので、姉と妹の残りの所持金の比は5：3になりました。ケーキの代金は何円ですか。",
+              "answer": "1600円",
+              "acceptedAnswers": [
+                "1600円"
+              ],
+              "hints": [
+                "同じ金額を出したので、残りの差も400円です。",
+                "残りの比の差5−3が400円にあたります。"
+              ],
+              "explanation": {
+                "correctReason": "① 400÷(5−3)×3＝600円（妹の残り）\n② (1400−600)×2＝1600円",
+                "keyPoint": "残りの比の差5−3が400円にあたります。",
+                "wrongReason": "妹の残りを出してから、使った金額を求めます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-11",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 11,
+              "sourceLabel": "P9 例題3 (1)",
+              "question": "ある遊園地の入園料は、大人6人分と子ども10人分が等しくなっています。大人1人の入園料と子ども1人の入園料の比を求めなさい。",
+              "answer": "5：3",
+              "acceptedAnswers": [
+                "5：3"
+              ],
+              "hints": [
+                "大人6人分＝子ども10人分です。",
+                "1人分の料金の比は人数の比の逆比です。"
+              ],
+              "explanation": {
+                "correctReason": "大人：子ども＝1/6：1/10＝5：3",
+                "keyPoint": "1人分の料金の比は人数の比の逆比です。",
+                "wrongReason": "6：10の逆比を簡単にします。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-12",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 12,
+              "sourceLabel": "P9 例題3 (2)",
+              "question": "ある遊園地の入園料は、大人6人分と子ども10人分が等しくなっています。大人4人と子ども7人の入園料の合計は2870円です。子ども1人の入園料は何円ですか。",
+              "answer": "210円",
+              "acceptedAnswers": [
+                "210円"
+              ],
+              "hints": [
+                "大人：子どもの1人分の料金は5：3です。",
+                "大人4人と子ども7人は、比の単位5を4個、3を7個分です。"
+              ],
+              "explanation": {
+                "correctReason": "① 5×4＋3×7＝41\n② 2870÷41＝70円\n③ 子ども料金＝70×3＝210円",
+                "keyPoint": "大人4人と子ども7人は、比の単位5を4個、3を7個分です。",
+                "wrongReason": "合計の比の個数を出して、比1つ分を求めます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-13",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 13,
+              "sourceLabel": "P9 類題3 (1)",
+              "question": "リンゴ4個分の代金とミカン10個分の代金が等しく、リンゴを10個とミカンを7個買ったときの代金は1920円です。リンゴ1個とミカン1個の値段の比を求めなさい。",
+              "answer": "5：2",
+              "acceptedAnswers": [
+                "5：2"
+              ],
+              "hints": [
+                "4個のリンゴ代＝10個のミカン代。",
+                "1個ずつの値段の比は個数の逆比です。"
+              ],
+              "explanation": {
+                "correctReason": "リンゴ：ミカン＝1/4：1/10＝5：2",
+                "keyPoint": "1個ずつの値段の比は個数の逆比です。",
+                "wrongReason": "4：10の逆比を簡単にします。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-14",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 14,
+              "sourceLabel": "P9 類題3 (2)",
+              "question": "リンゴ4個分の代金とミカン10個分の代金が等しく、リンゴを10個とミカンを7個買ったときの代金は1920円です。リンゴ1個の値段は何円ですか。",
+              "answer": "150円",
+              "acceptedAnswers": [
+                "150円"
+              ],
+              "hints": [
+                "リンゴ：ミカンの1個の値段＝5：2です。",
+                "10個のリンゴと7個のミカンは5の単位が10個、2の単位が7個です。"
+              ],
+              "explanation": {
+                "correctReason": "① 5×10＋2×7＝64\n② 1920÷64＝30円\n③ リンゴ1個＝30×5＝150円",
+                "keyPoint": "10個のリンゴと7個のミカンは5の単位が10個、2の単位が7個です。",
+                "wrongReason": "合計の単位数から1単位の金額を求めます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-15",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 15,
+              "sourceLabel": "P9 例題4",
+              "question": "はじめ、AさんとBさんの所持金の比は5：9でしたが、Aさんは所持金の7割を使い、Bさんは所持金の⅓を使ったので、2人の残りの所持金の合計は1500円になりました。はじめ、Bさんの所持金は何円でしたか。",
+              "answer": "1800円",
+              "acceptedAnswers": [
+                "1800円"
+              ],
+              "hints": [
+                "使った後に残った割合を求めます。",
+                "Aの残りは初めの3割、Bの残りは初めの⅔です。"
+              ],
+              "explanation": {
+                "correctReason": "① A残り：5×0.3＝1.5、B残り：9×⅔＝6\n② 1.5＋6＝7.5単位\n③ 1500÷7.5＝200円\n④ B初め＝200×9＝1800円",
+                "keyPoint": "Aの残りは初めの3割、Bの残りは初めの⅔です。",
+                "wrongReason": "比の単位で残りを表し、合計1500円から1単位を求めます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-16",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 16,
+              "sourceLabel": "P10 類題4",
+              "question": "はじめ、AさんとBさんの所持金の比は8：7でしたが、Aさんは所持金の25%を使い、Bさんは所持金の3/7を使ったので、2人の残りの所持金の差は600円になりました。はじめ、Aさんの所持金は何円でしたか。",
+              "answer": "2400円",
+              "acceptedAnswers": [
+                "2400円"
+              ],
+              "hints": [
+                "使った後に残った割合を比にかけます。",
+                "Aの残りは75%、Bの残りは4/7。"
+              ],
+              "explanation": {
+                "correctReason": "A残り＝8×3/4＝6単位、B残り＝7×4/7＝4単位。\n1単位＝600÷(6−4)＝300円。A初め＝8×300。",
+                "keyPoint": "Aの残りは75%、Bの残りは4/7。",
+                "wrongReason": "残りの差を比の差で割って、初めの比1単位を求めます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-17",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 17,
+              "sourceLabel": "P10 面積の比",
+              "question": "長方形A、Bのたての比が2：3、横の比が5：4のとき、AとBの面積比を求めなさい。",
+              "answer": "5：6",
+              "acceptedAnswers": [
+                "5：6"
+              ],
+              "hints": [
+                "面積＝たて×横です。",
+                "面積比は、たての比×横の比。"
+              ],
+              "explanation": {
+                "correctReason": "A：B＝(2×5)：(3×4)＝10：12＝5：6",
+                "keyPoint": "面積比は、たての比×横の比。",
+                "wrongReason": "それぞれの比の積を計算します。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-18",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 18,
+              "sourceLabel": "P11 例題5 (1)",
+              "question": "1個120円のリンゴと1個80円のミカンがあります。リンゴとミカンの個数の比が4：5のとき、リンゴだけの代金とミカンだけの代金の比を求めなさい。",
+              "answer": "6：5",
+              "acceptedAnswers": [
+                "6：5"
+              ],
+              "hints": [
+                "代金＝1個の値段×個数。",
+                "それぞれの代金は120×4と80×5に比例します。"
+              ],
+              "explanation": {
+                "correctReason": "(120×4)：(80×5)＝480：400＝6：5",
+                "keyPoint": "それぞれの代金は120×4と80×5に比例します。",
+                "wrongReason": "2つの代金の比を簡単にします。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-19",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 19,
+              "sourceLabel": "P11 例題5 (2)",
+              "question": "1個120円のリンゴと1個80円のミカンがあります。リンゴだけの代金とミカンだけの代金の比が5：2のとき、リンゴとミカンの個数の比を求めなさい。",
+              "answer": "5：3",
+              "acceptedAnswers": [
+                "5：3"
+              ],
+              "hints": [
+                "個数＝代金÷1個の値段。",
+                "個数の比＝5/120：2/80。"
+              ],
+              "explanation": {
+                "correctReason": "5/120：2/80＝(5×80)：(2×120)＝400：240＝5：3",
+                "keyPoint": "個数の比＝5/120：2/80。",
+                "wrongReason": "分母を払って整数比にします。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-20",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 20,
+              "sourceLabel": "P11 類題5 (1)",
+              "question": "10円玉と50円玉が何枚かあり、10円玉と50円玉の枚数の比は4：3です。10円玉だけの合計金額と50円玉だけの合計金額の比を求めなさい。",
+              "answer": "4：15",
+              "acceptedAnswers": [
+                "4：15"
+              ],
+              "hints": [
+                "合計金額＝1枚の金額×枚数。",
+                "10円側は10×4、50円側は50×3。"
+              ],
+              "explanation": {
+                "correctReason": "(10×4)：(50×3)＝40：150＝4：15",
+                "keyPoint": "10円側は10×4、50円側は50×3。",
+                "wrongReason": "それぞれの合計金額の比を簡単にします。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-21",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 21,
+              "sourceLabel": "P11 類題5 (2)",
+              "question": "10円玉と50円玉が何枚かあり、10円玉だけの合計金額と50円玉だけの合計金額の比は3：5です。10円玉と50円玉の枚数の比を求めなさい。",
+              "answer": "3：1",
+              "acceptedAnswers": [
+                "3：1"
+              ],
+              "hints": [
+                "枚数＝合計金額÷1枚の金額。",
+                "枚数比＝3/10：5/50。"
+              ],
+              "explanation": {
+                "correctReason": "3/10：5/50＝15：5＝3：1",
+                "keyPoint": "枚数比＝3/10：5/50。",
+                "wrongReason": "分数の比を整数比にします。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-22",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 22,
+              "sourceLabel": "P12 例題6 (1)",
+              "question": "はじめ、兄と弟が持っているカードの枚数の比は7：3でしたが、兄が弟に10枚あげたので、兄と弟が持っているカードの枚数の比は8：7になりました。はじめ、兄はカードを何枚持っていましたか。",
+              "answer": "42枚",
+              "acceptedAnswers": [
+                "42枚"
+              ],
+              "hints": [
+                "2人のカードの合計枚数は変わりません。",
+                "比の和を10と15の最小公倍数30にそろえます。"
+              ],
+              "explanation": {
+                "correctReason": "前：7：3を3倍して21：9。後：8：7を2倍して16：14。\n10枚が21−16＝5単位。初めの兄＝10÷5×21。",
+                "keyPoint": "比の和を10と15の最小公倍数30にそろえます。",
+                "wrongReason": "同じ合計で比を並べ、兄側の差に注目します。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-23",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 23,
+              "sourceLabel": "P12 例題6 (2)",
+              "question": "はじめ、姉と妹の所持金の比は11：7でしたが、2人とも2600円ずつ使ったので、残りの所持金の比は5：2になりました。はじめ、姉の所持金は何円でしたか。",
+              "answer": "6600円",
+              "acceptedAnswers": [
+                "6600円"
+              ],
+              "hints": [
+                "同じ金額を使ったので、2人の所持金の差は変わりません。",
+                "比の差4と3を最小公倍数12にそろえます。"
+              ],
+              "explanation": {
+                "correctReason": "初めの差を比12にすると姉33、妹21。残りは姉20、妹8。\n2600円が33−20＝13単位。初めの姉＝2600÷13×33。",
+                "keyPoint": "比の差4と3を最小公倍数12にそろえます。",
+                "wrongReason": "差の単位の違いから初めの比1単位を求めます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-24",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 24,
+              "sourceLabel": "P13 類題6 (1)",
+              "question": "はじめ、姉と妹が持っている折り紙の枚数の比は3：1でしたが、姉が妹に4枚あげたので、姉と妹が持っている折り紙の枚数の比は5：3になりました。はじめ、妹は折り紙を何枚持っていましたか。",
+              "answer": "8枚",
+              "acceptedAnswers": [
+                "8枚"
+              ],
+              "hints": [
+                "折り紙の合計は変わりません。",
+                "比の和を4と8の最小公倍数8にそろえます。"
+              ],
+              "explanation": {
+                "correctReason": "初め3：1を2倍して6：2、後5：3。姉側の差は1単位。\n4枚が1単位なので妹の初めは2単位。",
+                "keyPoint": "比の和を4と8の最小公倍数8にそろえます。",
+                "wrongReason": "移動した4枚が、そろえた比の姉の差に対応します。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-25",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 25,
+              "sourceLabel": "P13 類題6 (2)",
+              "question": "はじめ、兄と弟の所持金の比は5：3でしたが、2人ともお父さんから200円ずつもらったので、兄と弟の所持金の比は10：7になりました。はじめ、弟の所持金は何円でしたか。",
+              "answer": "360円",
+              "acceptedAnswers": [
+                "360円"
+              ],
+              "hints": [
+                "同じ金額をもらったので、兄弟の差は変わりません。",
+                "初めの比の差2、後の比の差3をそろえます。"
+              ],
+              "explanation": {
+                "correctReason": "初めの差は2x、後の比の差は3y。合計は増えるので比例的にそろえる式を立てる。\n5x+200：3x+200＝10：7 → x＝?",
+                "keyPoint": "初めの比の差2、後の比の差3をそろえます。",
+                "wrongReason": "200円がそろえた比の単位差に対応します。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-26",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "advanced",
+              "sourceDifficulty": "発展",
+              "sourceQuestionNumber": 26,
+              "sourceLabel": "P13 例題7",
+              "question": "はじめ、姉と妹の所持金の比は3：1でしたが、姉は400円使い、妹はお母さんから700円もらったので、姉と妹の所持金の比は4：3になりました。はじめ、姉の所持金は何円でしたか。",
+              "answer": "2400円",
+              "acceptedAnswers": [
+                "2400円"
+              ],
+              "hints": [
+                "この場合は和も差も一定ではないので、初めの金額を比の単位で表します。",
+                "姉を3x円、妹をx円として、変化後の比を式にします。"
+              ],
+              "explanation": {
+                "correctReason": "(3x−400):(x+700)=4:3\n3(3x−400)=4(x+700)\n9x−1200=4x+2800、5x=4000、x=800。",
+                "keyPoint": "姉を3x円、妹をx円として、変化後の比を式にします。",
+                "wrongReason": "比例式を作ってxを求めます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-27",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "advanced",
+              "sourceDifficulty": "発展",
+              "sourceQuestionNumber": 27,
+              "sourceLabel": "P13 類題7",
+              "question": "はじめ、兄と弟の所持金の比は7：4でしたが、兄は500円、弟は200円使ったので、兄と弟の所持金の比は3：2になりました。はじめ、弟の所持金は何円でしたか。",
+              "answer": "800円",
+              "acceptedAnswers": [
+                "800円"
+              ],
+              "hints": [
+                "初めを7x円、4x円とおきます。",
+                "使った後の金額で比の条件を式にします。"
+              ],
+              "explanation": {
+                "correctReason": "(7x−500):(4x−200)=3:2\n2(7x−500)=3(4x−200)\n14x−1000=12x−600、x=200。",
+                "keyPoint": "使った後の金額で比の条件を式にします。",
+                "wrongReason": "比例式を解きます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-28",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 28,
+              "sourceLabel": "P14 基本問題1 (1)",
+              "question": "次の問いに答えなさい。\n(1) 比を簡単にしなさい。①18：24　②0.35：1.5　③⅔：¾　④1.6：3⅓",
+              "answer": "①3：4 ②7：30 ③8：9 ④12：25",
+              "acceptedAnswers": [
+                "①3：4 ②7：30 ③8：9 ④12：25"
+              ],
+              "hints": [
+                "整数比に直して、共通の数で割ります。",
+                "小数を払う、分母を払う、最後に最大公約数で約分します。"
+              ],
+              "explanation": {
+                "correctReason": "① 3：4\n② 35：150＝7：30\n③ 8：9\n④ 24：50＝12：25",
+                "keyPoint": "小数を払う、分母を払う、最後に最大公約数で約分します。",
+                "wrongReason": "それぞれの比を整数に直します。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。",
+              "answerParts": [
+                "3：4",
+                "7：30",
+                "8：9",
+                "12：25"
+              ]
+            },
+            {
+              "id": "math01-ratio-29",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 29,
+              "sourceLabel": "P14 基本問題1 (2)",
+              "question": "□にあてはまる数を求めなさい。\n① 2.4：3＝8：□\n② 4⅔：□＝1.8：1 5/7",
+              "answer": "①10　②4 4/9",
+              "acceptedAnswers": [
+                "①10　②4 4/9"
+              ],
+              "hints": [
+                "比例式を使います。",
+                "外項の積＝内項の積。"
+              ],
+              "explanation": {
+                "correctReason": "① 2.4×□＝3×8 より □＝10。\n② (14/3)×(12/7)＝□×1.8 より、□＝8÷1.8＝40/9＝4 4/9。",
+                "keyPoint": "外項の積＝内項の積。",
+                "wrongReason": "それぞれ□を含む式にします。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。",
+              "answerParts": [
+                "10",
+                "4 4/9"
+              ]
+            },
+            {
+              "id": "math01-ratio-30",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 30,
+              "sourceLabel": "P14 基本問題1 (3)",
+              "question": "0でない2つの数A、Bについて、A×5/6＝B×⅔のとき、A：Bを求めなさい。",
+              "answer": "4：5",
+              "acceptedAnswers": [
+                "4：5"
+              ],
+              "hints": [
+                "積が等しいので逆比です。",
+                "A：B＝⅔：5/6。"
+              ],
+              "explanation": {
+                "correctReason": "⅔：5/6＝4：5",
+                "keyPoint": "A：B＝⅔：5/6。",
+                "wrongReason": "分母を払って簡単にします。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-31",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 31,
+              "sourceLabel": "P14 基本問題1 (4)",
+              "question": "0でない3つの数A、B、Cについて、A×4＝B×3＝C×6のとき、A：B：Cを求めなさい。",
+              "answer": "3：4：2",
+              "acceptedAnswers": [
+                "3：4：2"
+              ],
+              "hints": [
+                "それぞれが同じ積になる関係です。",
+                "A、B、Cは係数の逆比になります。"
+              ],
+              "explanation": {
+                "correctReason": "A：B：C＝1/4：1/3：1/6＝3：4：2",
+                "keyPoint": "A、B、Cは係数の逆比になります。",
+                "wrongReason": "1/4：1/3：1/6を整数比にします。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-32",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 32,
+              "sourceLabel": "P14 基本問題1 (5)",
+              "question": "80cmのひもを2本に分けたところ、切り分けられた2本のひもの長さの比は3：2になりました。短い方のひもの長さは何cmですか。",
+              "answer": "32cm",
+              "acceptedAnswers": [
+                "32cm"
+              ],
+              "hints": [
+                "比の合計は3＋2です。",
+                "80cmを比の合計5つ分に分けます。"
+              ],
+              "explanation": {
+                "correctReason": "80÷5×2＝32cm",
+                "keyPoint": "80cmを比の合計5つ分に分けます。",
+                "wrongReason": "短い方は比2つ分です。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-33",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 33,
+              "sourceLabel": "P14 基本問題1 (6)",
+              "question": "姉と妹の所持金の比は5：3で、2人の所持金の差は1000円です。姉の所持金は何円ですか。",
+              "answer": "2500円",
+              "acceptedAnswers": [
+                "2500円"
+              ],
+              "hints": [
+                "比の差5−3が1000円です。",
+                "比1つ分を求めて姉の5つ分にします。"
+              ],
+              "explanation": {
+                "correctReason": "1000÷(5−3)×5＝2500円",
+                "keyPoint": "比1つ分を求めて姉の5つ分にします。",
+                "wrongReason": "1000÷2×5。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-34",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 34,
+              "sourceLabel": "P14 基本問題1 (7)",
+              "question": "はじめ、ガムが30個、アメが20個ありましたが、ガムを何個か食べたので、ガムとアメの個数の比は6：5になりました。ガムを何個食べましたか。",
+              "answer": "6個",
+              "acceptedAnswers": [
+                "6個"
+              ],
+              "hints": [
+                "アメは20個のままです。",
+                "20個が比の5にあたります。"
+              ],
+              "explanation": {
+                "correctReason": "20÷5×6＝24個。30−24＝6個。",
+                "keyPoint": "20個が比の5にあたります。",
+                "wrongReason": "残ったガムの数を出して、初めの30個から引きます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-35",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 35,
+              "sourceLabel": "P14 基本問題1 (8)",
+              "question": "A：B＝1：2、B：C＝4：3で、A＋B＋C＝27のとき、①A：B：Cを求めなさい。②Aはいくつですか。",
+              "answer": "①2：4：3　②6",
+              "acceptedAnswers": [
+                "①2：4：3　②6"
+              ],
+              "hints": [
+                "共通のBをそろえます。",
+                "A：BのBを4にすると2倍です。"
+              ],
+              "explanation": {
+                "correctReason": "① A：B：C＝2：4：3。合計比9。\n② 27÷9＝3、A＝2×3。",
+                "keyPoint": "A：BのBを4にすると2倍です。",
+                "wrongReason": "連比を作り、合計比から1単位を求めます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。",
+              "answerParts": [
+                "2：4：3",
+                "6"
+              ]
+            },
+            {
+              "id": "math01-ratio-36",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 36,
+              "sourceLabel": "P14 基本問題1 (9)",
+              "question": "A：B＝4：3、A：C＝6：7で、C−B＝20のとき、①A：B：Cを求めなさい。②Aはいくつですか。",
+              "answer": "①12：9：14　②48",
+              "acceptedAnswers": [
+                "①12：9：14　②48"
+              ],
+              "hints": [
+                "Aをそろえて連比にします。",
+                "Aの最小公倍数12にそろえます。"
+              ],
+              "explanation": {
+                "correctReason": "① A：B：C＝12：9：14。C−B＝5単位＝20。\n② 1単位＝4、A＝12×4。",
+                "keyPoint": "Aの最小公倍数12にそろえます。",
+                "wrongReason": "連比からCとBの差に当たる比を求めます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。",
+              "answerParts": [
+                "12：9：14",
+                "48"
+              ]
+            },
+            {
+              "id": "math01-ratio-37",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 37,
+              "sourceLabel": "P15 問題2 (1)",
+              "question": "えんぴつ12本の代金とボールペン8本の代金は等しく、えんぴつを5本とボールペンを3本買うと代金は760円になります。えんぴつ1本とボールペン1本の値段の比を求めなさい。",
+              "answer": "2：3",
+              "acceptedAnswers": [
+                "2：3"
+              ],
+              "hints": [
+                "12本のえんぴつ代＝8本のボールペン代。",
+                "1本あたりの値段は本数の逆比です。"
+              ],
+              "explanation": {
+                "correctReason": "えんぴつ：ボールペン＝1/12：1/8＝2：3",
+                "keyPoint": "1本あたりの値段は本数の逆比です。",
+                "wrongReason": "12：8の逆比を簡単にします。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-38",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 38,
+              "sourceLabel": "P15 問題2 (2)",
+              "question": "えんぴつ12本の代金とボールペン8本の代金は等しく、えんぴつを5本とボールペンを3本買うと代金は760円になります。えんぴつ1本の値段は何円ですか。",
+              "answer": "80円",
+              "acceptedAnswers": [
+                "80円"
+              ],
+              "hints": [
+                "えんぴつ：ボールペンの値段は2：3です。",
+                "5本＋3本の代金は、比の単位10＋9＝19です。"
+              ],
+              "explanation": {
+                "correctReason": "760÷(2×5＋3×3)＝40円（比1つ分）。えんぴつ＝40×2。",
+                "keyPoint": "5本＋3本の代金は、比の単位10＋9＝19です。",
+                "wrongReason": "760円を19単位に分けます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-39",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 39,
+              "sourceLabel": "P15 問題3 (1)",
+              "question": "1個20gのおもりAと1個30gのおもりBが何個かあり、おもりAとおもりBの個数の比は5：4です。Aだけの重さの合計とBだけの重さの合計の比を求めなさい。",
+              "answer": "5：6",
+              "acceptedAnswers": [
+                "5：6"
+              ],
+              "hints": [
+                "合計の重さ＝1個の重さ×個数。",
+                "A、Bそれぞれの重さを比で表します。"
+              ],
+              "explanation": {
+                "correctReason": "100：120＝5：6",
+                "keyPoint": "A、Bそれぞれの重さを比で表します。",
+                "wrongReason": "20×5と30×4を比べます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-40",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 40,
+              "sourceLabel": "P15 問題3 (2)",
+              "question": "1個20gのおもりAと1個30gのおもりBが何個かあり、個数の比は5：4です。おもりの重さの合計は660gです。おもりAは何個ありますか。",
+              "answer": "15個",
+              "acceptedAnswers": [
+                "15個"
+              ],
+              "hints": [
+                "Aの個数を5、Bを4の比で表します。",
+                "合計重量は20×5＋30×4＝220gが比の1組。"
+              ],
+              "explanation": {
+                "correctReason": "660÷220＝3組。A＝5×3。",
+                "keyPoint": "合計重量は20×5＋30×4＝220gが比の1組。",
+                "wrongReason": "660gに何組分あるかを求めます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-41",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 41,
+              "sourceLabel": "P15 問題4 (1)",
+              "question": "はじめ、2つの容器A、Bに入っている水量の比は2：1でしたが、Aの水を4dL使ったところ、AとBの水量の比は3：2になりました。はじめ、Aには水が何dL入っていましたか。",
+              "answer": "16dL",
+              "acceptedAnswers": [
+                "16dL"
+              ],
+              "hints": [
+                "Bの水量は変わりません。",
+                "初めをA=2x、B=x、後をA=2x−4とおきます。"
+              ],
+              "explanation": {
+                "correctReason": "2(2x−4)=3x、4x−8=3x、x=8。初めA=2x。",
+                "keyPoint": "初めをA=2x、B=x、後をA=2x−4とおきます。",
+                "wrongReason": "(2x−4):x＝3:2の比例式。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-42",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 42,
+              "sourceLabel": "P15 問題4 (2)",
+              "question": "はじめ、2つの容器A、Bに入っている水量の比は2：1でしたが、AからBに水を8dL移したところ、AとBの水量の比は2：3になりました。はじめ、Aには水が何dL入っていましたか。",
+              "answer": "20dL",
+              "acceptedAnswers": [
+                "20dL"
+              ],
+              "hints": [
+                "水を移しても合計水量は変わりません。",
+                "初めを2x、xとすると、移動後は2x−8、x＋8です。"
+              ],
+              "explanation": {
+                "correctReason": "(2x−8):(x+8)=2:3\n3(2x−8)=2(x+8)、x=10。初めA=20。",
+                "keyPoint": "初めを2x、xとすると、移動後は2x−8、x＋8です。",
+                "wrongReason": "移動後の比が2：3となる式を立てます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-43",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 43,
+              "sourceLabel": "P15 問題4 (3)",
+              "question": "はじめ、2つの容器A、Bに入っている水量の比は8：5でしたが、AとBに水を15dLずつ加えたところ、AとBの水量の比は7：5になりました。はじめ、Aには水が何dL入っていましたか。",
+              "answer": "48dL",
+              "acceptedAnswers": [
+                "48dL"
+              ],
+              "hints": [
+                "同じ15dLを加えた後の比から、初めの比の単位を求めます。",
+                "初めを8x、5xとおきます。"
+              ],
+              "explanation": {
+                "correctReason": "5(8x+15)=7(5x+15)\n40x+75=35x+105、x=6。初めA=8×6。",
+                "keyPoint": "初めを8x、5xとおきます。",
+                "wrongReason": "(8x＋15):(5x＋15)=7:5。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-44",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 44,
+              "sourceLabel": "P16 練習1 (1)",
+              "question": "はじめ、兄と弟の所持金の比は5：4でしたが、兄は600円、弟は300円を使ったので、2人の残りの所持金は等しくなりました。はじめ、兄の所持金は何円でしたか。",
+              "answer": "1500円",
+              "acceptedAnswers": [
+                "1500円"
+              ],
+              "hints": [
+                "残りの差が0円です。初めの差は使った金額の差と等しい。",
+                "初めの差は600−300＝300円。"
+              ],
+              "explanation": {
+                "correctReason": "初めの兄＝300÷(5−4)×5＝1500円",
+                "keyPoint": "初めの差は600−300＝300円。",
+                "wrongReason": "比の差5−4＝1が300円にあたります。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-45",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 45,
+              "sourceLabel": "P16 練習1 (2)",
+              "question": "現在、AさんとBさんの年令の比は4：3、BさんとCさんの年令の比は2：5です。2年前は、AさんとCさんの年令の和は65才でした。現在、Bさんは何才ですか。",
+              "answer": "18才",
+              "acceptedAnswers": [
+                "18才"
+              ],
+              "hints": [
+                "A：BとB：Cから連比を作ります。",
+                "A：B：C＝8：6：15。2年前のAとCの合計を式にします。"
+              ],
+              "explanation": {
+                "correctReason": "23x−4=65、x=3。現在のB＝6×3。",
+                "keyPoint": "A：B：C＝8：6：15。2年前のAとCの合計を式にします。",
+                "wrongReason": "(8x−2)+(15x−2)=65。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-46",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 46,
+              "sourceLabel": "P16 練習1 (3)",
+              "question": "ある学校の昨年の男子生徒と女子生徒の人数の比は2：3でした。今年は、男子は昨年より2割増え、女子は昨年より1割減ったので、今年の生徒数は全部で255人になりました。昨年の生徒数は全部で何人でしたか。",
+              "answer": "250人",
+              "acceptedAnswers": [
+                "250人"
+              ],
+              "hints": [
+                "昨年を男子2x人、女子3x人と表します。",
+                "今年は男子2.4x人、女子2.7x人です。"
+              ],
+              "explanation": {
+                "correctReason": "2.4x＋2.7x＝255、5.1x＝255、x＝50。昨年合計＝5x。",
+                "keyPoint": "今年は男子2.4x人、女子2.7x人です。",
+                "wrongReason": "今年の合計からxを求めます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-47",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 47,
+              "sourceLabel": "P16 練習2 (1)",
+              "question": "A、B、Cの3本の棒の長さの合計は414cmです。池の底にまっすぐ立てたところ、Aの40%、Bの1/4、Cの3/8が水面より上に出ました。(1) A、B、Cの長さの比を求めなさい。(2)水の深さは何cmですか。",
+              "answer": "(1) 25：20：24　(2) 90cm",
+              "acceptedAnswers": [
+                "(1) 25：20：24　(2) 90cm"
+              ],
+              "hints": [
+                "3本とも水中にしずんでいる長さ（水深）は同じです。",
+                "全体の長さは「水深÷水中にしずんでいる割合」で求めます。"
+              ],
+              "explanation": {
+                "correctReason": "A：B：C＝(3/5):(3/4):(5/8)＝25：20：24。合計69単位。\n比1単位＝414÷69＝6cm。Aの長さは150cm、水面上はその40%の60cmなので、水深＝150−60＝90cm。",
+                "keyPoint": "全体の長さは「水深÷水中にしずんでいる割合」で求めます。",
+                "wrongReason": "長さの比を出し、合計414cmから比1単位を求めます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。",
+              "diagramHtml": "<svg viewBox=\"0 0 420 190\" role=\"img\" aria-label=\"水そうの底に立てた棒A、B、Cと水面\"><rect x=\"35\" y=\"60\" width=\"350\" height=\"105\" fill=\"#e8f2ff\" stroke=\"#60728c\"/><path d=\"M35 60H385\" stroke=\"#315eea\" stroke-width=\"3\"/><rect x=\"88\" y=\"32\" width=\"24\" height=\"133\" fill=\"#fff\" stroke=\"#44546a\"/><rect x=\"198\" y=\"47\" width=\"24\" height=\"118\" fill=\"#fff\" stroke=\"#44546a\"/><rect x=\"308\" y=\"39\" width=\"24\" height=\"126\" fill=\"#fff\" stroke=\"#44546a\"/><text x=\"100\" y=\"183\" text-anchor=\"middle\">A</text><text x=\"210\" y=\"183\" text-anchor=\"middle\">B</text><text x=\"320\" y=\"183\" text-anchor=\"middle\">C</text><text x=\"390\" y=\"55\">水面</text><text x=\"390\" y=\"166\">底</text></svg>"
+            },
+            {
+              "id": "math01-ratio-48",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "advanced",
+              "sourceDifficulty": "発展",
+              "sourceQuestionNumber": 48,
+              "sourceLabel": "P17 練習3",
+              "question": "Aさんはリンゴを3個とミカンを10個買い、Bさんはリンゴを5個とミカンを2個買い、Cさんはリンゴを2個とミカンを5個買いました。このとき、AさんとBさんの代金は等しくなり、Cさんの代金は520円になりました。(1)リンゴ1個とミカン1個の値段の比を求めなさい。(2)Aさんの代金は何円になりましたか。",
+              "answer": "①4：1　②880円",
+              "acceptedAnswers": [
+                "①4：1　②880円"
+              ],
+              "hints": [
+                "リンゴをr円、ミカンをm円とします。AとBの代金は同じです。",
+                "3r+10m＝5r+2mより、リンゴとミカンの値段の比を求めます。"
+              ],
+              "explanation": {
+                "correctReason": "① 2r＝8mより r:m＝4:1。\n② r=4u,m=u。Cは13u=520なのでu=40。A=3×160+10×40。",
+                "keyPoint": "3r+10m＝5r+2mより、リンゴとミカンの値段の比を求めます。",
+                "wrongReason": "Cさんの2r+5m＝520を使って金額を出します。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。",
+              "answerParts": [
+                "4：1",
+                "880円"
+              ]
+            },
+            {
+              "id": "math01-ratio-49",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 49,
+              "sourceLabel": "P17 練習4 (1)",
+              "question": "貯金箱に10円玉、50円玉、100円玉の3種類の硬貨が合わせて50枚入っていて、10円玉だけの金額、50円玉だけの金額、100円玉だけの金額の比は1：3：4です。(1)3種類の硬貨の枚数の比を求めなさい。",
+              "answer": "5：3：2",
+              "acceptedAnswers": [
+                "5：3：2"
+              ],
+              "hints": [
+                "金額の比から枚数の比に直すには、それぞれの硬貨の額で割ります。",
+                "枚数比＝1/10：3/50：4/100。"
+              ],
+              "explanation": {
+                "correctReason": "1/10：3/50：4/100＝10：6：4＝5：3：2",
+                "keyPoint": "枚数比＝1/10：3/50：4/100。",
+                "wrongReason": "分母を払って簡単にします。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-50",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本",
+              "sourceQuestionNumber": 50,
+              "sourceLabel": "P17 練習4 (2)",
+              "question": "貯金箱に10円玉、50円玉、100円玉の3種類の硬貨が合わせて50枚入っていて、各種類だけの金額の比は1：3：4です。貯金箱に入っている金額は全部で何円ですか。",
+              "answer": "2000円",
+              "acceptedAnswers": [
+                "2000円"
+              ],
+              "hints": [
+                "枚数比は5：3：2です。",
+                "比の合計は10単位で、50枚なので比1単位は5枚です。"
+              ],
+              "explanation": {
+                "correctReason": "10円玉25枚、50円玉15枚、100円玉10枚。金額は250円＋750円＋1000円。",
+                "keyPoint": "比の合計は10単位で、50枚なので比1単位は5枚です。",
+                "wrongReason": "それぞれの枚数を出して金額を合計します。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-51",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "advanced",
+              "sourceDifficulty": "応用",
+              "sourceQuestionNumber": 51,
+              "sourceLabel": "P17 練習5 (1)",
+              "question": "はじめ、A君、B君、C君の所持金の比は12：7：2でしたが、A君がC君にいくらかわたし、B君がC君に350円わたしたので、A君、B君、C君の所持金の比は7：4：4になりました。A君はC君に何円わたしましたか。",
+              "answer": "550円",
+              "acceptedAnswers": [
+                "550円"
+              ],
+              "hints": [
+                "移動前後の合計金額は変わりません。",
+                "初めの合計比21、後の合計比15をそろえます。"
+              ],
+              "explanation": {
+                "correctReason": "前を12x,7x,2x、後を7y,4y,4yとする。合計より21x=15y、y=7x/5。Bについて7x−350=4y=28x/5。x=250、y=350。Aの移動額＝12x−7y。",
+                "keyPoint": "初めの合計比21、後の合計比15をそろえます。",
+                "wrongReason": "Bの移動額350円を使って比1単位を求めます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-52",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "advanced",
+              "sourceDifficulty": "応用",
+              "sourceQuestionNumber": 52,
+              "sourceLabel": "P17 練習5 (2)",
+              "question": "前問の後、3人が買い物で合計2250円を使ったので、A君、B君、C君の残りの所持金の比は3：1：2になりました。A君は買い物で何円使いましたか。",
+              "answer": "950円",
+              "acceptedAnswers": [
+                "950円"
+              ],
+              "hints": [
+                "前問後の所持金はA=2450円、B=1400円、C=1400円です。",
+                "前問後の合計は5250円。買い物後の合計は5250−2250円です。"
+              ],
+              "explanation": {
+                "correctReason": "買い物後合計＝3000円。比合計6なので1単位500円。Aの残り＝1500円。Aの支出＝2450−1500。",
+                "keyPoint": "前問後の合計は5250円。買い物後の合計は5250−2250円です。",
+                "wrongReason": "買い物後の比3：1：2から1単位とAの残りを求めます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            },
+            {
+              "id": "math01-ratio-53",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "advanced",
+              "sourceDifficulty": "発展",
+              "sourceQuestionNumber": 53,
+              "sourceLabel": "P17 練習6",
+              "question": "A中学校とB中学校で入学試験が行われ、受験者数の比は4：5でした。A中学校の合格者は110人、B中学校の合格者は160人で、不合格者数の比は7：8でした。A中学校の受験者数は何人でしたか。",
+              "answer": "320人",
+              "acceptedAnswers": [
+                "320人"
+              ],
+              "hints": [
+                "受験者をA=4x、B=5xとおきます。",
+                "不合格者は受験者−合格者です。"
+              ],
+              "explanation": {
+                "correctReason": "8(4x−110)=7(5x−160)\n32x−880=35x−1120、x=80。A受験者＝4×80。",
+                "keyPoint": "不合格者は受験者−合格者です。",
+                "wrongReason": "(4x−110):(5x−160)=7:8を解きます。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "japanese",

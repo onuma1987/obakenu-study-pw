@@ -50,7 +50,7 @@ function home(){
    <button class="tool-button" id="showProgress">✓　習得度・復習</button>
    <button class="tool-button" id="settings">⚙　設定</button>
   </div>
-  <div class="app-version" aria-label="アプリバージョン">v1.2</div>
+  <div class="app-version" aria-label="アプリバージョン">v1.4</div>
  </section>`;
  root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;selectedUnitId=null;unitsPage()});
  document.getElementById('showBones').onclick=bonePage;refreshBoneBalance();updateResumeButton();
@@ -109,9 +109,29 @@ function correctIds(q){
  if(Number.isInteger(q.a))return [String(q.a)];
  return [];
 }
+function parseMathValues(value){
+ let s=String(value??'').replace(/⁄/g,'/');
+ const vulgar={'⅛':' 1/8','⅜':' 3/8','⅝':' 5/8','⅞':' 7/8','⅓':' 1/3','⅔':' 2/3','⅕':' 1/5','⅖':' 2/5','⅗':' 3/5','⅘':' 4/5','⅙':' 1/6','⅚':' 5/6','½':' 1/2','¼':' 1/4','¾':' 3/4'};
+ s=s.replace(/[①②③④⑤⑥⑦⑧⑨⑩]/g,'').replace(/\([1-9]\)/g,' ');
+ s=s.replace(/[⅛⅜⅝⅞⅓⅔⅕⅖⅗⅘⅙⅚½¼¾]/g,ch=>vulgar[ch]||ch).normalize('NFKC').replace(/⁄/g,'/');
+ const out=[],re=/(\d+)\s+(\d+)\s*\/\s*(\d+)|(\d+)\s*\/\s*(\d+)|(\d+(?:\.\d+)?)/g;let m;
+ while((m=re.exec(s))){let n;if(m[1])n=Number(m[1])+Number(m[2])/Number(m[3]);else if(m[4])n=Number(m[4])/Number(m[5]);else n=Number(m[6]);if(Number.isFinite(n))out.push(Math.round(n*1e9)/1e9);}
+ return out;
+}
 function isCorrect(q,answer){
  if(q.type==='text'){
+  if(Array.isArray(q.answerParts)&&q.answerParts.length>1){
+   const actual=Array.isArray(answer)?answer:[];
+   return actual.length===q.answerParts.length&&q.answerParts.every((part,i)=>{
+    const got=parseMathValues(actual[i]),expected=parseMathValues(part);
+    return got.length>0&&got.length===expected.length&&expected.every((v,j)=>Math.abs(v-got[j])<1e-8);
+   });
+  }
   const accepted=q.acceptedAnswers||q.correctAnswers||[q.answer??''];
+  if(q.answerFormat==='math'){
+   const actual=parseMathValues(answer);
+   return actual.length>0&&accepted.some(x=>{const expected=parseMathValues(x);return expected.length===actual.length&&expected.every((v,i)=>Math.abs(v-actual[i])<1e-8)});
+  }
   const actual=normalizeText(answer);
   return accepted.some(x=>normalizeText(x)===actual);
  }
@@ -160,10 +180,14 @@ function quiz(){
  const answered=answerConfirmed;
  const correct=answered&&isCorrect(q,selected);
  const isMultiple=q.type==='multiple'||q.type==='true_false_combo';
+ const mathInput=isText&&q.answerFormat==='math';
+ const mathKeys=['1','2','3','4','5','6','7','8','9',':','0','/','.','clear','back'];
+ const answerParts=Array.isArray(q.answerParts)&&q.answerParts.length>1?q.answerParts:null;
+ const answerValues=answerParts?(Array.isArray(selected)?selected:Array(answerParts.length).fill('')):[String(selected??'')];
  let answerUI=isText
-  ? `<input id="textAnswer" class="text-answer" type="text" autocomplete="off" placeholder="答えを入力" value="${esc(selected??'')}" ${answered?'disabled':''}>`
+  ? `${answerParts?`<div class="multi-answer-fields">${answerParts.map((part,i)=>`<label class="single-answer-label"><span>${i+1}つ目</span><input class="text-answer math-answer-field" data-answer-field="${i}" type="text" inputmode="none" readonly autocomplete="off" placeholder="数字を入力" value="${esc(answerValues[i]||'')}" ${answered?'disabled':''}></label>`).join('')}</div>`:`<label class="single-answer-label">答え<input id="textAnswer" class="text-answer" type="text" ${mathInput?'inputmode=\"none\" readonly':''} autocomplete="off" placeholder="数字キーで答えを入力" value="${esc(selected??'')}" ${answered?'disabled':''}></label>`}${mathInput&&!answered?`<div class="numeric-keypad" role="group" aria-label="数字キー"><div class="numeric-keys">${mathKeys.map(k=>`<button type="button" class="numeric-key ${k==='clear'||k==='back'?'numeric-key-function':''}" data-key="${k}">${k==='clear'?'C':k==='back'?'⌫':k}</button>`).join('')}</div><p class="numeric-key-help">数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。</p></div>`:''}`
   : `<div class="${isMultiple?'multiple-choice-wrap':''}">${isMultiple?`<p class="selection-instruction">${esc(q.selectionInstruction||'正しい選択肢をすべて選んでください。')}</p>`:''}<div class="choices">${choices.map(renderChoice.bind(null,q)).join('')}</div></div>`;
- root.innerHTML=`<section class="quiz-layout"><div class="quiz-main"><div class="bilingual-heading question-title"><h1>問題に挑戦</h1><span>QUESTION</span></div><div class="q-meta"><span>${subject}　｜　問題 ${index+1} / ${activeQuestions.length}</span><span>正解 ${answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length} 問</span></div><div class="progress"><span style="width:${((index+(answered?1:0))/activeQuestions.length)*100}%"></span></div><h1 class="question" style="white-space:pre-line;max-height:none;overflow:visible;">${esc(q.question||q.q).replace(/\r\n?/g,"\n")}</h1>${q.diagramHtml?`<div class="question-diagram">${q.diagramHtml}</div>`:''}${answerUI}
+ root.innerHTML=`<section class="quiz-layout"><div class="quiz-main"><div class="bilingual-heading question-title"><h1>問題に挑戦</h1><span>QUESTION</span></div><div class="q-meta"><span>${subject}　｜　問題 ${index+1} / ${activeQuestions.length}</span><span>正解 ${answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length} 問</span></div><div class="progress"><span style="width:${((index+(answered?1:0))/activeQuestions.length)*100}%"></span></div><h1 class="question" style="white-space:pre-line;max-height:none;overflow:visible;">${esc(q.question||q.q).replace(/\r\n?/g,"\n")}</h1>${q.mathExpression?`<div class="math-expression">${esc(q.mathExpression)}</div>`:''}${q.diagramHtml?`<div class="question-diagram">${q.diagramHtml}</div>`:''}${answerUI}
  ${!answered&&isText?'<div class="quiz-actions"><span></span><button class="primary" id="submitText">回答を確定</button></div>':''}
  <div id="feedback">${answered?`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p><b>正解の理由：</b>${esc(explanation.correctReason||'解答を確認しましょう。')}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||'')}</p><p><b>間違いの理由：</b>${esc(explanation.wrongReason||'自分の回答と正解を比べ、どの考え方が違ったか確認しましょう。')}</p>${!correct?`<p><b>正解：</b>${esc(q.type==='text'?(q.answer||''):answerLabel(q,correctIds(q)))}</p>`:''}</div>`:''}</div>
  </div>
@@ -182,7 +206,21 @@ function quiz(){
    old.onclick=()=>{if(!Array.isArray(selected)||!selected.length)return;answerConfirmed=true;quizConfirm();}
   }
  }
- if(!answered&&isText)document.getElementById('submitText').onclick=()=>{const v=document.getElementById('textAnswer').value.trim();if(!v)return;selected=v;answerConfirmed=true;playAnswerSound(isCorrect(activeQuestions[index],v));quiz()};
+ if(!answered&&isText){
+  const fields=answerParts?Array.from(root.querySelectorAll('[data-answer-field]')):[document.getElementById('textAnswer')];
+  let activeField=0;
+  fields.forEach((el,i)=>{if(el)el.addEventListener('focus',()=>{activeField=i;});});
+  if(q.answerFormat==='math'){
+   root.querySelectorAll('[data-key]').forEach(btn=>btn.onclick=()=>{
+    const key=btn.dataset.key,el=fields[activeField]||fields[0];if(!el)return;
+    let v=el.value;if(key==='clear')v='';else if(key==='back')v=v.slice(0,-1);else v+=key;el.value=v;
+   });
+  }
+  document.getElementById('submitText').onclick=()=>{
+   const vals=fields.map(el=>(el?.value||'').trim());if(vals.some(v=>!v))return;
+   selected=answerParts?vals:vals[0];answerConfirmed=true;playAnswerSound(isCorrect(activeQuestions[index],selected));quiz();
+  };
+ }
  document.getElementById('hint1').onclick=()=>{sessionHintsUsed=true;hintLevel=Math.max(hintLevel,1);quiz()};
  document.getElementById('next').onclick=async()=>{
   if(answerConfirmed){await advanceAnswer();}

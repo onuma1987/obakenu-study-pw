@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v1-1-teresa-scroll-model';
+const CACHE='obakenu-study-pwa-v1-4-math-ui';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=1.1',
- './app.js?v=1.1',
- './content/catalog.json?v=kokugo1-10-v13',
+ './styles.css?v=1.4',
+ './app.js?v=1.4',
+ './content/catalog.json?v=math-ratio-multifield-v14',
  './assets/bone-original.png',
  './assets/opening.mp4',
  './assets/opening-poster.webp',
