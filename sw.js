@@ -1,4 +1,4 @@
-const CACHE='obakenu-study-pwa-v1-4-math-ui';
+const CACHE='obakenu-study-pwa-v1-5-math-speed-ratio';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',

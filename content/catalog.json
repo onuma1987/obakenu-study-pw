@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "obakenu-v1.3-math-ratio",
+  "contentVersion": "obakenu-v1.5-math-speed-ratio",
   "subjects": [
     {
       "id": "science",
@@ -9301,6 +9301,1317 @@
               },
               "inputMode": "math",
               "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+            }
+          ]
+        },
+        {
+          "id": "math-06-speed-ratio",
+          "name": "第6回 速さと比",
+          "lessonNumber": 6,
+          "category": "unit",
+          "sourceStatus": "user-material-reviewed",
+          "source": "算数_第6回_速さと比_V3.html",
+          "questions": [
+            {
+              "id": "math06-speed-01",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 1,
+              "sourceLabel": "例題1｜一定の速さと時間の比",
+              "question": "例題1｜一定の速さと時間の比\nA地点からB地点を通ってC地点まで一定の速さで歩きました。AB間とBC間の道のりの比は4:3です。AB間を36分で歩いたとすると、BC間は何分で歩きましたか。",
+              "answer": "27",
+              "acceptedAnswers": [
+                "27"
+              ],
+              "hints": [
+                "速さが一定なので、道のりの比と時間の比は同じです"
+              ],
+              "explanation": {
+                "correctReason": "速さが一定なので、道のりの比と時間の比は同じです。36÷4×3=27分です。",
+                "keyPoint": "速さが一定なので、道のりの比と時間の比は同じです",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-02",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 2,
+              "sourceLabel": "類題1｜歩いた時間の比",
+              "question": "類題1｜歩いた時間の比\nA地点からB地点を通ってC地点まで一定の速さで歩きました。AB間は450mで、AB間とBC間を歩いた時間の比は3:5です。BC間の道のりは何mですか。",
+              "answer": "750",
+              "acceptedAnswers": [
+                "750"
+              ],
+              "hints": [
+                "速さが一定なので道のりの比も3:5です"
+              ],
+              "explanation": {
+                "correctReason": "速さが一定なので道のりの比も3:5です。450÷3×5=750mです。",
+                "keyPoint": "速さが一定なので道のりの比も3:5です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-03",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 3,
+              "sourceLabel": "例題2(1)｜姉と妹の速さ",
+              "question": "例題2(1)｜姉と妹の速さ\n姉と妹が100m競走をしました。姉がゴールしたとき、妹はゴールの20m手前でした。姉と妹の速さの比を求めましょう。",
+              "answer": "5:4",
+              "acceptedAnswers": [
+                "5:4"
+              ],
+              "hints": [
+                "同じ時間に進んだ道のりの比が速さの比です"
+              ],
+              "explanation": {
+                "correctReason": "同じ時間に進んだ道のりの比が速さの比です。100:80=5:4です。",
+                "keyPoint": "同じ時間に進んだ道のりの比が速さの比です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-04",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 4,
+              "sourceLabel": "例題2(2)｜同時にゴールするスタート位置",
+              "question": "例題2(2)｜同時にゴールするスタート位置\n姉と妹が100m競走をしました。姉がゴールしたとき、妹はゴールの20m手前でした。2人が同時にゴールするには、姉のスタート地点を元の位置より何m後ろに下げればよいですか。",
+              "answer": "25",
+              "acceptedAnswers": [
+                "25"
+              ],
+              "hints": [
+                "速さの比は5:4です"
+              ],
+              "explanation": {
+                "correctReason": "速さの比は5:4です。妹が100m進む間に姉は100×5÷4=125m進むので、姉のスタートを25m後ろに下げます。",
+                "keyPoint": "速さの比は5:4です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-05",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 5,
+              "sourceLabel": "類題2(1)｜兄と弟の速さ",
+              "question": "類題2(1)｜兄と弟の速さ\n兄と弟が100m競走をしました。兄がゴールしたとき、弟はゴールの10m手前でした。兄と弟の速さの比を求めましょう。",
+              "answer": "10:9",
+              "acceptedAnswers": [
+                "10:9"
+              ],
+              "hints": [
+                "同じ時間に進んだ道のりの比が速さの比です"
+              ],
+              "explanation": {
+                "correctReason": "同じ時間に進んだ道のりの比が速さの比です。100:90=10:9です。",
+                "keyPoint": "同じ時間に進んだ道のりの比が速さの比です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-06",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 6,
+              "sourceLabel": "類題2(2)｜同時にゴールするスタート位置",
+              "question": "類題2(2)｜同時にゴールするスタート位置\n兄と弟が100m競走をしました。兄がゴールしたとき、弟はゴールの10m手前でした。二人が同時にゴールするには、兄のスタート地点を元の位置より何m後ろに下げればよいですか。",
+              "answer": "11 1/9",
+              "acceptedAnswers": [
+                "11 1/9"
+              ],
+              "hints": [
+                "兄弟の速さの比は10:9"
+              ],
+              "explanation": {
+                "correctReason": "兄弟の速さの比は10:9。弟が100m進む間に兄は100×10÷9=111 1/9m進みます。兄のスタートをその差だけ後ろへ下げます。",
+                "keyPoint": "兄弟の速さの比は10:9",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-07",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 7,
+              "sourceLabel": "例題3｜行きにかかった時間",
+              "question": "例題3｜行きにかかった時間\nたかし君の歩く速さと走る速さの比は1:3です。A地点とB地点の間を、行きは歩き、帰りは走って1往復したところ、全部で48分かかりました。行きにかかった時間は何分ですか。",
+              "answer": "36",
+              "acceptedAnswers": [
+                "36"
+              ],
+              "hints": [
+                "同じ道のりでは時間の比は速さの逆比です"
+              ],
+              "explanation": {
+                "correctReason": "同じ道のりでは時間の比は速さの逆比です。行き:帰り=3:1なので、48÷(3+1)×3=36分です。",
+                "keyPoint": "同じ道のりでは時間の比は速さの逆比です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-08",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 8,
+              "sourceLabel": "類題3｜歩く速さ",
+              "question": "類題3｜歩く速さ\nひろし君はA地点とB地点の間を、行きは歩き、帰りは走って往復しました。歩く速さと走る速さの差は分速90mで、行きと帰りにかかった時間の比は5:2です。歩く速さは分速何mですか。",
+              "answer": "60",
+              "acceptedAnswers": [
+                "60"
+              ],
+              "hints": [
+                "往復の道のりは同じなので、速さの比は時間の逆比で2:5"
+              ],
+              "explanation": {
+                "correctReason": "往復の道のりは同じなので、速さの比は時間の逆比で2:5。差の3にあたる90mから、歩く速さは90÷3×2=60m/分です。",
+                "keyPoint": "往復の道のりは同じなので、速さの比は時間の逆比で2:5",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-09",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 9,
+              "sourceLabel": "例題4(1)｜電車の発車時刻",
+              "question": "例題4(1)｜電車の発車時刻\n花子さんは午前8時に家を出て駅に向かいます。分速90mで歩くと電車の発車時刻の7分前に着き、分速60mで歩くと発車時刻に3分遅れて着きました。電車の発車時刻は午前何時何分ですか。",
+              "answer": "8:27",
+              "acceptedAnswers": [
+                "8:27"
+              ],
+              "hints": [
+                "同じ距離を歩く時間の比は1/90:1/60=2:3です"
+              ],
+              "explanation": {
+                "correctReason": "同じ距離を歩く時間の比は1/90:1/60=2:3です。到着時刻の差は10分なので、分速90mで歩く時間は20分。8時から27分後が発車時刻です。",
+                "keyPoint": "同じ距離を歩く時間の比は1/90:1/60=2:3です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-10",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 10,
+              "sourceLabel": "例題4(2)｜家から駅までの道のり",
+              "question": "例題4(2)｜家から駅までの道のり\n花子さんは午前8時に家を出て駅に向かいます。分速90mで歩くと電車の発車時刻の7分前に着き、分速60mで歩くと発車時刻に3分遅れて着きました。家から駅までの道のりは何mですか。",
+              "answer": "1800",
+              "acceptedAnswers": [
+                "1800"
+              ],
+              "hints": [
+                "分速90mで20分歩くので、道のりは90×20=1800mです"
+              ],
+              "explanation": {
+                "correctReason": "分速90mで20分歩くので、道のりは90×20=1800mです。",
+                "keyPoint": "分速90mで20分歩くので、道のりは90×20=1800mです",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-11",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 11,
+              "sourceLabel": "類題4(1)｜電車の発車時刻",
+              "question": "類題4(1)｜電車の発車時刻\nゆりさんは午前8時30分に家を出て駅に向かいます。分速60mで歩くと電車の発車1分前に着き、分速80mで歩くと発車6分前に着きます。電車の発車時刻は午前何時何分ですか。",
+              "answer": "8:51",
+              "acceptedAnswers": [
+                "8:51"
+              ],
+              "hints": [
+                "速さの差による所要時間の差は5分です"
+              ],
+              "explanation": {
+                "correctReason": "速さの差による所要時間の差は5分です。道のりは1200m、分速60mなら20分かかるので、出発から21分後の午前8時51分です。",
+                "keyPoint": "速さの差による所要時間の差は5分です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-12",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 12,
+              "sourceLabel": "類題4(2)｜家から駅までの道のり",
+              "question": "類題4(2)｜家から駅までの道のり\nゆりさんは午前8時30分に家を出て駅に向かいます。分速60mで歩くと電車の発車1分前に着き、分速80mで歩くと発車6分前に着きます。家から駅までの道のりは何mですか。",
+              "answer": "1200",
+              "acceptedAnswers": [
+                "1200"
+              ],
+              "hints": [
+                "所要時間の差は5分"
+              ],
+              "explanation": {
+                "correctReason": "所要時間の差は5分。距離をd mとするとd/60−d/80=5より、d=1200mです。",
+                "keyPoint": "所要時間の差は5分",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-13",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 13,
+              "sourceLabel": "例題5(1)｜歩いた時間と走った時間の比",
+              "question": "例題5(1)｜歩いた時間と走った時間の比\nA地点からB地点まで分速60mで歩き、B地点からC地点まで分速150mで走ったところ、全部で18分かかりました。AB間とBC間の道のりの比は2:1です。歩いた時間と走った時間の比を求めましょう。",
+              "answer": "5:1",
+              "acceptedAnswers": [
+                "5:1"
+              ],
+              "hints": [
+                "道のりを2、1とすると時間の比は2/60:1/150=5:1です"
+              ],
+              "explanation": {
+                "correctReason": "道のりを2、1とすると時間の比は2/60:1/150=5:1です。",
+                "keyPoint": "道のりを2、1とすると時間の比は2/60:1/150=5:1です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-14",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 14,
+              "sourceLabel": "例題5(2)｜A地点からC地点までの道のり",
+              "question": "例題5(2)｜A地点からC地点までの道のり\nA地点からB地点まで分速60mで歩き、B地点からC地点まで分速150mで走ったところ、全部で18分かかりました。AB間とBC間の道のりの比は2:1です。A地点からC地点までの道のりは何mですか。",
+              "answer": "1350",
+              "acceptedAnswers": [
+                "1350"
+              ],
+              "hints": [
+                "歩く時間は18÷(5+1)×5=15分、ABは60×15=900mです"
+              ],
+              "explanation": {
+                "correctReason": "歩く時間は18÷(5+1)×5=15分、ABは60×15=900mです。AB:BC=2:1より、AC=900÷2×3=1350mです。",
+                "keyPoint": "歩く時間は18÷(5+1)×5=15分、ABは60×15=900mです",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-15",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 15,
+              "sourceLabel": "類題5(1)｜歩く速さと走る速さ",
+              "question": "類題5(1)｜歩く速さと走る速さ\nAからBまで400m、BからCまで1200mです。ABを歩き、BCを走ったところ、歩いた時間と走った時間の比は1:2でした。歩く速さと走る速さの比を求めましょう。",
+              "answer": "2:3",
+              "acceptedAnswers": [
+                "2:3"
+              ],
+              "hints": [
+                "速さは道のり÷時間"
+              ],
+              "explanation": {
+                "correctReason": "速さは道のり÷時間。歩く速さ:走る速さ=(400/1):(1200/2)=2:3です。",
+                "keyPoint": "速さは道のり÷時間",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-16",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 16,
+              "sourceLabel": "類題5(2)｜全体にかかった時間",
+              "question": "類題5(2)｜全体にかかった時間\nAからBまで400m、BからCまで1200mです。ABを歩き、BCを走ったところ、歩いた時間と走った時間の比は1:2、速さの差は分速40mでした。AからCまで全部で何分かかりましたか。",
+              "answer": "15",
+              "acceptedAnswers": [
+                "15"
+              ],
+              "hints": [
+                "速さの比は2:3で差の1にあたる40mから、歩く速さは80m/分"
+              ],
+              "explanation": {
+                "correctReason": "速さの比は2:3で差の1にあたる40mから、歩く速さは80m/分。歩く時間は400÷80=5分、走る時間はその2倍の10分。合計15分です。",
+                "keyPoint": "速さの比は2:3で差の1にあたる40mから、歩く速さは80m/分",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-17",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 17,
+              "sourceLabel": "例題6(1)｜走った時間",
+              "question": "例題6(1)｜走った時間\nはると君は家から図書館まで、歩くと45分、走ると20分かかります。はじめの27分は歩き、残りは走りました。走った時間は何分ですか。",
+              "answer": "8",
+              "acceptedAnswers": [
+                "8"
+              ],
+              "hints": [
+                "歩く速さと走る速さの比は1/45:1/20=4:9です"
+              ],
+              "explanation": {
+                "correctReason": "歩く速さと走る速さの比は1/45:1/20=4:9です。全道のりを180とすると、27分歩いて108進むので、残り72を走る時間は72÷9=8分です。",
+                "keyPoint": "歩く速さと走る速さの比は1/45:1/20=4:9です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-18",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 18,
+              "sourceLabel": "例題6(2)｜走った時間",
+              "question": "例題6(2)｜走った時間\nはると君は家から図書館まで、歩くと45分、走ると20分かかります。はじめは歩き、途中から走ったところ、全部で30分かかりました。走った時間は何分ですか。",
+              "answer": "12",
+              "acceptedAnswers": [
+                "12"
+              ],
+              "hints": [
+                "全道のりを180、歩く速さを4、走る速さを9とします"
+              ],
+              "explanation": {
+                "correctReason": "全道のりを180、歩く速さを4、走る速さを9とします。全部歩いたときの距離180から、30分歩いた分を引いた残りは180−4×30=60。速さの差5で割ると走った時間は60÷5=12分です。",
+                "keyPoint": "全道のりを180、歩く速さを4、走る速さを9とします",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-19",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 19,
+              "sourceLabel": "類題6(1)｜走った時間",
+              "question": "類題6(1)｜走った時間\nあきと君は家から学校まで歩くと40分、走ると24分かかります。はじめの25分は歩き、残りは走りました。走った時間は何分ですか。",
+              "answer": "9",
+              "acceptedAnswers": [
+                "9"
+              ],
+              "hints": [
+                "歩く速さと走る速さの比は1/40:1/24=3:5"
+              ],
+              "explanation": {
+                "correctReason": "歩く速さと走る速さの比は1/40:1/24=3:5。全道のりを120とすると、25分歩いて75進み、残り45を走るので45÷5=9分です。",
+                "keyPoint": "歩く速さと走る速さの比は1/40:1/24=3:5",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-20",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 20,
+              "sourceLabel": "類題6(2)｜歩いた時間",
+              "question": "類題6(2)｜歩いた時間\nあきと君は家から学校まで歩くと40分、走ると24分かかります。はじめは歩き、途中から走ったところ、全部で28分かかりました。歩いた時間は何分ですか。",
+              "answer": "10",
+              "acceptedAnswers": [
+                "10"
+              ],
+              "hints": [
+                "全道のりを120、歩く速さを3、走る速さを5とします"
+              ],
+              "explanation": {
+                "correctReason": "全道のりを120、歩く速さを3、走る速さを5とします。歩く時間をW分とすると3W+5(28−W)=120。W=10分です。",
+                "keyPoint": "全道のりを120、歩く速さを3、走る速さを5とします",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-21",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 21,
+              "sourceLabel": "例題7(1)｜往復の平均の速さ",
+              "question": "例題7(1)｜往復の平均の速さ\nA地点とB地点の間を、行きは時速4km、帰りは時速12kmで1往復しました。往復の平均の速さは時速何kmですか。",
+              "answer": "6",
+              "acceptedAnswers": [
+                "6"
+              ],
+              "hints": [
+                "片道を12kmとすると、行きにかかる時間は3時間、帰りは1時間です"
+              ],
+              "explanation": {
+                "correctReason": "片道を12kmとすると、行きにかかる時間は3時間、帰りは1時間です。往復の道のり24kmを4時間で進むので、平均は時速6kmです。",
+                "keyPoint": "片道を12kmとすると、行きにかかる時間は3時間、帰りは1時間です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-22",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 22,
+              "sourceLabel": "例題7(2)｜A地点からC地点までの平均の速さ",
+              "question": "例題7(2)｜A地点からC地点までの平均の速さ\nA地点からB地点まで分速32m、B地点からC地点まで分速80mで歩きました。AB間とBC間の道のりの比は2:3です。A地点からC地点までの平均の速さは分速何mですか。",
+              "answer": "50",
+              "acceptedAnswers": [
+                "50"
+              ],
+              "hints": [
+                "AB間とBC間を歩いた時間の比は(2÷32):(3÷80)=5:3です"
+              ],
+              "explanation": {
+                "correctReason": "AB間とBC間を歩いた時間の比は(2÷32):(3÷80)=5:3です。道のりを32×5+80×3=400m、時間を5+3=8分とすると、平均の速さは400÷8=50m/分です。",
+                "keyPoint": "AB間とBC間を歩いた時間の比は(2÷32):(3÷80)=5:3です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-23",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 23,
+              "sourceLabel": "類題7(1)｜往復の平均の速さ",
+              "question": "類題7(1)｜往復の平均の速さ\nA地点とB地点の間を、行きは分速60m、帰りは分速120mで往復しました。往復の平均の速さは分速何mですか。",
+              "answer": "80",
+              "acceptedAnswers": [
+                "80"
+              ],
+              "hints": [
+                "片道を1とすると、時間は1/60+1/120=3/120分"
+              ],
+              "explanation": {
+                "correctReason": "片道を1とすると、時間は1/60+1/120=3/120分。往復の道のり2を時間で割ると平均80m/分です。",
+                "keyPoint": "片道を1とすると、時間は1/60+1/120=3/120分",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-24",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 24,
+              "sourceLabel": "類題7(2)｜区間を進んだ平均の速さ",
+              "question": "類題7(2)｜区間を進んだ平均の速さ\nAからBまで時速8km、BからCまで時速3kmで進みました。ABとBCの道のりの比は4:1です。AからCまで進んだ平均の速さは時速何kmですか。",
+              "answer": "6",
+              "acceptedAnswers": [
+                "6"
+              ],
+              "hints": [
+                "道のりを4kmと1kmとすると、時間は4/8+1/3=5/6時間"
+              ],
+              "explanation": {
+                "correctReason": "道のりを4kmと1kmとすると、時間は4/8+1/3=5/6時間。合計5kmを5/6時間で進むので平均は時速6kmです。",
+                "keyPoint": "道のりを4kmと1kmとすると、時間は4/8+1/3=5/6時間",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-25",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 25,
+              "sourceLabel": "例題8(1)｜BからCまで上る時間",
+              "question": "例題8(1)｜BからCまで上る時間\nA地点からB地点までは平地、B地点からC地点までは上り坂です。A地点からC地点まで行き、同じ道を戻ったところ、行きは42分、帰りは22分かかりました。平地・上り坂・下り坂の速さの比は2:1:3です。BからCまで上るのに何分かかりますか。",
+              "answer": "30",
+              "acceptedAnswers": [
+                "30"
+              ],
+              "hints": [
+                "往復で平地にかかる時間は同じです"
+              ],
+              "explanation": {
+                "correctReason": "往復で平地にかかる時間は同じです。行きと帰りの差20分は上りと下りの時間差です。上り:下りの時間比は3:1なので、20÷(3−1)×3=30分です。",
+                "keyPoint": "往復で平地にかかる時間は同じです",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-26",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 26,
+              "sourceLabel": "例題8(2)｜AB間とBC間の道のりの比",
+              "question": "例題8(2)｜AB間とBC間の道のりの比\nA地点からB地点までは平地、B地点からC地点までは上り坂です。A地点からC地点まで行き、同じ道を戻ったところ、行きは42分、帰りは22分かかりました。平地・上り坂・下り坂の速さの比は2:1:3です。AB間とBC間の道のりの比を求めましょう。",
+              "answer": "4:5",
+              "acceptedAnswers": [
+                "4:5"
+              ],
+              "hints": [
+                "BCを上る時間は30分、平地ABの行きの時間は42−30=12分です"
+              ],
+              "explanation": {
+                "correctReason": "BCを上る時間は30分、平地ABの行きの時間は42−30=12分です。道のりは速さ×時間なので、AB:BC=(2×12):(1×30)=24:30=4:5です。",
+                "keyPoint": "BCを上る時間は30分、平地ABの行きの時間は42−30=12分です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-27",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 27,
+              "sourceLabel": "類題8(1)｜下り坂にかかった時間",
+              "question": "類題8(1)｜下り坂にかかった時間\nAからBは下り坂、BからCは平地です。AからCまで行き、同じ道を戻ると、行き20分、帰り26分でした。平地・上り坂・下り坂の速さの比は3:2:4です。AからBを下るのに何分かかりましたか。",
+              "answer": "6",
+              "acceptedAnswers": [
+                "6"
+              ],
+              "hints": [
+                "平地の時間は往復で同じなので、行きと帰りの差6分は下りと上りの時間差です"
+              ],
+              "explanation": {
+                "correctReason": "平地の時間は往復で同じなので、行きと帰りの差6分は下りと上りの時間差です。同じ坂の距離では時間比は速さの逆比で、下り:上り=1:2。下りは6分です。",
+                "keyPoint": "平地の時間は往復で同じなので、行きと帰りの差6分は下りと上りの時間差です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-28",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題・類題",
+              "sourceQuestionNumber": 28,
+              "sourceLabel": "類題8(2)｜区間の道のりの比",
+              "question": "類題8(2)｜区間の道のりの比\nAからBは下り坂、BからCは平地です。AからCまで行き、同じ道を戻ると、行き20分、帰り26分でした。平地・上り坂・下り坂の速さの比は3:2:4です。ABとBCの道のりの比を求めましょう。",
+              "answer": "4:7",
+              "acceptedAnswers": [
+                "4:7"
+              ],
+              "hints": [
+                "類題8(1)より下りの時間は6分、平地の時間は20−6=14分"
+              ],
+              "explanation": {
+                "correctReason": "類題8(1)より下りの時間は6分、平地の時間は20−6=14分。道のり比は(6×4):(14×3)=24:42=4:7です。",
+                "keyPoint": "類題8(1)より下りの時間は6分、平地の時間は20−6=14分",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-29",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題",
+              "sourceQuestionNumber": 29,
+              "sourceLabel": "基本問題1(1)｜歩く時間と道のり",
+              "question": "基本問題1(1)｜歩く時間と道のり\nゆみさんの歩く速さは一定です。家から駅まで歩くと10分、家から学校まで歩くと18分かかります。家から駅までの道のりと、家から学校までの道のりの比を求めましょう。",
+              "answer": "5:9",
+              "acceptedAnswers": [
+                "5:9"
+              ],
+              "hints": [
+                "速さが一定なので、道のりの比は時間の比と同じです"
+              ],
+              "explanation": {
+                "correctReason": "速さが一定なので、道のりの比は時間の比と同じです。",
+                "keyPoint": "速さが一定なので、道のりの比は時間の比と同じです",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-30",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題",
+              "sourceQuestionNumber": 30,
+              "sourceLabel": "基本問題1(2)｜交番を通る時刻",
+              "question": "基本問題1(2)｜交番を通る時刻\nたかし君は午前9時に家を出て一定の速さで歩きます。家から交番までと、交番から学校までの道のりの比は2:3です。午前9時30分に学校に着いたとき、交番を通過したのは何時何分ですか。",
+              "answer": "9:12",
+              "acceptedAnswers": [
+                "9:12"
+              ],
+              "hints": [
+                "全体30分を2:3に分けると、交番まで12分です"
+              ],
+              "explanation": {
+                "correctReason": "全体30分を2:3に分けると、交番まで12分です。",
+                "keyPoint": "全体30分を2:3に分けると、交番まで12分です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-31",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題",
+              "sourceQuestionNumber": 31,
+              "sourceLabel": "基本問題1(3)｜兄弟の速さ",
+              "question": "基本問題1(3)｜兄弟の速さ\n兄と弟が同時にA地点を出発し、C地点に向かって一定の速さで歩きました。兄がCに着いたとき、弟はBにいました。ABは250m、BCは150mです。兄と弟の速さの比を求めましょう。",
+              "answer": "8:5",
+              "acceptedAnswers": [
+                "8:5"
+              ],
+              "hints": [
+                "同じ時間に進んだ道のりの比が速さの比です"
+              ],
+              "explanation": {
+                "correctReason": "同じ時間に進んだ道のりの比が速さの比です。兄は400m、弟は250m進みました。",
+                "keyPoint": "同じ時間に進んだ道のりの比が速さの比です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<div class=\"figure\"><svg viewBox=\"0 0 520 150\" role=\"img\" aria-label=\"道のりを表す図\"><path d=\"M55 92 L258 92 L465 92\" fill=\"none\" stroke=\"#263750\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"55\" cy=\"92\" r=\"5\" fill=\"#315eea\"/><circle cx=\"258\" cy=\"92\" r=\"5\" fill=\"#315eea\"/><circle cx=\"465\" cy=\"92\" r=\"5\" fill=\"#315eea\"/><text x=\"55\" y=\"125\" text-anchor=\"middle\">A</text><text x=\"258\" y=\"125\" text-anchor=\"middle\">B</text><text x=\"465\" y=\"125\" text-anchor=\"middle\">C</text><text x=\"155\" y=\"68\" text-anchor=\"middle\">250 m</text><text x=\"360\" y=\"68\" text-anchor=\"middle\">150 m</text></svg></div>"
+            },
+            {
+              "id": "math06-speed-32",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題",
+              "sourceQuestionNumber": 32,
+              "sourceLabel": "基本問題1(4)｜競走の残りの距離",
+              "question": "基本問題1(4)｜競走の残りの距離\n姉と妹の走る速さの比は8:7です。200m競走で姉がゴールしたとき、妹はゴールまであと何mですか。",
+              "answer": "25",
+              "acceptedAnswers": [
+                "25"
+              ],
+              "hints": [
+                "同じ時間で姉が200m進むと、妹は200×7÷8=175m"
+              ],
+              "explanation": {
+                "correctReason": "同じ時間で姉が200m進むと、妹は200×7÷8=175m。残りは25mです。",
+                "keyPoint": "同じ時間で姉が200m進むと、妹は200×7÷8=175m",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-33",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題",
+              "sourceQuestionNumber": 33,
+              "sourceLabel": "基本問題1(5)｜行き帰りの時間の比",
+              "question": "基本問題1(5)｜行き帰りの時間の比\n太郎君は家からポストまで一定の速さで歩き、手紙を入れると、行きの1.6倍の速さで走って帰りました。行きと帰りにかかった時間の比を求めましょう。",
+              "answer": "8:5",
+              "acceptedAnswers": [
+                "8:5"
+              ],
+              "hints": [
+                "同じ道のりでは、時間の比は速さの逆比です"
+              ],
+              "explanation": {
+                "correctReason": "同じ道のりでは、時間の比は速さの逆比です。1:1.6の逆比は1.6:1=8:5です。",
+                "keyPoint": "同じ道のりでは、時間の比は速さの逆比です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-34",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題",
+              "sourceQuestionNumber": 34,
+              "sourceLabel": "基本問題1(6)｜往復する速さ",
+              "question": "基本問題1(6)｜往復する速さ\nA地点とB地点の間を1往復しました。行きは一定の速さで歩き、帰りは行きより分速18m速く歩いたところ、行きと帰りにかかった時間の比は7:5でした。行きの速さは分速何mですか。",
+              "answer": "45",
+              "acceptedAnswers": [
+                "45"
+              ],
+              "hints": [
+                "同じ道のりなので速さの比は時間の逆比"
+              ],
+              "explanation": {
+                "correctReason": "同じ道のりなので速さの比は時間の逆比。行き:帰り=5:7。差の2にあたる18mから、行きは18÷2×5=45m/分です。",
+                "keyPoint": "同じ道のりなので速さの比は時間の逆比",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-35",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題",
+              "sourceQuestionNumber": 35,
+              "sourceLabel": "基本問題1(7)｜自転車と徒歩の時間",
+              "question": "基本問題1(7)｜自転車と徒歩の時間\nみゆきさんはAからBまで自転車、BからCまで歩きます。ABは600m、BCは200m、自転車と歩く速さの比は8:3です。自転車で進んだ時間と歩いた時間の比を求めましょう。",
+              "answer": "9:8",
+              "acceptedAnswers": [
+                "9:8"
+              ],
+              "hints": [
+                "時間は道のり÷速さです"
+              ],
+              "explanation": {
+                "correctReason": "時間は道のり÷速さです。600÷8 : 200÷3 = 75:66⅔ = 9:8です。",
+                "keyPoint": "時間は道のり÷速さです",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<div class=\"figure\"><svg viewBox=\"0 0 520 150\" role=\"img\" aria-label=\"道のりを表す図\"><path d=\"M55 92 L258 92 L465 92\" fill=\"none\" stroke=\"#263750\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"55\" cy=\"92\" r=\"5\" fill=\"#315eea\"/><circle cx=\"258\" cy=\"92\" r=\"5\" fill=\"#315eea\"/><circle cx=\"465\" cy=\"92\" r=\"5\" fill=\"#315eea\"/><text x=\"55\" y=\"125\" text-anchor=\"middle\">A</text><text x=\"258\" y=\"125\" text-anchor=\"middle\">B</text><text x=\"465\" y=\"125\" text-anchor=\"middle\">C</text><text x=\"155\" y=\"68\" text-anchor=\"middle\">600 m</text><text x=\"360\" y=\"68\" text-anchor=\"middle\">200 m</text></svg></div>"
+            },
+            {
+              "id": "math06-speed-36",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題",
+              "sourceQuestionNumber": 36,
+              "sourceLabel": "基本問題2(1)｜兄弟の登校時間",
+              "question": "基本問題2(1)｜兄弟の登校時間\n兄と弟は午前8時に家を出発しました。兄は分速90mで歩き、始業時刻の4分前に学校に着きました。弟は分速63mで歩き、始業時刻の5分後に着きました。(1)学校に着くまでの時間の比を答えましょう。",
+              "answer": "7:10",
+              "acceptedAnswers": [
+                "7:10"
+              ],
+              "hints": [
+                "二人の道のりは同じです"
+              ],
+              "explanation": {
+                "correctReason": "二人の道のりは同じです。所要時間の比は速さの逆比で、63:90=7:10です。",
+                "keyPoint": "二人の道のりは同じです",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-37",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題",
+              "sourceQuestionNumber": 37,
+              "sourceLabel": "基本問題2(2)｜始業時刻",
+              "question": "基本問題2(2)｜始業時刻\n兄と弟は午前8時に家を出発しました。兄は分速90mで歩き、始業時刻の4分前に学校に着きました。弟は分速63mで歩き、始業時刻の5分後に着きました。(2)始業時刻は午前何時何分ですか。",
+              "answer": "8:25",
+              "acceptedAnswers": [
+                "8:25"
+              ],
+              "hints": [
+                "兄の所要時間は弟より9分短く、時間比は7:10"
+              ],
+              "explanation": {
+                "correctReason": "兄の所要時間は弟より9分短く、時間比は7:10。差の3にあたる9分から、兄は21分歩きました。始業時刻は出発25分後です。",
+                "keyPoint": "兄の所要時間は弟より9分短く、時間比は7:10",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-38",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題",
+              "sourceQuestionNumber": 38,
+              "sourceLabel": "基本問題2(3)｜家から学校までの距離",
+              "question": "基本問題2(3)｜家から学校までの距離\n兄と弟は午前8時に家を出発しました。兄は分速90mで歩き、始業時刻の4分前に学校に着きました。弟は分速63mで歩き、始業時刻の5分後に着きました。(3)家から学校までの道のりは何mですか。",
+              "answer": "1890",
+              "acceptedAnswers": [
+                "1890"
+              ],
+              "hints": [
+                "兄は21分歩いたので、90×21=1890mです"
+              ],
+              "explanation": {
+                "correctReason": "兄は21分歩いたので、90×21=1890mです。",
+                "keyPoint": "兄は21分歩いたので、90×21=1890mです",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-39",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題",
+              "sourceQuestionNumber": 39,
+              "sourceLabel": "基本問題3(1)｜歩いた道と走った道",
+              "question": "基本問題3(1)｜歩いた道と走った道\nたくみ君は家から図書館まで、はじめは分速80mで歩き、途中から分速200mで走りました。歩いた時間と走った時間の比は3:2です。歩いた道のりと走った道のりの比を求めましょう。",
+              "answer": "3:5",
+              "acceptedAnswers": [
+                "3:5"
+              ],
+              "hints": [
+                "道のりの比=速さ×時間の比"
+              ],
+              "explanation": {
+                "correctReason": "道のりの比=速さ×時間の比。80×3:200×2=240:400=3:5です。",
+                "keyPoint": "道のりの比=速さ×時間の比",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-40",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題",
+              "sourceQuestionNumber": 40,
+              "sourceLabel": "基本問題3(2)｜歩いた時間",
+              "question": "基本問題3(2)｜歩いた時間\n家から図書館までの道のりは3200mです。歩く速さは分速80m、走る速さは分速200mで、歩いた時間と走った時間の比は3:2です。歩いた時間は何分ですか。",
+              "answer": "15",
+              "acceptedAnswers": [
+                "15"
+              ],
+              "hints": [
+                "歩いた道のりは全体の3/(3+5)=3/8なので1200m"
+              ],
+              "explanation": {
+                "correctReason": "歩いた道のりは全体の3/(3+5)=3/8なので1200m。1200÷80=15分です。",
+                "keyPoint": "歩いた道のりは全体の3/(3+5)=3/8なので1200m",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-41",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題",
+              "sourceQuestionNumber": 41,
+              "sourceLabel": "基本問題4(1)｜歩く速さと自転車の速さ",
+              "question": "基本問題4(1)｜歩く速さと自転車の速さ\n花子さんが家から駅まで歩くと40分、自転車で行くと16分かかります。歩く速さと自転車の速さの比を求めましょう。",
+              "answer": "2:5",
+              "acceptedAnswers": [
+                "2:5"
+              ],
+              "hints": [
+                "道のりは同じなので、速さの比は時間の逆比"
+              ],
+              "explanation": {
+                "correctReason": "道のりは同じなので、速さの比は時間の逆比。1/40:1/16=2:5です。",
+                "keyPoint": "道のりは同じなので、速さの比は時間の逆比",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-42",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題",
+              "sourceQuestionNumber": 42,
+              "sourceLabel": "基本問題4(2)｜歩いた時間",
+              "question": "基本問題4(2)｜歩いた時間\n花子さんが家から駅まで行くのに、はじめの6分は自転車で進み、残りは歩きました。歩いた時間は何分ですか。自転車なら16分、歩きなら40分で着く道のりです。",
+              "answer": "25",
+              "acceptedAnswers": [
+                "25"
+              ],
+              "hints": [
+                "全道のりを1とすると、自転車6分で6/16=3/8進みます"
+              ],
+              "explanation": {
+                "correctReason": "全道のりを1とすると、自転車6分で6/16=3/8進みます。残り5/8を歩く時間は40×5/8=25分です。",
+                "keyPoint": "全道のりを1とすると、自転車6分で6/16=3/8進みます",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-43",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "applied",
+              "sourceDifficulty": "練習問題",
+              "sourceQuestionNumber": 43,
+              "sourceLabel": "練習問題1(1)｜自転車で走った時間",
+              "question": "練習問題1(1)｜自転車で走った時間\n兄は時速20kmで公園を8周、弟は時速18kmで6周しました。かかった時間の差は3分でした。兄と弟が自転車で走った時間の比を求めましょう。",
+              "answer": "6:5",
+              "acceptedAnswers": [
+                "6:5"
+              ],
+              "hints": [
+                "周回数と速さから、時間比は8/20:6/18=2/5:1/3=6:5です"
+              ],
+              "explanation": {
+                "correctReason": "周回数と速さから、時間比は8/20:6/18=2/5:1/3=6:5です。",
+                "keyPoint": "周回数と速さから、時間比は8/20:6/18=2/5:1/3=6:5です",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-44",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "applied",
+              "sourceDifficulty": "練習問題",
+              "sourceQuestionNumber": 44,
+              "sourceLabel": "練習問題1(2)｜公園の周りの長さ",
+              "question": "練習問題1(2)｜公園の周りの長さ\n兄は時速20kmで公園を8周、弟は時速18kmで6周しました。かかった時間の差は3分でした。公園の周りは1周何mですか。",
+              "answer": "750",
+              "acceptedAnswers": [
+                "750"
+              ],
+              "hints": [
+                "時間は兄が24L分、弟が20L分（Lは周長km）"
+              ],
+              "explanation": {
+                "correctReason": "時間は兄が24L分、弟が20L分（Lは周長km）。差4L=3分なのでL=0.75km=750mです。",
+                "keyPoint": "時間は兄が24L分、弟が20L分（Lは周長km）",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-45",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "applied",
+              "sourceDifficulty": "練習問題",
+              "sourceQuestionNumber": 45,
+              "sourceLabel": "練習問題2(1)｜家から公園までの所要時間",
+              "question": "練習問題2(1)｜家から公園までの所要時間\n家から公園まで歩くと72分、走ると27分かかります。道のりの1/3を歩き、残りを走ると、全部で何分かかりますか。",
+              "answer": "42",
+              "acceptedAnswers": [
+                "42"
+              ],
+              "hints": [
+                "全距離を歩く時間72分、走る時間27分"
+              ],
+              "explanation": {
+                "correctReason": "全距離を歩く時間72分、走る時間27分。歩く距離1/3に24分、走る距離2/3に18分かかり、合計42分です。",
+                "keyPoint": "全距離を歩く時間72分、走る時間27分",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-46",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "applied",
+              "sourceDifficulty": "練習問題",
+              "sourceQuestionNumber": 46,
+              "sourceLabel": "練習問題2(2)｜走った時間",
+              "question": "練習問題2(2)｜走った時間\n家から公園まで歩くと72分、走ると27分かかります。歩いた時間と走った時間を合わせて47分でした。走った時間は何分ですか。",
+              "answer": "15",
+              "acceptedAnswers": [
+                "15"
+              ],
+              "hints": [
+                "歩いた時間をW、走った時間をRとするとW+R=47、W/72+R/27=1"
+              ],
+              "explanation": {
+                "correctReason": "歩いた時間をW、走った時間をRとするとW+R=47、W/72+R/27=1。これを解くとR=15分です。",
+                "keyPoint": "歩いた時間をW、走った時間をRとするとW+R=47、W/72+R/27=1",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-47",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "applied",
+              "sourceDifficulty": "練習問題",
+              "sourceQuestionNumber": 47,
+              "sourceLabel": "練習問題3(1)｜往復の平均の速さ",
+              "question": "練習問題3(1)｜往復の平均の速さ\nA地点とB地点の間を、行きは時速3km、帰りは時速4.5kmで1往復しました。往復の平均の速さは時速何kmですか。",
+              "answer": "3.6",
+              "acceptedAnswers": [
+                "3.6"
+              ],
+              "hints": [
+                "片道を1とすると所要時間は1/3+1/4.5=5/6時間"
+              ],
+              "explanation": {
+                "correctReason": "片道を1とすると所要時間は1/3+1/4.5=5/6時間。道のりは2なので平均は2÷(5/6)=3.6km/時です。",
+                "keyPoint": "片道を1とすると所要時間は1/3+1/4.5=5/6時間",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-48",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "applied",
+              "sourceDifficulty": "練習問題",
+              "sourceQuestionNumber": 48,
+              "sourceLabel": "練習問題3(2)｜五角形コースの平均の速さ",
+              "question": "練習問題3(2)｜五角形コースの平均の速さ\n正五角形の周りをA→B→C→D→E→Aの順に1周します。AからCまでは時速1km、CからDまでは時速2km、DからAまでは時速3kmで進みました。1周の平均の速さは時速何kmですか。",
+              "answer": "1 11/19",
+              "acceptedAnswers": [
+                "1 11/19"
+              ],
+              "hints": [
+                "各辺を1とすると、道のりは合計5"
+              ],
+              "explanation": {
+                "correctReason": "各辺を1とすると、道のりは合計5。時間は2/1+1/2+2/3=19/6時間なので、平均は5÷(19/6)=1 11/19km/時です。",
+                "keyPoint": "各辺を1とすると、道のりは合計5",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<div class=\"figure\"><svg viewBox=\"0 0 300 230\" role=\"img\" aria-label=\"正五角形の周回コース A、B、C、D、E\"><path d=\"M150 25 L260 105 L218 205 L82 205 L40 105 Z\" fill=\"#f8faff\" stroke=\"#263750\" stroke-width=\"4\"/><text x=\"150\" y=\"16\" text-anchor=\"middle\">A</text><text x=\"272\" y=\"105\">E</text><text x=\"225\" y=\"226\">D</text><text x=\"68\" y=\"226\">C</text><text x=\"18\" y=\"105\">B</text><path d=\"M102 68 l8 2 M235 151 l-2 9\" stroke=\"#315eea\" stroke-width=\"4\"/></svg></div>"
+            },
+            {
+              "id": "math06-speed-49",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "applied",
+              "sourceDifficulty": "練習問題",
+              "sourceQuestionNumber": 49,
+              "sourceLabel": "練習問題4(1)｜自転車と徒歩の道のり",
+              "question": "練習問題4(1)｜自転車と徒歩の道のり\nたかし君はいつも同じ時刻に家を出て自転車で学校に通っています。ある日、自転車で9分進んだところでパンクし、そこから歩いたため、いつもより24分遅れて着きました。自転車の速さは歩く速さの5倍です。この日に自転車で進んだ道のりと歩いた道のりの比を求めましょう。",
+              "answer": "3:2",
+              "acceptedAnswers": [
+                "3:2"
+              ],
+              "hints": [
+                "通常の所要時間をT分、歩く速さをvとすると、通学距離は5vT"
+              ],
+              "explanation": {
+                "correctReason": "通常の所要時間をT分、歩く速さをvとすると、通学距離は5vT。故障日は自転車45v分と徒歩の距離を歩く時間に換算して計算すると、徒歩分は6分相当ではなく実時間は? 比を距離で求める。通常T=(distance)/(5v)。故障日は9+(D-45v)/v=T+24。整理するとD=75v、徒歩距離30v、自転車45vなので3:2です。",
+                "keyPoint": "通常の所要時間をT分、歩く速さをvとすると、通学距離は5vT",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-50",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "applied",
+              "sourceDifficulty": "練習問題",
+              "sourceQuestionNumber": 50,
+              "sourceLabel": "練習問題5(1)｜BとCの速さの比",
+              "question": "練習問題5(1)｜BとCの速さの比\nA、B、Cの3人が同じ距離を競走しました。Aがゴールしたとき、Bはゴールの36m手前、Cは48m手前でした。またBがゴールしたとき、Cはゴールの16m手前でした。(1)BとCの速さの比を求めましょう。",
+              "answer": "9:8",
+              "acceptedAnswers": [
+                "9:8"
+              ],
+              "hints": [
+                "競走距離をDとすると、Aがゴールした時のB:C=(D−36):(D−48)"
+              ],
+              "explanation": {
+                "correctReason": "競走距離をDとすると、Aがゴールした時のB:C=(D−36):(D−48)。条件を使うとD=144m。したがって比は108:96=9:8です。",
+                "keyPoint": "競走距離をDとすると、Aがゴールした時のB:C=(D−36):(D−48)",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-51",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "applied",
+              "sourceDifficulty": "練習問題",
+              "sourceQuestionNumber": 51,
+              "sourceLabel": "練習問題5(2)｜競走した距離",
+              "question": "練習問題5(2)｜競走した距離\n同じ競走で、AがゴールしたときBは36m手前、Cは48m手前でした。BがゴールしたときCは16m手前でした。競走した距離は何mですか。",
+              "answer": "144",
+              "acceptedAnswers": [
+                "144"
+              ],
+              "hints": [
+                "同時刻におけるC/Bの速さ比を等しくして、(D−16)/D=(D−48)/(D−36)"
+              ],
+              "explanation": {
+                "correctReason": "同時刻におけるC/Bの速さ比を等しくして、(D−16)/D=(D−48)/(D−36)。これを解くとD=144mです。",
+                "keyPoint": "同時刻におけるC/Bの速さ比を等しくして、(D−16)/D=(D−48)/(D−36)",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-52",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "applied",
+              "sourceDifficulty": "練習問題",
+              "sourceQuestionNumber": 52,
+              "sourceLabel": "練習問題5(3)｜AとCの速さの比",
+              "question": "練習問題5(3)｜AとCの速さの比\n同じ競走で、AがゴールしたときBは36m手前、Cは48m手前でした。BがゴールしたときCは16m手前でした。(3)AとCの速さの比を求めましょう。",
+              "answer": "3:2",
+              "acceptedAnswers": [
+                "3:2"
+              ],
+              "hints": [
+                "競走距離144m"
+              ],
+              "explanation": {
+                "correctReason": "競走距離144m。Aがゴールした時、Cは96m進んでいたので、速さの比は144:96=3:2です。",
+                "keyPoint": "競走距離144m",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。"
+            },
+            {
+              "id": "math06-speed-53",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "applied",
+              "sourceDifficulty": "練習問題",
+              "sourceQuestionNumber": 53,
+              "sourceLabel": "練習問題6(1)｜P地点までの時間",
+              "question": "練習問題6(1)｜P地点までの時間\nAからBを通ってCまで進みます。ABは上り坂、BCは下り坂です。Aから出発してAC間を1往復すると、行きは57分、帰りは51分かかりました。上り坂は分速50m、下り坂は分速100mです。図のようにPをとり、PB=BCとします。AからPまで上るのに何分かかりますか。",
+              "answer": "12",
+              "acceptedAnswers": [
+                "12"
+              ],
+              "hints": [
+                "ABをx、BCをyとすると、2x+y=5700、x+2y=5100"
+              ],
+              "explanation": {
+                "correctReason": "ABをx、BCをyとすると、2x+y=5700、x+2y=5100。よってy=1500m、x=2100m。PB=BC=1500mなのでAP=600m、600÷50=12分です。",
+                "keyPoint": "ABをx、BCをyとすると、2x+y=5700、x+2y=5100",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<div class=\"figure\"><svg viewBox=\"0 0 520 190\" role=\"img\" aria-label=\"AからBは上り坂、BからCは下り坂。PBとBCは等しい\"><path d=\"M70 145 L260 42 L455 145\" fill=\"none\" stroke=\"#263750\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M165 94 L260 42\" fill=\"none\" stroke=\"#315eea\" stroke-width=\"5\"/><path d=\"M260 42 L455 145\" fill=\"none\" stroke=\"#315eea\" stroke-width=\"5\"/><circle cx=\"70\" cy=\"145\" r=\"5\" fill=\"#263750\"/><circle cx=\"165\" cy=\"94\" r=\"5\" fill=\"#263750\"/><circle cx=\"260\" cy=\"42\" r=\"5\" fill=\"#263750\"/><circle cx=\"455\" cy=\"145\" r=\"5\" fill=\"#263750\"/><text x=\"62\" y=\"172\">A</text><text x=\"153\" y=\"88\">P</text><text x=\"253\" y=\"28\">B</text><text x=\"460\" y=\"168\">C</text><path d=\"M202 70 l7 8 m-8-8 l8-7 M342 84 l7 8 m-8-8 l8-7\" stroke=\"#263750\" stroke-width=\"2\"/></svg></div>"
+            },
+            {
+              "id": "math06-speed-54",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "applied",
+              "sourceDifficulty": "練習問題",
+              "sourceQuestionNumber": 54,
+              "sourceLabel": "練習問題6(2)｜BC間の道のり",
+              "question": "練習問題6(2)｜BC間の道のり\nAからBを通ってCまで進みます。ABは上り坂、BCは下り坂です。Aから出発してAC間を1往復すると、行きは57分、帰りは51分かかりました。上り坂は分速50m、下り坂は分速100mです。図のようにPをとり、PB=BCとします。BC間の道のりは何mですか。",
+              "answer": "1500",
+              "acceptedAnswers": [
+                "1500"
+              ],
+              "hints": [
+                "ABをx、BCをyとすると、行きはx/50+y/100=57、帰りはy/50+x/100=51"
+              ],
+              "explanation": {
+                "correctReason": "ABをx、BCをyとすると、行きはx/50+y/100=57、帰りはy/50+x/100=51。連立してy=1500mです。",
+                "keyPoint": "ABをx、BCをyとすると、行きはx/50+y/100=57、帰りはy/50+x/100=51",
+                "wrongReason": "速さ・時間・道のりの関係と、比の向きや単位をもう一度確認しましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーを使って答えを入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<div class=\"figure\"><svg viewBox=\"0 0 520 190\" role=\"img\" aria-label=\"AからBは上り坂、BからCは下り坂。PBとBCは等しい\"><path d=\"M70 145 L260 42 L455 145\" fill=\"none\" stroke=\"#263750\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M165 94 L260 42\" fill=\"none\" stroke=\"#315eea\" stroke-width=\"5\"/><path d=\"M260 42 L455 145\" fill=\"none\" stroke=\"#315eea\" stroke-width=\"5\"/><circle cx=\"70\" cy=\"145\" r=\"5\" fill=\"#263750\"/><circle cx=\"165\" cy=\"94\" r=\"5\" fill=\"#263750\"/><circle cx=\"260\" cy=\"42\" r=\"5\" fill=\"#263750\"/><circle cx=\"455\" cy=\"145\" r=\"5\" fill=\"#263750\"/><text x=\"62\" y=\"172\">A</text><text x=\"153\" y=\"88\">P</text><text x=\"253\" y=\"28\">B</text><text x=\"460\" y=\"168\">C</text><path d=\"M202 70 l7 8 m-8-8 l8-7 M342 84 l7 8 m-8-8 l8-7\" stroke=\"#263750\" stroke-width=\"2\"/></svg></div>"
             }
           ]
         }

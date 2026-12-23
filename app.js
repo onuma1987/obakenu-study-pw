@@ -50,7 +50,7 @@ function home(){
    <button class="tool-button" id="showProgress">✓　習得度・復習</button>
    <button class="tool-button" id="settings">⚙　設定</button>
   </div>
-  <div class="app-version" aria-label="アプリバージョン">v1.4</div>
+  <div class="app-version" aria-label="アプリバージョン">v1.5</div>
  </section>`;
  root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;selectedUnitId=null;unitsPage()});
  document.getElementById('showBones').onclick=bonePage;refreshBoneBalance();updateResumeButton();
@@ -85,7 +85,9 @@ async function modes(){
  document.querySelector('.app-shell')?.classList.remove('on-home');
  root.classList.add('is-scroll-page');
  const ledger=await getBoneLedger(),unitId=selectedUnitId||'default',now=Date.now();
- const modeCards=[['all','📖','最初から','単元の問題を順番にすべて解く','+1'],['random','🔀','ランダム','最大10問。順番を入れ替えて出題','+1'],['wrong','🎯','間違えた問題だけ','これまでに間違えた問題を復習','+1'],['check','🧭','理解度確認','最大5問で理解度をチェック','+2']];
+ const selectedUnit=(catalog.subjects.find(x=>x.name===subject)?.units||[]).find(u=>u.id===unitId);
+ const mathReward=subject==='算数'?(2*totalRoundMultiplier({lessonNumber:selectedUnit?.lessonNumber,unitName:selectedUnit?.name})):null;
+ const modeCards=[['all','📖','最初から','単元の問題を順番にすべて解く',subject==='算数'?`+${mathReward}`:'+1'],['random','🔀','ランダム','最大10問。順番を入れ替えて出題',subject==='算数'?`+${mathReward}`:'+1'],['wrong','🎯','間違えた問題だけ','これまでに間違えた問題を復習',subject==='算数'?`+${mathReward}`:'+1'],['check','🧭','理解度確認','最大5問で理解度をチェック',subject==='算数'?`+${mathReward}`:'+2']];
  const available=modeCards.filter(([key])=>modeCanEarn(ledger,subject,unitId,key,now));
  root.innerHTML=`<section class="panel mode-panel"><div class="bilingual-heading mode-title"><h1>${esc(subject)}の学習モード</h1><span>STUDY MODE</span></div><p class="muted">取り組み方を選んでください。</p><div class="mode-list">${modeCards.map(([key,icon,title,desc,reward])=>{const canEarn=modeCanEarn(ledger,subject,unitId,key,now);return `<button class="mode mode-choice${canEarn?' has-bone-available':''}" id="${key}">${canEarn?'<img class="mode-bone-badge" src="assets/bone-original.png" alt="骨を獲得できます">':''}<span>${icon}</span><div><b>${title}</b><small>${desc}</small><em class="mode-bone-reward">🦴 ${reward}</em></div><i>›</i></button>`}).join('')}</div><div class="actions"><button class="secondary" id="back">単元選択に戻る</button></div></section>`;
  document.getElementById('all').onclick=()=>begin('all');document.getElementById('random').onclick=()=>begin('random');document.getElementById('wrong').onclick=()=>begin('wrong');document.getElementById('check').onclick=()=>begin('check');document.getElementById('back').onclick=unitsPage;
@@ -379,7 +381,8 @@ async function updateQuestionStat(q,correct,hints){
  await put('questionStats',old);
 }
 async function finish(){
- const sessionReward = mode==='check' ? 2 : 1;
+ const completedUnitForReward=activeQuestions[0]||{};
+ const sessionReward = subject==='算数' ? 2*totalRoundMultiplier(completedUnitForReward) : (mode==='check' ? 2 : 1);
  const sessionLabel = mode==='all' ? '最初から' : mode==='random' ? 'ランダム' : mode==='wrong' ? '間違えた問題' : '理解度確認';
  const completedUnit=activeQuestions[0]||{};
  const completedUnitId=completedUnit.unitId||`${completedUnit.subject||subject}:${completedUnit.unitName||'default'}`;
