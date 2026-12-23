@@ -5,6 +5,33 @@ let sample=[];
 function subjectQuestions(){const s=catalog.subjects.find(x=>x.name===subject);return (s?.units||[]).filter(u=>!selectedUnitId||u.id===selectedUnitId).flatMap(u=>u.questions.map(q=>({...q,unitId:u.id,unitName:u.name,lessonNumber:u.lessonNumber})));}
 let selectedUnitId=null;
 
+function mathSourceTitle(q){
+ if(subject!=='算数'||!q?.sourceLabel)return '';
+ const raw=String(q.sourceLabel).replace(/^P\d+\s*/,'').trim();
+ const m=raw.match(/^(例題|類題)(\d+)(?:\s*\((\d+)\))?$/);
+ if(m){
+  const type=m[1],num=m[2];
+  const topics={
+   '例題1':'比の性質','類題1':'比の性質',
+   '例題2':'差が一定の問題','類題2':'差が一定の問題',
+   '例題3':'単価と比','類題3':'単価と比',
+   '例題4':'比と割合','類題4':'比と割合',
+   '例題5':'代金の比','類題5':'代金の比',
+   '例題6':'倍数算','類題6':'倍数算',
+   '例題7':'比の変化','類題7':'比の変化'
+  };
+  return `${type}${num} ${topics[type+num]||''}`.trim();
+ }
+ let b=raw.match(/^基本問題\s*(\d+)(?:\s*\((\d+)\))?$/);
+ if(b)return `基本問題 □${b[1]}${b[2]?`（${b[2]}）`:''}`;
+ let p=raw.match(/^練習(\d+)(?:\s*\((\d+)\))?$/);
+ if(p)return `練習問題 ${p[1]}${p[2]?`（${p[2]}）`:''}`;
+ let prob=raw.match(/^問題(\d+)(?:\s*\((\d+)\))?$/);
+ if(prob)return `問題 ${prob[1]}${prob[2]?`（${prob[2]}）`:''}`;
+ return raw;
+}
+
+
 const messages=['一意専心 — 一つのことに集中して取り組もう！','初志貫徹 — 決めた目標を最後までやり抜こう！','七転八起 — 失敗しても、何度でも挑戦しよう！','日進月歩 — 少しずつでも、毎日成長していこう！','温故知新 — 復習から新しい発見を見つけよう！','切磋琢磨 — 努力を重ねて、さらに成長しよう！','千里の道も一歩から — まずは今日の一問から！'];
 let subject='理科',mode='all',index=0,selected=null,answerConfirmed=false,answers=[],processedAnswers=new Set(),activeQuestions=[],hintLevel=0,startedAt=0,elapsed=0,reviewQueue=[],currentRecord=null,settings={opening:true,bgm:true},sessionBoneStart=0;
 let db;let sessionBonusLabels=[];let sessionHintsUsed=false;
@@ -189,7 +216,7 @@ function quiz(){
  let answerUI=isText
   ? `${answerParts?`<div class="multi-answer-fields">${answerParts.map((part,i)=>`<label class="single-answer-label"><span>${i+1}つ目</span><input class="text-answer math-answer-field" data-answer-field="${i}" type="text" inputmode="none" readonly autocomplete="off" placeholder="数字を入力" value="${esc(answerValues[i]||'')}" ${answered?'disabled':''}></label>`).join('')}</div>`:`<label class="single-answer-label">答え<input id="textAnswer" class="text-answer" type="text" ${mathInput?'inputmode=\"none\" readonly':''} autocomplete="off" placeholder="数字キーで答えを入力" value="${esc(selected??'')}" ${answered?'disabled':''}></label>`}${mathInput&&!answered?`<div class="numeric-keypad" role="group" aria-label="数字キー"><div class="numeric-keys">${mathKeys.map(k=>`<button type="button" class="numeric-key ${k==='clear'||k==='back'?'numeric-key-function':''}" data-key="${k}">${k==='clear'?'C':k==='back'?'⌫':k}</button>`).join('')}</div><p class="numeric-key-help">数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。</p></div>`:''}`
   : `<div class="${isMultiple?'multiple-choice-wrap':''}">${isMultiple?`<p class="selection-instruction">${esc(q.selectionInstruction||'正しい選択肢をすべて選んでください。')}</p>`:''}<div class="choices">${choices.map(renderChoice.bind(null,q)).join('')}</div></div>`;
- root.innerHTML=`<section class="quiz-layout"><div class="quiz-main"><div class="bilingual-heading question-title"><h1>問題に挑戦</h1><span>QUESTION</span></div><div class="q-meta"><span>${subject}　｜　問題 ${index+1} / ${activeQuestions.length}</span><span>正解 ${answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length} 問</span></div><div class="progress"><span style="width:${((index+(answered?1:0))/activeQuestions.length)*100}%"></span></div><h1 class="question" style="white-space:pre-line;max-height:none;overflow:visible;">${esc(q.question||q.q).replace(/\r\n?/g,"\n")}</h1>${q.mathExpression?`<div class="math-expression">${esc(q.mathExpression)}</div>`:''}${q.diagramHtml?`<div class="question-diagram">${q.diagramHtml}</div>`:''}${answerUI}
+ root.innerHTML=`<section class="quiz-layout"><div class="quiz-main"><div class="bilingual-heading question-title"><h1>問題に挑戦</h1><span>QUESTION</span></div><div class="q-meta"><span>${subject}${mathSourceTitle(q)?`　｜　${esc(mathSourceTitle(q))}`:'' }　｜　問題 ${index+1} / ${activeQuestions.length}</span><span>正解 ${answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length} 問</span></div><div class="progress"><span style="width:${((index+(answered?1:0))/activeQuestions.length)*100}%"></span></div><h1 class="question" style="white-space:pre-line;max-height:none;overflow:visible;">${esc(q.question||q.q).replace(/\r\n?/g,"\n")}</h1>${q.mathExpression?`<div class="math-expression">${esc(q.mathExpression)}</div>`:''}${q.diagramHtml?`<div class="question-diagram">${q.diagramHtml}</div>`:''}${answerUI}
  ${!answered&&isText?'<div class="quiz-actions"><span></span><button class="primary" id="submitText">回答を確定</button></div>':''}
  <div id="feedback">${answered?`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p><b>正解の理由：</b>${esc(explanation.correctReason||'解答を確認しましょう。')}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||'')}</p><p><b>間違いの理由：</b>${esc(explanation.wrongReason||'自分の回答と正解を比べ、どの考え方が違ったか確認しましょう。')}</p>${!correct?`<p><b>正解：</b>${esc(q.type==='text'?(q.answer||''):answerLabel(q,correctIds(q)))}</p>`:''}</div>`:''}</div>
  </div>

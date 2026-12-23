@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v1-6-math-ratio-corrections';
+const CACHE='obakenu-study-pwa-v1-7-math-source-labels';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=1.6',
- './app.js?v=1.6',
- './content/catalog.json?v=obakenu-v1.6-math-ratio-corrections',
+ './styles.css?v=1.7',
+ './app.js?v=1.7',
+ './content/catalog.json?v=obakenu-v1.7-math-source-labels',
  './assets/bone-original.png',
  './assets/math01-ratio-q26-source-figure.jpg',
  './assets/opening.mp4',
