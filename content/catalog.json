@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "obakenu-v1.5-math-speed-ratio",
+  "contentVersion": "obakenu-v1.6-math-ratio-corrections",
   "subjects": [
     {
       "id": "science",
@@ -8572,9 +8572,9 @@
                 "初めの比の差2、後の比の差3をそろえます。"
               ],
               "explanation": {
-                "correctReason": "初めの差は2x、後の比の差は3y。合計は増えるので比例的にそろえる式を立てる。\n5x+200：3x+200＝10：7 → x＝?",
-                "keyPoint": "初めの比の差2、後の比の差3をそろえます。",
-                "wrongReason": "200円がそろえた比の単位差に対応します。"
+                "correctReason": "はじめの兄の所持金を5x円、弟の所持金を3x円とします。2人とも200円もらった後の比が10：7なので、7(5x+200)=10(3x+200)。35x+1400=30x+2000、5x=600、x=120。したがって、はじめの弟の所持金は3×120=360円です。",
+                "keyPoint": "2人が同じ金額をもらったので、所持金の差は変わりません。比の差をそろえて考えます。",
+                "wrongReason": "もらった200円を、はじめの所持金に加えた後の比で式を作ります。"
               },
               "inputMode": "math",
               "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
@@ -8597,12 +8597,13 @@
                 "姉を3x円、妹をx円として、変化後の比を式にします。"
               ],
               "explanation": {
-                "correctReason": "(3x−400):(x+700)=4:3\n3(3x−400)=4(x+700)\n9x−1200=4x+2800、5x=4000、x=800。",
-                "keyPoint": "姉を3x円、妹をx円として、変化後の比を式にします。",
-                "wrongReason": "比例式を作ってxを求めます。"
+                "correctReason": "はじめの姉の所持金を3x円、妹の所持金をx円とします。変化後の比は4：3なので、(3x−400)：(x+700)=4：3。外項の積と内項の積より、3(3x−400)=4(x+700)。9x−1200=4x+2800、5x=4000、x=800。したがって、はじめの姉の所持金は800×3=2400円です。",
+                "keyPoint": "使った金額ともらった金額を反映してから、変化後の比で比例式を作ります。",
+                "wrongReason": "姉は400円減り、妹は700円増えることを、式の符号に正しく反映します。"
               },
               "inputMode": "math",
-              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。"
+              "selectionInstruction": "比・分数・複数の答えは、数字キーで区切り記号も入力してください。",
+              "diagramHtml": "<img src=\"assets/math01-ratio-q26-source-figure.jpg\" alt=\"教科書の線分図（原資料から切り抜き）\" class=\"source-diagram\">"
             },
             {
               "id": "math01-ratio-27",

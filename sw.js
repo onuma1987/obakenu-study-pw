@@ -1,11 +1,12 @@
-const CACHE='obakenu-study-pwa-v1-5-math-speed-ratio';
+const CACHE='obakenu-study-pwa-v1-6-math-ratio-corrections';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=1.4',
- './app.js?v=1.4',
- './content/catalog.json?v=math-ratio-multifield-v14',
+ './styles.css?v=1.6',
+ './app.js?v=1.6',
+ './content/catalog.json?v=obakenu-v1.6-math-ratio-corrections',
  './assets/bone-original.png',
+ './assets/math01-ratio-q26-source-figure.jpg',
  './assets/opening.mp4',
  './assets/opening-poster.webp',
  './assets/bone-100-achievement.png'
@@ -40,7 +41,7 @@ self.addEventListener('fetch',event=>{
   if(hit) return hit;
   try{
    const response=await fetch(event.request);
-   if(response.ok && /\\.(?:js|css|json|png|webp|mp4|svg|woff2?)$/i.test(url.pathname)){
+   if(response.ok && /\\.(?:js|css|json|png|jpg|jpeg|webp|mp4|svg|woff2?)$/i.test(url.pathname)){
     await cache.put(event.request,response.clone());
    }
    return response;

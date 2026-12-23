@@ -50,7 +50,7 @@ function home(){
    <button class="tool-button" id="showProgress">✓　習得度・復習</button>
    <button class="tool-button" id="settings">⚙　設定</button>
   </div>
-  <div class="app-version" aria-label="アプリバージョン">v1.5</div>
+  <div class="app-version" aria-label="アプリバージョン">v1.6</div>
  </section>`;
  root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;selectedUnitId=null;unitsPage()});
  document.getElementById('showBones').onclick=bonePage;refreshBoneBalance();updateResumeButton();
@@ -193,7 +193,7 @@ function quiz(){
  ${!answered&&isText?'<div class="quiz-actions"><span></span><button class="primary" id="submitText">回答を確定</button></div>':''}
  <div id="feedback">${answered?`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p><b>正解の理由：</b>${esc(explanation.correctReason||'解答を確認しましょう。')}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||'')}</p><p><b>間違いの理由：</b>${esc(explanation.wrongReason||'自分の回答と正解を比べ、どの考え方が違ったか確認しましょう。')}</p>${!correct?`<p><b>正解：</b>${esc(q.type==='text'?(q.answer||''):answerLabel(q,correctIds(q)))}</p>`:''}</div>`:''}</div>
  </div>
- <aside class="hint-panel"><div><span class="eyebrow">HINT</span><h2>考えるヒント</h2><p>${hintLevel?(q.hints||[])[0]||'この問題のヒントはありません。':'ヒントを使って考える方向をつかもう。'}</p></div><button class="secondary" id="hint1" ${hintLevel>=1||answered?'disabled':''}>ヒントを見る</button><div class="question-icon-nav"><button class="secondary icon-nav" id="prev" aria-label="前の問題へ" title="前の問題へ" ${index===0?'disabled':''}><span aria-hidden="true">←</span><small>前の問題</small></button><button class="primary icon-nav" id="next" aria-label="次の問題へ" title="次の問題へ"><span aria-hidden="true">→</span><small>${index===activeQuestions.length-1?'結果を見る':'次の問題'}</small></button></div><button class="secondary mode-return" id="exit"><span aria-hidden="true">☷</span> モード選択に戻る</button><button class="secondary home-return" id="home">ホームへ戻る</button></aside></section>`;
+ <aside class="hint-panel"><div><span class="eyebrow">HINT</span><h2>オバケーヌからのヒント</h2><p>${hintLevel?(q.hints||[])[0]||'この問題のヒントはありません。':'ヒントを使って考える方向をつかもう。'}</p></div><button class="secondary" id="hint1" ${hintLevel>=1||answered?'disabled':''}>ヒントを見る</button><div class="question-icon-nav"><button class="secondary icon-nav" id="prev" aria-label="前の問題へ" title="前の問題へ" ${index===0?'disabled':''}><span aria-hidden="true">←</span><small>前の問題</small></button><button class="primary icon-nav" id="next" aria-label="次の問題へ" title="次の問題へ"><span aria-hidden="true">→</span><small>${index===activeQuestions.length-1?'結果を見る':'次の問題'}</small></button></div><button class="secondary mode-return" id="exit"><span aria-hidden="true">☷</span> モード選択に戻る</button><button class="secondary home-return" id="home">ホームへ戻る</button></aside></section>`;
  if(!answered&&!isText){
   root.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{
    const id=b.dataset.choice;
