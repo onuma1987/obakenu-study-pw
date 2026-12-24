@@ -1,32 +1,24 @@
 {
   "id": ".",
-  "name": "テレサスタディ",
-  "short_name": "テレサスタディ",
+  "name": "オバケーヌ Study V1.1",
+  "short_name": "オバケーヌ Study",
   "lang": "ja",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#130b32",
-  "theme_color": "#130b32",
+  "background_color": "#07152b",
+  "theme_color": "#07152b",
   "orientation": "any",
   "icons": [
     {
       "src": "icons/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     },
     {
       "src": "icons/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
+      "type": "image/png"
     }
   ]
 }

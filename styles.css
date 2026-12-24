@@ -1,10 +1,10 @@
  :root{color-scheme:dark;--bg:#07152b;--panel:#102442;--panel2:#142d4d;--gold:#d9bd7b;--cream:#f4ead2;--muted:#b9c5d5;--line:#38506d}
-*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--cream);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif}body{min-height:100svh}.app-shell{min-height:100svh;display:flex;flex-direction:column;padding:env(safe-area-inset-top) max(22px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(22px,env(safe-area-inset-left));max-width:1600px;margin:auto}.topbar{height:60px;flex:none;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:12px}.brand{display:flex;align-items:baseline;gap:9px}.brand-ja{font-size:22px;font-weight:800;letter-spacing:.12em}.brand-en{font-family:Georgia,serif;color:var(--gold);font-size:21px;font-style:italic}.top-status{color:var(--muted);font-size:12px}main{flex:1;min-height:0;display:flex;padding:14px 0}#app{width:100%;min-height:0}.screen,.home-screen{width:100%;height:100%;min-height:0}button{font:inherit;cursor:pointer}button:active{transform:scale(.99)}.home-screen{display:flex;flex-direction:column;gap:clamp(10px,1.8vh,18px);justify-content:space-between}.home-hero{height:clamp(150px,30vh,300px);width:100%;display:flex;justify-content:center;overflow:hidden;border-radius:18px;background:#10213b}.home-hero img{width:100%;height:100%;object-fit:contain}.home-heading{text-align:center}.home-heading span,.eyebrow{font-size:11px;letter-spacing:.22em;color:var(--gold);font-weight:700}.home-heading h1{font-size:clamp(23px,2.5vw,34px);margin:4px 0 0}.subjects{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.subject{position:relative;min-height:clamp(100px,16vh,145px);border:1px solid #806b43;border-radius:18px;background:linear-gradient(145deg,#17314f,#0d203a);color:var(--cream);display:grid;grid-template-columns:1fr;grid-template-rows:1fr auto auto;justify-items:center;align-items:center;padding:12px}.subject-icon{font-size:clamp(28px,3vw,42px)}.subject b{font-size:clamp(20px,2vw,27px)}.subject small{font-size:10px;letter-spacing:.1em;color:var(--muted)}.subject i{position:absolute;right:14px;top:50%;font-style:normal;font-size:26px;color:var(--gold)}.home-bottom{display:flex;gap:14px;align-items:stretch}.message{flex:1;min-width:0;display:flex;align-items:center;gap:14px;background:#122744;border:1px solid #9e8758;border-radius:14px;padding:8px 14px}.message img{width:58px;height:58px;object-fit:contain}.message b{font-size:10px;letter-spacing:.16em;color:var(--gold)}.message p{margin:4px 0 0;font-size:clamp(12px,1.2vw,15px)}.home-tools{display:flex;gap:10px}.tool-button,.secondary,.primary{border:1px solid var(--gold);border-radius:12px;background:transparent;color:var(--cream);padding:12px 18px}.tool-button{min-width:132px}.panel{width:min(100%,1100px);height:100%;max-height:100%;margin:auto;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,38px);display:flex;flex-direction:column;justify-content:center}.panel h1{margin:4px 0 10px;font-size:clamp(25px,3vw,38px)}.muted{color:var(--muted)}.screen-brand{font-size:19px;font-weight:800;letter-spacing:.1em;color:var(--cream);margin-bottom:20px}.screen-brand em{font-family:Georgia,serif;color:var(--gold)}.mode-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:26px 0}.mode{display:flex;align-items:center;gap:16px;border:1px solid var(--line);background:var(--panel2);color:var(--cream);border-radius:16px;padding:22px;text-align:left}.mode>span{font-size:30px}.mode div{flex:1}.mode b{display:block;font-size:21px;margin-bottom:6px}.mode small{color:var(--muted);font-size:14px}.mode i{font-style:normal;font-size:28px;color:var(--gold)}.actions{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap}.primary{background:var(--gold);color:#172238;font-weight:800}.quiz-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,280px);gap:18px;height:100%;max-height:100%}.quiz-main,.hint-panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:clamp(16px,2.2vw,28px);min-height:0}.quiz-main{display:flex;flex-direction:column;justify-content:center}.q-meta{display:flex;justify-content:space-between;color:var(--gold);font-size:13px}.progress{height:5px;background:#263d5a;border-radius:5px;margin-top:12px;overflow:hidden}.progress span{display:block;height:100%;background:var(--gold)}.question{font-size:clamp(22px,2.7vw,34px);line-height:1.4;margin:clamp(12px,2vh,22px) 0}.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.choice{position:relative;display:flex;align-items:center;gap:12px;border:1px solid var(--line);background:var(--panel2);color:var(--cream);border-radius:14px;padding:14px 16px;text-align:left;font-size:clamp(16px,1.6vw,20px);min-height:58px}.choice b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0b1c33;color:var(--gold);font-size:14px}.choice strong{margin-left:auto;color:#91d0a5}.choice.selected{border:2px solid var(--gold);background:#243e5d}.choice.correct{border:2px solid #77bd91}.choice.wrong{border:2px solid #d47e7e}.feedback{margin-top:10px;padding:10px 14px;border-radius:10px;background:#0b1c33}.feedback.good{border-left:4px solid #77bd91}.feedback.bad{border-left:4px solid #d47e7e}.quiz-actions{display:flex;justify-content:space-between;gap:10px;margin-top:14px}.primary:disabled{opacity:.4}.hint-panel{display:flex;flex-direction:column;justify-content:center;gap:16px}.hint-panel h2{font-size:23px;margin:8px 0;color:var(--cream)}.hint-panel p{color:var(--muted);line-height:1.7}.home-return{margin-top:auto}.result-panel{align-items:center;text-align:center}.score-main{margin:8px 0 18px;color:var(--gold)}.score-main strong{font-size:clamp(54px,8vh,86px)}.score-main span{font-size:20px}.result-grid{width:min(100%,720px);display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:8px 0 16px}.stat{background:#0b1c33;border-radius:14px;padding:16px;text-align:center;color:var(--muted)}.stat strong{display:block;font-size:clamp(25px,3vw,38px);color:var(--gold)}.saved{color:#a8d6b3}.history-panel{justify-content:flex-start}.history-list{display:grid;gap:10px;margin:20px 0;overflow:auto}.history-item{padding:12px 14px;background:#0b1c33;border-radius:10px;display:flex;justify-content:space-between;gap:10px}.history-panel .actions{margin-top:auto}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--cream);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif}body{min-height:100svh}.app-shell{min-height:100svh;display:flex;flex-direction:column;padding:env(safe-area-inset-top) max(22px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(22px,env(safe-area-inset-left));max-width:1600px;margin:auto}.topbar{height:60px;flex:none;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:12px}.brand{display:flex;align-items:baseline;gap:9px}.brand-ja{font-size:22px;font-weight:800;letter-spacing:.12em}.brand-en{font-family:Georgia,serif;color:var(--gold);font-size:21px;font-style:italic}.top-status{color:var(--muted);font-size:12px}main{flex:1;min-height:0;display:flex;padding:14px 0}#app{width:100%;min-height:0}.screen,.home-screen{width:100%;height:100%;min-height:0}button{font:inherit;cursor:pointer}button:active{transform:scale(.99)}.home-screen{display:flex;flex-direction:column;gap:clamp(10px,1.8vh,18px);justify-content:space-between}.home-hero{height:clamp(150px,30vh,300px);width:100%;display:flex;justify-content:center;overflow:hidden;border-radius:18px;background:#10213b}.home-hero img{width:100%;height:100%;object-fit:contain}.home-heading{text-align:center}.home-heading span,.eyebrow{font-size:11px;letter-spacing:.22em;color:var(--gold);font-weight:700}.home-heading h1{font-size:clamp(23px,2.5vw,34px);margin:4px 0 0}.subjects{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.subject{position:relative;min-height:clamp(100px,16vh,145px);border:1px solid #806b43;border-radius:18px;background:linear-gradient(145deg,#17314f,#0d203a);color:var(--cream);display:grid;grid-template-columns:1fr;grid-template-rows:1fr auto auto;justify-items:center;align-items:center;padding:12px}.subject-icon{font-size:clamp(28px,3vw,42px)}.subject b{font-size:clamp(20px,2vw,27px)}.subject small{font-size:10px;letter-spacing:.1em;color:var(--muted)}.subject i{position:absolute;right:14px;top:50%;font-style:normal;font-size:26px;color:var(--gold)}.home-bottom{display:flex;gap:14px;align-items:stretch}.message{flex:1;min-width:0;display:flex;align-items:center;gap:14px;background:#122744;border:1px solid #9e8758;border-radius:14px;padding:8px 14px}.message img{width:58px;height:58px;object-fit:contain}.message b{font-size:10px;letter-spacing:.16em;color:var(--gold)}.message p{margin:4px 0 0;font-size:clamp(12px,1.2vw,15px)}.home-tools{display:flex;gap:10px}.tool-button,.secondary,.primary{border:1px solid var(--gold);border-radius:12px;background:transparent;color:var(--cream);padding:12px 18px}.tool-button{min-width:132px}.panel{width:min(100%,1100px);height:100%;max-height:100%;margin:auto;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,38px);display:flex;flex-direction:column;justify-content:center}.panel h1{margin:4px 0 10px;font-size:clamp(25px,3vw,38px)}.muted{color:var(--muted)}.screen-brand{font-size:19px;font-weight:800;letter-spacing:.1em;color:var(--cream);margin-bottom:20px}.screen-brand em{font-family:Georgia,serif;color:var(--gold)}.mode-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:26px 0}.mode{display:flex;align-items:center;gap:16px;border:1px solid var(--line);background:var(--panel2);color:var(--cream);border-radius:16px;padding:22px;text-align:left}.mode>span{font-size:30px}.mode div{flex:1}.mode b{display:block;font-size:21px;margin-bottom:6px}.mode small{color:var(--muted);font-size:14px}.mode i{font-style:normal;font-size:28px;color:var(--gold)}.actions{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap}.primary{background:var(--gold);color:#172238;font-weight:800}.quiz-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,280px);gap:18px;height:100%;max-height:100%}.quiz-main,.hint-panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:clamp(16px,2.2vw,28px);min-height:0}.quiz-main{display:flex;flex-direction:column;justify-content:center}.q-meta{display:flex;justify-content:space-between;color:var(--gold);font-size:13px}.progress{height:5px;background:#263d5a;border-radius:5px;margin-top:12px;overflow:hidden}.progress span{display:block;height:100%;background:var(--gold)}.question{font-size:clamp(22px,2.7vw,34px);line-height:1.4;margin:clamp(12px,2vh,22px) 0;white-space:pre-line}.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.choice{position:relative;display:flex;align-items:center;gap:12px;border:1px solid var(--line);background:var(--panel2);color:var(--cream);border-radius:14px;padding:14px 16px;text-align:left;font-size:clamp(16px,1.6vw,20px);min-height:58px}.choice b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0b1c33;color:var(--gold);font-size:14px}.choice strong{margin-left:auto;color:#91d0a5}.choice.selected{border:2px solid var(--gold);background:#243e5d}.choice.correct{border:2px solid #77bd91}.choice.wrong{border:2px solid #d47e7e}.feedback{margin-top:10px;padding:10px 14px;border-radius:10px;background:#0b1c33}.feedback.good{border-left:4px solid #77bd91}.feedback.bad{border-left:4px solid #d47e7e}.quiz-actions{display:flex;justify-content:space-between;gap:10px;margin-top:14px}.primary:disabled{opacity:.4}.hint-panel{display:flex;flex-direction:column;justify-content:center;gap:16px}.hint-panel h2{font-size:23px;margin:8px 0;color:var(--cream)}.hint-panel p{color:var(--muted);line-height:1.7}.home-return{margin-top:auto}.result-panel{align-items:center;text-align:center}.score-main{margin:8px 0 18px;color:var(--gold)}.score-main strong{font-size:clamp(54px,8vh,86px)}.score-main span{font-size:20px}.result-grid{width:min(100%,720px);display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:8px 0 16px}.stat{background:#0b1c33;border-radius:14px;padding:16px;text-align:center;color:var(--muted)}.stat strong{display:block;font-size:clamp(25px,3vw,38px);color:var(--gold)}.saved{color:#a8d6b3}.history-panel{justify-content:flex-start}.history-list{display:grid;gap:10px;margin:20px 0;overflow:auto}.history-item{padding:12px 14px;background:#0b1c33;border-radius:10px;display:flex;justify-content:space-between;gap:10px}.history-panel .actions{margin-top:auto}
 @media(max-width:760px){.app-shell{padding-left:14px;padding-right:14px}.topbar{height:52px}.brand-ja{font-size:18px}.top-status{font-size:10px}main{padding:10px 0}.home-screen{gap:10px;justify-content:flex-start}.home-hero{height:clamp(110px,21vh,180px)}.subjects{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.subject{min-height:88px}.home-bottom{flex-direction:column}.message{min-height:65px}.home-tools{display:grid;grid-template-columns:1fr 1fr}.tool-button{min-width:0}.mode-list{grid-template-columns:1fr;gap:10px;margin:18px 0}.mode{padding:15px}.mode b{font-size:18px}.quiz-layout{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:8px}.quiz-main{padding:13px}.hint-panel{padding:10px 14px;gap:6px}.hint-panel h2{font-size:18px;margin:3px 0}.hint-panel p{margin:0;font-size:13px}.home-return{display:none}.question{font-size:20px;margin:10px 0}.choice{min-height:48px;padding:9px;font-size:15px}.choice b{width:25px;height:25px}.result-grid{gap:7px}.stat{padding:12px 5px}.history-item{font-size:12px}}
 @media(min-width:761px) and (max-height:650px){.home-hero{height:22vh}.home-screen{gap:8px}.subject{min-height:90px}.quiz-main,.hint-panel{padding:12px}.question{margin:8px 0}.choice{min-height:46px;padding:8px}.mode-list{margin:12px 0}}
 
 /* V3: expanded learning modes, feedback, settings and opening */
-.mode-list{grid-template-columns:repeat(2,minmax(0,1fr))}.feedback p{margin:7px 0 3px;color:var(--cream);line-height:1.55}.feedback small{color:var(--gold)}.setting-row{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line);font-size:18px}.setting-row input{width:25px;height:25px;accent-color:var(--gold)}history-item small{display:block;color:var(--muted);margin-top:5px}
+.mode-list{grid-template-columns:repeat(2,minmax(0,1fr))}.feedback p{margin:7px 0 3px;color:var(--cream);line-height:1.55}.feedback small{color:var(--gold)}.setting-row{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line);font-size:18px}.setting-row input{width:25px;height:25px;accent-color:var(--gold)}.opening-screen{position:fixed;inset:0;background:#000;z-index:20;display:flex;align-items:center;justify-content:center}.opening-screen video{width:100%;height:100%;object-fit:contain}.history-item small{display:block;color:var(--muted);margin-top:5px}
 @media(max-width:760px){.mode-list{grid-template-columns:1fr}.result-panel{overflow:auto;justify-content:flex-start}}
 
 .text-answer{width:100%;padding:16px;border:1px solid var(--gold);border-radius:12px;background:var(--panel2);color:var(--cream);font:inherit;font-size:20px;margin:10px 0}
@@ -98,6 +98,15 @@
 .milestone-notice{margin:10px auto;padding:12px 16px;max-width:720px;text-align:center;border:1px solid var(--gold);border-radius:12px;color:var(--gold);background:#102744;font-weight:800}
 
 .parent-menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.parent-menu .mode{min-height:58px;padding:12px}@media(max-width:650px){.parent-menu{grid-template-columns:1fr}}
+
+/* V14 BGM/UI correction: centered borderless OP; never show native or custom controls */
+.opening-screen{position:fixed!important;inset:0!important;width:100vw!important;height:100dvh!important;margin:0!important;padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important;background:#000!important;z-index:9999!important;}
+.opening-screen video{display:block!important;width:100%!important;height:100%!important;max-width:100vw!important;max-height:100dvh!important;object-fit:contain!important;object-position:center center!important;margin:0!important;padding:0!important;border:0!important;outline:0!important;}
+.opening-screen video::-webkit-media-controls,.opening-screen video::-webkit-media-controls-enclosure,.opening-screen video::-webkit-media-controls-panel{display:none!important;-webkit-appearance:none!important;}
+
+/* V16: iOS PWA opening fallback control */
+.opening-start{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);padding:14px 24px;border:1px solid rgba(255,255,255,.7);border-radius:999px;background:rgba(7,21,43,.88);color:#fff;font:inherit;font-weight:700;box-shadow:0 4px 20px rgba(0,0,0,.35)}
+.opening-start[hidden]{display:none!important}
 
 
 /* V18: weekly bone stamps, responsive iPad landscape, source diagrams */
@@ -404,390 +413,729 @@ header.topbar .top-bones b{font-size:16px;line-height:1;white-space:nowrap}
  .app-shell.on-home .home-tools .tool-button img{width:27px!important;height:27px!important}
 }
 
+/* V1: multiple-answer selection support */
+.selection-instruction{margin:0 0 8px;color:var(--gold);font-weight:700;font-size:14px}.multiple-choice-wrap{min-height:0}.choice{touch-action:manipulation}
 
-/* Teresa Study V1.0 — iPad-first home screen */
-.app-shell.on-home{
-  width:100%;max-width:none;min-height:100svh;height:100svh;
-  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
-  background:#130b32;overflow:hidden;
-}
-.app-shell.on-home::before{
-  content:"";position:fixed;inset:0;z-index:0;
-  background:
-    linear-gradient(180deg,rgba(12,7,38,.05) 0%,rgba(12,7,38,.02) 46%,rgba(12,7,38,.30) 100%),
-    url("assets/teresa-home-background.webp") center center / cover no-repeat;
-}
-.app-shell.on-home .topbar{
-  position:absolute;z-index:5;top:env(safe-area-inset-top);left:0;right:0;
-  height:48px;padding:0 22px;border:0;background:transparent;
-}
-.app-shell.on-home .topbar .brand,.app-shell.on-home .top-status{display:none}
-.app-shell.on-home .top-right{margin-left:auto}
-.app-shell.on-home main{
-  position:relative;z-index:1;display:flex;flex:1;min-height:0;
-  padding:0;margin:0;width:100%;
-}
-.app-shell.on-home #app{height:100%;min-height:0}
-.app-shell.on-home .home-screen{
-  height:100%;width:100%;min-height:0;display:flex;flex-direction:column;
-  justify-content:flex-end;padding:0 clamp(18px,3.2vw,44px) clamp(16px,2.8vh,28px);
-  gap:0;background:transparent;
-}
-.app-shell.on-home .home-spacer{flex:1 1 auto;min-height:0}
-.app-shell.on-home .home-menu{width:100%;display:flex;flex-direction:column;gap:clamp(10px,1.8vh,18px)}
-.app-shell.on-home .subjects{
-  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:clamp(9px,1.5vw,18px);width:100%;
-}
-.app-shell.on-home .subjects .subject{
-  min-width:0;min-height:clamp(82px,12.5vh,112px);padding:9px 8px;
-  display:grid;grid-template-rows:1fr auto auto;justify-items:center;align-items:center;
-  color:#fff8ff;text-shadow:0 2px 5px rgba(12,4,35,.95);
-  background:linear-gradient(145deg,rgba(31,13,76,.78),rgba(11,12,48,.76))!important;
-  border:1.5px solid rgba(255,215,255,.85)!important;border-radius:15px;
-  box-shadow:0 4px 14px rgba(8,2,30,.32),inset 0 0 12px rgba(194,139,255,.13);
-  backdrop-filter:blur(5px);
-}
-.app-shell.on-home .subjects .subject-icon{
-  min-width:0;min-height:0;font-size:clamp(27px,4vw,40px)!important;
-  filter:drop-shadow(0 2px 4px #16083e)!important;opacity:1;
-}
-.app-shell.on-home .subjects .subject b{font-size:clamp(17px,2.2vw,24px);line-height:1.2}
-.app-shell.on-home .subjects .subject small{font-size:clamp(8px,1vw,10px);color:#f2dfff;letter-spacing:.07em}
-.app-shell.on-home .subjects .subject i{right:8px;font-size:22px;color:#ffe08a}
-.app-shell.on-home .home-tools{
-  display:grid;grid-template-columns:repeat(5,minmax(0,1fr));
-  gap:clamp(7px,1vw,12px);width:100%;
-}
-.app-shell.on-home .home-tools .tool-button{
-  min-width:0;min-height:clamp(48px,7.5vh,62px);padding:8px 5px;
-  display:flex;align-items:center;justify-content:center;gap:6px;
-  border-radius:12px;border:1px solid rgba(255,222,255,.75);
-  background:rgba(20,10,58,.78)!important;color:#fff;
-  font-size:clamp(11px,1.35vw,15px);font-weight:700;line-height:1.25;
-  white-space:normal;text-align:center;text-shadow:0 1px 3px #08021c;
-  box-shadow:0 3px 10px rgba(8,2,30,.25);backdrop-filter:blur(5px);
-}
-.app-shell.on-home .home-tools .tool-button img{width:22px;height:22px;object-fit:contain}
-.app-shell.on-home .home-tools .tool-button[hidden]{display:none!important}
-@media (orientation:portrait){
- .app-shell.on-home .home-screen{padding:0 16px max(14px,env(safe-area-inset-bottom))}
- .app-shell.on-home .subjects{grid-template-columns:repeat(2,minmax(0,1fr))}
- .app-shell.on-home .subjects .subject{min-height:clamp(76px,10vh,100px)}
- .app-shell.on-home .home-tools{grid-template-columns:repeat(3,minmax(0,1fr))}
- .app-shell.on-home .home-tools .tool-button{min-height:52px;font-size:12px}
-}
-@media(max-height:650px) and (orientation:landscape){
- .app-shell.on-home .home-screen{padding-bottom:8px}
- .app-shell.on-home .home-menu{gap:8px}
- .app-shell.on-home .subjects .subject{min-height:68px}
- .app-shell.on-home .home-tools .tool-button{min-height:42px}
-}
+/* V1.1: 判定後の選択肢色を明確化 */
+.choice.correct{border:3px solid #ef5350!important;background:#3b2028;box-shadow:0 0 0 1px #ef5350 inset}
+.choice.wrong{border:3px solid #4da3ff!important;background:#172f4b;box-shadow:0 0 0 1px #4da3ff inset}
+.choice.correct strong{color:#ef5350}
+.question-navigation{align-items:center}
+.question-navigation button{min-width:0}
 
-
-/* Teresa Home V1: use the supplied Teresa artwork and the approved V18.2.6 control scale. */
-.app-shell.on-home::before{
-  background:linear-gradient(180deg,rgba(5,17,36,.05),rgba(5,17,36,.12)),
-    url("assets/teresa-home-background.webp") center center / cover no-repeat!important;
-}
-.app-shell.on-home .subjects .subject,
-.app-shell.on-home .home-tools .tool-button{
-  background:rgba(7,21,43,.06)!important;
-  border:1px solid rgba(235,215,170,.88)!important;
-  box-shadow:none!important;
-  backdrop-filter:none!important;
-}
-.app-shell.on-home .subjects .subject{
-  min-height:clamp(82px,12.5vh,112px)!important;
-  padding:9px 8px!important;
-  border-radius:15px!important;
-}
-.app-shell.on-home .subjects .subject-icon{
-  min-width:0!important;min-height:0!important;padding:0!important;
-  border:0!important;border-radius:0!important;background:transparent!important;
-  box-shadow:none!important;backdrop-filter:none!important;
-  font-size:clamp(36px,3.8vw,52px)!important;
-  filter:drop-shadow(0 3px 5px rgba(0,0,0,.72))!important;
-}
-.app-shell.on-home .subjects .subject b{
-  font-size:clamp(17px,2.2vw,24px)!important;
-  text-shadow:0 1px 4px rgba(0,0,0,.9)!important;
-}
-.app-shell.on-home .subjects .subject small{
-  font-size:clamp(8px,1vw,10px)!important;
-  color:#f2dfff!important;
-  text-shadow:0 1px 4px rgba(0,0,0,.9)!important;
-}
-.app-shell.on-home .subjects .subject i{
-  text-shadow:0 1px 4px rgba(0,0,0,.9)!important;
-}
-.app-shell.on-home .home-tools .tool-button{
-  min-height:63px!important;
-  padding:12px 14px!important;
-  display:flex!important;
-  align-items:center!important;
-  justify-content:center!important;
-  gap:8px!important;
-  border-radius:14px!important;
-  color:var(--cream)!important;
-  font-size:clamp(11px,1.35vw,15px)!important;
-  font-weight:700!important;
-  line-height:1.25!important;
-  text-shadow:0 1px 4px rgba(0,0,0,.9)!important;
-  box-shadow:none!important;
-}
-.app-shell.on-home .home-tools .tool-button img{
-  width:30px!important;height:30px!important;object-fit:contain!important;
-}
-.app-shell.on-home .top-bones{
-  background:rgba(7,21,43,.22)!important;
-  border-color:rgba(235,215,170,.9)!important;
-  text-shadow:0 1px 4px rgba(0,0,0,.8);
-}
 @media(max-width:760px){
- .app-shell.on-home .subjects .subject-icon{font-size:40px!important}
- .app-shell.on-home .home-tools .tool-button{min-height:66px!important;padding:10px 8px!important}
- .app-shell.on-home .home-tools .tool-button img{width:27px!important;height:27px!important}
+ .question-navigation{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .question-navigation #prev{grid-column:1}
+ .question-navigation #next{grid-column:2}
+ .question-navigation #exit{grid-column:1 / -1;grid-row:2}
 }
 
+/* V1.1.1: 原資料PDFから切り出した図版 */
+.question-diagram{display:flex;justify-content:center;align-items:center;margin:18px auto;max-width:100%}
+.question-diagram .source-diagram{display:block;width:auto;max-width:min(100%,620px);max-height:340px;height:auto;object-fit:contain;border-radius:8px;background:#fff;padding:6px}
 
-/* Teresa Study V1.1 — align Study Mode and Question screens with the approved Obakenu Study reference */
-.mode-panel{
-  width:min(100%,1050px);max-width:1050px;margin:0 auto;
-  background:#102442!important;background-image:none!important;
-  border:1px solid var(--line);border-radius:20px;
+/* V1.2: iPad横向きで画面内に収め、縦スクロールを発生させない */
+@media (min-width:761px) and (max-width:1366px) and (orientation:landscape){
+ html,body{height:100%;min-height:0;overflow:hidden}
+ body{height:100dvh;min-height:0}
+ .app-shell{height:100dvh;min-height:0;overflow:hidden;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+ main{min-height:0;overflow:hidden;padding:8px 0}
+ #app{height:100%;min-height:0;overflow:hidden}
+ .quiz-layout{height:100%;min-height:0;overflow:hidden;grid-template-columns:minmax(0,1fr) 250px;gap:12px}
+ .quiz-main,.hint-panel{min-height:0;overflow:hidden;padding:clamp(12px,1.5vw,20px)}
+ .quiz-main{justify-content:flex-start}
+ .question{font-size:clamp(19px,2.1vw,27px);line-height:1.28;margin:10px 0}
+ .question-diagram{margin:6px auto;padding:6px;max-height:22vh}
+ .question-diagram img.source-diagram{max-height:20vh}
+ .choices{gap:8px}
+ .choice{min-height:48px;padding:9px 12px;font-size:clamp(14px,1.35vw,18px)}
+ .feedback{margin-top:6px;padding:7px 10px;font-size:13px;line-height:1.35}
+ .feedback p{margin:4px 0}
+ .hint-panel{justify-content:flex-start;gap:12px}
+ .hint-panel p{margin:0;font-size:14px;line-height:1.5}
+ .home-return{margin-top:auto}
+ .question-icon-nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+ .icon-nav{min-height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+ .icon-nav span{font-size:28px;line-height:1}
+ .icon-nav small{font-size:12px}
+ .q4-pdf-figures{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:10px;max-width:850px;margin:6px auto}
+ .q4-pdf-figures .q4-coil{max-height:19vh;width:auto;max-width:100%}
+ .q4-pdf-figures .q4-compass{max-height:15vh;width:100%;max-width:100%}
 }
-.mode-panel::before,.mode-panel::after{display:none!important;content:none!important;background:none!important}
-.mode-title{align-items:flex-start;text-align:left}
-.mode-title h1{font-size:clamp(27px,3.2vw,42px);margin:0}
-.mode-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0}
-.mode-panel .mode{
-  min-height:110px;display:flex;align-items:center;gap:16px;
-  padding:18px 20px;border:1px solid var(--line);
-  border-radius:16px;background:rgba(20,45,77,.96)!important;
-  color:var(--cream);text-align:left;
+.choice.correct{border:3px solid #3b9cff!important;background:#172f4b;box-shadow:0 0 0 1px #3b9cff inset}
+.choice.wrong{border:3px solid #ef5350!important;background:#3b2028;box-shadow:0 0 0 1px #ef5350 inset}
+.feedback.good{border-left:4px solid #3b9cff}
+.feedback.bad{border-left:4px solid #ef5350}
+@media(max-width:760px){
+ .question-icon-nav{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .icon-nav{min-height:48px;display:flex;align-items:center;justify-content:center;gap:8px}
+ .icon-nav span{font-size:23px}
+ .icon-nav small{font-size:12px}
+ .q4-pdf-figures{display:grid;grid-template-columns:1fr;gap:6px}
+ .q4-pdf-figures img{max-height:16vh!important}
 }
-.mode-panel .mode>span{font-size:30px;flex:none}
-.mode-panel .mode>div{flex:1;min-width:0}
-.mode-panel .mode b{display:block;font-size:21px;margin-bottom:6px}
-.mode-panel .mode small{display:block;color:var(--muted);font-size:14px}
-.mode-panel .mode i{font-style:normal;font-size:28px;color:var(--gold)}
-.mode-bone-reward{display:inline-block;margin-top:7px;padding:3px 9px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);font-size:12px;font-style:normal;font-weight:800}
-.quiz-layout{
-  display:grid!important;grid-template-columns:minmax(0,1fr) 250px!important;
-  grid-template-rows:minmax(0,1fr)!important;gap:12px;
-  width:100%;height:100%;min-height:0;max-height:100%;overflow:hidden;
+
+/* V1.2.1: 問題画面の寸法・図版表示・正誤色を統一 */
+@media (min-width:761px) and (orientation:landscape){
+ #app{width:100%;height:100%;min-width:0}
+ .quiz-layout{display:grid!important;width:100%!important;height:100%!important;min-height:100%!important;grid-template-columns:minmax(0,1fr) 250px!important;grid-template-rows:minmax(0,1fr)!important;align-items:stretch}
+ .quiz-main{width:100%!important;height:100%!important;min-width:0;min-height:0;display:grid!important;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 4px auto minmax(140px,22vh) auto auto minmax(0,1fr);align-content:stretch;justify-content:stretch;gap:5px;overflow:hidden}
+ .question-title,.q-meta,.progress,.question,.question-diagram,.choices,.multiple-choice-wrap,#feedback{min-width:0;min-height:0}
+ .question{align-self:center;margin:0!important;font-size:clamp(19px,2vw,27px);line-height:1.25;max-height:2.6em;overflow:hidden}
+ .question-diagram{width:100%;height:100%;max-width:100%;max-height:none!important;margin:0!important;padding:4px!important;display:flex;justify-content:center;align-items:center;overflow:hidden!important}
+ .question-diagram img.source-diagram{max-width:100%!important;max-height:100%!important;width:auto!important;height:auto!important;object-fit:contain}
+ .q4-pdf-figures{width:100%;height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center;justify-items:center;gap:10px;overflow:hidden}
+ .q4-pdf-figures .q4-coil{max-width:100%!important;max-height:100%!important}
+ .q4-pdf-figures .q4-compass{width:100%!important;max-width:100%!important;max-height:80%!important}
+ .choices{align-self:stretch}
+ #feedback{overflow:auto;max-height:100%;font-size:clamp(11px,1vw,13px);line-height:1.3}
+ .feedback{margin:0;padding:7px 10px}
+ .feedback p{margin:3px 0}
+ .quiz-main>.quiz-actions{margin:0}
+ .hint-panel{height:100%;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;gap:12px;overflow:hidden}
+ .question-icon-nav{flex:none}
+ .mode-return{margin-top:0}
+ .home-return{margin-top:auto}
 }
-.quiz-main,.hint-panel{
-  min-width:0;min-height:0;overflow:hidden;padding:clamp(12px,1.5vw,20px);
-  background:#102442!important;background-image:none!important;
-  border:1px solid var(--line);border-radius:20px;
-}
-.quiz-main{
-  display:flex!important;flex-direction:column;justify-content:flex-start!important;
-  gap:clamp(7px,1.15vh,14px);
-}
-.quiz-main::before,.quiz-main::after{display:none!important;content:none!important;background:none!important}
-.quiz-main>*{position:relative;z-index:1}
-.question-title{flex:none;align-items:flex-start;text-align:left;margin:0 0 2px}
-.question-title h1{font-size:clamp(18px,2vw,25px);margin:0}
-.question-title span{font-size:9px}
-.q-meta{flex:none;margin:0}
-.progress{flex:none;height:5px;margin:2px 0 5px}
-.question{
-  flex:none;text-align:left!important;align-self:stretch!important;
-  margin:clamp(13px,2vh,22px) 0!important;line-height:1.32!important;
-  font-size:clamp(20px,2vw,28px)!important;max-height:none!important;
-  white-space:pre-line!important;overflow:visible!important;
-}
-.question-diagram{
-  box-sizing:border-box;width:100%!important;max-width:100%!important;
-  max-height:30vh!important;min-height:0!important;height:auto!important;
-  margin:clamp(8px,1.3vh,14px) 0!important;padding:6px!important;
-  display:flex;align-items:center;justify-content:center;overflow:hidden!important;
-  background:#f4f7fa;border-radius:10px;
-}
-.question-diagram img.source-diagram{
-  display:block;width:auto!important;height:auto!important;max-width:100%!important;
-  max-height:28vh!important;object-fit:contain!important;margin:auto!important;
-}
-.choices{flex:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
-.choice{min-width:0;min-height:54px;touch-action:manipulation}
 .choice.correct{border:3px solid #238cff!important;background:#142f50!important;box-shadow:0 0 0 1px #238cff inset!important}
 .choice.wrong{border:3px solid #ef4545!important;background:#3b2028!important;box-shadow:0 0 0 1px #ef4545 inset!important}
 .choice.correct strong{color:#238cff!important}
 .choice.wrong strong{color:#ef4545!important}
-.feedback{margin:0;padding:8px 11px}
-.feedback p{margin:4px 0}
-#feedback{flex:none;min-height:0;max-height:22vh;overflow:auto;font-size:clamp(12px,1vw,14px);line-height:1.4}
-.quiz-main>.quiz-actions{flex:none;margin:0}
-.hint-panel{height:100%;display:flex;flex-direction:column;justify-content:flex-start;gap:12px}
-.hint-panel h2{font-size:23px;margin:8px 0;color:var(--cream)}
-.hint-panel p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
-.question-icon-nav{display:grid;grid-template-columns:1fr;gap:10px;margin-top:6px;flex:none}
-.icon-nav{min-height:68px;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:10px}
-.icon-nav span{font-size:28px;line-height:1}
-.icon-nav small{font-size:13px}
-.mode-return{margin-top:auto!important}
-.home-return{margin-top:8px!important;flex:none}
 @media(max-width:760px){
-  .mode-list{grid-template-columns:1fr;gap:10px;margin:18px 0}
-  .mode-panel .mode{min-height:82px;padding:14px}
-  .mode-panel .mode b{font-size:18px}
-  .quiz-layout{grid-template-columns:1fr!important;grid-template-rows:minmax(0,1fr) auto!important;gap:8px}
-  .quiz-main{padding:13px}
-  .hint-panel{height:auto;max-height:30vh;padding:10px 14px;gap:8px;overflow:auto}
-  .hint-panel h2{font-size:18px;margin:3px 0}
-  .hint-panel p{font-size:13px}
-  .question{font-size:20px!important;margin:10px 0!important}
-  .question-diagram{max-height:24vh!important;margin:8px 0!important}
-  .question-diagram img.source-diagram{max-height:22vh!important}
-  .choice{min-height:48px;padding:9px;font-size:15px}
-  .choice b{width:25px;height:25px}
-  .question-icon-nav{grid-template-columns:1fr 1fr}
-  .icon-nav{min-height:48px}
-  .home-return{display:block}
-}
-@media(min-width:761px) and (max-height:720px) and (orientation:landscape){
-  .quiz-main{gap:5px;padding:10px}
-  .question-diagram{max-height:26vh!important}
-  .question-diagram img.source-diagram{max-height:24vh!important}
-  #feedback{max-height:17vh}
+ .quiz-main{width:100%;min-width:0}
+ .question-diagram{width:100%;height:clamp(110px,18vh,150px);max-height:none!important;overflow:hidden!important;margin:6px auto!important;display:flex;align-items:center;justify-content:center}
+ .question-diagram img.source-diagram{max-height:100%!important;max-width:100%!important;width:auto!important;height:auto!important;object-fit:contain}
+ .q4-pdf-figures{height:100%;width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center;gap:5px}
+ .q4-pdf-figures .q4-coil,.q4-pdf-figures .q4-compass{max-height:100%!important;max-width:100%!important;width:auto!important}
+ .mode-return{display:block}
 }
 
-/* Teresa V1.3: arrange home utility buttons in a fixed 3-column x 2-row grid */
-.app-shell.on-home .home-tools{
-  display:grid!important;
-  grid-template-columns:repeat(3,minmax(0,1fr))!important;
-  grid-template-rows:repeat(2,minmax(58px,auto));
-  gap:clamp(8px,1.2vw,14px)!important;
-  width:100%;
-  align-items:stretch;
+/* V1.2.2: progress spacing, fixed question panel, optional diagram and lower mode return */
+@media (min-width:761px) and (orientation:landscape){
+ html,body{height:100%;min-height:0;overflow:hidden}
+ body{height:100dvh}
+ .app-shell{height:100dvh;min-height:0;overflow:hidden}
+ main{min-height:0;overflow:hidden}
+ #app,.screen{height:100%;min-height:0;overflow:hidden}
+ .quiz-layout{height:100%!important;min-height:0!important;overflow:hidden;grid-template-columns:minmax(0,1fr) 250px!important;align-items:stretch}
+ .quiz-main{height:100%!important;min-height:0!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;justify-content:flex-start!important;gap:7px!important;padding:clamp(12px,1.3vw,20px)!important}
+ .question-title{flex:none;margin:0 0 2px!important}
+ .q-meta{flex:none;margin:0!important}
+ .progress{flex:none;position:relative!important;display:block!important;width:100%;height:5px!important;margin:2px 0 5px!important;overflow:hidden}
+ .question{flex:none;margin:0!important;line-height:1.25!important;font-size:clamp(20px,2vw,28px)!important;max-height:2.5em;overflow:hidden}
+ .question-diagram{flex:1 1 120px;min-height:100px;max-height:25vh!important;width:100%;margin:0 auto!important;padding:6px!important;overflow:hidden!important;display:flex;align-items:center;justify-content:center}
+ .question-diagram img.source-diagram{max-width:100%!important;max-height:100%!important;width:auto!important;height:auto!important;object-fit:contain}
+ .q4-pdf-figures{width:100%;height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center;justify-items:center;gap:10px;overflow:hidden}
+ .choices{flex:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .choice{min-width:0;min-height:52px}
+ #feedback{flex:none;min-height:0;max-height:22vh;overflow:auto}
+ .feedback{margin:0;padding:8px 11px}
+ .feedback p{margin:4px 0}
+ .quiz-main>.quiz-actions{flex:none}
+ .hint-panel{height:100%;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;gap:12px;overflow:hidden}
+ .question-icon-nav{flex:none}
+ .mode-return{margin-top:auto!important}
+ .home-return{margin-top:8px!important;flex:none}
 }
-.app-shell.on-home .home-tools .tool-button{
-  min-width:0!important;
-  min-height:58px;
-  width:100%;
-  padding:10px 8px!important;
+@media (min-width:761px) and (max-height:720px) and (orientation:landscape){
+ .quiz-main{gap:5px!important;padding:10px!important}
+ .question-diagram{max-height:20vh!important;min-height:80px}
+ #feedback{max-height:17vh}
+}
+
+
+/* Rika V1.2.3: unified question layout and complete source-figure visibility */
+.question{
+  text-align:left!important;
+  align-self:stretch!important;
+  margin:clamp(14px,2.2vh,24px) 0!important;
+  line-height:1.32!important;
+}
+.progress{
+  margin:8px 0 8px!important;
+}
+.choices{
+  margin-top:clamp(8px,1.4vh,14px)!important;
+}
+.question-diagram{
+  box-sizing:border-box;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  max-height:30vh!important;
+  min-height:0!important;
+  margin:clamp(8px,1.3vh,14px) 0!important;
+  padding:4px!important;
   display:flex;
   align-items:center;
   justify-content:center;
-  gap:5px;
-  white-space:normal;
-  text-align:center;
-  line-height:1.25;
-  font-size:clamp(12px,1.15vw,16px);
+  overflow:hidden!important;
+  background:#f4f7fa;
 }
-.app-shell.on-home .home-tools .tool-button[hidden]{display:none!important}
+.question-diagram img.source-diagram{
+  display:block;
+  width:auto!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:28vh!important;
+  object-fit:contain!important;
+  margin:auto!important;
+}
+.q4-pdf-figures{
+  width:100%!important;
+  height:100%!important;
+  max-height:28vh!important;
+  display:grid!important;
+  grid-template-columns:minmax(0,0.85fr) minmax(0,1.65fr)!important;
+  align-items:center!important;
+  justify-items:center!important;
+  gap:clamp(8px,1.4vw,18px)!important;
+  overflow:hidden!important;
+}
+.q4-pdf-figures img.q4-coil{
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  max-height:27vh!important;
+  object-fit:contain!important;
+}
+.q4-pdf-figures img.q4-compass{
+  width:100%!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:18vh!important;
+  object-fit:contain!important;
+}
+@media (min-width:761px) and (orientation:landscape){
+ .quiz-main{
+   gap:clamp(8px,1.15vh,14px)!important;
+ }
+ .question-title{margin-bottom:2px!important}
+ .progress{margin:8px 0 9px!important}
+ .question{margin:clamp(13px,2vh,22px) 0!important}
+ .question-diagram{max-height:30vh!important;margin:10px 0!important}
+ .question-diagram img.source-diagram{max-height:28vh!important}
+ .choices{margin-top:10px!important;gap:10px!important}
+ .choice{min-height:54px}
+}
+@media (min-width:761px) and (max-height:760px) and (orientation:landscape){
+ .question-diagram{max-height:26vh!important}
+ .question-diagram img.source-diagram{max-height:24vh!important}
+ .q4-pdf-figures{max-height:26vh!important}
+ .q4-pdf-figures img.q4-coil{max-height:25vh!important}
+ .q4-pdf-figures img.q4-compass{max-height:17vh!important}
+}
 @media(max-width:760px){
- .app-shell.on-home .home-tools{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:repeat(2,minmax(48px,auto))}
- .app-shell.on-home .home-tools .tool-button{min-height:48px;font-size:clamp(10px,2.5vw,13px);padding:7px 4px!important}
+ .question{text-align:left!important;margin:12px 0!important}
+ .progress{margin:8px 0!important}
+ .choices{margin-top:10px!important}
+ .question-diagram{max-height:24vh!important;margin:8px 0!important}
+ .question-diagram img.source-diagram{max-height:22vh!important}
+ .q4-pdf-figures{grid-template-columns:minmax(0,0.85fr) minmax(0,1.65fr)!important;max-height:23vh!important}
+ .q4-pdf-figures img.q4-coil{max-height:22vh!important}
+ .q4-pdf-figures img.q4-compass{max-height:15vh!important}
 }
 
-/* Teresa V1.4: home utility buttons arranged in 3 columns × 2 rows */
-.app-shell.on-home .home-tools{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:repeat(2,minmax(48px,auto))!important;gap:10px!important}
-.app-shell.on-home .home-tools .tool-button{min-width:0!important;width:100%;min-height:52px;padding:8px 6px!important}
-.app-shell.on-home .home-tools .tool-button[hidden]{display:none!important}
-@media(max-width:760px){.app-shell.on-home .home-tools{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:repeat(2,minmax(48px,auto))!important}}
 
-/* Teresa V1.6: subject unit selection and turtle-shell reward icon */
-.unit-panel{max-width:1120px;margin:28px auto;padding:clamp(24px,4vw,46px)}
-.unit-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:30px 0}
-.unit-card{display:flex;align-items:center;gap:22px;text-align:left;min-height:132px;padding:22px 26px;border:1px solid rgba(218,195,128,.55);border-radius:20px;background:rgba(27,54,87,.78);color:var(--text,#f5f0df);cursor:pointer;transition:transform .16s ease,border-color .16s ease}
-.unit-card:hover{transform:translateY(-2px);border-color:#e8d29a}
-.unit-book{font-size:30px}.unit-copy{display:flex;flex:1;flex-direction:column;gap:12px}.unit-copy b{font-size:clamp(18px,2vw,24px)}.unit-copy small{font-size:15px;color:#b8c7d6}.unit-card i{font-style:normal;font-size:28px;color:#e8d29a}
-.selected-unit-name{margin:4px 0 0;color:#c9d4df;font-size:15px}
-.bone-icon{object-fit:contain}.reward-shell{width:21px;height:21px;vertical-align:-5px;object-fit:contain}
-@media(max-width:760px){.unit-list{grid-template-columns:1fr}.unit-card{min-height:100px;padding:16px 18px}}
+/* 理科18回V3：複数行の問題文を省略せず表示 */
+.quiz-main .question{white-space:pre-line!important;max-height:none!important;height:auto!important;overflow:visible!important;display:block!important;}
 
-/* Teresa V1.7: fixed reference quiz navigation layout */
-.quiz-layout .hint-panel{display:flex!important;flex-direction:column!important;justify-content:flex-start!important;gap:16px!important}
-.quiz-layout .question-icon-nav{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;margin-top:4px!important}
-.quiz-layout .question-icon-nav .icon-nav{min-width:0;min-height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:8px 5px}
-.quiz-layout .question-icon-nav .icon-nav span{font-size:25px;line-height:1}
-.quiz-layout .question-icon-nav .icon-nav small{font-size:12px;white-space:nowrap}
-.quiz-bottom-nav{display:flex;flex-direction:column;gap:10px;margin-top:auto!important;padding-top:16px}
-.quiz-bottom-nav button{width:100%;min-height:58px;flex:none}
-.quiz-layout .question-icon-nav button:disabled{opacity:.38}
-@media(max-width:760px){
- .quiz-layout .question-icon-nav .icon-nav{min-height:48px;flex-direction:row}
- .quiz-bottom-nav{padding-top:8px;gap:7px}
- .quiz-bottom-nav button{min-height:42px}
-}
+/* V1.2.10：骨100本単位の達成画面 */
+.achievement-panel{max-width:980px;margin:clamp(8px,2vh,24px) auto;padding:clamp(10px,2vw,22px);text-align:center}
+.achievement-art{position:relative;width:100%;max-width:860px;margin:0 auto;overflow:hidden;border-radius:18px;line-height:0}
+.achievement-art>img{display:block;width:100%;height:auto;object-fit:contain}
+.achievement-headline{position:absolute;left:23%;right:23%;top:10%;min-height:14%;display:flex;align-items:center;justify-content:center;padding:1.2% 2%;border:2px solid #e9bd68;border-radius:18px;background:rgba(48,29,25,.96);color:#fff4cf;font-weight:900;font-size:clamp(15px,3.1vw,34px);line-height:1.2;text-shadow:0 2px 3px #321}
+.achievement-medal{position:absolute;right:8%;top:39%;width:20%;aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle,#fff4b6 0,#e9b83c 70%,#a66a12 100%);border:4px solid #fff0b1;box-shadow:0 2px 12px #5a3518;color:#58330c;font-size:clamp(20px,4vw,42px);font-weight:900;line-height:1}
+.achievement-medal small{font-size:.36em;margin-top:.2em}
+.achievement-message{margin:12px auto 4px;color:#a12f26;font-size:clamp(18px,3vw,26px);font-weight:900}
+.achievement-panel .actions{max-width:460px;margin:12px auto 4px}
+.opening-screen{background:#07152b}
+#openingVideo{background:#07152b}
+@media(max-width:600px){.achievement-panel{padding:8px}.achievement-headline{left:20%;right:20%;font-size:clamp(12px,3.3vw,20px);border-width:1px}.achievement-medal{right:7%;top:40%;border-width:2px}.achievement-message{font-size:17px}}
 
-/* Math answer input */
-.math-expression{font-size:clamp(26px,3vw,42px);font-weight:800;letter-spacing:.04em;text-align:center;padding:14px 18px;margin:10px 0 18px;border:1px solid var(--line);border-radius:14px;background:#0b1c33;color:var(--cream)}
-.single-answer-label{display:block;font-size:14px;color:var(--gold);font-weight:700;margin-top:12px}
-.single-answer-label .text-answer{display:block;max-width:420px;text-align:center;font-size:clamp(24px,3vw,34px);font-variant-numeric:tabular-nums}
-.multi-answer-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:12px}
-.multi-answer-fields label{display:block;color:var(--gold);font-weight:700;font-size:14px}
-.multi-answer-fields .text-answer{text-align:center;font-size:26px}
-
-
-/* Teresa V1.10: on-screen numeric keypad for math answers */
-.numeric-keypad{width:min(100%,420px);margin:12px 0 0}
-.numeric-keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
-.numeric-key{min-height:46px;border:1px solid var(--line);border-radius:10px;background:#193553;color:var(--cream);font-size:22px;font-weight:700;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-.numeric-key:active{background:var(--gold);color:#172238}
-.numeric-key-function{background:#263b55;color:var(--gold)}
-.numeric-key-help{margin:6px 0 0;color:var(--muted);font-size:11px}
-.text-answer.numeric-active{outline:2px solid var(--gold);outline-offset:2px}
-@media(max-width:760px){.numeric-keypad{width:min(100%,360px);margin:8px auto 0}.numeric-key{min-height:40px;font-size:20px}.numeric-key-help{text-align:center}.quiz-actions{margin-top:8px}}
-
-
-/* V1.12: Obakenu Study Social19 V3 common long-screen behavior. */
-.panel.scroll-page,.panel.bone-record-page{height:auto;min-height:100%;max-height:none;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;justify-content:flex-start;-webkit-overflow-scrolling:touch}
+/* V4: long information screens remain vertically scrollable; navigation stays reachable */
+.panel.scroll-page,.panel.bone-record-page{height:auto;min-height:100%;max-height:none;overflow-y:auto;overscroll-behavior:contain;justify-content:flex-start;-webkit-overflow-scrolling:touch}
 .panel.scroll-page .history-list{overflow:visible;flex:none}
 .panel.scroll-page .actions,.panel.bone-record-page .actions{flex:none;margin-top:18px;padding-bottom:4px}
-.panel.report-panel{height:auto;min-height:100%;max-height:none;overflow-y:auto;overflow-x:hidden;justify-content:flex-start;-webkit-overflow-scrolling:touch}
+.panel.report-panel{height:auto;min-height:100%;max-height:none;overflow-y:auto;justify-content:flex-start;-webkit-overflow-scrolling:touch}
 .panel.report-panel .actions{flex:none;margin-top:18px}
-#app > .panel.scroll-page,#app > .panel.bone-record-page,#app > .panel.report-panel{box-sizing:border-box;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y}
-#app > .panel.scroll-page > .actions,#app > .panel.bone-record-page > .actions,#app > .panel.report-panel > .actions{position:sticky;bottom:-1px;z-index:5;flex:none;margin-top:18px;padding:12px 0 max(8px,env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(16,36,66,0),rgba(16,36,66,.98) 24%)}
-@media (min-width:761px) and (max-width:1366px) and (orientation:landscape){#app{display:block!important;height:100%!important;min-height:0!important;overflow:hidden!important}#app > .panel.scroll-page,#app > .panel.bone-record-page,#app > .panel.report-panel{display:flex!important;box-sizing:border-box!important;width:min(100%,1100px)!important;height:100%!important;min-height:0!important;max-height:100%!important;margin:0 auto!important;overflow-x:hidden!important;overflow-y:auto!important;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;justify-content:flex-start!important}}
 
-/* Standardization Model V1: common navigation, scroll behavior and touch handling.
-   Teresa-specific home artwork, question content and quiz layout remain unchanged. */
-html{touch-action:manipulation;-webkit-text-size-adjust:100%}
-button,[role="button"],a,.file-label{touch-action:manipulation}
-main#app{overflow:visible;min-height:0}
-#app>.panel{
-  height:auto;
-  min-height:min(100%,420px);
-  max-height:none;
-  overflow-x:hidden;
-  overflow-y:auto;
+
+/* Home screen: reduce only the six lower navigation button frames to about 2/3 height. */
+.app-shell.on-home .home-tools .tool-button{
+  height:42px!important;
+  min-height:42px!important;
+  padding:0 14px!important;
+}
+
+
+/* V2: home layout spacing and lower navigation sizing. */
+.app-shell.on-home .subjects{
+  margin-top:6px!important;
+}
+.app-shell.on-home .home-bottom .message{
+  margin-top:6px!important;
+}
+.app-shell.on-home .home-tools{
+  gap:0!important;
+  align-content:end!important;
+  grid-template-rows:repeat(2,minmax(50px,1fr))!important;
+  margin-top:0!important;
+  margin-bottom:0!important;
+}
+.app-shell.on-home .home-tools .tool-button{
+  min-height:50px!important;
+  height:100%!important;
+  padding:8px 14px!important;
+  border-radius:10px!important;
+}
+@media(max-width:760px){
+  .app-shell.on-home .home-tools{
+    grid-template-rows:repeat(3,minmax(79px,1fr))!important;
+  }
+  .app-shell.on-home .home-tools .tool-button{
+    min-height:79px!important;
+    padding:10px 8px!important;
+  }
+}
+
+
+/* V3: prevent bottom clipping on all non-question content pages.
+   The quiz layout is intentionally excluded; its fixed question viewport is unchanged. */
+.panel:not(.quiz-layout){
+  box-sizing:border-box!important;
+  height:auto!important;
+  min-height:100%!important;
+  max-height:none!important;
+  overflow-x:hidden!important;
+  overflow-y:auto!important;
   overscroll-behavior-y:contain;
   -webkit-overflow-scrolling:touch;
-  justify-content:flex-start;
+  justify-content:flex-start!important;
+  padding-bottom:max(22px,env(safe-area-inset-bottom))!important;
 }
-#app>.panel>.actions{margin-top:18px;flex-shrink:0}
-#app>.panel .history-list,
-#app>.panel .progress-list{overflow:visible;max-height:none}
-.quiz-layout{min-height:100%;height:auto;max-height:none;align-items:start}
-.quiz-main,.hint-panel{min-height:0}
+.panel:not(.quiz-layout) > .actions{
+  flex:0 0 auto!important;
+  margin-top:18px!important;
+  padding-bottom:6px!important;
+}
+.panel.result-panel,.panel.achievement-panel{
+  align-items:center;
+}
+.panel.result-panel > *, .panel.achievement-panel > *{
+  flex-shrink:0;
+}
 @media(max-width:760px){
-  .home-return{display:inline-flex!important;margin-top:0}
-  #app>.panel{width:100%;min-height:100%;padding:18px 14px;border-radius:16px}
-  .quiz-layout{height:auto;min-height:100%;max-height:none;grid-template-rows:auto auto}
-  .quiz-main{min-height:360px}
-  .hint-panel{min-height:0}
+  .panel:not(.quiz-layout){
+    border-radius:16px;
+    padding:18px 14px max(24px,env(safe-area-inset-bottom))!important;
+  }
 }
 
 
-/* V1.15: subtle build label at the bottom-right of the home screen. */
-.app-shell.on-home .home-version{position:fixed;right:max(10px,env(safe-area-inset-right));bottom:max(6px,env(safe-area-inset-bottom));z-index:20;color:rgba(255,255,255,.62);font-size:10px;line-height:1;letter-spacing:.04em;text-shadow:0 1px 3px rgba(0,0,0,.8);pointer-events:none}
+/* Home menu hierarchy: secondary tools stay quieter and shorter than subject tiles. */
+.app-shell.on-home .home-tools .tool-button{
+  min-height:52px!important;
+  padding:7px 8px!important;
+  font-size:clamp(20px,2vw,27px)!important;
+  line-height:1.15!important;
+  border:1px solid rgba(235,215,170,.48)!important;
+  background:rgba(7,21,43,.035)!important;
+  box-shadow:none!important;
+  border-radius:10px!important;
+  opacity:.82;
+}
+.app-shell.on-home .home-tools .tool-button img{
+  width:18px!important;height:18px!important;
+}
+@media(max-width:760px){
+  .app-shell.on-home .home-tools .tool-button{
+    min-height:48px!important;
+    font-size:clamp(20px,2vw,27px)!important;
+    padding:6px 7px!important;
+  }
+  .app-shell.on-home .home-tools .tool-button img{width:17px!important;height:17px!important}
+}
 
 
-/* Teresa V1.16: single scroll owner for all menu panels, matching
-   Obakenu Study V1.2 scroll fix 2. The root main#app owns vertical scrolling;
-   child panels grow with their content instead of creating nested scroll areas. */
-html,body{height:100%;min-height:0;overflow:hidden}
-.app-shell{height:100vh;height:100dvh;min-height:0;overflow:hidden;display:flex;flex-direction:column}
-main#app{display:block;flex:1 1 auto;width:100%;height:auto;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y}
-#app>.panel{display:flex;flex-direction:column;justify-content:flex-start;width:min(100%,1100px);height:auto!important;min-height:100%;max-height:none!important;margin:0 auto;overflow:visible!important}
-#app>.panel>*{flex-shrink:0}
-#app>.panel .history-list,#app>.panel .progress-list{overflow:visible!important;max-height:none!important;flex:0 0 auto}
-#app>.panel>.actions{flex:0 0 auto;margin-top:18px;padding-bottom:max(8px,env(safe-area-inset-bottom))}
-.app-shell.on-home main#app{overflow:hidden}
-#app>.quiz-layout{height:100%;min-height:0;overflow:hidden}
-@media(max-width:760px){main#app{padding:10px 0}#app>.panel{width:100%;min-height:100%;padding:18px 14px max(24px,env(safe-area-inset-bottom));border-radius:16px}}
+/* V8: result and achievement screens must scroll internally so the home action remains reachable. */
+.panel.result-panel.scroll-page,
+.panel.achievement-panel.scroll-page{
+  height:auto!important;
+  min-height:100%!important;
+  max-height:none!important;
+  overflow-x:hidden!important;
+  overflow-y:auto!important;
+  justify-content:flex-start!important;
+  -webkit-overflow-scrolling:touch!important;
+  overscroll-behavior-y:contain;
+  padding-bottom:max(24px,env(safe-area-inset-bottom))!important;
+}
+.panel.result-panel.scroll-page > *,
+.panel.achievement-panel.scroll-page > *{
+  flex:0 0 auto!important;
+}
+
+/* V8: compact six home navigation frames and anchor the group to the bottom. */
+.app-shell.on-home .home-tools{
+  align-content:end!important;
+  align-items:end!important;
+  margin-top:auto!important;
+  margin-bottom:0!important;
+  gap:0!important;
+  grid-template-rows:repeat(2,42px)!important;
+}
+.app-shell.on-home .home-tools .tool-button{
+  height:42px!important;
+  min-height:42px!important;
+  max-height:42px!important;
+  padding:4px 10px!important;
+  box-sizing:border-box!important;
+}
+@media(max-width:760px){
+  .app-shell.on-home .home-tools{
+    grid-template-rows:repeat(3,42px)!important;
+  }
+  .app-shell.on-home .home-tools .tool-button{
+    height:42px!important;
+    min-height:42px!important;
+    max-height:42px!important;
+    padding:4px 7px!important;
+  }
+}
+
+
+/* V9: show bone reward availability on each eligible unit tile. */
+.unit-choice{position:relative!important;}
+.unit-bone-badge{position:absolute;left:7px;top:7px;width:25px;height:25px;object-fit:contain;z-index:2;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35));}
+.unit-choice.has-bone-available{padding-left:38px!important;}
+
+/* V9: requested home navigation frame height. */
+.app-shell.on-home .home-tools{grid-template-rows:repeat(2,60px)!important;}
+.app-shell.on-home .home-tools .tool-button{height:60px!important;min-height:60px!important;max-height:60px!important;box-sizing:border-box!important;}
+@media(max-width:760px){
+ .app-shell.on-home .home-tools{grid-template-rows:repeat(3,60px)!important;}
+ .app-shell.on-home .home-tools .tool-button{height:60px!important;min-height:60px!important;max-height:60px!important;}
+}
+
+/* V10: home subject tiles and daily phrase are moved into the lower menu area. */
+.app-shell.on-home .home-screen{
+  display:grid!important;
+  grid-template-rows:minmax(105px,18vh) auto minmax(0,1fr)!important;
+  gap:clamp(6px,1vh,10px)!important;
+  overflow:hidden!important;
+}
+.app-shell.on-home .home-hero{height:100%!important;min-height:0!important;}
+.app-shell.on-home .home-bottom{
+  min-height:0!important;
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  grid-template-rows:auto auto minmax(0,1fr)!important;
+  gap:6px!important;
+}
+.app-shell.on-home .home-bottom .subjects{
+  display:grid!important;
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:8px!important;
+  margin:0!important;
+}
+.app-shell.on-home .home-bottom .subject{
+  min-height:clamp(62px,9vh,88px)!important;
+  padding:5px!important;
+}
+.app-shell.on-home .home-bottom .subject-icon{font-size:clamp(23px,2.5vw,34px)!important;}
+.app-shell.on-home .home-bottom .subject b{font-size:clamp(15px,1.5vw,20px)!important;}
+.app-shell.on-home .home-bottom .subject small{font-size:9px!important;}
+.app-shell.on-home .home-bottom .message{min-height:48px!important;margin:0!important;padding:4px 10px!important;}
+.app-shell.on-home .home-bottom .message img{width:38px!important;height:38px!important;}
+.app-shell.on-home .home-tools{
+  min-height:0!important;
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  grid-template-rows:repeat(2,60px)!important;
+  gap:5px!important;
+  align-content:end!important;
+  margin:0!important;
+}
+.app-shell.on-home .home-tools .tool-button{height:60px!important;min-height:60px!important;max-height:60px!important;padding:4px 6px!important;font-size:clamp(11px,1vw,14px)!important;}
+@media(max-width:760px){
+ .app-shell.on-home .home-screen{height:100%!important;min-height:0!important;display:grid!important;grid-template-rows:minmax(95px,17vh) auto minmax(0,1fr)!important;gap:5px!important;overflow:hidden!important;}
+ .app-shell.on-home .home-bottom{display:grid!important;grid-template-rows:auto auto minmax(0,1fr)!important;gap:5px!important;}
+ .app-shell.on-home .home-bottom .subjects{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:5px!important;}
+ .app-shell.on-home .home-bottom .subject{min-height:clamp(48px,7vh,62px)!important;grid-template-columns:auto 1fr auto;grid-template-rows:1fr!important;justify-items:start!important;gap:7px;padding:5px 9px!important;}
+ .app-shell.on-home .home-bottom .subject-icon{font-size:24px!important;min-width:28px!important;min-height:0!important;}
+ .app-shell.on-home .home-bottom .subject b{font-size:15px!important;}
+ .app-shell.on-home .home-bottom .subject small{display:none!important;}
+ .app-shell.on-home .home-bottom .subject i{right:8px!important;font-size:19px!important;}
+ .app-shell.on-home .home-bottom .message{min-height:42px!important;}
+ .app-shell.on-home .home-bottom .message img{width:32px!important;height:32px!important;}
+ .app-shell.on-home .home-tools{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:repeat(3,60px)!important;gap:4px!important;}
+ .app-shell.on-home .home-tools .tool-button{height:60px!important;min-height:60px!important;max-height:60px!important;font-size:12px!important;}
+}
+.mode-choice,.unit-choice{position:relative!important;}
+.mode-bone-badge{position:absolute;left:8px;top:8px;width:25px;height:25px;object-fit:contain;z-index:2;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35));}
+.mode-choice.has-bone-available{padding-left:40px!important;}
+
+/* V11: restore the approved V9 home hierarchy; keep the 60px six-button frames. */
+.app-shell.on-home .home-screen{
+  display:flex!important;flex-direction:column!important;justify-content:space-between!important;
+  gap:clamp(8px,1.4vh,14px)!important;overflow:hidden!important;
+}
+.app-shell.on-home .home-hero{height:clamp(120px,24vh,250px)!important;min-height:0!important;flex:0 1 auto!important;}
+.app-shell.on-home .home-heading{flex:none!important;margin:0!important;}
+.app-shell.on-home .subjects{
+  display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:14px!important;margin:0!important;flex:none!important;
+}
+.app-shell.on-home .subject{min-height:clamp(78px,13vh,125px)!important;}
+.app-shell.on-home .home-bottom{
+  display:flex!important;flex-direction:row!important;align-items:stretch!important;
+  gap:14px!important;min-height:0!important;flex:0 0 auto!important;
+}
+.app-shell.on-home .home-bottom .message{flex:1 1 34%!important;min-height:60px!important;margin:0!important;}
+.app-shell.on-home .home-tools{
+  display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  grid-template-rows:repeat(2,60px)!important;gap:5px!important;flex:1 1 66%!important;
+  min-height:0!important;align-content:end!important;margin:0!important;
+}
+.app-shell.on-home .home-tools .tool-button{
+  height:60px!important;min-height:60px!important;max-height:60px!important;
+  box-sizing:border-box!important;padding:4px 6px!important;font-size:clamp(11px,1vw,14px)!important;
+}
+@media(max-width:760px){
+ .app-shell.on-home .home-screen{gap:8px!important;justify-content:flex-start!important;overflow:hidden!important;}
+ .app-shell.on-home .home-hero{height:clamp(95px,17vh,155px)!important;flex:none!important;}
+ .app-shell.on-home .home-heading{flex:none!important;}
+ .app-shell.on-home .subjects{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;}
+ .app-shell.on-home .subject{min-height:clamp(64px,10vh,88px)!important;padding:7px!important;}
+ .app-shell.on-home .home-bottom{display:flex!important;flex-direction:column!important;gap:8px!important;flex:1 1 auto!important;}
+ .app-shell.on-home .home-bottom .message{min-height:58px!important;flex:none!important;}
+ .app-shell.on-home .home-tools{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:repeat(3,60px)!important;gap:5px!important;flex:none!important;}
+ .app-shell.on-home .home-tools .tool-button{height:60px!important;min-height:60px!important;max-height:60px!important;font-size:12px!important;}
+}
+
+/* V11: make every content page scroll at the main viewport level.
+   Home and the question-taking screen retain their dedicated fixed layouts. */
+#app:has(.panel){overflow-x:hidden!important;overflow-y:auto!important;-webkit-overflow-scrolling:touch!important;overscroll-behavior-y:contain!important;}
+#app:has(.panel) > .panel{
+  height:auto!important;min-height:100%!important;max-height:none!important;
+  overflow:visible!important;flex:0 0 auto!important;
+}
+#app:has(.panel) > .panel.result-panel,
+#app:has(.panel) > .panel.achievement-panel{align-items:center!important;}
+#app:has(.panel) > .panel.result-panel > *,
+#app:has(.panel) > .panel.achievement-panel > *{flex-shrink:0!important;}
+@media (min-width:761px) and (max-width:1366px) and (orientation:landscape){
+ #app:has(.panel){height:100%!important;min-height:0!important;overflow-y:auto!important;}
+}
+
+
+/* V12: apply the approved reference layout only; preserve all original artwork and assets. */
+.app-shell.on-home #app{overflow:hidden!important;}
+.app-shell.on-home .home-screen{
+ display:grid!important;grid-template-rows:minmax(0,1fr) auto auto auto!important;
+ align-content:stretch!important;justify-content:stretch!important;gap:clamp(8px,1.2vh,14px)!important;
+ height:100%!important;min-height:0!important;overflow:hidden!important;
+}
+.app-shell.on-home .home-hero{height:auto!important;min-height:0!important;flex:none!important;background:transparent!important;border:0!important;box-shadow:none!important;}
+.app-shell.on-home .home-heading{display:none!important;}
+.app-shell.on-home .subjects{
+ display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;
+ gap:clamp(8px,1.2vw,16px)!important;margin:0!important;flex:none!important;
+}
+.app-shell.on-home .subject{
+ min-height:clamp(78px,13vh,128px)!important;padding:8px!important;
+ display:grid!important;grid-template-columns:1fr!important;grid-template-rows:1fr auto auto!important;
+ justify-items:center!important;align-items:center!important;
+}
+.app-shell.on-home .home-quote{
+ min-height:clamp(42px,6vh,58px)!important;margin:0!important;padding:4px 12px!important;
+ flex:none!important;gap:8px!important;justify-content:center!important;
+ background:rgba(7,21,43,.38)!important;border-color:rgba(235,215,170,.7)!important;
+}
+.app-shell.on-home .home-quote img{width:34px!important;height:34px!important;}
+.app-shell.on-home .home-quote b{font-size:10px!important;}
+.app-shell.on-home .home-quote p{font-size:clamp(11px,1vw,14px)!important;margin:1px 0!important;}
+.app-shell.on-home .home-quote .message-flourish{font-size:22px!important;}
+.app-shell.on-home .home-tools{
+ display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;
+ grid-template-rows:repeat(2,60px)!important;gap:8px!important;
+ flex:none!important;align-content:end!important;margin:0!important;
+}
+.app-shell.on-home .home-tools .tool-button{
+ grid-column:span 2!important;width:100%!important;height:60px!important;min-height:60px!important;max-height:60px!important;
+ padding:4px 8px!important;font-size:clamp(12px,1.15vw,16px)!important;
+}
+.app-shell.on-home .home-tools .tool-button:nth-of-type(5){grid-column:2 / span 2!important;}
+.app-shell.on-home .home-tools .tool-button:nth-of-type(6){grid-column:4 / span 2!important;}
+@media(max-width:760px){
+ .app-shell.on-home .home-screen{grid-template-rows:minmax(0,1fr) auto auto auto!important;gap:6px!important;}
+ .app-shell.on-home .subjects{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:4px!important;}
+ .app-shell.on-home .subject{min-height:clamp(58px,9vh,78px)!important;padding:4px 2px!important;}
+ .app-shell.on-home .subject b{font-size:clamp(12px,2.4vw,16px)!important;}
+ .app-shell.on-home .subject small{font-size:7px!important;}
+ .app-shell.on-home .subject-icon{font-size:clamp(20px,4vw,30px)!important;min-width:0!important;}
+ .app-shell.on-home .home-tools{grid-template-rows:repeat(2,60px)!important;gap:4px!important;}
+ .app-shell.on-home .home-tools .tool-button{height:60px!important;min-height:60px!important;max-height:60px!important;font-size:clamp(9px,2vw,12px)!important;padding:3px!important;}
+ .app-shell.on-home .home-quote{min-height:40px!important;}
+ .app-shell.on-home .home-quote img{width:28px!important;height:28px!important;}
+}
+
+
+/* V13: slightly enlarge only the labels in the six home tool buttons. */
+.app-shell.on-home .home-tools .tool-button{font-size:clamp(13px,1.25vw,17px)!important;}
+@media(max-width:760px){.app-shell.on-home .home-tools .tool-button{font-size:clamp(11px,2.2vw,14px)!important;}}
+
+
+/* V14: force the six lower home buttons into exactly three columns and two rows. */
+.app-shell.on-home .home-tools{
+ display:grid!important;
+ grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ grid-template-rows:repeat(2,60px)!important;
+ grid-auto-flow:row!important;
+ gap:8px!important;
+ align-content:end!important;
+}
+.app-shell.on-home .home-tools .tool-button{
+ grid-column:auto!important;
+ grid-row:auto!important;
+ width:100%!important;
+ height:60px!important;min-height:60px!important;max-height:60px!important;
+}
+.app-shell.on-home .home-tools .tool-button:nth-of-type(5),
+.app-shell.on-home .home-tools .tool-button:nth-of-type(6){grid-column:auto!important;grid-row:auto!important;}
+@media(max-width:760px){
+ .app-shell.on-home .home-tools{grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:repeat(2,60px)!important;gap:4px!important;}
+ .app-shell.on-home .home-tools .tool-button{grid-column:auto!important;grid-row:auto!important;height:60px!important;min-height:60px!important;max-height:60px!important;}
+}
+
+
+/* V1.1: establish a definite viewport and one scroll owner for every content/menu page. */
+html, body { width:100%; height:100%; min-height:0; }
+body { height:100vh; height:100dvh; overflow:hidden; }
+.app-shell {
+  width:100%; height:100vh; height:100dvh; min-height:100svh;
+  overflow:hidden; display:flex; flex-direction:column;
+}
+.app-shell > main {
+  flex:1 1 auto; width:100%; min-height:0; height:auto;
+  display:flex; overflow:hidden;
+}
+#app {
+  display:block; position:relative; width:100%; height:100%; min-height:0;
+  flex:1 1 auto; overflow:hidden;
+}
+/* The class is applied to every rendered .panel screen, regardless of legacy scroll-page classes. */
+#app.is-scroll-page {
+  /* #app is the main element itself: keep its height governed by the app-shell flex layout. */
+  display:block!important;
+  flex:1 1 auto!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  box-sizing:border-box;
+  overflow-x:hidden!important;
+  overflow-y:auto!important;
+  -webkit-overflow-scrolling:touch;
+  overscroll-behavior-y:contain;
+  touch-action:pan-y pinch-zoom;
+  padding:0 0 max(20px, env(safe-area-inset-bottom));
+}
+#app.is-scroll-page > .panel {
+  display:flex; flex-direction:column; justify-content:flex-start;
+  width:min(100%,1100px); height:auto!important; min-height:100%; max-height:none!important;
+  margin:0 auto; overflow:visible!important; flex:none!important;
+  box-sizing:border-box;
+}
+#app.is-scroll-page > .panel .actions {
+  flex:0 0 auto; margin-top:18px; padding-bottom:8px;
+}
+#app.is-scroll-page > .panel .history-list,
+#app.is-scroll-page > .panel .progress-list {
+  overflow:visible; flex:0 0 auto;
+}
+/* Disable double-tap zoom without disabling normal single taps, scrolling, or pinch zoom. */
+html, body, #app, #app *, button, a, input, select, textarea, label {
+  touch-action:manipulation;
+}
+#app.is-scroll-page { touch-action:pan-y pinch-zoom; }
+#app.is-scroll-page > .panel { touch-action:pan-y pinch-zoom; }
+#app.is-scroll-page button,
+#app.is-scroll-page a,
+#app.is-scroll-page input,
+#app.is-scroll-page select,
+#app.is-scroll-page textarea,
+#app.is-scroll-page label { touch-action:manipulation; }
+/* Home and quiz retain their approved fixed layouts and are not made scroll pages. */
+.app-shell.on-home #app { overflow:hidden; }
+@media (max-width:760px) {
+  #app.is-scroll-page > .panel { width:100%; }
+}
+
+
+/* V1.1: adopt Teresa Study Standardization Model V1 scroll architecture.
+   Each menu panel is the only vertical scroll container; the app shell and main
+   remain layout containers. This supersedes legacy nested #app/panel scrolling. */
+html, body { width:100%; height:100%; min-height:100%; overflow:hidden; }
+.app-shell { height:100vh; height:100dvh; min-height:0; overflow:hidden; display:flex; flex-direction:column; }
+.app-shell > main { flex:1 1 auto; min-height:0; height:auto; display:flex; overflow:visible; }
+#app { display:flex; flex:1 1 auto; width:100%; height:auto; min-height:0; overflow:visible; }
+#app > .panel {
+  display:flex; flex:1 1 auto; flex-direction:column; justify-content:flex-start;
+  width:min(100%,1100px); height:auto!important; min-height:0!important;
+  max-height:none!important; margin:0 auto; box-sizing:border-box;
+  overflow-x:hidden!important; overflow-y:auto!important;
+  overscroll-behavior-y:contain; -webkit-overflow-scrolling:touch;
+  touch-action:pan-y; padding-bottom:max(24px,env(safe-area-inset-bottom));
+}
+#app > .panel > * { flex-shrink:0; }
+#app > .panel .history-list, #app > .panel .progress-list {
+  overflow:visible!important; max-height:none!important; flex:0 0 auto;
+}
+#app > .panel > .actions { flex:0 0 auto; margin-top:18px; padding-bottom:8px; }
+#app > .quiz-layout { flex:1 1 auto; min-height:0; overflow:hidden; }
+.app-version {
+  position:absolute; right:9px; bottom:max(5px,env(safe-area-inset-bottom));
+  z-index:8; color:rgba(255,255,255,.62); font-size:9px;
+  line-height:1; letter-spacing:.04em; pointer-events:none;
+}
+.app-shell.on-home .home-screen { position:relative; }
+@media(max-width:760px) {
+  .app-shell { padding-left:14px; padding-right:14px; }
+  .app-shell > main { padding:10px 0; }
+  #app > .panel { width:100%; min-height:0!important; padding:18px 14px max(24px,env(safe-area-inset-bottom)); border-radius:16px; }
+  #app > .quiz-layout { overflow:auto; }
+}
+
+/* V1.1 follow-up: legacy JS still toggles is-scroll-page on #app. Keep that
+   class for transition compatibility, but delegate scrolling to the panel. */
+#app.is-scroll-page { display:flex!important; overflow:visible!important; padding:0!important; }
+#app.is-scroll-page > .panel {
+  display:flex!important; flex:1 1 auto!important; height:auto!important;
+  min-height:0!important; max-height:none!important; overflow-x:hidden!important;
+  overflow-y:auto!important; -webkit-overflow-scrolling:touch!important;
+  overscroll-behavior-y:contain; justify-content:flex-start!important;
+}
+
+/* V1.3 Math: Teresa-style numeric answer keypad, adapted to Obakenu palette. */
+.numeric-keypad{width:min(100%,390px);margin:10px auto 0}
+.numeric-keys{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+.numeric-key{min-height:48px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);color:var(--cream);font:700 20px/1 inherit;touch-action:manipulation}
+.numeric-key-function{background:#263d5a;color:var(--gold)}
+.numeric-key-help{text-align:center;color:var(--muted);font-size:12px;margin:7px 0 0}
+.single-answer-label{display:block;margin-top:12px;color:var(--gold);font-weight:700}
+.single-answer-label .text-answer{display:block;width:100%;max-width:440px;text-align:center;font-size:clamp(22px,3vw,32px);font-variant-numeric:tabular-nums}
+@media(max-width:760px){.numeric-keypad{width:min(100%,360px);margin:8px auto 0}.numeric-key{min-height:42px;font-size:19px}}
+
+/* V1.4: Teresa Study inspired math answer layout */
+.numeric-keypad{width:min(100%,450px);margin:10px 0 0;text-align:left}
+.numeric-keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;max-width:450px}
+.numeric-key{min-height:48px;border:1px solid #55749b;border-radius:10px;background:linear-gradient(145deg,#315f98,#234b7e);color:#fff;font:800 20px/1 inherit;touch-action:manipulation}
+.numeric-key-function{background:#365985;color:#f4d477}
+.numeric-key-help{text-align:left;color:var(--muted);font-size:12px;margin:7px 0 0}
+.single-answer-label{display:block;margin-top:12px;color:var(--gold);font-weight:700}
+.single-answer-label .text-answer{display:block;width:100%;max-width:440px;min-height:62px;text-align:center;font-size:clamp(22px,3vw,30px);font-weight:800;border:2px solid var(--gold);border-radius:13px;background:#244a7a;color:var(--cream);padding:10px 14px;font-variant-numeric:tabular-nums}
+.multi-answer-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:12px;max-width:780px}
+.multi-answer-fields .single-answer-label{margin:0}
+.multi-answer-fields .single-answer-label span{display:block;margin:0 0 5px}
+@media(max-width:760px){.numeric-keypad{width:min(100%,390px);margin:8px 0 0}.numeric-key{min-height:44px;font-size:19px}.multi-answer-fields{grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px}}
