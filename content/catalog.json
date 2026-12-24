@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1.9-math02-similarity",
+  "contentVersion": "1.10-math03",
   "subjects": [
     {
       "id": "science",
@@ -10407,6 +10407,733 @@
               "inputMode": "math",
               "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
               "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math02-prac29q5.jpg\" alt=\"原資料の図版\">"
+            }
+          ]
+        },
+        {
+          "id": "math-03-plane-ratio-area",
+          "name": "第3回 平面図形と比―辺の比と面積比―",
+          "lessonNumber": 3,
+          "category": "平面図形と比",
+          "sourceStatus": "official",
+          "source": "算数 第3回 平面図形と比―辺の比と面積比―（原資料 p.30〜41）",
+          "sourcePages": [
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41
+          ],
+          "sourceNote": "原資料の問題文・数値・図をもとにアプリ用に整理。原資料ページ画像を各問題に添付。",
+          "questions": [
+            {
+              "id": "math03-ex01-1",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題1",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "例題1｜図1",
+              "question": "図1で、三角形アと台形イの面積の比を求めなさい。上底は10cm、下底は8cmです。",
+              "answer": "2：3",
+              "acceptedAnswers": [
+                "2：3",
+                "2:3"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "台形の下底は10−8＝2cmです。高さが等しいので面積比は8：（10＋2）＝2：3です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p30.jpg\" alt=\"算数第3回 原資料 p.30\">"
+            },
+            {
+              "id": "math03-ex01-2",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題1",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "例題1｜図2",
+              "question": "図2で、三角形ウの面積は15cm²、平行四辺形エの面積は18cm²です。AD：BCを求めなさい。",
+              "answer": "3：8",
+              "acceptedAnswers": [
+                "3：8",
+                "3:8"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "平行四辺形を上底と下底が等しい台形とみると、面積比は底辺比に対応します。三角形ウの底辺をa、平行四辺形エの底辺をbとすると a：(2b)=15：18=5：6。a=5、b=3よりAD：BC=3：8です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p30.jpg\" alt=\"算数第3回 原資料 p.30\">"
+            },
+            {
+              "id": "math03-similar01-1",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "類題1",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "類題1｜図1",
+              "question": "図1で、三角形アと台形イの面積の比を求めなさい。平行四辺形の左辺は9cm、下辺の一部は3cmです。",
+              "answer": "3：5",
+              "acceptedAnswers": [
+                "3：5",
+                "3:5"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "平行四辺形の高さが等しいので、三角形アと台形イの面積比は、底辺9：（9＋6）＝3：5です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p31.jpg\" alt=\"算数第3回 原資料 p.31\">"
+            },
+            {
+              "id": "math03-similar01-2",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "類題1",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "類題1｜図2",
+              "question": "図2で、平行四辺形ウの面積は36cm²、三角形エの面積は15cm²です。AD：BCを求めなさい。",
+              "answer": "11：6",
+              "acceptedAnswers": [
+                "11：6",
+                "11:6"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "高さが共通なので、ウとエの面積比36：15＝12：5が底辺の比に対応します。図の上底・下底の関係を用いるとAD：BC＝11：6です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p31.jpg\" alt=\"算数第3回 原資料 p.31\">"
+            },
+            {
+              "id": "math03-ex02-1",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題2（1）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "例題2（1）",
+              "question": "長方形ABCDの中に線分EF、DFを引きました。三角形EBFの面積は8cm²、三角形DFCの面積は9cm²、AE：EB＝1：2です。BF：FCを求めなさい。",
+              "answer": "4：3",
+              "acceptedAnswers": [
+                "4：3",
+                "4:3"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "三角形EBFとDFCの高さの比はBE：CD＝2：3です。面積比8：9より、底辺比BF：FC＝(8÷2)：(9÷3)＝4：3です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p32.jpg\" alt=\"算数第3回 原資料 p.32\">"
+            },
+            {
+              "id": "math03-ex02-2",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題2（2）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "例題2（2）",
+              "question": "例題2の長方形ABCDの面積を求めなさい。三角形DFCの面積は9cm²、BF：FC＝4：3です。",
+              "answer": "42",
+              "acceptedAnswers": [
+                "42",
+                "42"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "長方形の高さを共通に考えると、三角形DFCと長方形ABCDの面積比はFC：(AD＋BC)＝3：(7×2)＝3：14です。したがって長方形の面積は9÷3×14＝42cm²です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p32.jpg\" alt=\"算数第3回 原資料 p.32\">"
+            },
+            {
+              "id": "math03-similar02-1",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "類題2（1）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "類題2（1）",
+              "question": "長方形ABCDの中に線分EF、ECを引きました。三角形AEFの面積は18cm²、三角形EBCの面積は15cm²、AF：FD＝3：2です。AE：EBを求めなさい。",
+              "answer": "2：1",
+              "acceptedAnswers": [
+                "2：1",
+                "2:1"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "長方形なのでAD＝BC、AF：BC＝3：5です。面積比18：15＝6：5より、(AF×AE)：(BC×EB)=6：5。したがってAE：EB＝2：1です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p32.jpg\" alt=\"算数第3回 原資料 p.32\">"
+            },
+            {
+              "id": "math03-similar02-2",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "類題2（2）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "類題2（2）",
+              "question": "類題2の長方形ABCDの面積を求めなさい。三角形EBCの面積は15cm²、AE：EB＝2：1です。",
+              "answer": "90",
+              "acceptedAnswers": [
+                "90",
+                "90"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "AE：EB＝2：1よりAB：EB＝3：1です。三角形EBCの面積15cm²は長方形の面積の1/6なので、長方形ABCDの面積は90cm²です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p32.jpg\" alt=\"算数第3回 原資料 p.32\">"
+            },
+            {
+              "id": "math03-ex03-1",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題3（1）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "例題3（1）",
+              "question": "三角形ABCで、AD：DB＝1：2、BE：EC＝2：3、CF：FA＝1：1です。三角形ADFと三角形ABCの面積の比を求めなさい。",
+              "answer": "1：6",
+              "acceptedAnswers": [
+                "1：6",
+                "1:6"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "AD：AB＝1：3、AF：AC＝1：2です。共通の角Aをはさむ2辺の積の比より、面積比は(1×1)：(3×2)＝1：6です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p34.jpg\" alt=\"算数第3回 原資料 p.34\">"
+            },
+            {
+              "id": "math03-ex03-2",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題3（2）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "例題3（2）",
+              "question": "例題3の図で、三角形DEFと三角形ABCの面積の比を求めなさい。AD：DB＝1：2、BE：EC＝2：3、CF：FA＝1：1です。",
+              "answer": "4：15",
+              "acceptedAnswers": [
+                "4：15",
+                "4:15"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "三角形ADF、BDE、FECの面積比は、それぞれABCの1/6、4/15、3/10です。全体からこれらを引くと、DEF：ABC＝4：15です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p34.jpg\" alt=\"算数第3回 原資料 p.34\">"
+            },
+            {
+              "id": "math03-similar03-1",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "類題3（1）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "類題3（1）",
+              "question": "三角形ABCで、AD：DB＝2：1、BE：EC＝1：1、CF：FA＝4：3です。三角形ADFと三角形ABCの面積の比を求めなさい。",
+              "answer": "2：7",
+              "acceptedAnswers": [
+                "2：7",
+                "2:7"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "AD：AB＝2：3、AF：AC＝3：7です。共通の角Aをはさむ2辺の積の比より、面積比は(2×3)：(3×7)＝6：21＝2：7です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p35.jpg\" alt=\"算数第3回 原資料 p.35\">"
+            },
+            {
+              "id": "math03-similar03-2",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "類題3（2）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "類題3（2）",
+              "question": "類題3の図で、三角形DEFと三角形ABCの面積の比を求めなさい。",
+              "answer": "11：42",
+              "acceptedAnswers": [
+                "11：42",
+                "11:42"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "三角形ADF、BDE、FECの面積比はABCに対してそれぞれ2/7、1/6、2/7です。残りのDEFは1−(2/7＋1/6＋2/7)=11/42です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p35.jpg\" alt=\"算数第3回 原資料 p.35\">"
+            },
+            {
+              "id": "math03-ex04",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "例題4",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "例題4",
+              "question": "三角形ABCの中に線分DEを引き、BD：DC＝1：4です。四角形ABDEの面積が20cm²、三角形EDCの面積が8cm²のとき、AE：ECを求めなさい。",
+              "answer": "9：5",
+              "acceptedAnswers": [
+                "9：5",
+                "9:5"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "三角形EDCとABCの面積比は8：(20＋8)=2：7です。EC：AC=(2/7)÷(4/5)=5：14なので、AE：EC=(14−5)：5＝9：5です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p35.jpg\" alt=\"算数第3回 原資料 p.35\">"
+            },
+            {
+              "id": "math03-similar04",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "類題4",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "類題4",
+              "question": "三角形ABCの中に線分DEを引き、AD：DB＝3：1です。三角形ADEの面積が15cm²、四角形DBCEの面積が30cm²のとき、AE：ECを求めなさい。",
+              "answer": "3：5",
+              "acceptedAnswers": [
+                "3：5",
+                "3:5"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "三角形DBEの面積は、ADEと高さが共通で底辺比DB：AD＝1：3より5cm²です。したがって三角形DECの面積は30−5＝25cm²。ADEとDECは底辺AE、ECに対する高さが共通なのでAE：EC＝15：25＝3：5です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p36.jpg\" alt=\"算数第3回 原資料 p.36\">"
+            },
+            {
+              "id": "math03-ex05-1",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "advanced",
+              "sourceDifficulty": "例題5（1）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "例題5（1）",
+              "question": "点D、E、Fは三角形ABCの各辺を延長した直線上にあり、AB：BD＝2：3、BC：CE＝1：2、CA：AF＝1：3です。三角形ABCと三角形BDEの面積の比を求めなさい。",
+              "answer": "2：9",
+              "acceptedAnswers": [
+                "2：9",
+                "2:9"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "Bを共通の頂点として、ABとBD、BCとBEの関係を使います。BE＝BC＋CE＝3BCなので、面積比ABC：BDE=(AB×BC):(BD×BE)=(2×1):(3×3)=2：9です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p37.jpg\" alt=\"算数第3回 原資料 p.37\">"
+            },
+            {
+              "id": "math03-ex05-2",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "advanced",
+              "sourceDifficulty": "例題5（2）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "例題5（2）",
+              "question": "例題5の図で、三角形ABCと三角形DEFの面積の比を求めなさい。",
+              "answer": "1：21",
+              "acceptedAnswers": [
+                "1：21",
+                "1:21"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "図を7つの三角形に分け、各部分の面積比をそろえると、三角形ABC：三角形DEF＝1：21です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p37.jpg\" alt=\"算数第3回 原資料 p.37\">"
+            },
+            {
+              "id": "math03-basic01-1",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題1（1）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "基本問題1（1）",
+              "question": "図①で、三角形アと三角形イの面積の比を求めなさい。底辺はそれぞれ4cm、6cmです。",
+              "answer": "2：3",
+              "acceptedAnswers": [
+                "2：3",
+                "2:3"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "2つの三角形は高さが等しいので、面積比は底辺の比4：6＝2：3です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p38.jpg\" alt=\"算数第3回 原資料 p.38\">"
+            },
+            {
+              "id": "math03-basic01-3",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題1（3）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "基本問題1（3）",
+              "question": "長方形ABCDで、AE：EB＝1：2、BF：FC＝3：4です。三角形EBFと三角形DFCの面積の比を求めなさい。",
+              "answer": "3：4",
+              "acceptedAnswers": [
+                "3：4",
+                "3:4"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "長方形の高さは共通で、三角形EBFとDFCの高さはどちらも長方形の高さに対して同じです。面積比は底辺BF：FC＝3：4です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p38.jpg\" alt=\"算数第3回 原資料 p.38\">"
+            },
+            {
+              "id": "math03-basic01-4",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題1（4）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "基本問題1（4）",
+              "question": "三角形ABCで、AD＝6cm、DB＝4cm、BE＝8cm、EC＝4cmです。三角形DBEの面積は三角形ABCの面積の何倍ですか。",
+              "answer": "4/15",
+              "acceptedAnswers": [
+                "4/15",
+                "4/15"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "三角形DBEとABCは共通の角Bをはさむ2辺の積の比で比べられます。BD：BA＝4：10、BE：BC＝8：12なので、面積比は(4×8)：(10×12)=4：15です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p38.jpg\" alt=\"算数第3回 原資料 p.38\">"
+            },
+            {
+              "id": "math03-basic02-1",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題2（1）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "基本問題2（1）",
+              "question": "三角形ABCの面積は84cm²、BD：DC＝3：4です。三角形ABDの面積を求めなさい。",
+              "answer": "36",
+              "acceptedAnswers": [
+                "36",
+                "36"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "三角形ABDとABCは高さが共通なので、面積比は底辺比BD：BC＝3：7です。84×3/7＝36cm²です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p39.jpg\" alt=\"算数第3回 原資料 p.39\">"
+            },
+            {
+              "id": "math03-basic02-2",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "basic",
+              "sourceDifficulty": "基本問題2（2）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "基本問題2（2）",
+              "question": "三角形ABCの面積は84cm²、BD：DC＝3：4、AE：ED＝5：3です。三角形AECの面積を求めなさい。",
+              "answer": "30",
+              "acceptedAnswers": [
+                "30",
+                "30"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "座標または面積分割で考えると、三角形AECの面積は三角形ABCの5/14です。84×5/14＝30cm²です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p39.jpg\" alt=\"算数第3回 原資料 p.39\">"
+            },
+            {
+              "id": "math03-practice02",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "advanced",
+              "sourceDifficulty": "練習問題2",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "練習問題2",
+              "question": "三角形ABCの面積は140cm²です。AD：DB＝3：4、BE：EC＝1：1、CF：FD＝3：2のとき、四角形DBEFの面積を求めなさい。",
+              "answer": "56",
+              "acceptedAnswers": [
+                "56",
+                "56"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "三角形DBEの面積はABCの(4/7)×(1/2)=2/7です。三角形DBCはABCの4/7で、その中の三角形DEFは底辺比DF：DC＝2：5、高さ比1：2よりABCの4/35です。四角形DBEFは2/7＋4/35＝2/5なので、140×2/5＝56cm²です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p40.jpg\" alt=\"算数第3回 原資料 p.40\">"
+            },
+            {
+              "id": "math03-practice03",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "advanced",
+              "sourceDifficulty": "練習問題3",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "練習問題3",
+              "question": "三角形ABCで、AD＝8cm、DB＝12cm、AF＝12cm、FC＝6cmです。三角形DBEと四角形DECFの面積が等しいとき、BE：ECを求めなさい。",
+              "answer": "11：7",
+              "acceptedAnswers": [
+                "11：7",
+                "11:7"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "三角形ADFはABCの(AD/AB)×(AF/AC)=(8/20)×(12/18)=4/15です。残りの面積11/15を三角形DBEと四角形DECFが等しく分けるので、DBEはABCの11/30です。DB/AB＝12/20＝3/5より、BE/BC=(11/30)÷(3/5)=11/18。したがってBE：EC＝11：7です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p40.jpg\" alt=\"算数第3回 原資料 p.40\">"
+            },
+            {
+              "id": "math03-practice04-1",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "advanced",
+              "sourceDifficulty": "練習問題4（1）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "練習問題4（1）",
+              "question": "平行四辺形ABCDで、DF：FC＝4：5、三角形AFDの面積は120cm²、三角形FECの面積は80cm²です。BE：ECを求めなさい。",
+              "answer": "8：7",
+              "acceptedAnswers": [
+                "8：7",
+                "8:7"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "三角形AFDとFECの面積比は3：2です。面積比は(DF×高さA)：(FC×高さE)で、高さEは高さAのBE/BC倍です。よって(4/5)×(BC/BE)=3/2となり、BE/BC=8/15。したがってBE：EC＝8：7です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p41.jpg\" alt=\"算数第3回 原資料 p.41\">"
+            },
+            {
+              "id": "math03-practice04-2",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "advanced",
+              "sourceDifficulty": "練習問題4（2）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "練習問題4（2）",
+              "question": "練習問題4の図で、三角形ABEの面積を求めなさい。",
+              "answer": "144",
+              "acceptedAnswers": [
+                "144",
+                "144"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "平行四辺形でBC＝DC、DF：FC＝4：5よりDF：DC＝4：9です。三角形AFDの面積120cm²は平行四辺形全体の2/9なので、平行四辺形の面積は540cm²です。BE：BC＝8：15より、三角形ABEの面積は平行四辺形の(1/2)×(8/15)=4/15で、540×4/15＝144cm²です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p41.jpg\" alt=\"算数第3回 原資料 p.41\">"
+            },
+            {
+              "id": "math03-practice04-3",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "advanced",
+              "sourceDifficulty": "練習問題4（3）",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "練習問題4（3）",
+              "question": "練習問題4の図で、三角形AEFの面積を求めなさい。",
+              "answer": "196",
+              "acceptedAnswers": [
+                "196",
+                "196"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "平行四辺形の面積は540cm²です。三角形ABE＝144cm²、三角形AFD＝120cm²、三角形FEC＝80cm²なので、残る三角形AEFは540−144−120−80＝196cm²です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p41.jpg\" alt=\"算数第3回 原資料 p.41\">"
+            },
+            {
+              "id": "math03-challenge06",
+              "type": "text",
+              "answerFormat": "math",
+              "difficulty": "advanced",
+              "sourceDifficulty": "難関校対策6",
+              "sourceQuestionNumber": null,
+              "sourceLabel": "難関校対策6",
+              "question": "三角形ABCの各辺を延長し、ADはABの長さの2倍、BEはBCの長さの3倍、CFはCAの長さの4倍です。三角形DEFの面積は三角形ABCの面積の何倍ですか。",
+              "answer": "18",
+              "acceptedAnswers": [
+                "18",
+                "18"
+              ],
+              "hints": [
+                "図の中で、同じ高さになる三角形や、共通の角を持つ三角形を見つけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "座標をA=(0,0)、B=(1,0)、C=(0,1)とおきます。外側の点はD=(2,0)、E=(-2,3)、F=(0,-3)となり、三角形DEFの面積は9、三角形ABCの面積は1/2です。したがって面積比は18倍です。",
+                "keyPoint": "高さが等しい三角形の面積比は底辺の比に等しくなります。共通の角を持つ三角形では、その角をはさむ2辺の積の比を利用できます。",
+                "wrongReason": "底辺と高さ、または共通の角をはさむ2辺を整理してから面積比を求めましょう。"
+              },
+              "inputMode": "math",
+              "selectionInstruction": "数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/math03-page-p41.jpg\" alt=\"算数第3回 原資料 p.41\">"
             }
           ]
         },

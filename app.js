@@ -77,7 +77,7 @@ function home(){
    <button class="tool-button" id="showProgress">✓　習得度・復習</button>
    <button class="tool-button" id="settings">⚙　設定</button>
   </div>
-  <div class="app-version" aria-label="アプリバージョン">v1.9</div>
+  <div class="app-version" aria-label="アプリバージョン">v1.10</div>
  </section>`;
  root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;selectedUnitId=null;unitsPage()});
  document.getElementById('showBones').onclick=bonePage;refreshBoneBalance();updateResumeButton();
@@ -626,6 +626,6 @@ async function opening(){
  document.addEventListener('touchstart',startOpening,true);
  document.addEventListener('keydown',startOpening,true);
 }
-async function init(){try{await openDB();const saved=await getOne('settings','appSettings');if(saved?.value)settings={...settings,...saved.value};const response=await fetch('./content/catalog.json?v=obakenu-v1.9-math02-similarity');if(!response.ok)throw new Error('教材カタログを読み込めません');catalog=await response.json();await opening()}catch(e){root.innerHTML=`<section class="panel"><h1>起動できませんでした</h1><p>${esc(e.message)}</p><button class="primary" onclick="location.reload()">再読み込み</button></section>`}}
+async function init(){try{await openDB();const saved=await getOne('settings','appSettings');if(saved?.value)settings={...settings,...saved.value};const response=await fetch('./content/catalog.json?v=obakenu-v1.10-math03');if(!response.ok)throw new Error('教材カタログを読み込めません');catalog=await response.json();await opening()}catch(e){root.innerHTML=`<section class="panel"><h1>起動できませんでした</h1><p>${esc(e.message)}</p><button class="primary" onclick="location.reload()">再読み込み</button></section>`}}
 if('serviceWorker'in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(e=>console.error('SW registration failed',e)))}
 init();

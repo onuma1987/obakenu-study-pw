@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v1-9-math02-similarity';
+const CACHE='obakenu-study-pwa-v1-10-math03';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=1.9',
- './app.js?v=1.9',
- './content/catalog.json?v=obakenu-v1.9-math02-similarity',
+ './styles.css?v=1.10',
+ './app.js?v=1.10',
+ './content/catalog.json?v=obakenu-v1.10-math03',
  './assets/bone-original.png',
  './assets/math01-ratio-q26-source-figure.jpg',
  './assets/math09-page-p99.jpg',
@@ -18,6 +18,18 @@ const UPDATED=[
  './assets/math09-page-p107.jpg',
  './assets/opening.mp4',
  './assets/opening-poster.webp',
+ './assets/math03-page-p30.jpg',
+ './assets/math03-page-p31.jpg',
+ './assets/math03-page-p32.jpg',
+ './assets/math03-page-p33.jpg',
+ './assets/math03-page-p34.jpg',
+ './assets/math03-page-p35.jpg',
+ './assets/math03-page-p36.jpg',
+ './assets/math03-page-p37.jpg',
+ './assets/math03-page-p38.jpg',
+ './assets/math03-page-p39.jpg',
+ './assets/math03-page-p40.jpg',
+ './assets/math03-page-p41.jpg',
  './assets/math02-ex2.jpg',
  './assets/math02-similar2.jpg',
  './assets/math02-ex3.jpg',
