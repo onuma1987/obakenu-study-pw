@@ -1,12 +1,21 @@
-const CACHE='obakenu-study-pwa-v1-7-math-source-labels';
+const CACHE='obakenu-study-pwa-v1-8-math07-09';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=1.7',
- './app.js?v=1.7',
- './content/catalog.json?v=obakenu-v1.7-math-source-labels',
+ './styles.css?v=1.8',
+ './app.js?v=1.8',
+ './content/catalog.json?v=obakenu-v1.8-math07-09',
  './assets/bone-original.png',
  './assets/math01-ratio-q26-source-figure.jpg',
+ './assets/math09-page-p99.jpg',
+ './assets/math09-page-p100.jpg',
+ './assets/math09-page-p101.jpg',
+ './assets/math09-page-p102.jpg',
+ './assets/math09-page-p103.jpg',
+ './assets/math09-page-p104.jpg',
+ './assets/math09-page-p105.jpg',
+ './assets/math09-page-p106.jpg',
+ './assets/math09-page-p107.jpg',
  './assets/opening.mp4',
  './assets/opening-poster.webp',
  './assets/bone-100-achievement.png'
