@@ -1,63 +1,55 @@
-const CACHE='obakenu-study-pwa-v1-8-math07-09';
-const PREFIX='obakenu-study-pwa-';
-const UPDATED=[
- './','./index.html',
- './styles.css?v=1.8',
- './app.js?v=1.8',
- './content/catalog.json?v=obakenu-v1.8-math07-09',
- './assets/bone-original.png',
- './assets/math01-ratio-q26-source-figure.jpg',
- './assets/math09-page-p99.jpg',
- './assets/math09-page-p100.jpg',
- './assets/math09-page-p101.jpg',
- './assets/math09-page-p102.jpg',
- './assets/math09-page-p103.jpg',
- './assets/math09-page-p104.jpg',
- './assets/math09-page-p105.jpg',
- './assets/math09-page-p106.jpg',
- './assets/math09-page-p107.jpg',
- './assets/opening.mp4',
- './assets/opening-poster.webp',
- './assets/bone-100-achievement.png'
+const CACHE='teresa-study-pwa-v16';
+const PREFIX='teresa-study-pwa-';
+const FILES=[
+  "./app.js?v=1.18",
+  "./styles.css?v=1.18",
+  "./",
+  "./app.js",
+  "./assets/bone-original.png",
+  "./assets/brand-logo-op.png",
+  "./assets/collie-watermark.svg",
+  "./assets/home-background-final.webp",
+  "./assets/home-hero-bg-logo.png",
+  "./assets/home-hero-bg.png",
+  "./assets/home-hero.png",
+  "./assets/message-icon.png",
+  "./assets/science01-electromagnet.png",
+  "./assets/science01-field-lines.png",
+  "./assets/science01-magnetizing.png",
+  "./assets/science16-q04-coil.png",
+  "./assets/science16-q04-compass-options.png",
+  "./assets/teresa-home-background.webp",
+  "./assets/turtle-shell.svg",
+  "./content/catalog.json",
+  "./icons/apple-touch-icon.png",
+  "./icons/icon-180.png",
+  "./icons/icon-192.png",
+  "./icons/icon-512.png",
+  "./icons/icon-source.png",
+  "./index.html",
+  "./manifest.webmanifest",
+  "./styles.css"
 ];
 self.addEventListener('install',event=>{
  event.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
-  await Promise.all(UPDATED.map(async url=>{
-   try{
-    const request=new Request(url,{cache:'reload'});
-    const response=await fetch(request);
-    if(response.ok) await cache.put(request,response);
-   }catch(e){console.warn('precache skipped:',url,e);}
+  await Promise.all(FILES.map(async url=>{
+   try{const req=new Request(url,{cache:'reload'});const res=await fetch(req);if(res.ok)await cache.put(req,res);}catch(err){console.warn('precache skipped:',url,err);}
   }));
   await self.skipWaiting();
  })());
 });
-self.addEventListener('activate',event=>{
- event.waitUntil((async()=>{
-  await self.clients.claim();
-  const names=await caches.keys();
-  await Promise.all(names.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)));
- })());
-});
+self.addEventListener('activate',event=>event.waitUntil((async()=>{
+ await self.clients.claim();
+ const keys=await caches.keys();
+ await Promise.all(keys.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)));
+})()));
 self.addEventListener('fetch',event=>{
- if(event.request.method!=='GET') return;
- const url=new URL(event.request.url);
- if(url.origin!==self.location.origin) return;
+ if(event.request.method!=='GET')return;
+ const url=new URL(event.request.url);if(url.origin!==self.location.origin)return;
  event.respondWith((async()=>{
-  const cache=await caches.open(CACHE);
-  const hit=await cache.match(event.request);
-  if(hit) return hit;
-  try{
-   const response=await fetch(event.request);
-   if(response.ok && /\\.(?:js|css|json|png|jpg|jpeg|webp|mp4|svg|woff2?)$/i.test(url.pathname)){
-    await cache.put(event.request,response.clone());
-   }
-   return response;
-  }catch(error){
-   const fallback=await cache.match('./index.html')||await cache.match('./');
-   if(fallback) return fallback;
-   throw error;
-  }
+  const cache=await caches.open(CACHE);const hit=await cache.match(event.request);if(hit)return hit;
+  try{const res=await fetch(event.request);if(res.ok&&/\.(?:js|css|json|png|webp|svg|woff2?)$/i.test(url.pathname))await cache.put(event.request,res.clone());return res;}
+  catch(err){const fallback=await cache.match('./index.html')||await cache.match('./');if(fallback)return fallback;throw err;}
  })());
 });
