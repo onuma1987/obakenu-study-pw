@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v1-10-math03';
+const CACHE='obakenu-study-pwa-v1-11-kokugo-choice-balance';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=1.10',
- './app.js?v=1.10',
- './content/catalog.json?v=obakenu-v1.10-math03',
+ './styles.css?v=1.11',
+ './app.js?v=1.11',
+ './content/catalog.json?v=obakenu-v1.11-kokugo-choice-balance',
  './assets/bone-original.png',
  './assets/math01-ratio-q26-source-figure.jpg',
  './assets/math09-page-p99.jpg',
