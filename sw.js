@@ -1,10 +1,13 @@
-const CACHE='obakenu-study-pwa-v1-20-rika03-source-figures-v113-baseline';
+const CACHE='obakenu-study-pwa-v1-21-rika02-choice-rika03-source-figures-v113-baseline';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=1.19',
- './app.js?v=1.19',
- './content/catalog.json?v=obakenu-v1.20-rika03-source-figures-v113-baseline',
+ './styles.css?v=1.21',
+ './app.js?v=1.21',
+ './content/catalog.json?v=obakenu-v1.21-rika02-choice-rika03-source-figures-v113-baseline',
+ './assets/rika02/q26-27_wheel_axis.png',
+ './assets/rika02/q24-25_pulley_pair.png',
+ './assets/rika02/q21-23_pulley_XY.png',
  './assets/rika03/p27_salt_liquid.png',
  './assets/rika03/p28_solution_colors.png',
  './assets/rika03/p29_indicators.png',

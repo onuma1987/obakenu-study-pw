@@ -88,7 +88,7 @@ function home(){
    <button class="tool-button" id="showProgress">✓　習得度・復習</button>
    <button class="tool-button" id="settings">⚙　設定</button>
   </div>
-  <div class="app-version" aria-label="アプリバージョン">v1.20</div>
+  <div class="app-version" aria-label="アプリバージョン">v1.21</div>
  </section>`;
  root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;selectedUnitId=null;unitsPage()});
  document.getElementById('showBones').onclick=bonePage;refreshBoneBalance();updateResumeButton();

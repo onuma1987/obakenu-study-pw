@@ -2150,19 +2150,36 @@
               "sourceQuestionNumber": 2,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問2",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 190\" role=\"img\" aria-label=\"固定滑車Xと動滑車Y\"><g fill=\"none\" stroke=\"#64748b\" stroke-width=\"5\"><path d=\"M32 25h120M207 25h120\"/><path d=\"M52 25v66M52 91a32 32 0 0 0 64 0V25\"/><path d=\"M224 25v52M224 77a32 32 0 0 0 64 0V25M288 77v35\"/></g><circle cx=\"84\" cy=\"91\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><circle cx=\"256\" cy=\"77\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><path d=\"M84 119v28M256 105v25\" stroke=\"#43536e\" stroke-width=\"4\"/><rect x=\"67\" y=\"147\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><rect x=\"239\" y=\"130\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><text x=\"82\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">X 固定</text><text x=\"256\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">Y 動く</text><text x=\"84\" y=\"184\" text-anchor=\"middle\" font-size=\"17\">100g</text><text x=\"256\" y=\"177\" text-anchor=\"middle\" font-size=\"17\">100g</text></svg>",
+              "diagramHtml": "<img class=\"source-diagram\" src=\"./assets/rika02/q21-23_pulley_XY.png\" alt=\"理科第2回 原本図\" />",
               "selectionInstruction": "正しい組み合わせを1つ選んでください。"
             },
             {
               "id": "sci02-review-03",
-              "type": "text",
+              "type": "choice",
               "question": "図1のX・Yの滑車で、手がひもを引いている力はそれぞれ何gですか。ただし、滑車は重さを無視できるほど軽いものとします。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "answer": "X：100g　Y：50g",
-              "acceptedAnswers": [
-                "X：100g　Y：50g"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "X：100g・Y：50g"
+                },
+                {
+                  "id": "B",
+                  "text": "X：50g・Y：100g"
+                },
+                {
+                  "id": "C",
+                  "text": "X：100g・Y：100g"
+                },
+                {
+                  "id": "D",
+                  "text": "X：50g・Y：50g"
+                }
               ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "X：100g・Y：50g",
+              "acceptedAnswers": [],
               "hints": [
                 "図1では、どちらも100gのおもりを持ち上げます。",
                 "定滑車は力の大きさがそのまま、動滑車は支えるひも2本で分けます。",
@@ -2170,42 +2187,45 @@
                 "定滑車は重さと同じ、動滑車は重さの半分です。"
               ],
               "explanation": {
-                "correctReason": "X：100g　Y：50g",
-                "keyPoint": "定滑車は力の大きさがそのまま、動滑車は支えるひも2本で分けます。",
-                "wrongReason": "問題文の条件と、答えに必要な用語・数値を確認しましょう。"
+                "correctReason": "Xは定滑車なので必要な力は100g、Yは動滑車なので荷物の重さの半分の50gです。",
+                "keyPoint": "定滑車は力の向きを変え、動滑車は必要な力を半分にします。",
+                "wrongReason": "滑車・輪軸の力や距離の関係を図と照らし合わせて確認しましょう。"
               },
               "difficulty": "applied",
               "important": true,
               "sourceQuestionNumber": 3,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問3",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 190\" role=\"img\" aria-label=\"固定滑車Xと動滑車Y\"><g fill=\"none\" stroke=\"#64748b\" stroke-width=\"5\"><path d=\"M32 25h120M207 25h120\"/><path d=\"M52 25v66M52 91a32 32 0 0 0 64 0V25\"/><path d=\"M224 25v52M224 77a32 32 0 0 0 64 0V25M288 77v35\"/></g><circle cx=\"84\" cy=\"91\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><circle cx=\"256\" cy=\"77\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><path d=\"M84 119v28M256 105v25\" stroke=\"#43536e\" stroke-width=\"4\"/><rect x=\"67\" y=\"147\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><rect x=\"239\" y=\"130\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><text x=\"82\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">X 固定</text><text x=\"256\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">Y 動く</text><text x=\"84\" y=\"184\" text-anchor=\"middle\" font-size=\"17\">100g</text><text x=\"256\" y=\"177\" text-anchor=\"middle\" font-size=\"17\">100g</text></svg>",
-              "answerParts": [
-                "100",
-                "50"
-              ],
-              "answerPartFormats": [
-                "math",
-                "math"
-              ],
-              "answerFormat": "math",
-              "inputPlaceholder": "X・Yの力をそれぞれ数字で入力",
-              "confirmBeforeCheck": false,
-              "answerPartLabels": [
-                "Xの力（g）",
-                "Yの力（g）"
-              ]
+              "diagramHtml": "<img class=\"source-diagram\" src=\"./assets/rika02/q21-23_pulley_XY.png\" alt=\"理科第2回 原本図\" />",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
             },
             {
               "id": "sci02-review-04",
-              "type": "text",
+              "type": "choice",
               "question": "図1のX・Yの滑車で、荷物を10cm引き上げるには、それぞれひもを何cm引けばよいですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "answer": "X：10cm　Y：20cm",
-              "acceptedAnswers": [
-                "X：10cm　Y：20cm"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "X：10cm・Y：20cm"
+                },
+                {
+                  "id": "B",
+                  "text": "X：20cm・Y：10cm"
+                },
+                {
+                  "id": "C",
+                  "text": "X：10cm・Y：10cm"
+                },
+                {
+                  "id": "D",
+                  "text": "X：20cm・Y：20cm"
+                }
               ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "X：10cm・Y：20cm",
+              "acceptedAnswers": [],
               "hints": [
                 "定滑車と動滑車で、距離の関係が異なります。",
                 "定滑車では同じ距離、動滑車では荷物の2倍の距離だけひもを引きます。",
@@ -2213,42 +2233,45 @@
                 "Xは距離同じ、Yは距離2倍です。"
               ],
               "explanation": {
-                "correctReason": "X：10cm　Y：20cm",
-                "keyPoint": "定滑車では同じ距離、動滑車では荷物の2倍の距離だけひもを引きます。",
-                "wrongReason": "問題文の条件と、答えに必要な用語・数値を確認しましょう。"
+                "correctReason": "定滑車Xでは荷物と同じ10cm、動滑車Yでは荷物の2倍の20cmだけひもを引きます。",
+                "keyPoint": "動滑車では、荷物を動かす距離の2倍だけひもを引きます。",
+                "wrongReason": "滑車・輪軸の力や距離の関係を図と照らし合わせて確認しましょう。"
               },
               "difficulty": "applied",
               "important": true,
               "sourceQuestionNumber": 4,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問4",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 190\" role=\"img\" aria-label=\"固定滑車Xと動滑車Y\"><g fill=\"none\" stroke=\"#64748b\" stroke-width=\"5\"><path d=\"M32 25h120M207 25h120\"/><path d=\"M52 25v66M52 91a32 32 0 0 0 64 0V25\"/><path d=\"M224 25v52M224 77a32 32 0 0 0 64 0V25M288 77v35\"/></g><circle cx=\"84\" cy=\"91\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><circle cx=\"256\" cy=\"77\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><path d=\"M84 119v28M256 105v25\" stroke=\"#43536e\" stroke-width=\"4\"/><rect x=\"67\" y=\"147\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><rect x=\"239\" y=\"130\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><text x=\"82\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">X 固定</text><text x=\"256\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">Y 動く</text><text x=\"84\" y=\"184\" text-anchor=\"middle\" font-size=\"17\">100g</text><text x=\"256\" y=\"177\" text-anchor=\"middle\" font-size=\"17\">100g</text></svg>",
-              "answerParts": [
-                "10",
-                "20"
-              ],
-              "answerPartFormats": [
-                "math",
-                "math"
-              ],
-              "answerFormat": "math",
-              "inputPlaceholder": "X・Yの距離をそれぞれ数字で入力",
-              "confirmBeforeCheck": false,
-              "answerPartLabels": [
-                "Xの距離（cm）",
-                "Yの距離（cm）"
-              ]
+              "diagramHtml": "<img class=\"source-diagram\" src=\"./assets/rika02/q21-23_pulley_XY.png\" alt=\"理科第2回 原本図\" />",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
             },
             {
               "id": "sci02-review-05",
-              "type": "text",
+              "type": "choice",
               "question": "図2のように、重さを無視できるほど軽い滑車を組み合わせました。手がひもを支えている力は何gですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "answer": "50g",
-              "acceptedAnswers": [
-                "50g"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "25g"
+                },
+                {
+                  "id": "B",
+                  "text": "50g"
+                },
+                {
+                  "id": "C",
+                  "text": "100g"
+                },
+                {
+                  "id": "D",
+                  "text": "200g"
+                }
               ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "50g",
+              "acceptedAnswers": [],
               "hints": [
                 "図2では100gのおもりを動滑車で支えています。",
                 "荷重を支えるひもは2本です。",
@@ -2256,36 +2279,45 @@
                 "100÷2を計算します。"
               ],
               "explanation": {
-                "correctReason": "50g",
-                "keyPoint": "荷重を支えるひもは2本です。",
-                "wrongReason": "問題文の条件と、答えに必要な用語・数値を確認しましょう。"
+                "correctReason": "100gの荷物を支えるひもが2本あるので、100÷2＝50gです。",
+                "keyPoint": "動滑車を支えるひもの本数で荷重を分けます。",
+                "wrongReason": "滑車・輪軸の力や距離の関係を図と照らし合わせて確認しましょう。"
               },
               "difficulty": "applied",
               "important": true,
               "sourceQuestionNumber": 5,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (1)",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"定滑車と動滑車を組み合わせ、100gのおもりを2本のひもで支える図\"><path d=\"M30 28h300M95 28v102M95 130a35 35 0 0 0 70 0V28M165 130v30\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"5\"/><circle cx=\"130\" cy=\"28\" r=\"22\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"130\" r=\"30\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><path d=\"M130 160v20\" stroke=\"#43536e\" stroke-width=\"4\"/><rect x=\"108\" y=\"180\" width=\"44\" height=\"25\" rx=\"3\" fill=\"#9ba9c2\"/><text x=\"130\" y=\"224\" text-anchor=\"middle\" font-size=\"18\">100g</text><text x=\"235\" y=\"85\" font-size=\"18\">手で引く</text><path d=\"M190 95v32\" stroke=\"#315eea\" stroke-width=\"4\"/><path d=\"m182 120 8 12 8-12\" fill=\"#315eea\"/><text x=\"250\" y=\"170\" font-size=\"17\">支えるひも 2本</text></svg>",
-              "answerParts": [
-                "50"
-              ],
-              "answerPartFormats": [
-                "math"
-              ],
-              "answerFormat": "math",
-              "inputPlaceholder": "数字を入力",
-              "confirmBeforeCheck": false
+              "diagramHtml": "<img class=\"source-diagram\" src=\"./assets/rika02/q24-25_pulley_pair.png\" alt=\"理科第2回 原本図\" />",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
             },
             {
               "id": "sci02-review-06",
-              "type": "text",
+              "type": "choice",
               "question": "図2のように、重さを無視できるほど軽い滑車を組み合わせました。荷物を10cm引き上げるには、ひもを何cm引けばよいですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "answer": "20cm",
-              "acceptedAnswers": [
-                "20cm"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "5cm"
+                },
+                {
+                  "id": "B",
+                  "text": "10cm"
+                },
+                {
+                  "id": "C",
+                  "text": "20cm"
+                },
+                {
+                  "id": "D",
+                  "text": "40cm"
+                }
               ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "20cm",
+              "acceptedAnswers": [],
               "hints": [
                 "動滑車では、荷物の移動距離より長くひもを引きます。",
                 "支えるひもが2本なので、ひもの移動距離は荷物の2倍です。",
@@ -2293,37 +2325,45 @@
                 "10×2を計算します。"
               ],
               "explanation": {
-                "correctReason": "20cm",
-                "keyPoint": "支えるひもが2本なので、ひもの移動距離は荷物の2倍です。",
-                "wrongReason": "問題文の条件と、答えに必要な用語・数値を確認しましょう。"
+                "correctReason": "荷物を10cm上げるには、支えるひもが2本なので10×2＝20cmひもを引きます。",
+                "keyPoint": "動滑車では、ひもを引く距離は荷物の移動距離の2倍です。",
+                "wrongReason": "滑車・輪軸の力や距離の関係を図と照らし合わせて確認しましょう。"
               },
               "difficulty": "applied",
               "important": true,
               "sourceQuestionNumber": 6,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (2)",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"定滑車と動滑車を組み合わせ、100gのおもりを2本のひもで支える図\"><path d=\"M30 28h300M95 28v102M95 130a35 35 0 0 0 70 0V28M165 130v30\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"5\"/><circle cx=\"130\" cy=\"28\" r=\"22\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"130\" r=\"30\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><path d=\"M130 160v20\" stroke=\"#43536e\" stroke-width=\"4\"/><rect x=\"108\" y=\"180\" width=\"44\" height=\"25\" rx=\"3\" fill=\"#9ba9c2\"/><text x=\"130\" y=\"224\" text-anchor=\"middle\" font-size=\"18\">100g</text><text x=\"235\" y=\"85\" font-size=\"18\">手で引く</text><path d=\"M190 95v32\" stroke=\"#315eea\" stroke-width=\"4\"/><path d=\"m182 120 8 12 8-12\" fill=\"#315eea\"/><text x=\"250\" y=\"170\" font-size=\"17\">支えるひも 2本</text></svg>",
-              "answerParts": [
-                "20"
-              ],
-              "answerPartFormats": [
-                "math"
-              ],
-              "answerFormat": "math",
-              "inputPlaceholder": "数字を入力",
-              "confirmBeforeCheck": false
+              "diagramHtml": "<img class=\"source-diagram\" src=\"./assets/rika02/q24-25_pulley_pair.png\" alt=\"理科第2回 原本図\" />",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
             },
             {
               "id": "sci02-review-07",
-              "type": "text",
+              "type": "choice",
               "question": "図3のように、輪軸がつり合っています。おもりAは何gですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "answer": "A＝120×20÷60＝40g",
-              "acceptedAnswers": [
-                "40g",
-                "40"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "20g"
+                },
+                {
+                  "id": "B",
+                  "text": "40g"
+                },
+                {
+                  "id": "C",
+                  "text": "60g"
+                },
+                {
+                  "id": "D",
+                  "text": "120g"
+                }
               ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "40g",
+              "acceptedAnswers": [],
               "hints": [
                 "輪軸は、力×半径の左右のはたらきが等しいとつり合います。",
                 "Aは半径60cm側、120gのおもりBは半径20cm側です。",
@@ -2331,36 +2371,45 @@
                 "大輪と小輪の半径を図で確認します。"
               ],
               "explanation": {
-                "correctReason": "A＝120×20÷60＝40g",
-                "keyPoint": "Aは半径60cm側、120gのおもりBは半径20cm側です。",
-                "wrongReason": "問題文の条件と、答えに必要な用語・数値を確認しましょう。"
+                "correctReason": "輪軸のつり合いより、A×60＝120×20。A＝120×20÷60＝40gです。",
+                "keyPoint": "輪軸では、力×半径の左右の値が等しくなります。",
+                "wrongReason": "滑車・輪軸の力や距離の関係を図と照らし合わせて確認しましょう。"
               },
               "difficulty": "applied",
               "important": true,
               "sourceQuestionNumber": 7,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問6 (1)",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"半径60cmの大輪と半径20cmの小輪からなる輪軸\"><circle cx=\"180\" cy=\"105\" r=\"78\" fill=\"#f3d9ee\" stroke=\"#866582\" stroke-width=\"4\"/><circle cx=\"180\" cy=\"105\" r=\"27\" fill=\"#e5c8df\" stroke=\"#866582\" stroke-width=\"4\"/><path d=\"M103 105v80M207 105v80\" stroke=\"#475569\" stroke-width=\"4\"/><rect x=\"88\" y=\"183\" width=\"30\" height=\"20\" fill=\"#9ba9c2\"/><rect x=\"192\" y=\"183\" width=\"30\" height=\"20\" fill=\"#9ba9c2\"/><text x=\"66\" y=\"100\" font-size=\"18\">A</text><text x=\"228\" y=\"100\" font-size=\"18\">B 120g</text><text x=\"180\" y=\"30\" text-anchor=\"middle\" font-size=\"18\">大輪 r=60cm</text><text x=\"180\" y=\"111\" text-anchor=\"middle\" font-size=\"16\">小輪 r=20cm</text></svg>",
-              "answerParts": [
-                "40"
-              ],
-              "answerPartFormats": [
-                "math"
-              ],
-              "answerFormat": "math",
-              "inputPlaceholder": "数字を入力",
-              "confirmBeforeCheck": false
+              "diagramHtml": "<img class=\"source-diagram\" src=\"./assets/rika02/q26-27_wheel_axis.png\" alt=\"理科第2回 原本図\" />",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
             },
             {
               "id": "sci02-review-08",
-              "type": "text",
+              "type": "choice",
               "question": "図3のように、輪軸がつり合っています。おもりAを15cm引き下げると、おもりBは上下どちらに何cm動きますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "answer": "Bは上に5cm動く",
-              "acceptedAnswers": [
-                "Bは上に5cm動く"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "Bは上に5cm"
+                },
+                {
+                  "id": "B",
+                  "text": "Bは下に5cm"
+                },
+                {
+                  "id": "C",
+                  "text": "Bは上に45cm"
+                },
+                {
+                  "id": "D",
+                  "text": "Bは下に45cm"
+                }
               ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "Bは上に5cm",
+              "acceptedAnswers": [],
               "hints": [
                 "ひもの移動距離は輪の円周に比例します。",
                 "A側の半径60cm、B側の半径20cmなので、移動距離の比は60：20です。",
@@ -2368,31 +2417,17 @@
                 "15÷3＝5cm。A側を下げる回転では、B側は上がります。"
               ],
               "explanation": {
-                "correctReason": "Bは上に5cm動く",
-                "keyPoint": "A側の半径60cm、B側の半径20cmなので、移動距離の比は60：20です。",
-                "wrongReason": "問題文の条件と、答えに必要な用語・数値を確認しましょう。"
+                "correctReason": "移動距離は半径の比60：20＝3：1なので、Bは15÷3＝5cm動きます。A側を下げる回転ではB側は上がります。",
+                "keyPoint": "輪軸の移動距離は半径に比例し、回転方向から上下を判断します。",
+                "wrongReason": "滑車・輪軸の力や距離の関係を図と照らし合わせて確認しましょう。"
               },
               "difficulty": "applied",
               "important": true,
               "sourceQuestionNumber": 8,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問6 (2)",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"半径60cmの大輪と半径20cmの小輪からなる輪軸\"><circle cx=\"180\" cy=\"105\" r=\"78\" fill=\"#f3d9ee\" stroke=\"#866582\" stroke-width=\"4\"/><circle cx=\"180\" cy=\"105\" r=\"27\" fill=\"#e5c8df\" stroke=\"#866582\" stroke-width=\"4\"/><path d=\"M103 105v80M207 105v80\" stroke=\"#475569\" stroke-width=\"4\"/><rect x=\"88\" y=\"183\" width=\"30\" height=\"20\" fill=\"#9ba9c2\"/><rect x=\"192\" y=\"183\" width=\"30\" height=\"20\" fill=\"#9ba9c2\"/><text x=\"66\" y=\"100\" font-size=\"18\">A</text><text x=\"228\" y=\"100\" font-size=\"18\">B 120g</text><text x=\"180\" y=\"30\" text-anchor=\"middle\" font-size=\"18\">大輪 r=60cm</text><text x=\"180\" y=\"111\" text-anchor=\"middle\" font-size=\"16\">小輪 r=20cm</text></svg>",
-              "answerParts": [
-                "上",
-                "5"
-              ],
-              "answerPartFormats": [
-                "text",
-                "math"
-              ],
-              "answerFormat": "mixed",
-              "inputPlaceholder": "方向と距離を入力",
-              "confirmBeforeCheck": false,
-              "answerPartLabels": [
-                "動く向き",
-                "移動距離（cm）"
-              ]
+              "diagramHtml": "<img class=\"source-diagram\" src=\"./assets/rika02/q26-27_wheel_axis.png\" alt=\"理科第2回 原本図\" />",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
             }
           ]
         },
