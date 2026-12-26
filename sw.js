@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v1-14-rika-04-05-comprehensive-choice-balance';
+const CACHE='obakenu-study-pwa-v1-16-rika-review-ui-and-validation';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=1.14',
- './app.js?v=1.14',
- './content/catalog.json?v=obakenu-v1.14-rika-04-05-comprehensive-choice-balance',
+ './styles.css?v=1.16',
+ './app.js?v=1.16',
+ './content/catalog.json?v=obakenu-v1.16-rika-review-ui-and-validation',
  './assets/bone-original.png',
  './assets/math01-ratio-q26-source-figure.jpg',
  './assets/math09-page-p99.jpg',
