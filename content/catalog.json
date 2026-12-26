@@ -2666,7 +2666,8 @@
               "important": true,
               "sourceQuestionNumber": 6,
               "sourceDifficulty": "point",
-              "sourceLabel": "指示薬｜BTB液"
+              "sourceLabel": "指示薬｜BTB液",
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p29_indicators.png\" alt=\"BTB液の色の変化\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-point-07",
@@ -2710,7 +2711,8 @@
               "important": false,
               "sourceQuestionNumber": 7,
               "sourceDifficulty": "point",
-              "sourceLabel": "指示薬｜フェノールフタレイン液"
+              "sourceLabel": "指示薬｜フェノールフタレイン液",
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p29_indicators.png\" alt=\"フェノールフタレイン液の色の変化\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-point-08",
@@ -2754,7 +2756,8 @@
               "important": true,
               "sourceQuestionNumber": 8,
               "sourceDifficulty": "point",
-              "sourceLabel": "指示薬｜リトマス紙"
+              "sourceLabel": "指示薬｜リトマス紙",
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p29_indicators.png\" alt=\"リトマス紙の色の変化\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-point-09",
@@ -2798,7 +2801,8 @@
               "important": false,
               "sourceQuestionNumber": 9,
               "sourceDifficulty": "point",
-              "sourceLabel": "指示薬｜むらさきキャベツ液"
+              "sourceLabel": "指示薬｜むらさきキャベツ液",
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p29_indicators.png\" alt=\"むらさきキャベツ液の色の変化\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-point-10",
@@ -2842,7 +2846,8 @@
               "important": true,
               "sourceQuestionNumber": 10,
               "sourceDifficulty": "point",
-              "sourceLabel": "電解質"
+              "sourceLabel": "電解質",
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p30_electrolyte_table.png\" alt=\"電解質と非電解質の表\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-point-11",
@@ -2930,7 +2935,8 @@
               "important": true,
               "sourceQuestionNumber": 12,
               "sourceDifficulty": "point",
-              "sourceLabel": "pH"
+              "sourceLabel": "pH",
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p30_ph_scale.png\" alt=\"身近な水溶液のpH\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-point-13",
@@ -3018,7 +3024,8 @@
               "important": true,
               "sourceQuestionNumber": 14,
               "sourceDifficulty": "point",
-              "sourceLabel": "中和反応"
+              "sourceLabel": "中和反応",
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p31_neutralization_experiment.png\" alt=\"中和の実験図\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-point-15",
@@ -3062,7 +3069,8 @@
               "important": true,
               "sourceQuestionNumber": 15,
               "sourceDifficulty": "point",
-              "sourceLabel": "中和でできるもの"
+              "sourceLabel": "中和でできるもの",
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p32_particle_model.png\" alt=\"中和反応の粒子モデル\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-point-16",
@@ -3150,7 +3158,8 @@
               "important": true,
               "sourceQuestionNumber": 17,
               "sourceDifficulty": "point",
-              "sourceLabel": "中和反応と熱"
+              "sourceLabel": "中和反応と熱",
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p33_temperature_graph.png\" alt=\"中和反応と水溶液の温度変化\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-point-18",
@@ -3282,7 +3291,8 @@
               "important": false,
               "sourceQuestionNumber": 20,
               "sourceDifficulty": "point",
-              "sourceLabel": "中和後の液性"
+              "sourceLabel": "中和後の液性",
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p27_salt_liquid.png\" alt=\"塩の水溶液の液性の説明図\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-point-21",
@@ -3326,7 +3336,8 @@
               "important": true,
               "sourceQuestionNumber": 21,
               "sourceDifficulty": "point",
-              "sourceLabel": "残った固体｜水酸化ナトリウムを加える"
+              "sourceLabel": "残った固体｜水酸化ナトリウムを加える",
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p32_solid_mass_graph.png\" alt=\"中和前後に残る固体の重さの変化\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-point-22",
@@ -3745,7 +3756,7 @@
               "sourceQuestionNumber": 8,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (1)",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"残った固体の重さと水酸化ナトリウム水溶液の量のグラフ\"><rect x=\"48\" y=\"15\" width=\"270\" height=\"165\" fill=\"#fbfdff\" stroke=\"#52627a\" stroke-width=\"2\"/><g stroke=\"#d9e1ee\" stroke-width=\"1\"><path d=\"M102 15v165M156 15v165M210 15v165M264 15v165M48 48h270M48 81h270M48 114h270M48 147h270\"/></g><path d=\"M48 180L210 55L318 24\" fill=\"none\" stroke=\"#315eea\" stroke-width=\"4\"/><g fill=\"#17233a\" font-size=\"15\"><text x=\"64\" y=\"164\">A</text><text x=\"102\" y=\"137\">B</text><text x=\"155\" y=\"96\">C</text><text x=\"203\" y=\"50\">D</text><text x=\"266\" y=\"39\">E</text><text x=\"302\" y=\"24\">F</text><text x=\"43\" y=\"201\">0</text><text x=\"105\" y=\"220\">水酸化ナトリウム水溶液の量</text><text transform=\"translate(20 168) rotate(-90)\">残った固体の重さ</text></g></svg>",
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p36_review_graph.png\" alt=\"要点チェック問5の残った固体の重さのグラフ\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>",
               "selectionInstruction": "正しい点を1つ選んでください。"
             },
             {
@@ -3800,7 +3811,7 @@
               "sourceQuestionNumber": 9,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (2)",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"残った固体の重さと水酸化ナトリウム水溶液の量のグラフ\"><rect x=\"48\" y=\"15\" width=\"270\" height=\"165\" fill=\"#fbfdff\" stroke=\"#52627a\" stroke-width=\"2\"/><g stroke=\"#d9e1ee\" stroke-width=\"1\"><path d=\"M102 15v165M156 15v165M210 15v165M264 15v165M48 48h270M48 81h270M48 114h270M48 147h270\"/></g><path d=\"M48 180L210 55L318 24\" fill=\"none\" stroke=\"#315eea\" stroke-width=\"4\"/><g fill=\"#17233a\" font-size=\"15\"><text x=\"64\" y=\"164\">A</text><text x=\"102\" y=\"137\">B</text><text x=\"155\" y=\"96\">C</text><text x=\"203\" y=\"50\">D</text><text x=\"266\" y=\"39\">E</text><text x=\"302\" y=\"24\">F</text><text x=\"43\" y=\"201\">0</text><text x=\"105\" y=\"220\">水酸化ナトリウム水溶液の量</text><text transform=\"translate(20 168) rotate(-90)\">残った固体の重さ</text></g></svg>",
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p36_review_graph.png\" alt=\"要点チェック問5の残った固体の重さのグラフ\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>",
               "selectionInstruction": "あてはまる点をすべて選んでください。"
             },
             {
@@ -3829,7 +3840,7 @@
               "sourceQuestionNumber": 10,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (3)",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"残った固体の重さと水酸化ナトリウム水溶液の量のグラフ\"><rect x=\"48\" y=\"15\" width=\"270\" height=\"165\" fill=\"#fbfdff\" stroke=\"#52627a\" stroke-width=\"2\"/><g stroke=\"#d9e1ee\" stroke-width=\"1\"><path d=\"M102 15v165M156 15v165M210 15v165M264 15v165M48 48h270M48 81h270M48 114h270M48 147h270\"/></g><path d=\"M48 180L210 55L318 24\" fill=\"none\" stroke=\"#315eea\" stroke-width=\"4\"/><g fill=\"#17233a\" font-size=\"15\"><text x=\"64\" y=\"164\">A</text><text x=\"102\" y=\"137\">B</text><text x=\"155\" y=\"96\">C</text><text x=\"203\" y=\"50\">D</text><text x=\"266\" y=\"39\">E</text><text x=\"302\" y=\"24\">F</text><text x=\"43\" y=\"201\">0</text><text x=\"105\" y=\"220\">水酸化ナトリウム水溶液の量</text><text transform=\"translate(20 168) rotate(-90)\">残った固体の重さ</text></g></svg>"
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p36_review_graph.png\" alt=\"要点チェック問5の残った固体の重さのグラフ\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-scan-01",
@@ -3870,7 +3881,8 @@
               "important": true,
               "sourceQuestionNumber": 33,
               "sourceDifficulty": "scan_addition",
-              "sourceLabel": "P27｜塩の水溶液の液性"
+              "sourceLabel": "P27｜塩の水溶液の液性",
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p27_salt_liquid.png\" alt=\"塩の水溶液の液性の説明図\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-scan-02",
@@ -3911,7 +3923,8 @@
               "important": true,
               "sourceQuestionNumber": 34,
               "sourceDifficulty": "scan_addition",
-              "sourceLabel": "P27｜塩の水溶液の液性"
+              "sourceLabel": "P27｜塩の水溶液の液性",
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p27_salt_liquid.png\" alt=\"塩の水溶液の液性の説明図\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-scan-03",
@@ -3953,7 +3966,7 @@
               "sourceQuestionNumber": 35,
               "sourceDifficulty": "scan_addition",
               "sourceLabel": "P32｜中和反応の体積比・例題1",
-              "diagramHtml": "<svg viewBox=\"0 0 360 190\" role=\"img\" aria-label=\"塩酸と水酸化ナトリウム水溶液の完全中和の体積比グラフ\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"48\" y=\"12\" width=\"270\" height=\"140\" fill=\"#fbfdff\" stroke=\"#52627a\"/><g stroke=\"#d9e1ee\"><path d=\"M102 12v140M156 12v140M210 12v140M264 12v140M48 47h270M48 82h270M48 117h270\"/></g><path d=\"M48 152L318 22\" stroke=\"#315eea\" stroke-width=\"3\"/><g fill=\"#17233a\" font-size=\"13\"><text x=\"43\" y=\"170\">0</text><text x=\"155\" y=\"184\">塩酸の体積（cm³）</text><text x=\"52\" y=\"145\">0</text><text x=\"194\" y=\"144\">20</text><text x=\"305\" y=\"144\">30</text><text x=\"5\" y=\"85\" transform=\"rotate(-90 5 85)\">水酸化ナトリウム水溶液の体積</text><text x=\"205\" y=\"68\">完全中和の比 30：20</text></g></svg>"
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p34_volume_ratio_graph.png\" alt=\"塩酸と水酸化ナトリウム水溶液の完全中和の体積比グラフ\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-scan-04",
@@ -3995,7 +4008,7 @@
               "sourceQuestionNumber": 36,
               "sourceDifficulty": "scan_addition",
               "sourceLabel": "P32｜中和後の液性・例題1",
-              "diagramHtml": "<svg viewBox=\"0 0 360 190\" role=\"img\" aria-label=\"塩酸と水酸化ナトリウム水溶液の完全中和の体積比グラフ\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"48\" y=\"12\" width=\"270\" height=\"140\" fill=\"#fbfdff\" stroke=\"#52627a\"/><g stroke=\"#d9e1ee\"><path d=\"M102 12v140M156 12v140M210 12v140M264 12v140M48 47h270M48 82h270M48 117h270\"/></g><path d=\"M48 152L318 22\" stroke=\"#315eea\" stroke-width=\"3\"/><g fill=\"#17233a\" font-size=\"13\"><text x=\"43\" y=\"170\">0</text><text x=\"155\" y=\"184\">塩酸の体積（cm³）</text><text x=\"52\" y=\"145\">0</text><text x=\"194\" y=\"144\">20</text><text x=\"305\" y=\"144\">30</text><text x=\"5\" y=\"85\" transform=\"rotate(-90 5 85)\">水酸化ナトリウム水溶液の体積</text><text x=\"205\" y=\"68\">完全中和の比 30：20</text></g></svg>"
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p34_volume_ratio_graph.png\" alt=\"塩酸と水酸化ナトリウム水溶液の完全中和の体積比グラフ\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-scan-05",
@@ -4078,7 +4091,7 @@
               "sourceQuestionNumber": 38,
               "sourceDifficulty": "scan_addition",
               "sourceLabel": "P34｜残った固体の重さ・例題2",
-              "diagramHtml": "<svg viewBox=\"0 0 360 205\" role=\"img\" aria-label=\"蒸発後に残る固体の重さの変化\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"48\" y=\"12\" width=\"270\" height=\"150\" fill=\"#fbfdff\" stroke=\"#52627a\"/><g stroke=\"#d9e1ee\"><path d=\"M102 12v150M156 12v150M210 12v150M264 12v150M48 42h270M48 72h270M48 102h270M48 132h270\"/></g><path d=\"M48 162L210 48L318 18\" fill=\"none\" stroke=\"#315eea\" stroke-width=\"3\"/><g fill=\"#17233a\" font-size=\"14\"><text x=\"91\" y=\"145\">A</text><text x=\"145\" y=\"109\">B</text><text x=\"202\" y=\"53\">C</text><text x=\"260\" y=\"39\">D</text><text x=\"303\" y=\"20\">E</text><text x=\"160\" y=\"195\">加えた水酸化ナトリウム水溶液の量</text><text x=\"17\" y=\"150\" transform=\"rotate(-90 17 150)\">残った固体の重さ</text></g></svg>"
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p34_solid_mass_example_graph.png\" alt=\"蒸発後に残る固体の重さのグラフ\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-scan-07",
@@ -4120,7 +4133,7 @@
               "sourceQuestionNumber": 39,
               "sourceDifficulty": "scan_addition",
               "sourceLabel": "P34｜残った固体の重さ・例題2",
-              "diagramHtml": "<svg viewBox=\"0 0 360 205\" role=\"img\" aria-label=\"蒸発後に残る固体の重さの変化\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"48\" y=\"12\" width=\"270\" height=\"150\" fill=\"#fbfdff\" stroke=\"#52627a\"/><g stroke=\"#d9e1ee\"><path d=\"M102 12v150M156 12v150M210 12v150M264 12v150M48 42h270M48 72h270M48 102h270M48 132h270\"/></g><path d=\"M48 162L210 48L318 18\" fill=\"none\" stroke=\"#315eea\" stroke-width=\"3\"/><g fill=\"#17233a\" font-size=\"14\"><text x=\"91\" y=\"145\">A</text><text x=\"145\" y=\"109\">B</text><text x=\"202\" y=\"53\">C</text><text x=\"260\" y=\"39\">D</text><text x=\"303\" y=\"20\">E</text><text x=\"160\" y=\"195\">加えた水酸化ナトリウム水溶液の量</text><text x=\"17\" y=\"150\" transform=\"rotate(-90 17 150)\">残った固体の重さ</text></g></svg>"
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p34_solid_mass_example_graph.png\" alt=\"蒸発後に残る固体の重さのグラフ\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-scan-08",
@@ -4162,7 +4175,7 @@
               "sourceQuestionNumber": 40,
               "sourceDifficulty": "scan_addition",
               "sourceLabel": "P33｜中和反応と発熱",
-              "diagramHtml": "<svg viewBox=\"0 0 360 205\" role=\"img\" aria-label=\"中和反応で温度が上がり完全中和後に下がるグラフ\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"48\" y=\"12\" width=\"270\" height=\"150\" fill=\"#fbfdff\" stroke=\"#52627a\"/><g stroke=\"#d9e1ee\"><path d=\"M102 12v150M156 12v150M210 12v150M264 12v150M48 42h270M48 72h270M48 102h270M48 132h270\"/></g><path d=\"M48 145C92 110 130 52 180 32S255 65 318 86\" fill=\"none\" stroke=\"#315eea\" stroke-width=\"3\"/><path d=\"M180 32V162\" stroke=\"#e18a27\" stroke-dasharray=\"5 4\"/><g fill=\"#17233a\" font-size=\"13\"><text x=\"160\" y=\"24\">最高温度</text><text x=\"181\" y=\"181\">加えた塩酸の量</text><text x=\"15\" y=\"150\" transform=\"rotate(-90 15 150)\">温度</text><text x=\"184\" y=\"58\">完全中和点</text></g></svg>"
+              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p33_temperature_graph.png\" alt=\"中和反応と水溶液の温度変化\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
             },
             {
               "id": "sci03-scan-09",

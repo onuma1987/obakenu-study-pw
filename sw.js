@@ -1,10 +1,24 @@
-const CACHE='obakenu-study-pwa-v1-18-answerflow-v113-baseline';
+const CACHE='obakenu-study-pwa-v1-19-rika03-source-figures-v113-baseline';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=1.18',
- './app.js?v=1.18',
- './content/catalog.json?v=obakenu-v1.18-answerflow-v113-baseline',
+ './styles.css?v=1.19',
+ './app.js?v=1.19',
+ './content/catalog.json?v=obakenu-v1.19-rika03-source-figures-v113-baseline',
+ './assets/rika03/p27_salt_liquid.png',
+ './assets/rika03/p28_solution_colors.png',
+ './assets/rika03/p29_indicators.png',
+ './assets/rika03/p30_ph_scale.png',
+ './assets/rika03/p30_electrolyte_table.png',
+ './assets/rika03/p31_neutralization_experiment.png',
+ './assets/rika03/p32_particle_model.png',
+ './assets/rika03/p32_solid_mass_graph.png',
+ './assets/rika03/p33_solid_mass_graph.png',
+ './assets/rika03/p33_temperature_graph.png',
+ './assets/rika03/p34_volume_ratio_graph.png',
+ './assets/rika03/p34_solid_mass_example_graph.png',
+ './assets/rika03/p35_summary_tables.png',
+ './assets/rika03/p36_review_graph.png',
  './assets/bone-original.png',
  './assets/math01-ratio-q26-source-figure.jpg',
  './assets/math09-page-p99.jpg',
