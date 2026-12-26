@@ -88,7 +88,7 @@ function home(){
    <button class="tool-button" id="showProgress">✓　習得度・復習</button>
    <button class="tool-button" id="settings">⚙　設定</button>
   </div>
-  <div class="app-version" aria-label="アプリバージョン">v1.16</div>
+  <div class="app-version" aria-label="アプリバージョン">v1.15</div>
  </section>`;
  root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;selectedUnitId=null;unitsPage()});
  document.getElementById('showBones').onclick=bonePage;refreshBoneBalance();updateResumeButton();
@@ -214,7 +214,7 @@ function renderChoice(q,c,i){
  const id=String(c.id??i), picked=Array.isArray(selected)?selected.includes(id):String(selected)===id;
  const correct=answerConfirmed&&correctIds(q).includes(id);
  const wrong=answerConfirmed&&picked&&!correctIds(q).includes(id);
- return `<button class="choice ${picked?'selected':''} ${correct?'correct':''} ${wrong?'wrong':''}" data-choice="${esc(id)}" ${answerConfirmed?'disabled':''}><b>${esc(c.label||String.fromCharCode(65+i))}</b>${esc(c.text)}${correct?'<strong>✓</strong>':''}</button>`;
+ return `<button class="choice ${picked?'selected':''} ${correct?'correct':''} ${wrong?'wrong':''}" data-choice="${esc(id)}" ${answerConfirmed?'disabled':''}><b>${String.fromCharCode(65+i)}</b>${esc(c.text)}${correct?'<strong>✓</strong>':''}</button>`;
 }
 function quiz(){
  document.querySelector('.app-shell')?.classList.remove('on-home');
@@ -231,7 +231,7 @@ function quiz(){
  const answerValues=answerParts?(Array.isArray(selected)?selected:Array(answerParts.length).fill('')):[String(selected??'')];
  let answerUI=isText
   ? `${answerParts?`<div class="multi-answer-fields">${answerParts.map((part,i)=>{const numeric=partFormats[i]==='math';return `<label class="single-answer-label"><span>${esc(q.answerPartLabels?.[i]||(answerParts.length===2?(i===0?'①':'②'):`${i+1}つ目`))}</span><input class="text-answer ${numeric?'math-answer-field':''}" data-answer-field="${i}" type="text" ${numeric?'inputmode=\"none\" readonly':''} autocomplete="off" placeholder="${numeric?'数字を入力':'文字を入力'}" value="${esc(answerValues[i]||'')}" ${answered?'disabled':''}></label>`}).join('')}</div>`:`<label class="single-answer-label">答え<input id="textAnswer" class="text-answer" type="text" ${mathInput?'inputmode=\"none\" readonly':''} autocomplete="off" placeholder="${esc(q.inputPlaceholder||(mathInput?'数字キーで答えを入力':'答えを入力'))}" value="${esc(selected??'')}" ${answered?'disabled':''}></label>`}${mathInput&&!answered?`<div class="numeric-keypad" role="group" aria-label="数字キー"><div class="numeric-keys">${mathKeys.map(k=>`<button type="button" class="numeric-key ${k==='clear'||k==='back'?'numeric-key-function':''}" data-key="${k}">${k==='clear'?'C':k==='back'?'⌫':k}</button>`).join('')}</div><p class="numeric-key-help">数字キーで入力してください。比は「：」、分数は「/」、小数は「.」を使います。</p></div>`:''}`
-  : `<div class="${isMultiple?'multiple-choice-wrap':''}">${isMultiple?`<p class="selection-instruction">${esc(q.selectionInstruction||'正しい選択肢をすべて選んでください。')}</p>`:''}<div class="choices">${choices.map(renderChoice.bind(null,q)).join('')}</div></div>${isMultiple?`<div class="quiz-actions"><button class="primary" id="confirmMultiple" disabled>回答を確認</button></div>`:''}`;
+  : `<div class="${isMultiple?'multiple-choice-wrap':''}">${isMultiple?`<p class="selection-instruction">${esc(q.selectionInstruction||'正しい選択肢をすべて選んでください。')}</p>`:''}<div class="choices">${choices.map(renderChoice.bind(null,q)).join('')}</div></div>`;
  root.innerHTML=`<section class="quiz-layout"><div class="quiz-main"><div class="bilingual-heading question-title"><h1>問題に挑戦</h1><span>QUESTION</span></div><div class="q-meta"><span>${subject}${mathSourceTitle(q)?`　｜　${esc(mathSourceTitle(q))}`:'' }　｜　問題 ${index+1} / ${activeQuestions.length}</span><span>正解 ${answers.filter((a,i)=>isCorrect(activeQuestions[i],a)).length} 問</span></div><div class="progress"><span style="width:${((index+(answered?1:0))/activeQuestions.length)*100}%"></span></div><h1 class="question" style="white-space:pre-line;max-height:none;overflow:visible;">${esc(q.question||q.q).replace(/\r\n?/g,"\n")}</h1>${q.mathExpression?`<div class="math-expression">${esc(q.mathExpression)}</div>`:''}${q.diagramHtml?`<div class="question-diagram">${q.diagramHtml}</div>`:''}${answerUI}
  ${!answered&&isText?'<div class="quiz-actions"><span></span><button class="primary" id="submitText">回答を確定</button></div>':''}
  <div id="feedback">${answered?`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p><b>正解の理由：</b>${esc(explanation.correctReason||'解答を確認しましょう。')}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||'')}</p><p><b>間違いの理由：</b>${esc(explanation.wrongReason||'自分の回答と正解を比べ、どの考え方が違ったか確認しましょう。')}</p>${!correct?`<p><b>正解：</b>${esc(q.type==='text'?(q.answer||''):answerLabel(q,correctIds(q)))}</p>`:''}</div>`:''}</div>
@@ -249,16 +249,8 @@ function quiz(){
    else{selected=id;answerConfirmed=true;answers[index]=id;playAnswerSound(isCorrect(q,id));quiz();}
   });
   if(requiresConfirm){
-   const hasSelection=Array.isArray(selected)?selected.length>0:Boolean(selected);
-   const old=document.getElementById('next');
-   if(isMultiple){
-    const confirm=document.getElementById('confirmMultiple');
-    if(confirm){confirm.disabled=!hasSelection;confirm.onclick=()=>{if(!(Array.isArray(selected)?selected.length>0:Boolean(selected)))return;answerConfirmed=true;answers[index]=selected;playAnswerSound(isCorrect(q,selected));quizConfirm();};}
-    old.disabled=true;old.textContent='次の問題へ　›';
-   }else{
-    old.disabled=!hasSelection;old.textContent='回答を確認　›';
-    old.onclick=()=>{if(!(Array.isArray(selected)?selected.length>0:Boolean(selected)))return;answerConfirmed=true;answers[index]=selected;playAnswerSound(isCorrect(q,selected));quizConfirm();}
-   }
+   const old=document.getElementById('next');old.disabled=!(Array.isArray(selected)?selected.length>0:Boolean(selected));old.textContent='回答を確認　›';
+   old.onclick=()=>{if(!(Array.isArray(selected)?selected.length>0:Boolean(selected)))return;answerConfirmed=true;answers[index]=selected;playAnswerSound(isCorrect(q,selected));quizConfirm();}
   }
  }
  if(!answered&&isText){
@@ -657,6 +649,6 @@ async function opening(){
  document.addEventListener('touchstart',startOpening,true);
  document.addEventListener('keydown',startOpening,true);
 }
-async function init(){try{await openDB();const saved=await getOne('settings','appSettings');if(saved?.value)settings={...settings,...saved.value};const response=await fetch('./content/catalog.json?v=obakenu-v1.16-rika-review-ui-and-validation');if(!response.ok)throw new Error('教材カタログを読み込めません');catalog=await response.json();await opening()}catch(e){root.innerHTML=`<section class="panel"><h1>起動できませんでした</h1><p>${esc(e.message)}</p><button class="primary" onclick="location.reload()">再読み込み</button></section>`}}
+async function init(){try{await openDB();const saved=await getOne('settings','appSettings');if(saved?.value)settings={...settings,...saved.value};const response=await fetch('./content/catalog.json?v=obakenu-v1.15-rika-02-03-fix');if(!response.ok)throw new Error('教材カタログを読み込めません');catalog=await response.json();await opening()}catch(e){root.innerHTML=`<section class="panel"><h1>起動できませんでした</h1><p>${esc(e.message)}</p><button class="primary" onclick="location.reload()">再読み込み</button></section>`}}
 if('serviceWorker'in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(e=>console.error('SW registration failed',e)))}
 init();

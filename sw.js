@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v1-16-rika-review-ui-and-validation';
+const CACHE='obakenu-study-pwa-v1-15-rika-02-03-fix';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=1.16',
- './app.js?v=1.16',
- './content/catalog.json?v=obakenu-v1.16-rika-review-ui-and-validation',
+ './styles.css?v=1.14',
+ './app.js?v=1.14',
+ './content/catalog.json?v=obakenu-v1.15-rika-02-03-fix',
  './assets/bone-original.png',
  './assets/math01-ratio-q26-source-figure.jpg',
  './assets/math09-page-p99.jpg',

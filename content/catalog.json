@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1.16-rika-review-ui-and-validation",
+  "contentVersion": "1.14-rika-04-05-comprehensive-choice-balance",
   "subjects": [
     {
       "id": "science",
@@ -3423,10 +3423,7 @@
               "correctChoiceIds": [],
               "answer": "酸性：黄色、中性：緑色、アルカリ性：青色",
               "acceptedAnswers": [
-                "酸性：黄色、中性：緑色、アルカリ性：青色",
-                "酸性は黄色、中性は緑色、アルカリ性は青色",
-                "黄色、緑色、青色",
-                "黄色・緑色・青色"
+                "酸性：黄色、中性：緑色、アルカリ性：青色"
               ],
               "hints": [
                 "BTB液は液性によって色が変わります。",
@@ -3435,8 +3432,8 @@
                 "問いに含まれる条件を整理し、求める内容に合わせて答えます。"
               ],
               "explanation": {
-                "correctReason": "酸性は黄色、中性は緑色、アルカリ性は青色です。",
-                "keyPoint": "BTB液は、酸性・中性・アルカリ性の順に、黄色・緑色・青色を示します。",
+                "correctReason": "酸性：黄色、中性：緑色、アルカリ性：青色",
+                "keyPoint": "酸性・中性・アルカリ性の順に、黄色・緑色・青色です。",
                 "wrongReason": "問題文の条件と、答えに必要な用語・数値を確認しましょう。"
               },
               "difficulty": "applied",
@@ -3452,43 +3449,35 @@
               "choices": [
                 {
                   "id": "A",
-                  "text": "砂糖水",
-                  "label": "ア"
+                  "text": "砂糖水"
                 },
                 {
                   "id": "B",
-                  "text": "塩酸",
-                  "label": "イ"
+                  "text": "塩酸"
                 },
                 {
                   "id": "C",
-                  "text": "アルコール水溶液",
-                  "label": "ウ"
+                  "text": "アルコール水溶液"
                 },
                 {
                   "id": "D",
-                  "text": "水酸化ナトリウム水溶液",
-                  "label": "エ"
+                  "text": "水酸化ナトリウム水溶液"
                 },
                 {
                   "id": "E",
-                  "text": "食塩水",
-                  "label": "オ"
+                  "text": "食塩水"
                 },
                 {
                   "id": "F",
-                  "text": "炭酸水",
-                  "label": "カ"
+                  "text": "炭酸水"
                 },
                 {
                   "id": "G",
-                  "text": "水酸化カルシウム水溶液（石灰水）",
-                  "label": "キ"
+                  "text": "水酸化カルシウム水溶液（石灰水）"
                 },
                 {
                   "id": "H",
-                  "text": "酢酸水溶液",
-                  "label": "ク"
+                  "text": "酢酸水溶液"
                 }
               ],
               "correctChoiceIds": [
@@ -3513,7 +3502,7 @@
               "sourceQuestionNumber": 2,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問2 (1)",
-              "selectionInstruction": "選択肢ア〜クから、条件に当てはまるものをすべて選び、「回答を確認」を押してください。",
+              "selectionInstruction": "正しいものをすべて選んでください。",
               "confirmBeforeCheck": true
             },
             {
@@ -3523,43 +3512,35 @@
               "choices": [
                 {
                   "id": "A",
-                  "text": "砂糖水",
-                  "label": "ア"
+                  "text": "砂糖水"
                 },
                 {
                   "id": "B",
-                  "text": "塩酸",
-                  "label": "イ"
+                  "text": "塩酸"
                 },
                 {
                   "id": "C",
-                  "text": "アルコール水溶液",
-                  "label": "ウ"
+                  "text": "アルコール水溶液"
                 },
                 {
                   "id": "D",
-                  "text": "水酸化ナトリウム水溶液",
-                  "label": "エ"
+                  "text": "水酸化ナトリウム水溶液"
                 },
                 {
                   "id": "E",
-                  "text": "食塩水",
-                  "label": "オ"
+                  "text": "食塩水"
                 },
                 {
                   "id": "F",
-                  "text": "炭酸水",
-                  "label": "カ"
+                  "text": "炭酸水"
                 },
                 {
                   "id": "G",
-                  "text": "水酸化カルシウム水溶液（石灰水）",
-                  "label": "キ"
+                  "text": "水酸化カルシウム水溶液（石灰水）"
                 },
                 {
                   "id": "H",
-                  "text": "酢酸水溶液",
-                  "label": "ク"
+                  "text": "酢酸水溶液"
                 }
               ],
               "correctChoiceIds": [
@@ -3584,7 +3565,7 @@
               "sourceQuestionNumber": 3,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問2 (2)",
-              "selectionInstruction": "選択肢ア〜クから、条件に当てはまるものをすべて選び、「回答を確認」を押してください。",
+              "selectionInstruction": "正しいものをすべて選んでください。",
               "confirmBeforeCheck": true
             },
             {
@@ -3594,43 +3575,35 @@
               "choices": [
                 {
                   "id": "A",
-                  "text": "砂糖水",
-                  "label": "ア"
+                  "text": "砂糖水"
                 },
                 {
                   "id": "B",
-                  "text": "塩酸",
-                  "label": "イ"
+                  "text": "塩酸"
                 },
                 {
                   "id": "C",
-                  "text": "アルコール水溶液",
-                  "label": "ウ"
+                  "text": "アルコール水溶液"
                 },
                 {
                   "id": "D",
-                  "text": "水酸化ナトリウム水溶液",
-                  "label": "エ"
+                  "text": "水酸化ナトリウム水溶液"
                 },
                 {
                   "id": "E",
-                  "text": "食塩水",
-                  "label": "オ"
+                  "text": "食塩水"
                 },
                 {
                   "id": "F",
-                  "text": "炭酸水",
-                  "label": "カ"
+                  "text": "炭酸水"
                 },
                 {
                   "id": "G",
-                  "text": "水酸化カルシウム水溶液（石灰水）",
-                  "label": "キ"
+                  "text": "水酸化カルシウム水溶液（石灰水）"
                 },
                 {
                   "id": "H",
-                  "text": "酢酸水溶液",
-                  "label": "ク"
+                  "text": "酢酸水溶液"
                 }
               ],
               "correctChoiceIds": [
@@ -3656,7 +3629,7 @@
               "sourceQuestionNumber": 4,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問2 (3)",
-              "selectionInstruction": "選択肢ア〜クから、条件に当てはまるものをすべて選び、「回答を確認」を押してください。",
+              "selectionInstruction": "正しいものをすべて選んでください。",
               "confirmBeforeCheck": true
             },
             {
@@ -3798,7 +3771,7 @@
             {
               "id": "sci03-review-09",
               "type": "multiple",
-              "question": "図のグラフで、残った固体が2種類（食塩と水酸化ナトリウム）になっているのは、A〜Fのどの点ですか。すべて選びなさい。",
+              "question": "同じグラフで、残った固体が2種類になっているのはA〜Fのどれですか。すべて選びなさい。",
               "choices": [
                 {
                   "id": "A",
@@ -3839,7 +3812,7 @@
               ],
               "explanation": {
                 "correctReason": "正解は「E、F」です。",
-                "keyPoint": "完全中和点Dを過ぎると、できた食塩に加えて、反応しきらなかった水酸化ナトリウムも残ります。したがってE・Fを選びます。",
+                "keyPoint": "完全中和後は、できた食塩に加え、余った水酸化ナトリウムも固体として残ります。",
                 "wrongReason": "グラフの折れ曲がりと、完全中和点の前後を確認しましょう。"
               },
               "difficulty": "applied",
