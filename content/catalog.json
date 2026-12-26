@@ -3385,17 +3385,31 @@
             },
             {
               "id": "sci03-review-01",
-              "type": "text",
+              "type": "choice",
               "question": "BTB液は、酸性・中性・アルカリ性のとき、それぞれ何色を示しますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "answer": "酸性：黄色、中性：緑色、アルカリ性：青色",
-              "acceptedAnswers": [
-                "酸性：黄色、中性：緑色、アルカリ性：青色",
-                "酸性は黄色、中性は緑色、アルカリ性は青色",
-                "黄色、緑色、青色",
-                "黄色・緑色・青色"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "黄色・緑色・青色"
+                },
+                {
+                  "id": "B",
+                  "text": "赤色・無色・青色"
+                },
+                {
+                  "id": "C",
+                  "text": "青色・緑色・黄色"
+                },
+                {
+                  "id": "D",
+                  "text": "黄色・青色・赤色"
+                }
               ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "黄色・緑色・青色",
+              "acceptedAnswers": [],
               "hints": [
                 "BTB液は液性によって色が変わります。",
                 "酸性・中性・アルカリ性の順に、黄色・緑色・青色です。",
@@ -3403,15 +3417,16 @@
                 "問いに含まれる条件を整理し、求める内容に合わせて答えます。"
               ],
               "explanation": {
-                "correctReason": "酸性は黄色、中性は緑色、アルカリ性は青色です。",
-                "keyPoint": "BTB液は、酸性・中性・アルカリ性の順に、黄色・緑色・青色を示します。",
-                "wrongReason": "問題文の条件と、答えに必要な用語・数値を確認しましょう。"
+                "correctReason": "正解はAです。酸性は黄色、中性は緑色、アルカリ性は青色です。",
+                "keyPoint": "BTB液は、酸性・中性・アルカリ性の順に黄色・緑色・青色を示します。",
+                "wrongReason": "液性とBTB液の色の対応を順番に確認しましょう。"
               },
               "difficulty": "applied",
               "important": true,
               "sourceQuestionNumber": 1,
               "sourceDifficulty": "review",
-              "sourceLabel": "要点チェック 問1"
+              "sourceLabel": "要点チェック 問1",
+              "selectionInstruction": "正しい組み合わせを1つ選び、「解答を確認」を押してください。"
             },
             {
               "id": "sci03-review-02",

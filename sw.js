@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v1-19-rika03-source-figures-v113-baseline';
+const CACHE='obakenu-study-pwa-v1-20-rika03-source-figures-v113-baseline';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
  './styles.css?v=1.19',
  './app.js?v=1.19',
- './content/catalog.json?v=obakenu-v1.19-rika03-source-figures-v113-baseline',
+ './content/catalog.json?v=obakenu-v1.20-rika03-source-figures-v113-baseline',
  './assets/rika03/p27_salt_liquid.png',
  './assets/rika03/p28_solution_colors.png',
  './assets/rika03/p29_indicators.png',
