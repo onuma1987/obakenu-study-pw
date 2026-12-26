@@ -35,6 +35,17 @@ function mathSourceTitle(q){
 const messages=['一意専心 — 一つのことに集中して取り組もう！','初志貫徹 — 決めた目標を最後までやり抜こう！','七転八起 — 失敗しても、何度でも挑戦しよう！','日進月歩 — 少しずつでも、毎日成長していこう！','温故知新 — 復習から新しい発見を見つけよう！','切磋琢磨 — 努力を重ねて、さらに成長しよう！','千里の道も一歩から — まずは今日の一問から！'];
 let subject='理科',mode='all',index=0,selected=null,answerConfirmed=false,answers=[],processedAnswers=new Set(),activeQuestions=[],hintLevel=0,startedAt=0,elapsed=0,reviewQueue=[],currentRecord=null,settings={opening:true,bgm:true},sessionBoneStart=0;
 let db;let sessionBonusLabels=[];let sessionHintsUsed=false;
+let choiceOrderCache=new Map();
+function shuffledChoices(q){
+ const key=String(q.id||q.sourceLabel||q.question||'');
+ if(!choiceOrderCache.has(key)){
+  const a=[...getChoices(q)];
+  for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}
+  choiceOrderCache.set(key,a);
+ }
+ return choiceOrderCache.get(key);
+}
+
 function updateConnection(){connection.textContent=navigator.onLine?'オンライン':'オフライン';}
 window.addEventListener('online',updateConnection);window.addEventListener('offline',updateConnection);updateConnection();
 function openDB(){return new Promise((resolve,reject)=>{const req=indexedDB.open('obakenu-pwa-test',3);req.onupgradeneeded=()=>{const d=req.result;if(!d.objectStoreNames.contains('history'))d.createObjectStore('history',{keyPath:'id',autoIncrement:true});if(!d.objectStoreNames.contains('questionStats'))d.createObjectStore('questionStats',{keyPath:'id'});if(!d.objectStoreNames.contains('settings'))d.createObjectStore('settings',{keyPath:'key'});if(!d.objectStoreNames.contains('contentMeta'))d.createObjectStore('contentMeta',{keyPath:'key'});};req.onsuccess=()=>{db=req.result;resolve(db)};req.onerror=()=>reject(req.error)});}
@@ -77,7 +88,7 @@ function home(){
    <button class="tool-button" id="showProgress">✓　習得度・復習</button>
    <button class="tool-button" id="settings">⚙　設定</button>
   </div>
-  <div class="app-version" aria-label="アプリバージョン">v1.11</div>
+  <div class="app-version" aria-label="アプリバージョン">v1.12</div>
  </section>`;
  root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;selectedUnitId=null;unitsPage()});
  document.getElementById('showBones').onclick=bonePage;refreshBoneBalance();updateResumeButton();
@@ -122,7 +133,7 @@ async function modes(){
  const legacy=Number((ledger.unitCooldowns||{})[`${subject}:${String(unitId)}`]||0);if(legacy&&now-legacy<BONE_COOLDOWN_MS)deadlines.push(legacy+BONE_COOLDOWN_MS);
  if(deadlines.length)setTimeout(()=>{if(root.querySelector('.mode-choice'))modes();},Math.max(1000,Math.min(...deadlines)-now+100));
 }
-async function begin(which){mode=which;sessionBonusLabels=[];sessionHintsUsed=false;sample=subjectQuestions();if(!sample.length){alert('この教科には、まだ教材が登録されていません。教材データの移植後に利用できます。');return;}let stats=await getAll('questionStats');let wrongIds=new Set(stats.filter(s=>s.status==='wrong').map(s=>s.id));let qs=[...sample];if(which==='random')qs.sort((a,b)=>{const sa=stats.find(s=>s.id===statKey(a)),sb=stats.find(s=>s.id===statKey(b));return reviewRank(sa)-reviewRank(sb)||Math.random()-.5}).splice(0,10);else if(which==='wrong')qs=qs.filter(q=>wrongIds.has(statKey(q)));else if(which==='check')qs.sort(()=>Math.random()-.5).splice(5);if(!qs.length){alert('復習対象の問題はありません。');return}activeQuestions=qs;index=0;selected=null;answerConfirmed=false;answers=[];processedAnswers=new Set();hintLevel=0;reviewQueue=[];startedAt=Date.now();elapsed=0;sessionBoneStart=(await getBoneLedger()).balance||0;await saveSession();quiz();}
+async function begin(which){mode=which;sessionBonusLabels=[];sessionHintsUsed=false;sample=subjectQuestions();if(!sample.length){alert('この教科には、まだ教材が登録されていません。教材データの移植後に利用できます。');return;}let stats=await getAll('questionStats');let wrongIds=new Set(stats.filter(s=>s.status==='wrong').map(s=>s.id));let qs=[...sample];if(which==='random')qs.sort((a,b)=>{const sa=stats.find(s=>s.id===statKey(a)),sb=stats.find(s=>s.id===statKey(b));return reviewRank(sa)-reviewRank(sb)||Math.random()-.5}).splice(0,10);else if(which==='wrong')qs=qs.filter(q=>wrongIds.has(statKey(q)));else if(which==='check')qs.sort(()=>Math.random()-.5).splice(5);if(!qs.length){alert('復習対象の問題はありません。');return}activeQuestions=qs;choiceOrderCache=new Map();index=0;selected=null;answerConfirmed=false;answers=[];processedAnswers=new Set();hintLevel=0;reviewQueue=[];startedAt=Date.now();elapsed=0;sessionBoneStart=(await getBoneLedger()).balance||0;await saveSession();quiz();}
 function normalizeText(v){
  return String(v??'').normalize('NFKC').toLowerCase()
  .replace(/[　\s、。，．・「」『』（）()［］\[\]{}:：;；!！?？]/g,'')
@@ -204,7 +215,7 @@ function renderChoice(q,c,i){
 function quiz(){
  document.querySelector('.app-shell')?.classList.remove('on-home');
  root.classList.remove('is-scroll-page');
- const q=activeQuestions[index], choices=getChoices(q), isText=q.type==='text';
+ const q=activeQuestions[index], choices=q.type==='text'?getChoices(q):shuffledChoices(q), isText=q.type==='text';
  const explanation=q.explanation||{correctReason:q.explain||'',keyPoint:q.point||'',wrongReason:''};
  const answered=answerConfirmed;
  const correct=answered&&isCorrect(q,selected);
