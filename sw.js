@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v1-13-rika-02-03-lever-neutralization-choice-shuffle';
+const CACHE='obakenu-study-pwa-v1-14-rika-04-05-comprehensive-choice-balance';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=1.13',
- './app.js?v=1.13',
- './content/catalog.json?v=obakenu-v1.13-rika-02-03-lever-neutralization-choice-shuffle',
+ './styles.css?v=1.14',
+ './app.js?v=1.14',
+ './content/catalog.json?v=obakenu-v1.14-rika-04-05-comprehensive-choice-balance',
  './assets/bone-original.png',
  './assets/math01-ratio-q26-source-figure.jpg',
  './assets/math09-page-p99.jpg',
