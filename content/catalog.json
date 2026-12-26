@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1.22-rika05-choice-source-crops",
+  "contentVersion": "1.3-rika03-review27-32-choice",
   "subjects": [
     {
       "id": "science",
@@ -3676,30 +3676,47 @@
             },
             {
               "id": "sci03-review-05",
-              "type": "text",
-              "question": "水溶液にしたとき、電流を通す物質を何といいますか。また、電流を通さない水溶液はどれですか。\n(ア) 砂糖水　(イ) 塩酸　(ウ) 食塩水　(エ) アンモニア水",
-              "choices": [],
-              "correctChoiceIds": [],
-              "answer": "物質：電解質　水溶液：(ア) 砂糖水",
-              "acceptedAnswers": [
-                "物質：電解質　水溶液：(ア) 砂糖水"
+              "type": "choice",
+              "question": "水溶液にしたとき、電流を通す物質を何といいますか。また、次の水溶液のうち、電流を通さないものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "物質：電解質　水溶液：塩酸"
+                },
+                {
+                  "id": "B",
+                  "text": "物質：非電解質　水溶液：砂糖水"
+                },
+                {
+                  "id": "C",
+                  "text": "物質：電解質　水溶液：砂糖水"
+                },
+                {
+                  "id": "D",
+                  "text": "物質：非電解質　水溶液：食塩水"
+                }
               ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "物質：電解質　水溶液：砂糖水",
+              "acceptedAnswers": [],
               "hints": [
-                "電流を通す物質と通さない物質には、それぞれ名前があります。",
-                "電流を通す物質は電解質です。砂糖水は電流を通しません。",
-                "物質名と選択肢を答えます。",
-                "問いに含まれる条件を整理し、求める内容に合わせて答えます。"
+                "水に溶けたときに電流を通す物質を電解質といいます。",
+                "塩酸・食塩水・アンモニア水は電流を通します。",
+                "砂糖水は電流を通さない水溶液です。"
               ],
               "explanation": {
-                "correctReason": "物質：電解質　水溶液：(ア) 砂糖水",
-                "keyPoint": "電流を通す物質は電解質です。砂糖水は電流を通しません。",
-                "wrongReason": "問題文の条件と、答えに必要な用語・数値を確認しましょう。"
+                "correctReason": "正解はCです。水溶液にしたとき電流を通す物質を電解質といい、砂糖水は電流を通しません。",
+                "keyPoint": "塩酸・食塩水・アンモニア水は電解質の水溶液で、砂糖水は非電解質の水溶液です。",
+                "wrongReason": "電流を通す物質の名称と、電流を通さない水溶液をそれぞれ確認しましょう。"
               },
               "difficulty": "applied",
               "important": true,
               "sourceQuestionNumber": 5,
               "sourceDifficulty": "review",
-              "sourceLabel": "要点チェック 問3"
+              "sourceLabel": "要点チェック 問3",
+              "selectionInstruction": "正しい組み合わせを1つ選び、「回答を確認」を押してください。"
             },
             {
               "id": "sci03-review-06",
@@ -3866,31 +3883,47 @@
             },
             {
               "id": "sci03-review-10",
-              "type": "text",
-              "question": "塩酸と水酸化ナトリウム水溶液の反応によってできた固体の重さの変化を表すグラフをかきなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "answer": "グラフの形：\n\n完全中和点までは食塩が増え、その後は食塩の量が一定。",
-              "acceptedAnswers": [
-                "グラフの形：\n\n完全中和点までは食塩が増え、その後は食塩の量が一定。"
+              "type": "choice",
+              "question": "塩酸と水酸化ナトリウム水溶液が完全中和した後、水酸化ナトリウム水溶液をさらに加えても、反応によってできた食塩の重さはどうなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "さらに増え続ける"
+                },
+                {
+                  "id": "B",
+                  "text": "少しずつ減っていく"
+                },
+                {
+                  "id": "C",
+                  "text": "一定のまま変わらない"
+                },
+                {
+                  "id": "D",
+                  "text": "すぐに0gになる"
+                }
               ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "一定のまま変わらない",
+              "acceptedAnswers": [],
               "hints": [
-                "完全中和するまでは、反応でできる食塩が増えていきます。",
-                "完全中和後は中和反応が起きず、反応でできた食塩の量は変わりません。",
-                "塩酸が残っている間と、なくなった後を分けます。",
-                "原点から右上がりに増え、完全中和点Dから右は水平になるグラフ。"
+                "完全中和した後は、塩酸が残っていません。",
+                "それ以上加えた水酸化ナトリウムは食塩をつくる反応には使われません。",
+                "完全中和後にできる食塩の量が増えるかどうかを考えます。"
               ],
               "explanation": {
-                "correctReason": "グラフの形：\n\n完全中和点までは食塩が増え、その後は食塩の量が一定。",
-                "keyPoint": "完全中和後は中和反応が起きず、反応でできた食塩の量は変わりません。",
-                "wrongReason": "問題文の条件と、答えに必要な用語・数値を確認しましょう。"
+                "correctReason": "正解はCです。完全中和後は塩酸がなくなっているため、追加した水酸化ナトリウムから食塩は新たにつくられません。",
+                "keyPoint": "反応でできた食塩の重さは、完全中和点以降は一定になります。",
+                "wrongReason": "完全中和点より後には中和反応が進まないことを、グラフの水平部分と結びつけて考えましょう。"
               },
               "difficulty": "applied",
               "important": true,
               "sourceQuestionNumber": 10,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (3)",
-              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p36_review_graph.png\" alt=\"要点チェック問5の残った固体の重さのグラフ\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>"
+              "selectionInstruction": "正しいものを1つ選び、「回答を確認」を押してください。"
             },
             {
               "id": "sci03-scan-01",
