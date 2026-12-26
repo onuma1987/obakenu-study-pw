@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1.16-rika-review-ui-and-validation",
+  "contentVersion": "1.22-rika05-choice-source-crops",
   "subjects": [
     {
       "id": "science",
@@ -5420,8 +5420,8 @@
           "id": "science-05-comprehensive",
           "name": "第5回 総合",
           "lessonNumber": 5,
-          "sourceStatus": "adapted",
-          "source": "ユーザー提供HTML「理科_第5回_総合_V2.html」",
+          "sourceStatus": "updated-from-user-pages-choice-and-source-crops",
+          "source": "ユーザー提供の教科書写真 P47〜52（原本図表を切り抜き）および既存の第5回教材データ",
           "sourceNote": "P47〜52「学習のまとめ・要点チェック・練習問題」。第1〜4回の範囲を含む総合回。元HTMLのSVG図版、問題・解答・解説・許容解答を保持。",
           "sourcePages": "P47〜52",
           "questions": [
@@ -5921,12 +5921,29 @@
               "sourceQuestionNumber": 13,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第1回 問1",
-              "diagramHtml": "<svg viewBox=\"0 0 440 220\" role=\"img\" aria-label=\"光の強さとデンプンの増減\"><text x=\"155\" y=\"18\" font-size=\"15\">光の強さとデンプンの増減</text><path d=\"M55 180V35M55 110H410\" stroke=\"#334155\" fill=\"none\"/><text x=\"13\" y=\"45\" font-size=\"12\">増加</text><text x=\"13\" y=\"179\" font-size=\"12\">減少</text><text x=\"350\" y=\"207\" font-size=\"12\">光の強さ</text><path d=\"M62 165 C110 140 160 85 225 70 S340 65 400 65\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M62 130 C125 126 190 113 255 105 S350 100 400 100\" stroke=\"#e45757\" stroke-width=\"3\" fill=\"none\"/><text x=\"365\" y=\"59\" font-size=\"13\">ケヤキ</text><text x=\"365\" y=\"96\" font-size=\"13\">シイ</text><text x=\"185\" y=\"80\" font-size=\"12\">デンプンが増える</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p48_light_graph.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "陰生植物（陰樹）",
-              "acceptedAnswers": [
-                "陰生植物",
-                "陰樹"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "陽生植物"
+                },
+                {
+                  "id": "B",
+                  "text": "陰生植物（陰樹）"
+                },
+                {
+                  "id": "C",
+                  "text": "寄生植物"
+                },
+                {
+                  "id": "D",
+                  "text": "水生植物"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -5945,11 +5962,29 @@
               "sourceQuestionNumber": 14,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第1回 問2",
-              "diagramHtml": "<svg viewBox=\"0 0 400 260\" role=\"img\" aria-label=\"生物の個体数ピラミッド\"><text x=\"18\" y=\"22\" font-size=\"15\">食物連鎖における個体数のつり合い</text><path d=\"M200 45L65 220H335Z\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"3\"/><path d=\"M108 164H292M150 108H250\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"190\" y=\"202\" font-size=\"18\">A</text><text x=\"190\" y=\"148\" font-size=\"18\">B</text><text x=\"190\" y=\"91\" font-size=\"18\">C</text><text x=\"145\" y=\"245\" font-size=\"12\">下位ほど個体数が多い</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p48_population_pyramid.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "植物",
-              "acceptedAnswers": [
-                "植物"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "植物"
+                },
+                {
+                  "id": "B",
+                  "text": "草食動物"
+                },
+                {
+                  "id": "C",
+                  "text": "肉食動物"
+                },
+                {
+                  "id": "D",
+                  "text": "分解者"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
               ]
             },
             {
@@ -5968,11 +6003,29 @@
               "sourceQuestionNumber": 15,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第1回 問3",
-              "diagramHtml": "<svg viewBox=\"0 0 440 220\" role=\"img\" aria-label=\"二酸化炭素濃度の季節変化\"><text x=\"155\" y=\"18\" font-size=\"15\">大気中の二酸化炭素濃度</text><path d=\"M55 180V35M55 180H410\" stroke=\"#334155\" fill=\"none\"/><path d=\"M60 105 C75 80 90 80 105 105 S135 130 150 105 S180 80 195 105 S225 130 240 105 S270 80 285 105 S315 130 330 105 S360 80 375 105 S395 125 405 105\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><text x=\"62\" y=\"203\" font-size=\"12\">冬</text><text x=\"150\" y=\"203\" font-size=\"12\">春</text><text x=\"240\" y=\"203\" font-size=\"12\">夏</text><text x=\"330\" y=\"203\" font-size=\"12\">秋</text><text x=\"10\" y=\"55\" font-size=\"12\">濃度</text><text x=\"94\" y=\"73\" font-size=\"12\">1年の変化（季節ごとに増減）</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p48_co2_graph.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "夏",
-              "acceptedAnswers": [
-                "夏"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "冬"
+                },
+                {
+                  "id": "B",
+                  "text": "春"
+                },
+                {
+                  "id": "C",
+                  "text": "夏"
+                },
+                {
+                  "id": "D",
+                  "text": "秋"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
               ]
             },
             {
@@ -5991,13 +6044,29 @@
               "sourceQuestionNumber": 16,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第2回 問1",
-              "diagramHtml": "<svg viewBox=\"0 0 620 250\" role=\"img\" aria-label=\"てこの3つの図\"><text x=\"15\" y=\"20\" font-size=\"14\">図1：棒の重さを測る</text><path d=\"M35 65H235\" stroke=\"#315eea\" stroke-width=\"8\"/><path d=\"M115 75V92M115 92h35\" stroke=\"#334155\" stroke-width=\"3\"/><text x=\"80\" y=\"48\" font-size=\"12\">20 cm</text><text x=\"165\" y=\"48\" font-size=\"12\">30 cm</text><text x=\"103\" y=\"116\" font-size=\"12\">40 g</text><text x=\"320\" y=\"20\" font-size=\"14\">図2：Xの重さ</text><path d=\"M315 65H515\" stroke=\"#315eea\" stroke-width=\"8\"/><path d=\"M395 75L415 105H375Z\" fill=\"#6cbd8b\"/><path d=\"M315 70V98M515 70V98\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"310\" y=\"120\" font-size=\"12\">X g</text><text x=\"480\" y=\"120\" font-size=\"12\">60 g</text><text x=\"340\" y=\"48\" font-size=\"12\">20 cm</text><text x=\"440\" y=\"48\" font-size=\"12\">30 cm</text><text x=\"15\" y=\"150\" font-size=\"14\">図3：右側のばねばかりY</text><path d=\"M35 195H235\" stroke=\"#315eea\" stroke-width=\"8\"/><path d=\"M35 195V220M235 195V220\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M115 187V210\" stroke=\"#e45757\" stroke-width=\"3\"/><text x=\"25\" y=\"242\" font-size=\"12\">54 g</text><text x=\"102\" y=\"180\" font-size=\"12\">60 g</text><text x=\"214\" y=\"242\" font-size=\"12\">Y</text><text x=\"140\" y=\"180\" font-size=\"12\">棒の重さ 40 g</text><text x=\"385\" y=\"150\" font-size=\"12\">各図の距離は支点からの距離</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p48_lever.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "X：90 g、Y：46 g",
-              "acceptedAnswers": [
-                "X90gY46g",
-                "90g46g",
-                "90 46"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "X：60 g、Y：54 g"
+                },
+                {
+                  "id": "B",
+                  "text": "X：90 g、Y：46 g"
+                },
+                {
+                  "id": "C",
+                  "text": "X：40 g、Y：60 g"
+                },
+                {
+                  "id": "D",
+                  "text": "X：120 g、Y：30 g"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6016,12 +6085,29 @@
               "sourceQuestionNumber": 17,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第2回 問2",
-              "diagramHtml": "<svg viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"100グラムのおもりを動滑車で持ち上げる\"><path d=\"M35 35H380\" stroke=\"#b88a25\" stroke-width=\"10\"/><circle cx=\"305\" cy=\"70\" r=\"24\" fill=\"#e6a7c4\" stroke=\"#334155\" stroke-width=\"3\"/><text x=\"296\" y=\"76\" font-size=\"13\">B</text><circle cx=\"145\" cy=\"150\" r=\"35\" fill=\"#e6a7c4\" stroke=\"#334155\" stroke-width=\"3\"/><text x=\"136\" y=\"156\" font-size=\"13\">A</text><path d=\"M75 40V150 A70 70 0 0 0 215 150 V70 A90 90 0 0 1 305 70 V220\" stroke=\"#334155\" stroke-width=\"3\" fill=\"none\"/><rect x=\"125\" y=\"195\" width=\"40\" height=\"30\" fill=\"#9ca3af\"/><text x=\"166\" y=\"215\" font-size=\"14\">100 g</text><path d=\"M305 222v18\" stroke=\"#e45757\" stroke-width=\"3\"/><text x=\"320\" y=\"235\" font-size=\"12\">手で引く</text><text x=\"22\" y=\"60\" font-size=\"12\">ひもの端は固定</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p48_pulley_wheel_axis.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "力：50 g、ひもの長さ：20 cm",
-              "acceptedAnswers": [
-                "50g20cm",
-                "50 20"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "力：100 g、ひもの長さ：10 cm"
+                },
+                {
+                  "id": "B",
+                  "text": "力：50 g、ひもの長さ：20 cm"
+                },
+                {
+                  "id": "C",
+                  "text": "力：25 g、ひもの長さ：40 cm"
+                },
+                {
+                  "id": "D",
+                  "text": "力：100 g、ひもの長さ：20 cm"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6040,12 +6126,29 @@
               "sourceQuestionNumber": 18,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第2回 問3",
-              "diagramHtml": "<svg viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"半径比2対1の輪軸\"><circle cx=\"205\" cy=\"115\" r=\"78\" fill=\"#e9afc8\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"205\" cy=\"115\" r=\"39\" fill=\"#d694b1\" stroke=\"#334155\" stroke-width=\"3\"/><path d=\"M128 115V200M244 115V55\" stroke=\"#334155\" stroke-width=\"3\"/><rect x=\"108\" y=\"195\" width=\"40\" height=\"28\" fill=\"#9ca3af\"/><text x=\"75\" y=\"230\" font-size=\"13\">100 g</text><path d=\"M244 55V28\" stroke=\"#e45757\" stroke-width=\"3\"/><text x=\"254\" y=\"35\" font-size=\"12\">手で引く</text><text x=\"285\" y=\"95\" font-size=\"13\">大輪 R</text><text x=\"250\" y=\"145\" font-size=\"13\">小輪 r</text><text x=\"30\" y=\"55\" font-size=\"13\">R：r＝2：1</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p48_pulley_wheel_axis.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "力：50 g、ひもの長さ：20 cm",
-              "acceptedAnswers": [
-                "50g20cm",
-                "50 20"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "力：100 g、ひもの長さ：10 cm"
+                },
+                {
+                  "id": "B",
+                  "text": "力：50 g、ひもの長さ：20 cm"
+                },
+                {
+                  "id": "C",
+                  "text": "力：25 g、ひもの長さ：40 cm"
+                },
+                {
+                  "id": "D",
+                  "text": "力：50 g、ひもの長さ：10 cm"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6064,11 +6167,30 @@
               "sourceQuestionNumber": 19,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第3回 問1（1）",
-              "type": "text",
+              "type": "choice",
               "answer": "赤",
-              "acceptedAnswers": [
-                "赤"
-              ]
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "青"
+                },
+                {
+                  "id": "B",
+                  "text": "赤"
+                },
+                {
+                  "id": "C",
+                  "text": "緑"
+                },
+                {
+                  "id": "D",
+                  "text": "黄"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "diagramHtml": "<img src=\"assets/rika05/p49_indicator_table.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">"
             },
             {
               "id": "sci05-review-20",
@@ -6086,11 +6208,30 @@
               "sourceQuestionNumber": 20,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第3回 問1（2）",
-              "type": "text",
+              "type": "choice",
               "answer": "青",
-              "acceptedAnswers": [
-                "青"
-              ]
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "青"
+                },
+                {
+                  "id": "C",
+                  "text": "黄"
+                },
+                {
+                  "id": "D",
+                  "text": "緑"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "diagramHtml": "<img src=\"assets/rika05/p49_indicator_table.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">"
             },
             {
               "id": "sci05-review-21",
@@ -6108,11 +6249,30 @@
               "sourceQuestionNumber": 21,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第3回 問1（3）",
-              "type": "text",
+              "type": "choice",
               "answer": "黄",
-              "acceptedAnswers": [
-                "黄"
-              ]
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "青"
+                },
+                {
+                  "id": "B",
+                  "text": "黄"
+                },
+                {
+                  "id": "C",
+                  "text": "赤"
+                },
+                {
+                  "id": "D",
+                  "text": "緑"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "diagramHtml": "<img src=\"assets/rika05/p49_indicator_table.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">"
             },
             {
               "id": "sci05-review-22",
@@ -6130,11 +6290,30 @@
               "sourceQuestionNumber": 22,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第3回 問1（4）",
-              "type": "text",
+              "type": "choice",
               "answer": "緑",
-              "acceptedAnswers": [
-                "緑"
-              ]
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "黄"
+                },
+                {
+                  "id": "B",
+                  "text": "緑"
+                },
+                {
+                  "id": "C",
+                  "text": "青"
+                },
+                {
+                  "id": "D",
+                  "text": "赤"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "diagramHtml": "<img src=\"assets/rika05/p49_indicator_table.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">"
             },
             {
               "id": "sci05-review-23",
@@ -6152,11 +6331,30 @@
               "sourceQuestionNumber": 23,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第3回 問1（5）",
-              "type": "text",
+              "type": "choice",
               "answer": "青",
-              "acceptedAnswers": [
-                "青"
-              ]
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "青"
+                },
+                {
+                  "id": "C",
+                  "text": "黄"
+                },
+                {
+                  "id": "D",
+                  "text": "緑"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "diagramHtml": "<img src=\"assets/rika05/p49_indicator_table.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">"
             },
             {
               "id": "sci05-review-24",
@@ -6174,11 +6372,30 @@
               "sourceQuestionNumber": 24,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第3回 問1（6）",
-              "type": "text",
+              "type": "choice",
               "answer": "無色",
-              "acceptedAnswers": [
-                "無色"
-              ]
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "青"
+                },
+                {
+                  "id": "C",
+                  "text": "無色"
+                },
+                {
+                  "id": "D",
+                  "text": "ピンク"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "diagramHtml": "<img src=\"assets/rika05/p49_indicator_table.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">"
             },
             {
               "id": "sci05-review-25",
@@ -6196,11 +6413,30 @@
               "sourceQuestionNumber": 25,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第3回 問1（7）",
-              "type": "text",
+              "type": "choice",
               "answer": "赤",
-              "acceptedAnswers": [
-                "赤"
-              ]
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "無色"
+                },
+                {
+                  "id": "B",
+                  "text": "青"
+                },
+                {
+                  "id": "C",
+                  "text": "赤"
+                },
+                {
+                  "id": "D",
+                  "text": "黄"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "diagramHtml": "<img src=\"assets/rika05/p49_indicator_table.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">"
             },
             {
               "id": "sci05-review-26",
@@ -6218,11 +6454,30 @@
               "sourceQuestionNumber": 26,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第3回 問1（8）",
-              "type": "text",
+              "type": "choice",
               "answer": "赤",
-              "acceptedAnswers": [
-                "赤"
-              ]
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "青"
+                },
+                {
+                  "id": "B",
+                  "text": "緑"
+                },
+                {
+                  "id": "C",
+                  "text": "赤"
+                },
+                {
+                  "id": "D",
+                  "text": "黄"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "diagramHtml": "<img src=\"assets/rika05/p49_indicator_table.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">"
             },
             {
               "id": "sci05-review-27",
@@ -6240,11 +6495,30 @@
               "sourceQuestionNumber": 27,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第3回 問1（9）",
-              "type": "text",
+              "type": "choice",
               "answer": "黄",
-              "acceptedAnswers": [
-                "黄"
-              ]
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "青"
+                },
+                {
+                  "id": "C",
+                  "text": "緑"
+                },
+                {
+                  "id": "D",
+                  "text": "黄"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "diagramHtml": "<img src=\"assets/rika05/p49_indicator_table.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">"
             },
             {
               "id": "sci05-review-28",
@@ -6262,10 +6536,28 @@
               "sourceQuestionNumber": 28,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第3回 問2（1）",
-              "diagramHtml": "<svg viewBox=\"0 0 470 260\" role=\"img\" aria-label=\"塩酸を加えたときの残った固体の量\"><text x=\"145\" y=\"20\" font-size=\"15\">残った固体の量</text><path d=\"M55 215V40M55 215H435\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"370\" y=\"245\" font-size=\"13\">塩酸の量</text><text x=\"20\" y=\"58\" font-size=\"12\">多</text><path d=\"M75 180L270 90H420\" stroke=\"#315eea\" stroke-width=\"4\" fill=\"none\"/><path d=\"M270 90V215\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/><circle cx=\"75\" cy=\"180\" r=\"5\" fill=\"#315eea\"/><circle cx=\"160\" cy=\"141\" r=\"5\" fill=\"#315eea\"/><circle cx=\"270\" cy=\"90\" r=\"5\" fill=\"#315eea\"/><circle cx=\"365\" cy=\"90\" r=\"5\" fill=\"#315eea\"/><text x=\"62\" y=\"174\" font-size=\"14\">A</text><text x=\"148\" y=\"135\" font-size=\"14\">B</text><text x=\"265\" y=\"78\" font-size=\"14\">C</text><text x=\"360\" y=\"78\" font-size=\"14\">D</text><text x=\"257\" y=\"233\" font-size=\"12\">完全中和点</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p49_neutralization_graph.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "C",
-              "acceptedAnswers": [
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A"
+                },
+                {
+                  "id": "B",
+                  "text": "B"
+                },
+                {
+                  "id": "C",
+                  "text": "C"
+                },
+                {
+                  "id": "D",
+                  "text": "D"
+                }
+              ],
+              "correctChoiceIds": [
                 "C"
               ]
             },
@@ -6285,10 +6577,28 @@
               "sourceQuestionNumber": 29,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第3回 問2（2）",
-              "diagramHtml": "<svg viewBox=\"0 0 470 260\" role=\"img\" aria-label=\"塩酸を加えたときの残った固体の量\"><text x=\"145\" y=\"20\" font-size=\"15\">残った固体の量</text><path d=\"M55 215V40M55 215H435\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"370\" y=\"245\" font-size=\"13\">塩酸の量</text><text x=\"20\" y=\"58\" font-size=\"12\">多</text><path d=\"M75 180L270 90H420\" stroke=\"#315eea\" stroke-width=\"4\" fill=\"none\"/><path d=\"M270 90V215\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/><circle cx=\"75\" cy=\"180\" r=\"5\" fill=\"#315eea\"/><circle cx=\"160\" cy=\"141\" r=\"5\" fill=\"#315eea\"/><circle cx=\"270\" cy=\"90\" r=\"5\" fill=\"#315eea\"/><circle cx=\"365\" cy=\"90\" r=\"5\" fill=\"#315eea\"/><text x=\"62\" y=\"174\" font-size=\"14\">A</text><text x=\"148\" y=\"135\" font-size=\"14\">B</text><text x=\"265\" y=\"78\" font-size=\"14\">C</text><text x=\"360\" y=\"78\" font-size=\"14\">D</text><text x=\"257\" y=\"233\" font-size=\"12\">完全中和点</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p49_neutralization_graph.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "B",
-              "acceptedAnswers": [
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A"
+                },
+                {
+                  "id": "B",
+                  "text": "B"
+                },
+                {
+                  "id": "C",
+                  "text": "C"
+                },
+                {
+                  "id": "D",
+                  "text": "D"
+                }
+              ],
+              "correctChoiceIds": [
                 "B"
               ]
             },
@@ -6308,11 +6618,29 @@
               "sourceQuestionNumber": 30,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第4回 問1（1）",
-              "diagramHtml": "<svg viewBox=\"0 0 500 370\" role=\"img\" aria-label=\"消化器官の図、かな記号\"><text x=\"15\" y=\"22\" font-size=\"15\">消化器官（記号を付けた模式図）</text><path d=\"M210 42 C160 42 157 100 190 118 L190 146 C190 158 178 165 178 182 L178 300\" stroke=\"#315eea\" stroke-width=\"7\" fill=\"none\"/><path d=\"M193 150 C230 132 280 142 281 174 C281 203 248 214 219 201 C198 192 188 169 193 150Z\" fill=\"#e9b3a0\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M220 215 C250 204 270 220 270 240 C270 262 244 264 236 247 C229 231 260 226 276 241 C296 258 268 281 245 270 C222 260 218 285 247 291 C276 298 295 276 284 258\" fill=\"none\" stroke=\"#c77955\" stroke-width=\"7\"/><path d=\"M208 222 C185 214 181 244 181 267 C181 309 198 324 250 324 C305 324 321 308 321 267 C321 242 313 221 292 222\" fill=\"none\" stroke=\"#527a55\" stroke-width=\"10\"/><path d=\"M215 133 C220 125 230 126 234 134\" stroke=\"#9eac39\" stroke-width=\"7\"/><path d=\"M110 75H183M305 168H390M287 235H390M321 288H390M180 255H90M225 135H90\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"45\" y=\"72\" font-size=\"14\">あ だ液せん</text><text x=\"395\" y=\"172\" font-size=\"14\">い 胃</text><text x=\"395\" y=\"238\" font-size=\"14\">お 小腸</text><text x=\"395\" y=\"292\" font-size=\"14\">え 大腸</text><text x=\"30\" y=\"250\" font-size=\"14\">き 肝臓</text><text x=\"30\" y=\"300\" font-size=\"14\">か 胆のう</text><text x=\"95\" y=\"350\" font-size=\"14\">う すい臓</text></svg>",
-              "type": "text",
-              "answer": "あ",
-              "acceptedAnswers": [
-                "あ"
+              "diagramHtml": "<img src=\"assets/rika05/p49_digestive_organs.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
+              "answer": "あ（だ液せん）",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "あ（だ液せん）"
+                },
+                {
+                  "id": "B",
+                  "text": "い（胃）"
+                },
+                {
+                  "id": "C",
+                  "text": "お（小腸）"
+                },
+                {
+                  "id": "D",
+                  "text": "き（肝臓）"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
               ]
             },
             {
@@ -6331,11 +6659,29 @@
               "sourceQuestionNumber": 31,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第4回 問1（2）",
-              "diagramHtml": "<svg viewBox=\"0 0 500 370\" role=\"img\" aria-label=\"消化器官の図、かな記号\"><text x=\"15\" y=\"22\" font-size=\"15\">消化器官（記号を付けた模式図）</text><path d=\"M210 42 C160 42 157 100 190 118 L190 146 C190 158 178 165 178 182 L178 300\" stroke=\"#315eea\" stroke-width=\"7\" fill=\"none\"/><path d=\"M193 150 C230 132 280 142 281 174 C281 203 248 214 219 201 C198 192 188 169 193 150Z\" fill=\"#e9b3a0\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M220 215 C250 204 270 220 270 240 C270 262 244 264 236 247 C229 231 260 226 276 241 C296 258 268 281 245 270 C222 260 218 285 247 291 C276 298 295 276 284 258\" fill=\"none\" stroke=\"#c77955\" stroke-width=\"7\"/><path d=\"M208 222 C185 214 181 244 181 267 C181 309 198 324 250 324 C305 324 321 308 321 267 C321 242 313 221 292 222\" fill=\"none\" stroke=\"#527a55\" stroke-width=\"10\"/><path d=\"M215 133 C220 125 230 126 234 134\" stroke=\"#9eac39\" stroke-width=\"7\"/><path d=\"M110 75H183M305 168H390M287 235H390M321 288H390M180 255H90M225 135H90\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"45\" y=\"72\" font-size=\"14\">あ だ液せん</text><text x=\"395\" y=\"172\" font-size=\"14\">い 胃</text><text x=\"395\" y=\"238\" font-size=\"14\">お 小腸</text><text x=\"395\" y=\"292\" font-size=\"14\">え 大腸</text><text x=\"30\" y=\"250\" font-size=\"14\">き 肝臓</text><text x=\"30\" y=\"300\" font-size=\"14\">か 胆のう</text><text x=\"95\" y=\"350\" font-size=\"14\">う すい臓</text></svg>",
-              "type": "text",
-              "answer": "い",
-              "acceptedAnswers": [
-                "い"
+              "diagramHtml": "<img src=\"assets/rika05/p49_digestive_organs.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
+              "answer": "い（胃）",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "あ（だ液せん）"
+                },
+                {
+                  "id": "B",
+                  "text": "い（胃）"
+                },
+                {
+                  "id": "C",
+                  "text": "お（小腸）"
+                },
+                {
+                  "id": "D",
+                  "text": "き（肝臓）"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6354,11 +6700,29 @@
               "sourceQuestionNumber": 32,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第4回 問1（3）",
-              "diagramHtml": "<svg viewBox=\"0 0 500 370\" role=\"img\" aria-label=\"消化器官の図、かな記号\"><text x=\"15\" y=\"22\" font-size=\"15\">消化器官（記号を付けた模式図）</text><path d=\"M210 42 C160 42 157 100 190 118 L190 146 C190 158 178 165 178 182 L178 300\" stroke=\"#315eea\" stroke-width=\"7\" fill=\"none\"/><path d=\"M193 150 C230 132 280 142 281 174 C281 203 248 214 219 201 C198 192 188 169 193 150Z\" fill=\"#e9b3a0\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M220 215 C250 204 270 220 270 240 C270 262 244 264 236 247 C229 231 260 226 276 241 C296 258 268 281 245 270 C222 260 218 285 247 291 C276 298 295 276 284 258\" fill=\"none\" stroke=\"#c77955\" stroke-width=\"7\"/><path d=\"M208 222 C185 214 181 244 181 267 C181 309 198 324 250 324 C305 324 321 308 321 267 C321 242 313 221 292 222\" fill=\"none\" stroke=\"#527a55\" stroke-width=\"10\"/><path d=\"M215 133 C220 125 230 126 234 134\" stroke=\"#9eac39\" stroke-width=\"7\"/><path d=\"M110 75H183M305 168H390M287 235H390M321 288H390M180 255H90M225 135H90\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"45\" y=\"72\" font-size=\"14\">あ だ液せん</text><text x=\"395\" y=\"172\" font-size=\"14\">い 胃</text><text x=\"395\" y=\"238\" font-size=\"14\">お 小腸</text><text x=\"395\" y=\"292\" font-size=\"14\">え 大腸</text><text x=\"30\" y=\"250\" font-size=\"14\">き 肝臓</text><text x=\"30\" y=\"300\" font-size=\"14\">か 胆のう</text><text x=\"95\" y=\"350\" font-size=\"14\">う すい臓</text></svg>",
-              "type": "text",
-              "answer": "お",
-              "acceptedAnswers": [
-                "お"
+              "diagramHtml": "<img src=\"assets/rika05/p49_digestive_organs.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
+              "answer": "お（小腸）",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "あ（だ液せん）"
+                },
+                {
+                  "id": "B",
+                  "text": "い（胃）"
+                },
+                {
+                  "id": "C",
+                  "text": "お（小腸）"
+                },
+                {
+                  "id": "D",
+                  "text": "え（大腸）"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
               ]
             },
             {
@@ -6377,11 +6741,29 @@
               "sourceQuestionNumber": 33,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第4回 問1（4）",
-              "diagramHtml": "<svg viewBox=\"0 0 500 370\" role=\"img\" aria-label=\"消化器官の図、かな記号\"><text x=\"15\" y=\"22\" font-size=\"15\">消化器官（記号を付けた模式図）</text><path d=\"M210 42 C160 42 157 100 190 118 L190 146 C190 158 178 165 178 182 L178 300\" stroke=\"#315eea\" stroke-width=\"7\" fill=\"none\"/><path d=\"M193 150 C230 132 280 142 281 174 C281 203 248 214 219 201 C198 192 188 169 193 150Z\" fill=\"#e9b3a0\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M220 215 C250 204 270 220 270 240 C270 262 244 264 236 247 C229 231 260 226 276 241 C296 258 268 281 245 270 C222 260 218 285 247 291 C276 298 295 276 284 258\" fill=\"none\" stroke=\"#c77955\" stroke-width=\"7\"/><path d=\"M208 222 C185 214 181 244 181 267 C181 309 198 324 250 324 C305 324 321 308 321 267 C321 242 313 221 292 222\" fill=\"none\" stroke=\"#527a55\" stroke-width=\"10\"/><path d=\"M215 133 C220 125 230 126 234 134\" stroke=\"#9eac39\" stroke-width=\"7\"/><path d=\"M110 75H183M305 168H390M287 235H390M321 288H390M180 255H90M225 135H90\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"45\" y=\"72\" font-size=\"14\">あ だ液せん</text><text x=\"395\" y=\"172\" font-size=\"14\">い 胃</text><text x=\"395\" y=\"238\" font-size=\"14\">お 小腸</text><text x=\"395\" y=\"292\" font-size=\"14\">え 大腸</text><text x=\"30\" y=\"250\" font-size=\"14\">き 肝臓</text><text x=\"30\" y=\"300\" font-size=\"14\">か 胆のう</text><text x=\"95\" y=\"350\" font-size=\"14\">う すい臓</text></svg>",
-              "type": "text",
-              "answer": "き",
-              "acceptedAnswers": [
-                "き"
+              "diagramHtml": "<img src=\"assets/rika05/p49_digestive_organs.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
+              "answer": "き（肝臓）",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "き（肝臓）"
+                },
+                {
+                  "id": "B",
+                  "text": "い（胃）"
+                },
+                {
+                  "id": "C",
+                  "text": "お（小腸）"
+                },
+                {
+                  "id": "D",
+                  "text": "か（胆のう）"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
               ]
             },
             {
@@ -6400,11 +6782,29 @@
               "sourceQuestionNumber": 34,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第4回 問2（1）",
-              "diagramHtml": "<svg viewBox=\"0 0 500 260\" role=\"img\" aria-label=\"柔毛と毛細血管、リンパ管\"><text x=\"15\" y=\"22\" font-size=\"15\">小腸の柔毛での吸収</text><path d=\"M55 215 Q75 205 80 115 Q85 65 115 65 Q145 65 150 115 Q155 205 175 215 M185 215 Q205 205 210 115 Q215 65 245 65 Q275 65 280 115 Q285 205 305 215\" fill=\"#f3c9be\" stroke=\"#9b5d55\" stroke-width=\"4\"/><path d=\"M105 190 C95 145 100 95 115 85 C135 98 140 145 125 190 M235 190 C220 145 225 95 245 85 C265 98 270 145 250 190\" fill=\"none\" stroke=\"#d74444\" stroke-width=\"5\"/><path d=\"M180 193 C170 153 180 105 195 95 C212 110 218 155 205 193\" fill=\"none\" stroke=\"#4d9eb8\" stroke-width=\"5\"/><path d=\"M65 225H300\" stroke=\"#334155\" stroke-width=\"5\"/><text x=\"320\" y=\"105\" font-size=\"14\">あ 毛細血管</text><path d=\"M285 108H315\" stroke=\"#d74444\" stroke-width=\"2\"/><text x=\"320\" y=\"155\" font-size=\"14\">い リンパ管</text><path d=\"M210 155H315\" stroke=\"#4d9eb8\" stroke-width=\"2\"/><text x=\"320\" y=\"205\" font-size=\"13\">柔毛が表面積を広げる</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p49_villi.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "小腸",
-              "acceptedAnswers": [
-                "小腸"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "胃"
+                },
+                {
+                  "id": "B",
+                  "text": "大腸"
+                },
+                {
+                  "id": "C",
+                  "text": "小腸"
+                },
+                {
+                  "id": "D",
+                  "text": "食道"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
               ]
             },
             {
@@ -6423,11 +6823,29 @@
               "sourceQuestionNumber": 35,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第4回 問2（2）",
-              "diagramHtml": "<svg viewBox=\"0 0 500 260\" role=\"img\" aria-label=\"柔毛と毛細血管、リンパ管\"><text x=\"15\" y=\"22\" font-size=\"15\">小腸の柔毛での吸収</text><path d=\"M55 215 Q75 205 80 115 Q85 65 115 65 Q145 65 150 115 Q155 205 175 215 M185 215 Q205 205 210 115 Q215 65 245 65 Q275 65 280 115 Q285 205 305 215\" fill=\"#f3c9be\" stroke=\"#9b5d55\" stroke-width=\"4\"/><path d=\"M105 190 C95 145 100 95 115 85 C135 98 140 145 125 190 M235 190 C220 145 225 95 245 85 C265 98 270 145 250 190\" fill=\"none\" stroke=\"#d74444\" stroke-width=\"5\"/><path d=\"M180 193 C170 153 180 105 195 95 C212 110 218 155 205 193\" fill=\"none\" stroke=\"#4d9eb8\" stroke-width=\"5\"/><path d=\"M65 225H300\" stroke=\"#334155\" stroke-width=\"5\"/><text x=\"320\" y=\"105\" font-size=\"14\">あ 毛細血管</text><path d=\"M285 108H315\" stroke=\"#d74444\" stroke-width=\"2\"/><text x=\"320\" y=\"155\" font-size=\"14\">い リンパ管</text><path d=\"M210 155H315\" stroke=\"#4d9eb8\" stroke-width=\"2\"/><text x=\"320\" y=\"205\" font-size=\"13\">柔毛が表面積を広げる</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p49_villi.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "柔毛",
-              "acceptedAnswers": [
-                "柔毛"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "柔毛"
+                },
+                {
+                  "id": "B",
+                  "text": "肺胞"
+                },
+                {
+                  "id": "C",
+                  "text": "胃腺"
+                },
+                {
+                  "id": "D",
+                  "text": "腎小体"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
               ]
             },
             {
@@ -6446,13 +6864,29 @@
               "sourceQuestionNumber": 36,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック｜第4回 問2（3）",
-              "diagramHtml": "<svg viewBox=\"0 0 500 260\" role=\"img\" aria-label=\"柔毛と毛細血管、リンパ管\"><text x=\"15\" y=\"22\" font-size=\"15\">小腸の柔毛での吸収</text><path d=\"M55 215 Q75 205 80 115 Q85 65 115 65 Q145 65 150 115 Q155 205 175 215 M185 215 Q205 205 210 115 Q215 65 245 65 Q275 65 280 115 Q285 205 305 215\" fill=\"#f3c9be\" stroke=\"#9b5d55\" stroke-width=\"4\"/><path d=\"M105 190 C95 145 100 95 115 85 C135 98 140 145 125 190 M235 190 C220 145 225 95 245 85 C265 98 270 145 250 190\" fill=\"none\" stroke=\"#d74444\" stroke-width=\"5\"/><path d=\"M180 193 C170 153 180 105 195 95 C212 110 218 155 205 193\" fill=\"none\" stroke=\"#4d9eb8\" stroke-width=\"5\"/><path d=\"M65 225H300\" stroke=\"#334155\" stroke-width=\"5\"/><text x=\"320\" y=\"105\" font-size=\"14\">あ 毛細血管</text><path d=\"M285 108H315\" stroke=\"#d74444\" stroke-width=\"2\"/><text x=\"320\" y=\"155\" font-size=\"14\">い リンパ管</text><path d=\"M210 155H315\" stroke=\"#4d9eb8\" stroke-width=\"2\"/><text x=\"320\" y=\"205\" font-size=\"13\">柔毛が表面積を広げる</text></svg>",
-              "type": "text",
-              "answer": "あ：アミノ酸・ブドウ糖　／　い：しぼう酸・モノグリセリド",
-              "acceptedAnswers": [
-                "あアミノ酸ブドウ糖いしぼう酸モノグリセリド",
-                "アミノ酸ブドウ糖しぼう酸モノグリセリド",
-                "イウアエ"
+              "diagramHtml": "<img src=\"assets/rika05/p49_villi.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
+              "answer": "あ：アミノ酸・ブドウ糖／い：しぼう酸・モノグリセリド",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "あ：ブドウ糖・アミノ酸／い：しぼう酸・モノグリセリド"
+                },
+                {
+                  "id": "B",
+                  "text": "あ：アミノ酸・ブドウ糖／い：しぼう酸・モノグリセリド"
+                },
+                {
+                  "id": "C",
+                  "text": "あ：しぼう酸・モノグリセリド／い：アミノ酸・ブドウ糖"
+                },
+                {
+                  "id": "D",
+                  "text": "あ：水・食塩／い：ブドウ糖・アミノ酸"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6471,14 +6905,29 @@
               "sourceQuestionNumber": 37,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題1｜問1",
-              "diagramHtml": "<svg viewBox=\"0 0 500 130\" role=\"img\" aria-label=\"植物から動物Cへの食物連鎖\"><text x=\"15\" y=\"22\" font-size=\"15\">食べる・食べられる関係</text><rect x=\"20\" y=\"45\" width=\"95\" height=\"52\" rx=\"9\" fill=\"#e8f8ef\" stroke=\"#477a56\"/><rect x=\"150\" y=\"45\" width=\"90\" height=\"52\" rx=\"9\" fill=\"#fff6dc\" stroke=\"#b88a25\"/><rect x=\"275\" y=\"45\" width=\"90\" height=\"52\" rx=\"9\" fill=\"#fff6dc\" stroke=\"#b88a25\"/><rect x=\"400\" y=\"45\" width=\"85\" height=\"52\" rx=\"9\" fill=\"#fff6dc\" stroke=\"#b88a25\"/><text x=\"45\" y=\"77\" font-size=\"14\">植物</text><text x=\"180\" y=\"77\" font-size=\"14\">動物A</text><text x=\"305\" y=\"77\" font-size=\"14\">動物B</text><text x=\"425\" y=\"77\" font-size=\"14\">動物C</text><path d=\"M115 71H145M240 71H270M365 71H395\" stroke=\"#315eea\" stroke-width=\"3\"/><path d=\"M137 64L146 71L137 78M262 64L271 71L262 78M387 64L396 71L387 78\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p50_food_chain.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "食物連鎖",
-              "acceptedAnswers": [
-                "AオBウCイ",
-                "オウイ",
-                "バッタカエルヘビ",
-                "AバッタBカエルCヘビ"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "食物網"
+                },
+                {
+                  "id": "B",
+                  "text": "食物連鎖"
+                },
+                {
+                  "id": "C",
+                  "text": "生態系"
+                },
+                {
+                  "id": "D",
+                  "text": "物質循環"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6497,11 +6946,29 @@
               "sourceQuestionNumber": 38,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題1｜問2",
-              "diagramHtml": "<svg viewBox=\"0 0 500 130\" role=\"img\" aria-label=\"植物から動物Cへの食物連鎖\"><text x=\"15\" y=\"22\" font-size=\"15\">食べる・食べられる関係</text><rect x=\"20\" y=\"45\" width=\"95\" height=\"52\" rx=\"9\" fill=\"#e8f8ef\" stroke=\"#477a56\"/><rect x=\"150\" y=\"45\" width=\"90\" height=\"52\" rx=\"9\" fill=\"#fff6dc\" stroke=\"#b88a25\"/><rect x=\"275\" y=\"45\" width=\"90\" height=\"52\" rx=\"9\" fill=\"#fff6dc\" stroke=\"#b88a25\"/><rect x=\"400\" y=\"45\" width=\"85\" height=\"52\" rx=\"9\" fill=\"#fff6dc\" stroke=\"#b88a25\"/><text x=\"45\" y=\"77\" font-size=\"14\">植物</text><text x=\"180\" y=\"77\" font-size=\"14\">動物A</text><text x=\"305\" y=\"77\" font-size=\"14\">動物B</text><text x=\"425\" y=\"77\" font-size=\"14\">動物C</text><path d=\"M115 71H145M240 71H270M365 71H395\" stroke=\"#315eea\" stroke-width=\"3\"/><path d=\"M137 64L146 71L137 78M262 64L271 71L262 78M387 64L396 71L387 78\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/></svg>",
-              "type": "text",
-              "answer": "A：オ（バッタ）　B：ウ（カエル）　C：イ（ヘビ）",
-              "acceptedAnswers": [
-                "A：オ（バッタ）　B：ウ（カエル）　C：イ（ヘビ）"
+              "diagramHtml": "<img src=\"assets/rika05/p50_food_chain.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
+              "answer": "A：オ（バッタ） B：ウ（カエル） C：イ（ヘビ）",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A：ア（リス） B：ウ（カエル） C：イ（ヘビ）"
+                },
+                {
+                  "id": "B",
+                  "text": "A：オ（バッタ） B：ウ（カエル） C：イ（ヘビ）"
+                },
+                {
+                  "id": "C",
+                  "text": "A：カ（ウシ） B：イ（ヘビ） C：ア（リス）"
+                },
+                {
+                  "id": "D",
+                  "text": "A：エ（ウサギ） B：イ（ヘビ） C：ウ（カエル）"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6520,11 +6987,29 @@
               "sourceQuestionNumber": 39,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題1｜問3",
-              "diagramHtml": "<svg viewBox=\"0 0 500 130\" role=\"img\" aria-label=\"植物から動物Cへの食物連鎖\"><text x=\"15\" y=\"22\" font-size=\"15\">食べる・食べられる関係</text><rect x=\"20\" y=\"45\" width=\"95\" height=\"52\" rx=\"9\" fill=\"#e8f8ef\" stroke=\"#477a56\"/><rect x=\"150\" y=\"45\" width=\"90\" height=\"52\" rx=\"9\" fill=\"#fff6dc\" stroke=\"#b88a25\"/><rect x=\"275\" y=\"45\" width=\"90\" height=\"52\" rx=\"9\" fill=\"#fff6dc\" stroke=\"#b88a25\"/><rect x=\"400\" y=\"45\" width=\"85\" height=\"52\" rx=\"9\" fill=\"#fff6dc\" stroke=\"#b88a25\"/><text x=\"45\" y=\"77\" font-size=\"14\">植物</text><text x=\"180\" y=\"77\" font-size=\"14\">動物A</text><text x=\"305\" y=\"77\" font-size=\"14\">動物B</text><text x=\"425\" y=\"77\" font-size=\"14\">動物C</text><path d=\"M115 71H145M240 71H270M365 71H395\" stroke=\"#315eea\" stroke-width=\"3\"/><path d=\"M137 64L146 71L137 78M262 64L271 71L262 78M387 64L396 71L387 78\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p50_food_chain.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "生産者",
-              "acceptedAnswers": [
-                "生産者"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "消費者"
+                },
+                {
+                  "id": "B",
+                  "text": "生産者"
+                },
+                {
+                  "id": "C",
+                  "text": "分解者"
+                },
+                {
+                  "id": "D",
+                  "text": "捕食者"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6543,12 +7028,29 @@
               "sourceQuestionNumber": 40,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題2｜問1",
-              "diagramHtml": "<svg viewBox=\"0 0 620 300\" role=\"img\" aria-label=\"塩酸を加えた量に対する8種類のグラフ\"><text x=\"15\" y=\"18\" font-size=\"15\">図1〜図8：横軸は加えた塩酸の体積（20 cm³で完全中和）</text><g transform=\"translate(20,35)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 35L120 38\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図1</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(170,35)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 90L65 25L120 25\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図2</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(320,35)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 65L65 25L120 25\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図3</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(470,35)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 85L65 25L120 85\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図4</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(20,160)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 92L65 92L120 28\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図5</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(170,160)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 25L65 25L120 92\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図6</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(320,160)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 25L65 92L120 92\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図7</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(470,160)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 25L65 92L120 25\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図8</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p50_eight_graphs.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "図7",
-              "acceptedAnswers": [
-                "図7",
-                "7"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "図2"
+                },
+                {
+                  "id": "B",
+                  "text": "図4"
+                },
+                {
+                  "id": "C",
+                  "text": "図7"
+                },
+                {
+                  "id": "D",
+                  "text": "図5"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
               ]
             },
             {
@@ -6567,12 +7069,29 @@
               "sourceQuestionNumber": 41,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題2｜問2",
-              "diagramHtml": "<svg viewBox=\"0 0 620 300\" role=\"img\" aria-label=\"塩酸を加えた量に対する8種類のグラフ\"><text x=\"15\" y=\"18\" font-size=\"15\">図1〜図8：横軸は加えた塩酸の体積（20 cm³で完全中和）</text><g transform=\"translate(20,35)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 35L120 38\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図1</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(170,35)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 90L65 25L120 25\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図2</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(320,35)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 65L65 25L120 25\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図3</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(470,35)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 85L65 25L120 85\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図4</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(20,160)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 92L65 92L120 28\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図5</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(170,160)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 25L65 25L120 92\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図6</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(320,160)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 25L65 92L120 92\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図7</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(470,160)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 25L65 92L120 25\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図8</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p50_eight_graphs.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "図2",
-              "acceptedAnswers": [
-                "図2",
-                "2"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "図1"
+                },
+                {
+                  "id": "B",
+                  "text": "図2"
+                },
+                {
+                  "id": "C",
+                  "text": "図5"
+                },
+                {
+                  "id": "D",
+                  "text": "図4"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6591,12 +7110,29 @@
               "sourceQuestionNumber": 42,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題2｜問3",
-              "diagramHtml": "<svg viewBox=\"0 0 620 300\" role=\"img\" aria-label=\"塩酸を加えた量に対する8種類のグラフ\"><text x=\"15\" y=\"18\" font-size=\"15\">図1〜図8：横軸は加えた塩酸の体積（20 cm³で完全中和）</text><g transform=\"translate(20,35)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 35L120 38\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図1</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(170,35)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 90L65 25L120 25\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図2</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(320,35)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 65L65 25L120 25\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図3</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(470,35)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 85L65 25L120 85\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図4</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(20,160)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 92L65 92L120 28\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図5</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(170,160)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 25L65 25L120 92\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図6</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(320,160)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 25L65 92L120 92\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図7</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(470,160)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 25L65 92L120 25\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図8</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p50_eight_graphs.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "図5",
-              "acceptedAnswers": [
-                "図5",
-                "5"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "図5"
+                },
+                {
+                  "id": "B",
+                  "text": "図7"
+                },
+                {
+                  "id": "C",
+                  "text": "図2"
+                },
+                {
+                  "id": "D",
+                  "text": "図6"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
               ]
             },
             {
@@ -6615,12 +7151,29 @@
               "sourceQuestionNumber": 43,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題2｜問4",
-              "diagramHtml": "<svg viewBox=\"0 0 620 300\" role=\"img\" aria-label=\"塩酸を加えた量に対する8種類のグラフ\"><text x=\"15\" y=\"18\" font-size=\"15\">図1〜図8：横軸は加えた塩酸の体積（20 cm³で完全中和）</text><g transform=\"translate(20,35)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 35L120 38\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図1</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(170,35)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 90L65 25L120 25\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図2</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(320,35)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 65L65 25L120 25\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図3</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(470,35)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 85L65 25L120 85\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図4</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(20,160)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 92L65 92L120 28\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図5</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(170,160)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 25L65 25L120 92\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図6</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(320,160)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 25L65 92L120 92\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図7</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g><g transform=\"translate(470,160)\"><path d=\"M5 100V15M5 100H130\" stroke=\"#64748b\" fill=\"none\"/><path d=\"M15 25L65 92L120 25\" stroke=\"#315eea\" stroke-width=\"3\" fill=\"none\"/><path d=\"M65 15V102\" stroke=\"#cbd5e1\" stroke-dasharray=\"3 3\"/><text x=\"45\" y=\"118\" font-size=\"12\">図8</text><text x=\"50\" y=\"112\" font-size=\"9\">20</text></g></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p50_eight_graphs.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "図4",
-              "acceptedAnswers": [
-                "図4",
-                "4"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "図4"
+                },
+                {
+                  "id": "B",
+                  "text": "図8"
+                },
+                {
+                  "id": "C",
+                  "text": "図2"
+                },
+                {
+                  "id": "D",
+                  "text": "図6"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
               ]
             },
             {
@@ -6639,11 +7192,29 @@
               "sourceQuestionNumber": 44,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題3｜問1",
-              "diagramHtml": "<svg viewBox=\"0 0 500 300\" role=\"img\" aria-label=\"3条件のベン図、水溶液AからG\"><text x=\"10\" y=\"18\" font-size=\"15\">水溶液を3条件で分類（[1]・[2]・[3]の重なり）</text><circle cx=\"245\" cy=\"115\" r=\"90\" fill=\"#eff6ff\" fill-opacity=\".65\" stroke=\"#315eea\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"185\" r=\"90\" fill=\"#f0fdf4\" fill-opacity=\".55\" stroke=\"#16a34a\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"185\" r=\"90\" fill=\"#fff7ed\" fill-opacity=\".55\" stroke=\"#ea8a20\" stroke-width=\"2\"/><text x=\"233\" y=\"37\" font-size=\"14\">[1]</text><text x=\"92\" y=\"230\" font-size=\"14\">[2]</text><text x=\"370\" y=\"230\" font-size=\"14\">[3]</text><text x=\"240\" y=\"143\" font-size=\"15\">A</text><text x=\"238\" y=\"75\" font-size=\"15\">B・E</text><text x=\"150\" y=\"187\" font-size=\"15\">G</text><text x=\"296\" y=\"205\" font-size=\"15\">C</text><text x=\"410\" y=\"70\" font-size=\"15\">D・F</text></svg><div style=\"font-size:14px;line-height:1.65;padding:4px 8px\"><b>実験結果（A〜G）</b><br>1 緑色BTB液で色が変わらない：A・B・E（中性）<br>2 赤色リトマス紙が青に変わる：F・G（アルカリ性）<br>3 蒸発後に固体が残る：B・D・E・F（うち3つは白、1つは黒）<br>4 電流を通さない：A・B<br>5 溶質が一定量の水に無制限に溶ける：A・C<br>選択肢：アルコール水溶液、アンモニア水、水酸化ナトリウム水溶液、酢酸水溶液、ブドウ糖水溶液、ホウ酸水、食塩水</div>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p51_venn.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "中性",
-              "acceptedAnswers": [
-                "中性"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "酸性"
+                },
+                {
+                  "id": "B",
+                  "text": "中性"
+                },
+                {
+                  "id": "C",
+                  "text": "アルカリ性"
+                },
+                {
+                  "id": "D",
+                  "text": "中和"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6662,11 +7233,29 @@
               "sourceQuestionNumber": 45,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題3｜問2",
-              "diagramHtml": "<svg viewBox=\"0 0 500 300\" role=\"img\" aria-label=\"3条件のベン図、水溶液AからG\"><text x=\"10\" y=\"18\" font-size=\"15\">水溶液を3条件で分類（[1]・[2]・[3]の重なり）</text><circle cx=\"245\" cy=\"115\" r=\"90\" fill=\"#eff6ff\" fill-opacity=\".65\" stroke=\"#315eea\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"185\" r=\"90\" fill=\"#f0fdf4\" fill-opacity=\".55\" stroke=\"#16a34a\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"185\" r=\"90\" fill=\"#fff7ed\" fill-opacity=\".55\" stroke=\"#ea8a20\" stroke-width=\"2\"/><text x=\"233\" y=\"37\" font-size=\"14\">[1]</text><text x=\"92\" y=\"230\" font-size=\"14\">[2]</text><text x=\"370\" y=\"230\" font-size=\"14\">[3]</text><text x=\"240\" y=\"143\" font-size=\"15\">A</text><text x=\"238\" y=\"75\" font-size=\"15\">B・E</text><text x=\"150\" y=\"187\" font-size=\"15\">G</text><text x=\"296\" y=\"205\" font-size=\"15\">C</text><text x=\"410\" y=\"70\" font-size=\"15\">D・F</text></svg><div style=\"font-size:14px;line-height:1.65;padding:4px 8px\"><b>実験結果（A〜G）</b><br>1 緑色BTB液で色が変わらない：A・B・E（中性）<br>2 赤色リトマス紙が青に変わる：F・G（アルカリ性）<br>3 蒸発後に固体が残る：B・D・E・F（うち3つは白、1つは黒）<br>4 電流を通さない：A・B<br>5 溶質が一定量の水に無制限に溶ける：A・C<br>選択肢：アルコール水溶液、アンモニア水、水酸化ナトリウム水溶液、酢酸水溶液、ブドウ糖水溶液、ホウ酸水、食塩水</div>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p51_venn.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "2種類",
-              "acceptedAnswers": [
-                "2種類"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "1種類"
+                },
+                {
+                  "id": "B",
+                  "text": "2種類"
+                },
+                {
+                  "id": "C",
+                  "text": "3種類"
+                },
+                {
+                  "id": "D",
+                  "text": "4種類"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6685,11 +7274,29 @@
               "sourceQuestionNumber": 46,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題3｜問3",
-              "diagramHtml": "<svg viewBox=\"0 0 500 300\" role=\"img\" aria-label=\"3条件のベン図、水溶液AからG\"><text x=\"10\" y=\"18\" font-size=\"15\">水溶液を3条件で分類（[1]・[2]・[3]の重なり）</text><circle cx=\"245\" cy=\"115\" r=\"90\" fill=\"#eff6ff\" fill-opacity=\".65\" stroke=\"#315eea\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"185\" r=\"90\" fill=\"#f0fdf4\" fill-opacity=\".55\" stroke=\"#16a34a\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"185\" r=\"90\" fill=\"#fff7ed\" fill-opacity=\".55\" stroke=\"#ea8a20\" stroke-width=\"2\"/><text x=\"233\" y=\"37\" font-size=\"14\">[1]</text><text x=\"92\" y=\"230\" font-size=\"14\">[2]</text><text x=\"370\" y=\"230\" font-size=\"14\">[3]</text><text x=\"240\" y=\"143\" font-size=\"15\">A</text><text x=\"238\" y=\"75\" font-size=\"15\">B・E</text><text x=\"150\" y=\"187\" font-size=\"15\">G</text><text x=\"296\" y=\"205\" font-size=\"15\">C</text><text x=\"410\" y=\"70\" font-size=\"15\">D・F</text></svg><div style=\"font-size:14px;line-height:1.65;padding:4px 8px\"><b>実験結果（A〜G）</b><br>1 緑色BTB液で色が変わらない：A・B・E（中性）<br>2 赤色リトマス紙が青に変わる：F・G（アルカリ性）<br>3 蒸発後に固体が残る：B・D・E・F（うち3つは白、1つは黒）<br>4 電流を通さない：A・B<br>5 溶質が一定量の水に無制限に溶ける：A・C<br>選択肢：アルコール水溶液、アンモニア水、水酸化ナトリウム水溶液、酢酸水溶液、ブドウ糖水溶液、ホウ酸水、食塩水</div>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p51_venn.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "B",
-              "acceptedAnswers": [
-                "B"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "B"
+                },
+                {
+                  "id": "B",
+                  "text": "D"
+                },
+                {
+                  "id": "C",
+                  "text": "E"
+                },
+                {
+                  "id": "D",
+                  "text": "F"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
               ]
             },
             {
@@ -6708,11 +7315,29 @@
               "sourceQuestionNumber": 47,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題3｜問4",
-              "diagramHtml": "<svg viewBox=\"0 0 500 300\" role=\"img\" aria-label=\"3条件のベン図、水溶液AからG\"><text x=\"10\" y=\"18\" font-size=\"15\">水溶液を3条件で分類（[1]・[2]・[3]の重なり）</text><circle cx=\"245\" cy=\"115\" r=\"90\" fill=\"#eff6ff\" fill-opacity=\".65\" stroke=\"#315eea\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"185\" r=\"90\" fill=\"#f0fdf4\" fill-opacity=\".55\" stroke=\"#16a34a\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"185\" r=\"90\" fill=\"#fff7ed\" fill-opacity=\".55\" stroke=\"#ea8a20\" stroke-width=\"2\"/><text x=\"233\" y=\"37\" font-size=\"14\">[1]</text><text x=\"92\" y=\"230\" font-size=\"14\">[2]</text><text x=\"370\" y=\"230\" font-size=\"14\">[3]</text><text x=\"240\" y=\"143\" font-size=\"15\">A</text><text x=\"238\" y=\"75\" font-size=\"15\">B・E</text><text x=\"150\" y=\"187\" font-size=\"15\">G</text><text x=\"296\" y=\"205\" font-size=\"15\">C</text><text x=\"410\" y=\"70\" font-size=\"15\">D・F</text></svg><div style=\"font-size:14px;line-height:1.65;padding:4px 8px\"><b>実験結果（A〜G）</b><br>1 緑色BTB液で色が変わらない：A・B・E（中性）<br>2 赤色リトマス紙が青に変わる：F・G（アルカリ性）<br>3 蒸発後に固体が残る：B・D・E・F（うち3つは白、1つは黒）<br>4 電流を通さない：A・B<br>5 溶質が一定量の水に無制限に溶ける：A・C<br>選択肢：アルコール水溶液、アンモニア水、水酸化ナトリウム水溶液、酢酸水溶液、ブドウ糖水溶液、ホウ酸水、食塩水</div>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p51_venn.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "非電解質",
-              "acceptedAnswers": [
-                "非電解質"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "電解質"
+                },
+                {
+                  "id": "B",
+                  "text": "非電解質"
+                },
+                {
+                  "id": "C",
+                  "text": "溶媒"
+                },
+                {
+                  "id": "D",
+                  "text": "溶質"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6731,13 +7356,29 @@
               "sourceQuestionNumber": 48,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題3｜問5",
-              "diagramHtml": "<svg viewBox=\"0 0 500 300\" role=\"img\" aria-label=\"3条件のベン図、水溶液AからG\"><text x=\"10\" y=\"18\" font-size=\"15\">水溶液を3条件で分類（[1]・[2]・[3]の重なり）</text><circle cx=\"245\" cy=\"115\" r=\"90\" fill=\"#eff6ff\" fill-opacity=\".65\" stroke=\"#315eea\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"185\" r=\"90\" fill=\"#f0fdf4\" fill-opacity=\".55\" stroke=\"#16a34a\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"185\" r=\"90\" fill=\"#fff7ed\" fill-opacity=\".55\" stroke=\"#ea8a20\" stroke-width=\"2\"/><text x=\"233\" y=\"37\" font-size=\"14\">[1]</text><text x=\"92\" y=\"230\" font-size=\"14\">[2]</text><text x=\"370\" y=\"230\" font-size=\"14\">[3]</text><text x=\"240\" y=\"143\" font-size=\"15\">A</text><text x=\"238\" y=\"75\" font-size=\"15\">B・E</text><text x=\"150\" y=\"187\" font-size=\"15\">G</text><text x=\"296\" y=\"205\" font-size=\"15\">C</text><text x=\"410\" y=\"70\" font-size=\"15\">D・F</text></svg><div style=\"font-size:14px;line-height:1.65;padding:4px 8px\"><b>実験結果（A〜G）</b><br>1 緑色BTB液で色が変わらない：A・B・E（中性）<br>2 赤色リトマス紙が青に変わる：F・G（アルカリ性）<br>3 蒸発後に固体が残る：B・D・E・F（うち3つは白、1つは黒）<br>4 電流を通さない：A・B<br>5 溶質が一定量の水に無制限に溶ける：A・C<br>選択肢：アルコール水溶液、アンモニア水、水酸化ナトリウム水溶液、酢酸水溶液、ブドウ糖水溶液、ホウ酸水、食塩水</div>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p51_venn.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "A：ア（アルコール水溶液）　B：オ（ブドウ糖水溶液）　D：カ（ホウ酸水）　F：ウ（水酸化ナトリウム水溶液）",
-              "acceptedAnswers": [
-                "アオカエクウ",
-                "AアBオDカFウ",
-                "アルコールブドウ糖ホウ酸水酸化ナトリウム"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A：ア（アルコール水溶液） B：オ（ブドウ糖水溶液） D：カ（ホウ酸水） F：ウ（水酸化ナトリウム水溶液）"
+                },
+                {
+                  "id": "B",
+                  "text": "A：イ（アンモニア水） B：キ（食塩水） D：エ（酢酸水溶液） F：ウ（水酸化ナトリウム水溶液）"
+                },
+                {
+                  "id": "C",
+                  "text": "A：ア（アルコール水溶液） B：エ（酢酸水溶液） D：カ（ホウ酸水） F：キ（食塩水）"
+                },
+                {
+                  "id": "D",
+                  "text": "A：ア（アルコール水溶液）　B：オ（ブドウ糖水溶液）　D：カ（ホウ酸水）　F：ウ（水酸化ナトリウム水溶液）"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
               ]
             },
             {
@@ -6756,13 +7397,29 @@
               "sourceQuestionNumber": 49,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題3｜問6",
-              "diagramHtml": "<svg viewBox=\"0 0 500 300\" role=\"img\" aria-label=\"3条件のベン図、水溶液AからG\"><text x=\"10\" y=\"18\" font-size=\"15\">水溶液を3条件で分類（[1]・[2]・[3]の重なり）</text><circle cx=\"245\" cy=\"115\" r=\"90\" fill=\"#eff6ff\" fill-opacity=\".65\" stroke=\"#315eea\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"185\" r=\"90\" fill=\"#f0fdf4\" fill-opacity=\".55\" stroke=\"#16a34a\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"185\" r=\"90\" fill=\"#fff7ed\" fill-opacity=\".55\" stroke=\"#ea8a20\" stroke-width=\"2\"/><text x=\"233\" y=\"37\" font-size=\"14\">[1]</text><text x=\"92\" y=\"230\" font-size=\"14\">[2]</text><text x=\"370\" y=\"230\" font-size=\"14\">[3]</text><text x=\"240\" y=\"143\" font-size=\"15\">A</text><text x=\"238\" y=\"75\" font-size=\"15\">B・E</text><text x=\"150\" y=\"187\" font-size=\"15\">G</text><text x=\"296\" y=\"205\" font-size=\"15\">C</text><text x=\"410\" y=\"70\" font-size=\"15\">D・F</text></svg><div style=\"font-size:14px;line-height:1.65;padding:4px 8px\"><b>実験結果（A〜G）</b><br>1 緑色BTB液で色が変わらない：A・B・E（中性）<br>2 赤色リトマス紙が青に変わる：F・G（アルカリ性）<br>3 蒸発後に固体が残る：B・D・E・F（うち3つは白、1つは黒）<br>4 電流を通さない：A・B<br>5 溶質が一定量の水に無制限に溶ける：A・C<br>選択肢：アルコール水溶液、アンモニア水、水酸化ナトリウム水溶液、酢酸水溶液、ブドウ糖水溶液、ホウ酸水、食塩水</div>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p51_venn.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "（1）ウ　（2）オ　（3）キ",
-              "acceptedAnswers": [
-                "ウオキ",
-                "中性においがある溶質が液体",
-                "中性におい液体"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "（1）ア　（2）イ　（3）ウ"
+                },
+                {
+                  "id": "B",
+                  "text": "（1）ウ　（2）オ　（3）キ"
+                },
+                {
+                  "id": "C",
+                  "text": "（1）キ　（2）ウ　（3）オ"
+                },
+                {
+                  "id": "D",
+                  "text": "（1）オ　（2）キ　（3）ア"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6781,13 +7438,29 @@
               "sourceQuestionNumber": 50,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題3｜問7",
-              "diagramHtml": "<svg viewBox=\"0 0 500 300\" role=\"img\" aria-label=\"3条件のベン図、水溶液AからG\"><text x=\"10\" y=\"18\" font-size=\"15\">水溶液を3条件で分類（[1]・[2]・[3]の重なり）</text><circle cx=\"245\" cy=\"115\" r=\"90\" fill=\"#eff6ff\" fill-opacity=\".65\" stroke=\"#315eea\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"185\" r=\"90\" fill=\"#f0fdf4\" fill-opacity=\".55\" stroke=\"#16a34a\" stroke-width=\"2\"/><circle cx=\"300\" cy=\"185\" r=\"90\" fill=\"#fff7ed\" fill-opacity=\".55\" stroke=\"#ea8a20\" stroke-width=\"2\"/><text x=\"233\" y=\"37\" font-size=\"14\">[1]</text><text x=\"92\" y=\"230\" font-size=\"14\">[2]</text><text x=\"370\" y=\"230\" font-size=\"14\">[3]</text><text x=\"240\" y=\"143\" font-size=\"15\">A</text><text x=\"238\" y=\"75\" font-size=\"15\">B・E</text><text x=\"150\" y=\"187\" font-size=\"15\">G</text><text x=\"296\" y=\"205\" font-size=\"15\">C</text><text x=\"410\" y=\"70\" font-size=\"15\">D・F</text></svg><div style=\"font-size:14px;line-height:1.65;padding:4px 8px\"><b>実験結果（A〜G）</b><br>1 緑色BTB液で色が変わらない：A・B・E（中性）<br>2 赤色リトマス紙が青に変わる：F・G（アルカリ性）<br>3 蒸発後に固体が残る：B・D・E・F（うち3つは白、1つは黒）<br>4 電流を通さない：A・B<br>5 溶質が一定量の水に無制限に溶ける：A・C<br>選択肢：アルコール水溶液、アンモニア水、水酸化ナトリウム水溶液、酢酸水溶液、ブドウ糖水溶液、ホウ酸水、食塩水</div>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p51_venn.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "①：（2）のみ　②：どの条件にも当てはまらない　③：どの条件にも当てはまらない",
-              "acceptedAnswers": [
-                "1は2のみ2は該当なし3は該当なし",
-                "塩酸2のみ石灰水なし炭酸水なし",
-                "2のみ該当なし該当なし"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "①（2）のみ　②どの条件にも当てはまらない　③どの条件にも当てはまらない"
+                },
+                {
+                  "id": "B",
+                  "text": "①（1）のみ　②（2）のみ　③（3）のみ"
+                },
+                {
+                  "id": "C",
+                  "text": "①どの条件にも当てはまらない　②（1）のみ　③（2）のみ"
+                },
+                {
+                  "id": "D",
+                  "text": "①：（2）のみ　②：どの条件にも当てはまらない　③：どの条件にも当てはまらない"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
               ]
             },
             {
@@ -6806,12 +7479,29 @@
               "sourceQuestionNumber": 51,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題4｜問1",
-              "diagramHtml": "<svg viewBox=\"0 0 520 390\" role=\"img\" aria-label=\"ヒトの消化器官、アからク\"><text x=\"12\" y=\"22\" font-size=\"15\">ヒトの消化器官（模式図）</text><path d=\"M200 42 C155 42 152 94 180 115 L180 145 C180 160 166 170 166 190 L166 335\" stroke=\"#315eea\" stroke-width=\"7\" fill=\"none\"/><path d=\"M185 148 C220 130 270 140 270 174 C270 203 240 216 212 201 C190 188 179 164 185 148Z\" fill=\"#efbea7\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M205 216 C230 204 260 214 255 237 C250 258 220 258 222 239 C224 221 260 220 277 239 C295 259 275 280 248 270 C223 260 215 288 245 298 C276 308 302 282 286 258\" fill=\"none\" stroke=\"#c77955\" stroke-width=\"7\"/><path d=\"M195 223 C174 210 167 245 169 277 C171 318 190 330 240 330 C290 330 309 318 311 277 C313 244 302 214 280 223\" fill=\"none\" stroke=\"#527a55\" stroke-width=\"10\"/><path d=\"M215 130 C220 119 233 122 236 132\" fill=\"#b4b843\" stroke=\"#65732a\" stroke-width=\"2\"/><path d=\"M80 86H170M275 168H380M286 214H380M310 265H380M290 315H380M170 245H75M182 220H75M222 125H75\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"15\" y=\"82\" font-size=\"13\">ア 食道</text><text x=\"385\" y=\"170\" font-size=\"13\">イ 胃</text><text x=\"385\" y=\"214\" font-size=\"13\">ウ すい臓</text><text x=\"385\" y=\"262\" font-size=\"13\">カ 小腸</text><text x=\"385\" y=\"312\" font-size=\"13\">エ 大腸</text><text x=\"20\" y=\"242\" font-size=\"13\">ク 肝臓</text><text x=\"20\" y=\"217\" font-size=\"13\">キ 胆のう</text><text x=\"385\" y=\"345\" font-size=\"13\">オ 肛門</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p52_digestive_path.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "（ア）食道　（イ）胃　（ク）肝臓",
-              "acceptedAnswers": [
-                "ア食道イ胃ク肝臓",
-                "食道胃肝臓"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "（ア）食道　（イ）胃　（ク）肝臓"
+                },
+                {
+                  "id": "B",
+                  "text": "（ア）胃　（イ）食道　（ク）小腸"
+                },
+                {
+                  "id": "C",
+                  "text": "（ア）食道　（イ）小腸　（ク）胃"
+                },
+                {
+                  "id": "D",
+                  "text": "（ア）大腸　（イ）胃　（ク）肝臓"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
               ]
             },
             {
@@ -6830,12 +7520,29 @@
               "sourceQuestionNumber": 52,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題4｜問2",
-              "diagramHtml": "<svg viewBox=\"0 0 520 390\" role=\"img\" aria-label=\"ヒトの消化器官、アからク\"><text x=\"12\" y=\"22\" font-size=\"15\">ヒトの消化器官（模式図）</text><path d=\"M200 42 C155 42 152 94 180 115 L180 145 C180 160 166 170 166 190 L166 335\" stroke=\"#315eea\" stroke-width=\"7\" fill=\"none\"/><path d=\"M185 148 C220 130 270 140 270 174 C270 203 240 216 212 201 C190 188 179 164 185 148Z\" fill=\"#efbea7\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M205 216 C230 204 260 214 255 237 C250 258 220 258 222 239 C224 221 260 220 277 239 C295 259 275 280 248 270 C223 260 215 288 245 298 C276 308 302 282 286 258\" fill=\"none\" stroke=\"#c77955\" stroke-width=\"7\"/><path d=\"M195 223 C174 210 167 245 169 277 C171 318 190 330 240 330 C290 330 309 318 311 277 C313 244 302 214 280 223\" fill=\"none\" stroke=\"#527a55\" stroke-width=\"10\"/><path d=\"M215 130 C220 119 233 122 236 132\" fill=\"#b4b843\" stroke=\"#65732a\" stroke-width=\"2\"/><path d=\"M80 86H170M275 168H380M286 214H380M310 265H380M290 315H380M170 245H75M182 220H75M222 125H75\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"15\" y=\"82\" font-size=\"13\">ア 食道</text><text x=\"385\" y=\"170\" font-size=\"13\">イ 胃</text><text x=\"385\" y=\"214\" font-size=\"13\">ウ すい臓</text><text x=\"385\" y=\"262\" font-size=\"13\">カ 小腸</text><text x=\"385\" y=\"312\" font-size=\"13\">エ 大腸</text><text x=\"20\" y=\"242\" font-size=\"13\">ク 肝臓</text><text x=\"20\" y=\"217\" font-size=\"13\">キ 胆のう</text><text x=\"385\" y=\"345\" font-size=\"13\">オ 肛門</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p52_digestive_path.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "ア→イ→カ→エ→オ",
-              "acceptedAnswers": [
-                "アイカエオ",
-                "食道胃小腸大腸肛門"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ア→イ→カ→エ→オ"
+                },
+                {
+                  "id": "B",
+                  "text": "ア→カ→イ→エ→オ"
+                },
+                {
+                  "id": "C",
+                  "text": "イ→ア→カ→オ→エ"
+                },
+                {
+                  "id": "D",
+                  "text": "ア→イ→エ→カ→オ"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
               ]
             },
             {
@@ -6854,11 +7561,29 @@
               "sourceQuestionNumber": 53,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題4｜問3",
-              "diagramHtml": "<svg viewBox=\"0 0 520 390\" role=\"img\" aria-label=\"ヒトの消化器官、アからク\"><text x=\"12\" y=\"22\" font-size=\"15\">ヒトの消化器官（模式図）</text><path d=\"M200 42 C155 42 152 94 180 115 L180 145 C180 160 166 170 166 190 L166 335\" stroke=\"#315eea\" stroke-width=\"7\" fill=\"none\"/><path d=\"M185 148 C220 130 270 140 270 174 C270 203 240 216 212 201 C190 188 179 164 185 148Z\" fill=\"#efbea7\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M205 216 C230 204 260 214 255 237 C250 258 220 258 222 239 C224 221 260 220 277 239 C295 259 275 280 248 270 C223 260 215 288 245 298 C276 308 302 282 286 258\" fill=\"none\" stroke=\"#c77955\" stroke-width=\"7\"/><path d=\"M195 223 C174 210 167 245 169 277 C171 318 190 330 240 330 C290 330 309 318 311 277 C313 244 302 214 280 223\" fill=\"none\" stroke=\"#527a55\" stroke-width=\"10\"/><path d=\"M215 130 C220 119 233 122 236 132\" fill=\"#b4b843\" stroke=\"#65732a\" stroke-width=\"2\"/><path d=\"M80 86H170M275 168H380M286 214H380M310 265H380M290 315H380M170 245H75M182 220H75M222 125H75\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"15\" y=\"82\" font-size=\"13\">ア 食道</text><text x=\"385\" y=\"170\" font-size=\"13\">イ 胃</text><text x=\"385\" y=\"214\" font-size=\"13\">ウ すい臓</text><text x=\"385\" y=\"262\" font-size=\"13\">カ 小腸</text><text x=\"385\" y=\"312\" font-size=\"13\">エ 大腸</text><text x=\"20\" y=\"242\" font-size=\"13\">ク 肝臓</text><text x=\"20\" y=\"217\" font-size=\"13\">キ 胆のう</text><text x=\"385\" y=\"345\" font-size=\"13\">オ 肛門</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p52_digestive_path.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "イ・ウ・カ・ク",
-              "acceptedAnswers": [
-                "イ・ウ・カ・ク"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "イ・ウ・カ・ク"
+                },
+                {
+                  "id": "B",
+                  "text": "ア・イ・エ・オ"
+                },
+                {
+                  "id": "C",
+                  "text": "ア・カ・キ・ク"
+                },
+                {
+                  "id": "D",
+                  "text": "イ・エ・オ・ク"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
               ]
             },
             {
@@ -6877,12 +7602,29 @@
               "sourceQuestionNumber": 54,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題4｜問4",
-              "diagramHtml": "<svg viewBox=\"0 0 520 390\" role=\"img\" aria-label=\"ヒトの消化器官、アからク\"><text x=\"12\" y=\"22\" font-size=\"15\">ヒトの消化器官（模式図）</text><path d=\"M200 42 C155 42 152 94 180 115 L180 145 C180 160 166 170 166 190 L166 335\" stroke=\"#315eea\" stroke-width=\"7\" fill=\"none\"/><path d=\"M185 148 C220 130 270 140 270 174 C270 203 240 216 212 201 C190 188 179 164 185 148Z\" fill=\"#efbea7\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M205 216 C230 204 260 214 255 237 C250 258 220 258 222 239 C224 221 260 220 277 239 C295 259 275 280 248 270 C223 260 215 288 245 298 C276 308 302 282 286 258\" fill=\"none\" stroke=\"#c77955\" stroke-width=\"7\"/><path d=\"M195 223 C174 210 167 245 169 277 C171 318 190 330 240 330 C290 330 309 318 311 277 C313 244 302 214 280 223\" fill=\"none\" stroke=\"#527a55\" stroke-width=\"10\"/><path d=\"M215 130 C220 119 233 122 236 132\" fill=\"#b4b843\" stroke=\"#65732a\" stroke-width=\"2\"/><path d=\"M80 86H170M275 168H380M286 214H380M310 265H380M290 315H380M170 245H75M182 220H75M222 125H75\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"15\" y=\"82\" font-size=\"13\">ア 食道</text><text x=\"385\" y=\"170\" font-size=\"13\">イ 胃</text><text x=\"385\" y=\"214\" font-size=\"13\">ウ すい臓</text><text x=\"385\" y=\"262\" font-size=\"13\">カ 小腸</text><text x=\"385\" y=\"312\" font-size=\"13\">エ 大腸</text><text x=\"20\" y=\"242\" font-size=\"13\">ク 肝臓</text><text x=\"20\" y=\"217\" font-size=\"13\">キ 胆のう</text><text x=\"385\" y=\"345\" font-size=\"13\">オ 肛門</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p52_digestive_path.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "イ（食パン）",
-              "acceptedAnswers": [
-                "イ",
-                "食パン"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ア（ゆでたまご）"
+                },
+                {
+                  "id": "B",
+                  "text": "イ（食パン）"
+                },
+                {
+                  "id": "C",
+                  "text": "ウ（焼き魚）"
+                },
+                {
+                  "id": "D",
+                  "text": "エ（牛乳）"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6901,13 +7643,29 @@
               "sourceQuestionNumber": 55,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題4｜問5",
-              "diagramHtml": "<svg viewBox=\"0 0 520 390\" role=\"img\" aria-label=\"ヒトの消化器官、アからク\"><text x=\"12\" y=\"22\" font-size=\"15\">ヒトの消化器官（模式図）</text><path d=\"M200 42 C155 42 152 94 180 115 L180 145 C180 160 166 170 166 190 L166 335\" stroke=\"#315eea\" stroke-width=\"7\" fill=\"none\"/><path d=\"M185 148 C220 130 270 140 270 174 C270 203 240 216 212 201 C190 188 179 164 185 148Z\" fill=\"#efbea7\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M205 216 C230 204 260 214 255 237 C250 258 220 258 222 239 C224 221 260 220 277 239 C295 259 275 280 248 270 C223 260 215 288 245 298 C276 308 302 282 286 258\" fill=\"none\" stroke=\"#c77955\" stroke-width=\"7\"/><path d=\"M195 223 C174 210 167 245 169 277 C171 318 190 330 240 330 C290 330 309 318 311 277 C313 244 302 214 280 223\" fill=\"none\" stroke=\"#527a55\" stroke-width=\"10\"/><path d=\"M215 130 C220 119 233 122 236 132\" fill=\"#b4b843\" stroke=\"#65732a\" stroke-width=\"2\"/><path d=\"M80 86H170M275 168H380M286 214H380M310 265H380M290 315H380M170 245H75M182 220H75M222 125H75\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"15\" y=\"82\" font-size=\"13\">ア 食道</text><text x=\"385\" y=\"170\" font-size=\"13\">イ 胃</text><text x=\"385\" y=\"214\" font-size=\"13\">ウ すい臓</text><text x=\"385\" y=\"262\" font-size=\"13\">カ 小腸</text><text x=\"385\" y=\"312\" font-size=\"13\">エ 大腸</text><text x=\"20\" y=\"242\" font-size=\"13\">ク 肝臓</text><text x=\"20\" y=\"217\" font-size=\"13\">キ 胆のう</text><text x=\"385\" y=\"345\" font-size=\"13\">オ 肛門</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p52_digestive_path.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "イ（エネルギーをつくり出す）",
-              "acceptedAnswers": [
-                "イ",
-                "エネルギーをつくり出す",
-                "エネルギー"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ア（からだをつくる材料）"
+                },
+                {
+                  "id": "B",
+                  "text": "イ（エネルギーをつくり出す）"
+                },
+                {
+                  "id": "C",
+                  "text": "ウ（病気を防ぐ物質）"
+                },
+                {
+                  "id": "D",
+                  "text": "エ（水分を補う）"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6926,12 +7684,29 @@
               "sourceQuestionNumber": 56,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題4｜問6",
-              "diagramHtml": "<svg viewBox=\"0 0 520 390\" role=\"img\" aria-label=\"ヒトの消化器官、アからク\"><text x=\"12\" y=\"22\" font-size=\"15\">ヒトの消化器官（模式図）</text><path d=\"M200 42 C155 42 152 94 180 115 L180 145 C180 160 166 170 166 190 L166 335\" stroke=\"#315eea\" stroke-width=\"7\" fill=\"none\"/><path d=\"M185 148 C220 130 270 140 270 174 C270 203 240 216 212 201 C190 188 179 164 185 148Z\" fill=\"#efbea7\" stroke=\"#334155\" stroke-width=\"2\"/><path d=\"M205 216 C230 204 260 214 255 237 C250 258 220 258 222 239 C224 221 260 220 277 239 C295 259 275 280 248 270 C223 260 215 288 245 298 C276 308 302 282 286 258\" fill=\"none\" stroke=\"#c77955\" stroke-width=\"7\"/><path d=\"M195 223 C174 210 167 245 169 277 C171 318 190 330 240 330 C290 330 309 318 311 277 C313 244 302 214 280 223\" fill=\"none\" stroke=\"#527a55\" stroke-width=\"10\"/><path d=\"M215 130 C220 119 233 122 236 132\" fill=\"#b4b843\" stroke=\"#65732a\" stroke-width=\"2\"/><path d=\"M80 86H170M275 168H380M286 214H380M310 265H380M290 315H380M170 245H75M182 220H75M222 125H75\" stroke=\"#64748b\" stroke-width=\"1.5\"/><text x=\"15\" y=\"82\" font-size=\"13\">ア 食道</text><text x=\"385\" y=\"170\" font-size=\"13\">イ 胃</text><text x=\"385\" y=\"214\" font-size=\"13\">ウ すい臓</text><text x=\"385\" y=\"262\" font-size=\"13\">カ 小腸</text><text x=\"385\" y=\"312\" font-size=\"13\">エ 大腸</text><text x=\"20\" y=\"242\" font-size=\"13\">ク 肝臓</text><text x=\"20\" y=\"217\" font-size=\"13\">キ 胆のう</text><text x=\"385\" y=\"345\" font-size=\"13\">オ 肛門</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p52_digestive_path.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "場所：カ（小腸）　つくり：柔毛",
-              "acceptedAnswers": [
-                "カ柔毛",
-                "小腸柔毛"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "場所：イ（胃）　つくり：胃腺"
+                },
+                {
+                  "id": "B",
+                  "text": "場所：カ（小腸）　つくり：柔毛"
+                },
+                {
+                  "id": "C",
+                  "text": "場所：エ（大腸）　つくり：ひだ"
+                },
+                {
+                  "id": "D",
+                  "text": "場所：ア（食道）　つくり：筋肉"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6950,11 +7725,29 @@
               "sourceQuestionNumber": 57,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題5｜問1",
-              "diagramHtml": "<svg viewBox=\"0 0 600 300\" role=\"img\" aria-label=\"動滑車と2つの輪軸を組み合わせた装置\"><text x=\"12\" y=\"20\" font-size=\"15\">滑車と輪軸の組み合わせ（模式図）</text><path d=\"M35 50H565\" stroke=\"#8b8b8b\" stroke-width=\"8\"/><circle cx=\"105\" cy=\"185\" r=\"35\" fill=\"#e7b2c9\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"98\" y=\"191\" font-size=\"13\">動滑車</text><rect x=\"82\" y=\"235\" width=\"46\" height=\"30\" fill=\"#aaa\"/><text x=\"87\" y=\"257\" font-size=\"12\">A 60g</text><circle cx=\"270\" cy=\"110\" r=\"32\" fill=\"#e6afc8\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"110\" r=\"16\" fill=\"#ce8daa\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"252\" y=\"158\" font-size=\"12\">輪軸1</text><text x=\"220\" y=\"75\" font-size=\"12\">半径4 cm / 2 cm</text><circle cx=\"440\" cy=\"110\" r=\"45\" fill=\"#e6afc8\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"440\" cy=\"110\" r=\"15\" fill=\"#ce8daa\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"420\" y=\"170\" font-size=\"12\">輪軸2</text><text x=\"400\" y=\"57\" font-size=\"12\">半径6 cm / 2 cm</text><path d=\"M35 50V185 A70 70 0 0 0 175 185 V110 H254M286 110H395M455 110V225\" stroke=\"#334155\" stroke-width=\"3\" fill=\"none\"/><rect x=\"425\" y=\"225\" width=\"48\" height=\"34\" fill=\"#aaa\"/><text x=\"430\" y=\"247\" font-size=\"12\">B 300g</text><text x=\"25\" y=\"40\" font-size=\"12\">ばねばかり</text><text x=\"170\" y=\"100\" font-size=\"13\">P</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p52_compound_pulley.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "100 g",
-              "acceptedAnswers": [
-                "100 g"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "80 g"
+                },
+                {
+                  "id": "B",
+                  "text": "100 g"
+                },
+                {
+                  "id": "C",
+                  "text": "120 g"
+                },
+                {
+                  "id": "D",
+                  "text": "150 g"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
@@ -6973,11 +7766,29 @@
               "sourceQuestionNumber": 58,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題5｜問2",
-              "diagramHtml": "<svg viewBox=\"0 0 600 300\" role=\"img\" aria-label=\"動滑車と2つの輪軸を組み合わせた装置\"><text x=\"12\" y=\"20\" font-size=\"15\">滑車と輪軸の組み合わせ（模式図）</text><path d=\"M35 50H565\" stroke=\"#8b8b8b\" stroke-width=\"8\"/><circle cx=\"105\" cy=\"185\" r=\"35\" fill=\"#e7b2c9\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"98\" y=\"191\" font-size=\"13\">動滑車</text><rect x=\"82\" y=\"235\" width=\"46\" height=\"30\" fill=\"#aaa\"/><text x=\"87\" y=\"257\" font-size=\"12\">A 60g</text><circle cx=\"270\" cy=\"110\" r=\"32\" fill=\"#e6afc8\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"110\" r=\"16\" fill=\"#ce8daa\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"252\" y=\"158\" font-size=\"12\">輪軸1</text><text x=\"220\" y=\"75\" font-size=\"12\">半径4 cm / 2 cm</text><circle cx=\"440\" cy=\"110\" r=\"45\" fill=\"#e6afc8\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"440\" cy=\"110\" r=\"15\" fill=\"#ce8daa\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"420\" y=\"170\" font-size=\"12\">輪軸2</text><text x=\"400\" y=\"57\" font-size=\"12\">半径6 cm / 2 cm</text><path d=\"M35 50V185 A70 70 0 0 0 175 185 V110 H254M286 110H395M455 110V225\" stroke=\"#334155\" stroke-width=\"3\" fill=\"none\"/><rect x=\"425\" y=\"225\" width=\"48\" height=\"34\" fill=\"#aaa\"/><text x=\"430\" y=\"247\" font-size=\"12\">B 300g</text><text x=\"25\" y=\"40\" font-size=\"12\">ばねばかり</text><text x=\"170\" y=\"100\" font-size=\"13\">P</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p52_compound_pulley.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "50 g",
-              "acceptedAnswers": [
-                "50 g"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "25 g"
+                },
+                {
+                  "id": "B",
+                  "text": "40 g"
+                },
+                {
+                  "id": "C",
+                  "text": "50 g"
+                },
+                {
+                  "id": "D",
+                  "text": "100 g"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
               ]
             },
             {
@@ -6996,11 +7807,29 @@
               "sourceQuestionNumber": 59,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題5｜問3",
-              "diagramHtml": "<svg viewBox=\"0 0 600 300\" role=\"img\" aria-label=\"動滑車と2つの輪軸を組み合わせた装置\"><text x=\"12\" y=\"20\" font-size=\"15\">滑車と輪軸の組み合わせ（模式図）</text><path d=\"M35 50H565\" stroke=\"#8b8b8b\" stroke-width=\"8\"/><circle cx=\"105\" cy=\"185\" r=\"35\" fill=\"#e7b2c9\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"98\" y=\"191\" font-size=\"13\">動滑車</text><rect x=\"82\" y=\"235\" width=\"46\" height=\"30\" fill=\"#aaa\"/><text x=\"87\" y=\"257\" font-size=\"12\">A 60g</text><circle cx=\"270\" cy=\"110\" r=\"32\" fill=\"#e6afc8\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"110\" r=\"16\" fill=\"#ce8daa\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"252\" y=\"158\" font-size=\"12\">輪軸1</text><text x=\"220\" y=\"75\" font-size=\"12\">半径4 cm / 2 cm</text><circle cx=\"440\" cy=\"110\" r=\"45\" fill=\"#e6afc8\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"440\" cy=\"110\" r=\"15\" fill=\"#ce8daa\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"420\" y=\"170\" font-size=\"12\">輪軸2</text><text x=\"400\" y=\"57\" font-size=\"12\">半径6 cm / 2 cm</text><path d=\"M35 50V185 A70 70 0 0 0 175 185 V110 H254M286 110H395M455 110V225\" stroke=\"#334155\" stroke-width=\"3\" fill=\"none\"/><rect x=\"425\" y=\"225\" width=\"48\" height=\"34\" fill=\"#aaa\"/><text x=\"430\" y=\"247\" font-size=\"12\">B 300g</text><text x=\"25\" y=\"40\" font-size=\"12\">ばねばかり</text><text x=\"170\" y=\"100\" font-size=\"13\">P</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p52_compound_pulley.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "40 g",
-              "acceptedAnswers": [
-                "40 g"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "20 g"
+                },
+                {
+                  "id": "B",
+                  "text": "30 g"
+                },
+                {
+                  "id": "C",
+                  "text": "40 g"
+                },
+                {
+                  "id": "D",
+                  "text": "60 g"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
               ]
             },
             {
@@ -7019,15 +7848,33 @@
               "sourceQuestionNumber": 60,
               "sourceDifficulty": "練習問題",
               "sourceLabel": "練習問題5｜問4",
-              "diagramHtml": "<svg viewBox=\"0 0 600 300\" role=\"img\" aria-label=\"動滑車と2つの輪軸を組み合わせた装置\"><text x=\"12\" y=\"20\" font-size=\"15\">滑車と輪軸の組み合わせ（模式図）</text><path d=\"M35 50H565\" stroke=\"#8b8b8b\" stroke-width=\"8\"/><circle cx=\"105\" cy=\"185\" r=\"35\" fill=\"#e7b2c9\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"98\" y=\"191\" font-size=\"13\">動滑車</text><rect x=\"82\" y=\"235\" width=\"46\" height=\"30\" fill=\"#aaa\"/><text x=\"87\" y=\"257\" font-size=\"12\">A 60g</text><circle cx=\"270\" cy=\"110\" r=\"32\" fill=\"#e6afc8\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"270\" cy=\"110\" r=\"16\" fill=\"#ce8daa\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"252\" y=\"158\" font-size=\"12\">輪軸1</text><text x=\"220\" y=\"75\" font-size=\"12\">半径4 cm / 2 cm</text><circle cx=\"440\" cy=\"110\" r=\"45\" fill=\"#e6afc8\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"440\" cy=\"110\" r=\"15\" fill=\"#ce8daa\" stroke=\"#334155\" stroke-width=\"2\"/><text x=\"420\" y=\"170\" font-size=\"12\">輪軸2</text><text x=\"400\" y=\"57\" font-size=\"12\">半径6 cm / 2 cm</text><path d=\"M35 50V185 A70 70 0 0 0 175 185 V110 H254M286 110H395M455 110V225\" stroke=\"#334155\" stroke-width=\"3\" fill=\"none\"/><rect x=\"425\" y=\"225\" width=\"48\" height=\"34\" fill=\"#aaa\"/><text x=\"430\" y=\"247\" font-size=\"12\">B 300g</text><text x=\"25\" y=\"40\" font-size=\"12\">ばねばかり</text><text x=\"170\" y=\"100\" font-size=\"13\">P</text></svg>",
-              "type": "text",
+              "diagramHtml": "<img src=\"assets/rika05/p52_compound_pulley.webp\" alt=\"教科書原本から切り抜いた図表\" loading=\"lazy\">",
+              "type": "choice",
               "answer": "P点：30 cm　おもりA：30 cm",
-              "acceptedAnswers": [
-                "P30cmA30cm",
-                "30cm30cm"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "P点：10 cm　おもりA：20 cm"
+                },
+                {
+                  "id": "B",
+                  "text": "P点：30 cm　おもりA：30 cm"
+                },
+                {
+                  "id": "C",
+                  "text": "P点：20 cm　おもりA：10 cm"
+                },
+                {
+                  "id": "D",
+                  "text": "P点：30 cm　おもりA：60 cm"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             }
-          ]
+          ],
+          "revision": "1.22"
         },
         {
           "id": "science-16-electricity-magnetism",
