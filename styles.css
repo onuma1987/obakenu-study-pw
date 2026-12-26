@@ -1139,3 +1139,43 @@ html, body { width:100%; height:100%; min-height:100%; overflow:hidden; }
 .multi-answer-fields .single-answer-label{margin:0}
 .multi-answer-fields .single-answer-label span{display:block;margin:0 0 5px}
 @media(max-width:760px){.numeric-keypad{width:min(100%,390px);margin:8px 0 0}.numeric-key{min-height:44px;font-size:19px}.multi-answer-fields{grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px}}
+
+
+/* v1.3: preserve the approved quiz layout; prevent source figures from being clipped.
+   The left question pane scrolls internally when content is taller than the iPad viewport.
+   The right hint/navigation panel and its button labels/positions remain unchanged. */
+#app > .quiz-layout {
+  height:100% !important; min-height:0 !important; max-height:100% !important;
+  overflow:hidden !important; grid-template-columns:minmax(0,1fr) 250px !important;
+}
+#app > .quiz-layout > .quiz-main {
+  min-height:0 !important; height:100% !important; max-height:100% !important;
+  display:flex !important; flex-direction:column !important; justify-content:flex-start !important;
+  overflow-x:hidden !important; overflow-y:auto !important;
+  -webkit-overflow-scrolling:touch; overscroll-behavior-y:contain;
+  touch-action:pan-y pinch-zoom;
+}
+#app > .quiz-layout > .quiz-main .question-diagram,
+#app > .quiz-layout > .quiz-main .rika-source-figure {
+  flex:0 0 auto !important; width:100% !important; max-width:100% !important;
+  height:auto !important; max-height:none !important; overflow:visible !important;
+  margin:10px auto !important; box-sizing:border-box;
+}
+#app > .quiz-layout > .quiz-main .question-diagram img,
+#app > .quiz-layout > .quiz-main .rika-source-figure img,
+#app > .quiz-layout > .quiz-main img.source-diagram {
+  display:block !important; width:auto !important; height:auto !important;
+  max-width:100% !important; max-height:min(46vh,420px) !important;
+  object-fit:contain !important; margin:0 auto !important;
+}
+#app > .quiz-layout > .quiz-main .choices,
+#app > .quiz-layout > .quiz-main .multi-confirm-actions,
+#app > .quiz-layout > .quiz-main #feedback { flex:0 0 auto !important; }
+#app > .quiz-layout > .quiz-main .multi-confirm-actions { margin:12px 0 4px !important; }
+@media (max-width:760px) {
+  #app > .quiz-layout { grid-template-columns:minmax(0,1fr) !important; grid-template-rows:minmax(0,1fr) auto !important; }
+  #app > .quiz-layout > .quiz-main { max-height:100% !important; }
+  #app > .quiz-layout > .quiz-main .question-diagram img,
+  #app > .quiz-layout > .quiz-main .rika-source-figure img,
+  #app > .quiz-layout > .quiz-main img.source-diagram { max-height:38vh !important; }
+}
