@@ -1269,8 +1269,7 @@
               "important": true,
               "sourceQuestionNumber": 1,
               "sourceDifficulty": "point",
-              "sourceLabel": "てこのつり合い｜回すはたらき",
-              "confirmBeforeCheck": true
+              "sourceLabel": "てこのつり合い｜回すはたらき"
             },
             {
               "id": "sci02-point-02",
@@ -1314,8 +1313,7 @@
               "important": true,
               "sourceQuestionNumber": 2,
               "sourceDifficulty": "point",
-              "sourceLabel": "てこのつり合い｜左右のはたらき",
-              "confirmBeforeCheck": true
+              "sourceLabel": "てこのつり合い｜左右のはたらき"
             },
             {
               "id": "sci02-point-03",
@@ -1359,8 +1357,7 @@
               "important": false,
               "sourceQuestionNumber": 3,
               "sourceDifficulty": "point",
-              "sourceLabel": "てこの計算｜支点",
-              "confirmBeforeCheck": true
+              "sourceLabel": "てこの計算｜支点"
             },
             {
               "id": "sci02-point-04",
@@ -1404,8 +1401,7 @@
               "important": false,
               "sourceQuestionNumber": 4,
               "sourceDifficulty": "point",
-              "sourceLabel": "てこの計算｜手順",
-              "confirmBeforeCheck": true
+              "sourceLabel": "てこの計算｜手順"
             },
             {
               "id": "sci02-point-05",
@@ -1449,8 +1445,7 @@
               "important": true,
               "sourceQuestionNumber": 5,
               "sourceDifficulty": "point",
-              "sourceLabel": "定滑車｜はたらき",
-              "confirmBeforeCheck": true
+              "sourceLabel": "定滑車｜はたらき"
             },
             {
               "id": "sci02-point-06",
@@ -1494,8 +1489,7 @@
               "important": true,
               "sourceQuestionNumber": 6,
               "sourceDifficulty": "point",
-              "sourceLabel": "定滑車｜力の向きと大きさ",
-              "confirmBeforeCheck": true
+              "sourceLabel": "定滑車｜力の向きと大きさ"
             },
             {
               "id": "sci02-point-07",
@@ -1539,8 +1533,7 @@
               "important": false,
               "sourceQuestionNumber": 7,
               "sourceDifficulty": "point",
-              "sourceLabel": "定滑車｜距離",
-              "confirmBeforeCheck": true
+              "sourceLabel": "定滑車｜距離"
             },
             {
               "id": "sci02-point-08",
@@ -1584,8 +1577,7 @@
               "important": true,
               "sourceQuestionNumber": 8,
               "sourceDifficulty": "point",
-              "sourceLabel": "動滑車｜力",
-              "confirmBeforeCheck": true
+              "sourceLabel": "動滑車｜力"
             },
             {
               "id": "sci02-point-09",
@@ -1629,8 +1621,7 @@
               "important": true,
               "sourceQuestionNumber": 9,
               "sourceDifficulty": "point",
-              "sourceLabel": "動滑車｜距離",
-              "confirmBeforeCheck": true
+              "sourceLabel": "動滑車｜距離"
             },
             {
               "id": "sci02-point-10",
@@ -1674,8 +1665,7 @@
               "important": false,
               "sourceQuestionNumber": 10,
               "sourceDifficulty": "point",
-              "sourceLabel": "動滑車｜力の向き",
-              "confirmBeforeCheck": true
+              "sourceLabel": "動滑車｜力の向き"
             },
             {
               "id": "sci02-point-11",
@@ -1719,8 +1709,7 @@
               "important": true,
               "sourceQuestionNumber": 11,
               "sourceDifficulty": "point",
-              "sourceLabel": "組み合わせ滑車｜力",
-              "confirmBeforeCheck": true
+              "sourceLabel": "組み合わせ滑車｜力"
             },
             {
               "id": "sci02-point-12",
@@ -1764,8 +1753,7 @@
               "important": true,
               "sourceQuestionNumber": 12,
               "sourceDifficulty": "point",
-              "sourceLabel": "組み合わせ滑車｜ひもの力",
-              "confirmBeforeCheck": true
+              "sourceLabel": "組み合わせ滑車｜ひもの力"
             },
             {
               "id": "sci02-point-13",
@@ -1809,8 +1797,7 @@
               "important": true,
               "sourceQuestionNumber": 13,
               "sourceDifficulty": "point",
-              "sourceLabel": "力と距離｜反比例",
-              "confirmBeforeCheck": true
+              "sourceLabel": "力と距離｜反比例"
             },
             {
               "id": "sci02-point-14",
@@ -1854,8 +1841,7 @@
               "important": true,
               "sourceQuestionNumber": 14,
               "sourceDifficulty": "point",
-              "sourceLabel": "滑車の重さ｜計算",
-              "confirmBeforeCheck": true
+              "sourceLabel": "滑車の重さ｜計算"
             },
             {
               "id": "sci02-point-15",
@@ -1899,8 +1885,7 @@
               "important": true,
               "sourceQuestionNumber": 15,
               "sourceDifficulty": "point",
-              "sourceLabel": "輪軸｜しくみ",
-              "confirmBeforeCheck": true
+              "sourceLabel": "輪軸｜しくみ"
             },
             {
               "id": "sci02-point-16",
@@ -1944,8 +1929,7 @@
               "important": true,
               "sourceQuestionNumber": 16,
               "sourceDifficulty": "point",
-              "sourceLabel": "輪軸｜回すはたらき",
-              "confirmBeforeCheck": true
+              "sourceLabel": "輪軸｜回すはたらき"
             },
             {
               "id": "sci02-point-17",
@@ -1989,8 +1973,7 @@
               "important": true,
               "sourceQuestionNumber": 17,
               "sourceDifficulty": "point",
-              "sourceLabel": "輪軸｜つり合い",
-              "confirmBeforeCheck": true
+              "sourceLabel": "輪軸｜つり合い"
             },
             {
               "id": "sci02-point-18",
@@ -2034,8 +2017,7 @@
               "important": true,
               "sourceQuestionNumber": 18,
               "sourceDifficulty": "point",
-              "sourceLabel": "輪軸｜半径とおもり",
-              "confirmBeforeCheck": true
+              "sourceLabel": "輪軸｜半径とおもり"
             },
             {
               "id": "sci02-point-19",
@@ -2079,53 +2061,34 @@
               "important": false,
               "sourceQuestionNumber": 19,
               "sourceDifficulty": "point",
-              "sourceLabel": "輪軸｜距離",
-              "confirmBeforeCheck": true
+              "sourceLabel": "輪軸｜距離"
             },
             {
               "id": "sci02-review-01",
-              "type": "choice",
-              "question": "次の文の（①）・（②）にあてはまることばの組み合わせとして正しいものを選びなさい。\n「てこが（①）とき、てこのどの位置に（②）をとっても、『左に回そうとするはたらき＝右に回そうとするはたらき』は成り立つ。」",
-              "choices": [
-                {
-                  "id": "A",
-                  "text": "① つり合っている　② 支点"
-                },
-                {
-                  "id": "B",
-                  "text": "① つり合っている　② 力点"
-                },
-                {
-                  "id": "C",
-                  "text": "① 傾いている　② 支点"
-                },
-                {
-                  "id": "D",
-                  "text": "① 傾いている　② 力点"
-                }
-              ],
-              "correctChoiceIds": [
-                "A"
-              ],
+              "type": "text",
+              "question": "次の文の（①）・（②）にあてはまることばを答えなさい。\n「てこが（①）とき、てこのどの位置に（②）をとっても、『左に回そうとするはたらき＝右に回そうとするはたらき』は成り立つ。」",
+              "choices": [],
+              "correctChoiceIds": [],
               "answer": "① つり合っている　② 支点",
               "acceptedAnswers": [
                 "① つり合っている　② 支点"
               ],
               "hints": [
-                "①はてこが水平で静止している状態、②は回転の中心にあたる点です。"
+                "てこが静止して水平になっている状態です。",
+                "どこを基準にしても左右の回すはたらきはつり合います。",
+                "①は状態、②は回転の中心の名称です。",
+                "つり合いの条件を思い出します。"
               ],
               "explanation": {
-                "correctReason": "てこがつり合っているときは、どの位置を支点として考えても左右の回すはたらきが等しくなります。",
-                "keyPoint": "①は「つり合っている」、②は「支点」です。",
-                "wrongReason": "てこが傾いている状態ではつり合いの条件は成り立ちません。また、基準にする点は力点ではなく支点です。"
+                "correctReason": "① つり合っている　② 支点",
+                "keyPoint": "どこを基準にしても左右の回すはたらきはつり合います。",
+                "wrongReason": "問題文の条件と、答えに必要な用語・数値を確認しましょう。"
               },
               "difficulty": "applied",
               "important": true,
               "sourceQuestionNumber": 1,
               "sourceDifficulty": "review",
-              "sourceLabel": "要点チェック｜てこのつり合い",
-              "answerParts": [],
-              "confirmBeforeCheck": true
+              "sourceLabel": "要点チェック 問1"
             },
             {
               "id": "sci02-review-02",
@@ -2171,8 +2134,7 @@
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問2",
               "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 190\" role=\"img\" aria-label=\"固定滑車Xと動滑車Y\"><g fill=\"none\" stroke=\"#64748b\" stroke-width=\"5\"><path d=\"M32 25h120M207 25h120\"/><path d=\"M52 25v66M52 91a32 32 0 0 0 64 0V25\"/><path d=\"M224 25v52M224 77a32 32 0 0 0 64 0V25M288 77v35\"/></g><circle cx=\"84\" cy=\"91\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><circle cx=\"256\" cy=\"77\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><path d=\"M84 119v28M256 105v25\" stroke=\"#43536e\" stroke-width=\"4\"/><rect x=\"67\" y=\"147\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><rect x=\"239\" y=\"130\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><text x=\"82\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">X 固定</text><text x=\"256\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">Y 動く</text><text x=\"84\" y=\"184\" text-anchor=\"middle\" font-size=\"17\">100g</text><text x=\"256\" y=\"177\" text-anchor=\"middle\" font-size=\"17\">100g</text></svg>",
-              "selectionInstruction": "正しい組み合わせを1つ選んでください。",
-              "confirmBeforeCheck": true
+              "selectionInstruction": "正しい組み合わせを1つ選んでください。"
             },
             {
               "id": "sci02-review-03",
@@ -2200,22 +2162,7 @@
               "sourceQuestionNumber": 3,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問3",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 190\" role=\"img\" aria-label=\"固定滑車Xと動滑車Y\"><g fill=\"none\" stroke=\"#64748b\" stroke-width=\"5\"><path d=\"M32 25h120M207 25h120\"/><path d=\"M52 25v66M52 91a32 32 0 0 0 64 0V25\"/><path d=\"M224 25v52M224 77a32 32 0 0 0 64 0V25M288 77v35\"/></g><circle cx=\"84\" cy=\"91\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><circle cx=\"256\" cy=\"77\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><path d=\"M84 119v28M256 105v25\" stroke=\"#43536e\" stroke-width=\"4\"/><rect x=\"67\" y=\"147\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><rect x=\"239\" y=\"130\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><text x=\"82\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">X 固定</text><text x=\"256\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">Y 動く</text><text x=\"84\" y=\"184\" text-anchor=\"middle\" font-size=\"17\">100g</text><text x=\"256\" y=\"177\" text-anchor=\"middle\" font-size=\"17\">100g</text></svg>",
-              "answerParts": [
-                "100",
-                "50"
-              ],
-              "answerPartFormats": [
-                "math",
-                "math"
-              ],
-              "answerFormat": "math",
-              "inputPlaceholder": "X・Yの力をそれぞれ数字で入力",
-              "confirmBeforeCheck": false,
-              "answerPartLabels": [
-                "Xの力（g）",
-                "Yの力（g）"
-              ]
+              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 190\" role=\"img\" aria-label=\"固定滑車Xと動滑車Y\"><g fill=\"none\" stroke=\"#64748b\" stroke-width=\"5\"><path d=\"M32 25h120M207 25h120\"/><path d=\"M52 25v66M52 91a32 32 0 0 0 64 0V25\"/><path d=\"M224 25v52M224 77a32 32 0 0 0 64 0V25M288 77v35\"/></g><circle cx=\"84\" cy=\"91\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><circle cx=\"256\" cy=\"77\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><path d=\"M84 119v28M256 105v25\" stroke=\"#43536e\" stroke-width=\"4\"/><rect x=\"67\" y=\"147\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><rect x=\"239\" y=\"130\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><text x=\"82\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">X 固定</text><text x=\"256\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">Y 動く</text><text x=\"84\" y=\"184\" text-anchor=\"middle\" font-size=\"17\">100g</text><text x=\"256\" y=\"177\" text-anchor=\"middle\" font-size=\"17\">100g</text></svg>"
             },
             {
               "id": "sci02-review-04",
@@ -2243,22 +2190,7 @@
               "sourceQuestionNumber": 4,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問4",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 190\" role=\"img\" aria-label=\"固定滑車Xと動滑車Y\"><g fill=\"none\" stroke=\"#64748b\" stroke-width=\"5\"><path d=\"M32 25h120M207 25h120\"/><path d=\"M52 25v66M52 91a32 32 0 0 0 64 0V25\"/><path d=\"M224 25v52M224 77a32 32 0 0 0 64 0V25M288 77v35\"/></g><circle cx=\"84\" cy=\"91\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><circle cx=\"256\" cy=\"77\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><path d=\"M84 119v28M256 105v25\" stroke=\"#43536e\" stroke-width=\"4\"/><rect x=\"67\" y=\"147\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><rect x=\"239\" y=\"130\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><text x=\"82\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">X 固定</text><text x=\"256\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">Y 動く</text><text x=\"84\" y=\"184\" text-anchor=\"middle\" font-size=\"17\">100g</text><text x=\"256\" y=\"177\" text-anchor=\"middle\" font-size=\"17\">100g</text></svg>",
-              "answerParts": [
-                "10",
-                "20"
-              ],
-              "answerPartFormats": [
-                "math",
-                "math"
-              ],
-              "answerFormat": "math",
-              "inputPlaceholder": "X・Yの距離をそれぞれ数字で入力",
-              "confirmBeforeCheck": false,
-              "answerPartLabels": [
-                "Xの距離（cm）",
-                "Yの距離（cm）"
-              ]
+              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 190\" role=\"img\" aria-label=\"固定滑車Xと動滑車Y\"><g fill=\"none\" stroke=\"#64748b\" stroke-width=\"5\"><path d=\"M32 25h120M207 25h120\"/><path d=\"M52 25v66M52 91a32 32 0 0 0 64 0V25\"/><path d=\"M224 25v52M224 77a32 32 0 0 0 64 0V25M288 77v35\"/></g><circle cx=\"84\" cy=\"91\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><circle cx=\"256\" cy=\"77\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><path d=\"M84 119v28M256 105v25\" stroke=\"#43536e\" stroke-width=\"4\"/><rect x=\"67\" y=\"147\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><rect x=\"239\" y=\"130\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><text x=\"82\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">X 固定</text><text x=\"256\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">Y 動く</text><text x=\"84\" y=\"184\" text-anchor=\"middle\" font-size=\"17\">100g</text><text x=\"256\" y=\"177\" text-anchor=\"middle\" font-size=\"17\">100g</text></svg>"
             },
             {
               "id": "sci02-review-05",
@@ -2286,16 +2218,7 @@
               "sourceQuestionNumber": 5,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (1)",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"定滑車と動滑車を組み合わせ、100gのおもりを2本のひもで支える図\"><path d=\"M30 28h300M95 28v102M95 130a35 35 0 0 0 70 0V28M165 130v30\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"5\"/><circle cx=\"130\" cy=\"28\" r=\"22\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"130\" r=\"30\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><path d=\"M130 160v20\" stroke=\"#43536e\" stroke-width=\"4\"/><rect x=\"108\" y=\"180\" width=\"44\" height=\"25\" rx=\"3\" fill=\"#9ba9c2\"/><text x=\"130\" y=\"224\" text-anchor=\"middle\" font-size=\"18\">100g</text><text x=\"235\" y=\"85\" font-size=\"18\">手で引く</text><path d=\"M190 95v32\" stroke=\"#315eea\" stroke-width=\"4\"/><path d=\"m182 120 8 12 8-12\" fill=\"#315eea\"/><text x=\"250\" y=\"170\" font-size=\"17\">支えるひも 2本</text></svg>",
-              "answerParts": [
-                "50"
-              ],
-              "answerPartFormats": [
-                "math"
-              ],
-              "answerFormat": "math",
-              "inputPlaceholder": "数字を入力",
-              "confirmBeforeCheck": false
+              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"定滑車と動滑車を組み合わせ、100gのおもりを2本のひもで支える図\"><path d=\"M30 28h300M95 28v102M95 130a35 35 0 0 0 70 0V28M165 130v30\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"5\"/><circle cx=\"130\" cy=\"28\" r=\"22\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"130\" r=\"30\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><path d=\"M130 160v20\" stroke=\"#43536e\" stroke-width=\"4\"/><rect x=\"108\" y=\"180\" width=\"44\" height=\"25\" rx=\"3\" fill=\"#9ba9c2\"/><text x=\"130\" y=\"224\" text-anchor=\"middle\" font-size=\"18\">100g</text><text x=\"235\" y=\"85\" font-size=\"18\">手で引く</text><path d=\"M190 95v32\" stroke=\"#315eea\" stroke-width=\"4\"/><path d=\"m182 120 8 12 8-12\" fill=\"#315eea\"/><text x=\"250\" y=\"170\" font-size=\"17\">支えるひも 2本</text></svg>"
             },
             {
               "id": "sci02-review-06",
@@ -2323,16 +2246,7 @@
               "sourceQuestionNumber": 6,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (2)",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"定滑車と動滑車を組み合わせ、100gのおもりを2本のひもで支える図\"><path d=\"M30 28h300M95 28v102M95 130a35 35 0 0 0 70 0V28M165 130v30\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"5\"/><circle cx=\"130\" cy=\"28\" r=\"22\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"130\" r=\"30\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><path d=\"M130 160v20\" stroke=\"#43536e\" stroke-width=\"4\"/><rect x=\"108\" y=\"180\" width=\"44\" height=\"25\" rx=\"3\" fill=\"#9ba9c2\"/><text x=\"130\" y=\"224\" text-anchor=\"middle\" font-size=\"18\">100g</text><text x=\"235\" y=\"85\" font-size=\"18\">手で引く</text><path d=\"M190 95v32\" stroke=\"#315eea\" stroke-width=\"4\"/><path d=\"m182 120 8 12 8-12\" fill=\"#315eea\"/><text x=\"250\" y=\"170\" font-size=\"17\">支えるひも 2本</text></svg>",
-              "answerParts": [
-                "20"
-              ],
-              "answerPartFormats": [
-                "math"
-              ],
-              "answerFormat": "math",
-              "inputPlaceholder": "数字を入力",
-              "confirmBeforeCheck": false
+              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"定滑車と動滑車を組み合わせ、100gのおもりを2本のひもで支える図\"><path d=\"M30 28h300M95 28v102M95 130a35 35 0 0 0 70 0V28M165 130v30\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"5\"/><circle cx=\"130\" cy=\"28\" r=\"22\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><circle cx=\"130\" cy=\"130\" r=\"30\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><path d=\"M130 160v20\" stroke=\"#43536e\" stroke-width=\"4\"/><rect x=\"108\" y=\"180\" width=\"44\" height=\"25\" rx=\"3\" fill=\"#9ba9c2\"/><text x=\"130\" y=\"224\" text-anchor=\"middle\" font-size=\"18\">100g</text><text x=\"235\" y=\"85\" font-size=\"18\">手で引く</text><path d=\"M190 95v32\" stroke=\"#315eea\" stroke-width=\"4\"/><path d=\"m182 120 8 12 8-12\" fill=\"#315eea\"/><text x=\"250\" y=\"170\" font-size=\"17\">支えるひも 2本</text></svg>"
             },
             {
               "id": "sci02-review-07",
@@ -2342,8 +2256,7 @@
               "correctChoiceIds": [],
               "answer": "A＝120×20÷60＝40g",
               "acceptedAnswers": [
-                "40g",
-                "40"
+                "A＝120×20÷60＝40g"
               ],
               "hints": [
                 "輪軸は、力×半径の左右のはたらきが等しいとつり合います。",
@@ -2361,16 +2274,7 @@
               "sourceQuestionNumber": 7,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問6 (1)",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"半径60cmの大輪と半径20cmの小輪からなる輪軸\"><circle cx=\"180\" cy=\"105\" r=\"78\" fill=\"#f3d9ee\" stroke=\"#866582\" stroke-width=\"4\"/><circle cx=\"180\" cy=\"105\" r=\"27\" fill=\"#e5c8df\" stroke=\"#866582\" stroke-width=\"4\"/><path d=\"M103 105v80M207 105v80\" stroke=\"#475569\" stroke-width=\"4\"/><rect x=\"88\" y=\"183\" width=\"30\" height=\"20\" fill=\"#9ba9c2\"/><rect x=\"192\" y=\"183\" width=\"30\" height=\"20\" fill=\"#9ba9c2\"/><text x=\"66\" y=\"100\" font-size=\"18\">A</text><text x=\"228\" y=\"100\" font-size=\"18\">B 120g</text><text x=\"180\" y=\"30\" text-anchor=\"middle\" font-size=\"18\">大輪 r=60cm</text><text x=\"180\" y=\"111\" text-anchor=\"middle\" font-size=\"16\">小輪 r=20cm</text></svg>",
-              "answerParts": [
-                "40"
-              ],
-              "answerPartFormats": [
-                "math"
-              ],
-              "answerFormat": "math",
-              "inputPlaceholder": "数字を入力",
-              "confirmBeforeCheck": false
+              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"半径60cmの大輪と半径20cmの小輪からなる輪軸\"><circle cx=\"180\" cy=\"105\" r=\"78\" fill=\"#f3d9ee\" stroke=\"#866582\" stroke-width=\"4\"/><circle cx=\"180\" cy=\"105\" r=\"27\" fill=\"#e5c8df\" stroke=\"#866582\" stroke-width=\"4\"/><path d=\"M103 105v80M207 105v80\" stroke=\"#475569\" stroke-width=\"4\"/><rect x=\"88\" y=\"183\" width=\"30\" height=\"20\" fill=\"#9ba9c2\"/><rect x=\"192\" y=\"183\" width=\"30\" height=\"20\" fill=\"#9ba9c2\"/><text x=\"66\" y=\"100\" font-size=\"18\">A</text><text x=\"228\" y=\"100\" font-size=\"18\">B 120g</text><text x=\"180\" y=\"30\" text-anchor=\"middle\" font-size=\"18\">大輪 r=60cm</text><text x=\"180\" y=\"111\" text-anchor=\"middle\" font-size=\"16\">小輪 r=20cm</text></svg>"
             },
             {
               "id": "sci02-review-08",
@@ -2398,22 +2302,7 @@
               "sourceQuestionNumber": 8,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問6 (2)",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"半径60cmの大輪と半径20cmの小輪からなる輪軸\"><circle cx=\"180\" cy=\"105\" r=\"78\" fill=\"#f3d9ee\" stroke=\"#866582\" stroke-width=\"4\"/><circle cx=\"180\" cy=\"105\" r=\"27\" fill=\"#e5c8df\" stroke=\"#866582\" stroke-width=\"4\"/><path d=\"M103 105v80M207 105v80\" stroke=\"#475569\" stroke-width=\"4\"/><rect x=\"88\" y=\"183\" width=\"30\" height=\"20\" fill=\"#9ba9c2\"/><rect x=\"192\" y=\"183\" width=\"30\" height=\"20\" fill=\"#9ba9c2\"/><text x=\"66\" y=\"100\" font-size=\"18\">A</text><text x=\"228\" y=\"100\" font-size=\"18\">B 120g</text><text x=\"180\" y=\"30\" text-anchor=\"middle\" font-size=\"18\">大輪 r=60cm</text><text x=\"180\" y=\"111\" text-anchor=\"middle\" font-size=\"16\">小輪 r=20cm</text></svg>",
-              "answerParts": [
-                "上",
-                "5"
-              ],
-              "answerPartFormats": [
-                "text",
-                "math"
-              ],
-              "answerFormat": "mixed",
-              "inputPlaceholder": "方向と距離を入力",
-              "confirmBeforeCheck": false,
-              "answerPartLabels": [
-                "動く向き",
-                "移動距離（cm）"
-              ]
+              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"半径60cmの大輪と半径20cmの小輪からなる輪軸\"><circle cx=\"180\" cy=\"105\" r=\"78\" fill=\"#f3d9ee\" stroke=\"#866582\" stroke-width=\"4\"/><circle cx=\"180\" cy=\"105\" r=\"27\" fill=\"#e5c8df\" stroke=\"#866582\" stroke-width=\"4\"/><path d=\"M103 105v80M207 105v80\" stroke=\"#475569\" stroke-width=\"4\"/><rect x=\"88\" y=\"183\" width=\"30\" height=\"20\" fill=\"#9ba9c2\"/><rect x=\"192\" y=\"183\" width=\"30\" height=\"20\" fill=\"#9ba9c2\"/><text x=\"66\" y=\"100\" font-size=\"18\">A</text><text x=\"228\" y=\"100\" font-size=\"18\">B 120g</text><text x=\"180\" y=\"30\" text-anchor=\"middle\" font-size=\"18\">大輪 r=60cm</text><text x=\"180\" y=\"111\" text-anchor=\"middle\" font-size=\"16\">小輪 r=20cm</text></svg>"
             }
           ]
         },
@@ -2467,8 +2356,7 @@
               "important": false,
               "sourceQuestionNumber": 1,
               "sourceDifficulty": "point",
-              "sourceLabel": "水溶液の性質",
-              "confirmBeforeCheck": true
+              "sourceLabel": "水溶液の性質"
             },
             {
               "id": "sci03-point-02",
@@ -2512,8 +2400,7 @@
               "important": true,
               "sourceQuestionNumber": 2,
               "sourceDifficulty": "point",
-              "sourceLabel": "水溶液の分類｜におい",
-              "confirmBeforeCheck": true
+              "sourceLabel": "水溶液の分類｜におい"
             },
             {
               "id": "sci03-point-03",
@@ -2557,8 +2444,7 @@
               "important": true,
               "sourceQuestionNumber": 3,
               "sourceDifficulty": "point",
-              "sourceLabel": "水溶液の分類｜溶質の状態",
-              "confirmBeforeCheck": true
+              "sourceLabel": "水溶液の分類｜溶質の状態"
             },
             {
               "id": "sci03-point-04",
@@ -2602,8 +2488,7 @@
               "important": false,
               "sourceQuestionNumber": 4,
               "sourceDifficulty": "point",
-              "sourceLabel": "水溶液の分類｜液体",
-              "confirmBeforeCheck": true
+              "sourceLabel": "水溶液の分類｜液体"
             },
             {
               "id": "sci03-point-05",
@@ -2647,8 +2532,7 @@
               "important": true,
               "sourceQuestionNumber": 5,
               "sourceDifficulty": "point",
-              "sourceLabel": "水溶液の分類｜液性",
-              "confirmBeforeCheck": true
+              "sourceLabel": "水溶液の分類｜液性"
             },
             {
               "id": "sci03-point-06",
@@ -2692,8 +2576,7 @@
               "important": true,
               "sourceQuestionNumber": 6,
               "sourceDifficulty": "point",
-              "sourceLabel": "指示薬｜BTB液",
-              "confirmBeforeCheck": true
+              "sourceLabel": "指示薬｜BTB液"
             },
             {
               "id": "sci03-point-07",
@@ -2737,8 +2620,7 @@
               "important": false,
               "sourceQuestionNumber": 7,
               "sourceDifficulty": "point",
-              "sourceLabel": "指示薬｜フェノールフタレイン液",
-              "confirmBeforeCheck": true
+              "sourceLabel": "指示薬｜フェノールフタレイン液"
             },
             {
               "id": "sci03-point-08",
@@ -2782,8 +2664,7 @@
               "important": true,
               "sourceQuestionNumber": 8,
               "sourceDifficulty": "point",
-              "sourceLabel": "指示薬｜リトマス紙",
-              "confirmBeforeCheck": true
+              "sourceLabel": "指示薬｜リトマス紙"
             },
             {
               "id": "sci03-point-09",
@@ -2827,8 +2708,7 @@
               "important": false,
               "sourceQuestionNumber": 9,
               "sourceDifficulty": "point",
-              "sourceLabel": "指示薬｜むらさきキャベツ液",
-              "confirmBeforeCheck": true
+              "sourceLabel": "指示薬｜むらさきキャベツ液"
             },
             {
               "id": "sci03-point-10",
@@ -2872,8 +2752,7 @@
               "important": true,
               "sourceQuestionNumber": 10,
               "sourceDifficulty": "point",
-              "sourceLabel": "電解質",
-              "confirmBeforeCheck": true
+              "sourceLabel": "電解質"
             },
             {
               "id": "sci03-point-11",
@@ -2917,8 +2796,7 @@
               "important": true,
               "sourceQuestionNumber": 11,
               "sourceDifficulty": "point",
-              "sourceLabel": "電流を通す水溶液",
-              "confirmBeforeCheck": true
+              "sourceLabel": "電流を通す水溶液"
             },
             {
               "id": "sci03-point-12",
@@ -2962,8 +2840,7 @@
               "important": true,
               "sourceQuestionNumber": 12,
               "sourceDifficulty": "point",
-              "sourceLabel": "pH",
-              "confirmBeforeCheck": true
+              "sourceLabel": "pH"
             },
             {
               "id": "sci03-point-13",
@@ -3007,8 +2884,7 @@
               "important": true,
               "sourceQuestionNumber": 13,
               "sourceDifficulty": "point",
-              "sourceLabel": "pH",
-              "confirmBeforeCheck": true
+              "sourceLabel": "pH"
             },
             {
               "id": "sci03-point-14",
@@ -3052,8 +2928,7 @@
               "important": true,
               "sourceQuestionNumber": 14,
               "sourceDifficulty": "point",
-              "sourceLabel": "中和反応",
-              "confirmBeforeCheck": true
+              "sourceLabel": "中和反応"
             },
             {
               "id": "sci03-point-15",
@@ -3097,8 +2972,7 @@
               "important": true,
               "sourceQuestionNumber": 15,
               "sourceDifficulty": "point",
-              "sourceLabel": "中和でできるもの",
-              "confirmBeforeCheck": true
+              "sourceLabel": "中和でできるもの"
             },
             {
               "id": "sci03-point-16",
@@ -3142,8 +3016,7 @@
               "important": false,
               "sourceQuestionNumber": 16,
               "sourceDifficulty": "point",
-              "sourceLabel": "完全中和",
-              "confirmBeforeCheck": true
+              "sourceLabel": "完全中和"
             },
             {
               "id": "sci03-point-17",
@@ -3187,8 +3060,7 @@
               "important": true,
               "sourceQuestionNumber": 17,
               "sourceDifficulty": "point",
-              "sourceLabel": "中和反応と熱",
-              "confirmBeforeCheck": true
+              "sourceLabel": "中和反応と熱"
             },
             {
               "id": "sci03-point-18",
@@ -3232,8 +3104,7 @@
               "important": false,
               "sourceQuestionNumber": 18,
               "sourceDifficulty": "point",
-              "sourceLabel": "中和反応｜BTB液の色",
-              "confirmBeforeCheck": true
+              "sourceLabel": "中和反応｜BTB液の色"
             },
             {
               "id": "sci03-point-19",
@@ -3277,8 +3148,7 @@
               "important": true,
               "sourceQuestionNumber": 19,
               "sourceDifficulty": "point",
-              "sourceLabel": "中和でできる塩",
-              "confirmBeforeCheck": true
+              "sourceLabel": "中和でできる塩"
             },
             {
               "id": "sci03-point-20",
@@ -3322,8 +3192,7 @@
               "important": false,
               "sourceQuestionNumber": 20,
               "sourceDifficulty": "point",
-              "sourceLabel": "中和後の液性",
-              "confirmBeforeCheck": true
+              "sourceLabel": "中和後の液性"
             },
             {
               "id": "sci03-point-21",
@@ -3367,8 +3236,7 @@
               "important": true,
               "sourceQuestionNumber": 21,
               "sourceDifficulty": "point",
-              "sourceLabel": "残った固体｜水酸化ナトリウムを加える",
-              "confirmBeforeCheck": true
+              "sourceLabel": "残った固体｜水酸化ナトリウムを加える"
             },
             {
               "id": "sci03-point-22",
@@ -3412,8 +3280,7 @@
               "important": true,
               "sourceQuestionNumber": 22,
               "sourceDifficulty": "point",
-              "sourceLabel": "グラフの折れ曲がり",
-              "confirmBeforeCheck": true
+              "sourceLabel": "グラフの折れ曲がり"
             },
             {
               "id": "sci03-review-01",
@@ -3502,8 +3369,7 @@
               "sourceQuestionNumber": 2,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問2 (1)",
-              "selectionInstruction": "正しいものをすべて選んでください。",
-              "confirmBeforeCheck": true
+              "selectionInstruction": "正しいものをすべて選んでください。"
             },
             {
               "id": "sci03-review-03",
@@ -3565,8 +3431,7 @@
               "sourceQuestionNumber": 3,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問2 (2)",
-              "selectionInstruction": "正しいものをすべて選んでください。",
-              "confirmBeforeCheck": true
+              "selectionInstruction": "正しいものをすべて選んでください。"
             },
             {
               "id": "sci03-review-04",
@@ -3629,8 +3494,7 @@
               "sourceQuestionNumber": 4,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問2 (3)",
-              "selectionInstruction": "正しいものをすべて選んでください。",
-              "confirmBeforeCheck": true
+              "selectionInstruction": "正しいものをすべて選んでください。"
             },
             {
               "id": "sci03-review-05",
@@ -3765,8 +3629,7 @@
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (1)",
               "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"残った固体の重さと水酸化ナトリウム水溶液の量のグラフ\"><rect x=\"48\" y=\"15\" width=\"270\" height=\"165\" fill=\"#fbfdff\" stroke=\"#52627a\" stroke-width=\"2\"/><g stroke=\"#d9e1ee\" stroke-width=\"1\"><path d=\"M102 15v165M156 15v165M210 15v165M264 15v165M48 48h270M48 81h270M48 114h270M48 147h270\"/></g><path d=\"M48 180L210 55L318 24\" fill=\"none\" stroke=\"#315eea\" stroke-width=\"4\"/><g fill=\"#17233a\" font-size=\"15\"><text x=\"64\" y=\"164\">A</text><text x=\"102\" y=\"137\">B</text><text x=\"155\" y=\"96\">C</text><text x=\"203\" y=\"50\">D</text><text x=\"266\" y=\"39\">E</text><text x=\"302\" y=\"24\">F</text><text x=\"43\" y=\"201\">0</text><text x=\"105\" y=\"220\">水酸化ナトリウム水溶液の量</text><text transform=\"translate(20 168) rotate(-90)\">残った固体の重さ</text></g></svg>",
-              "selectionInstruction": "正しい点を1つ選んでください。",
-              "confirmBeforeCheck": true
+              "selectionInstruction": "正しい点を1つ選んでください。"
             },
             {
               "id": "sci03-review-09",
@@ -3821,8 +3684,7 @@
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (2)",
               "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"残った固体の重さと水酸化ナトリウム水溶液の量のグラフ\"><rect x=\"48\" y=\"15\" width=\"270\" height=\"165\" fill=\"#fbfdff\" stroke=\"#52627a\" stroke-width=\"2\"/><g stroke=\"#d9e1ee\" stroke-width=\"1\"><path d=\"M102 15v165M156 15v165M210 15v165M264 15v165M48 48h270M48 81h270M48 114h270M48 147h270\"/></g><path d=\"M48 180L210 55L318 24\" fill=\"none\" stroke=\"#315eea\" stroke-width=\"4\"/><g fill=\"#17233a\" font-size=\"15\"><text x=\"64\" y=\"164\">A</text><text x=\"102\" y=\"137\">B</text><text x=\"155\" y=\"96\">C</text><text x=\"203\" y=\"50\">D</text><text x=\"266\" y=\"39\">E</text><text x=\"302\" y=\"24\">F</text><text x=\"43\" y=\"201\">0</text><text x=\"105\" y=\"220\">水酸化ナトリウム水溶液の量</text><text transform=\"translate(20 168) rotate(-90)\">残った固体の重さ</text></g></svg>",
-              "selectionInstruction": "あてはまる点をすべて選んでください。",
-              "confirmBeforeCheck": true
+              "selectionInstruction": "あてはまる点をすべて選んでください。"
             },
             {
               "id": "sci03-review-10",
