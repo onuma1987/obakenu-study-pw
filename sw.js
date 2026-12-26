@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v1-17-rika03-neutralization-scan-update';
+const CACHE='obakenu-study-pwa-v1-18-answerflow-v113-baseline';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=1.17',
- './app.js?v=1.17',
- './content/catalog.json?v=obakenu-v1.17-rika03-neutralization-scan-update',
+ './styles.css?v=1.18',
+ './app.js?v=1.18',
+ './content/catalog.json?v=obakenu-v1.18-answerflow-v113-baseline',
  './assets/bone-original.png',
  './assets/math01-ratio-q26-source-figure.jpg',
  './assets/math09-page-p99.jpg',
