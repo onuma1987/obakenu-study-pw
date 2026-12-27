@@ -1139,3 +1139,46 @@ html, body { width:100%; height:100%; min-height:100%; overflow:hidden; }
 .multi-answer-fields .single-answer-label{margin:0}
 .multi-answer-fields .single-answer-label span{display:block;margin:0 0 5px}
 @media(max-width:760px){.numeric-keypad{width:min(100%,390px);margin:8px 0 0}.numeric-key{min-height:44px;font-size:19px}.multi-answer-fields{grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px}}
+
+
+/* v3.5: 社会第1〜5回を含む問題図表の全体表示調整。問題画面内スクロールは禁止。 */
+.question-diagram{
+ display:flex!important;
+ align-items:center!important;
+ justify-content:center!important;
+ width:100%!important;
+ max-width:100%!important;
+ max-height:clamp(100px,25vh,230px)!important;
+ min-height:0!important;
+ margin:6px auto!important;
+ padding:0!important;
+ overflow:hidden!important;
+}
+.question-diagram figure,
+.question-diagram .question-source-figure{
+ display:flex!important;
+ flex-direction:column!important;
+ align-items:center!important;
+ justify-content:center!important;
+ max-width:100%!important;
+ max-height:100%!important;
+ margin:0!important;
+ padding:0!important;
+ overflow:hidden!important;
+}
+.question-diagram img,
+.question-diagram img.source-diagram{
+ display:block!important;
+ width:auto!important;
+ height:auto!important;
+ max-width:100%!important;
+ max-height:clamp(100px,25vh,230px)!important;
+ object-fit:contain!important;
+ object-position:center!important;
+ margin:0 auto!important;
+}
+.question-diagram figcaption{font-size:10px!important;line-height:1.15!important;margin-top:2px!important}
+@media (min-width:761px) and (max-width:1366px) and (orientation:landscape){
+ .question-diagram{max-height:clamp(105px,26vh,225px)!important;overflow:hidden!important}
+ .question-diagram img,.question-diagram img.source-diagram{max-height:clamp(105px,26vh,225px)!important}
+}
