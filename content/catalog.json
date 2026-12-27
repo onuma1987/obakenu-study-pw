@@ -3720,57 +3720,91 @@
             },
             {
               "id": "sci03-review-06",
-              "type": "text",
+              "type": "choice",
               "question": "酸性の水溶液に、アルカリ性の水溶液を加えていきました。このときみられる反応を何といいますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "answer": "中和反応",
-              "acceptedAnswers": [
-                "中和反応"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "中和反応"
+                },
+                {
+                  "id": "B",
+                  "text": "分解"
+                },
+                {
+                  "id": "C",
+                  "text": "燃焼"
+                },
+                {
+                  "id": "D",
+                  "text": "蒸発"
+                }
               ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "中和反応",
+              "acceptedAnswers": [],
               "hints": [
                 "酸性とアルカリ性の性質がたがいに打ち消されます。",
-                "この反応を中和反応といいます。",
-                "反応の名前を答えます。",
-                "問いに含まれる条件を整理し、求める内容に合わせて答えます。"
+                "この反応の名前を選びます。",
+                "酸とアルカリが反応することを表す用語です。"
               ],
               "explanation": {
-                "correctReason": "中和反応",
-                "keyPoint": "この反応を中和反応といいます。",
-                "wrongReason": "問題文の条件と、答えに必要な用語・数値を確認しましょう。"
+                "correctReason": "正解はAです。酸性の水溶液とアルカリ性の水溶液が互いの性質を打ち消し合う反応を中和反応といいます。",
+                "keyPoint": "酸性とアルカリ性の水溶液を混ぜると中和反応が起こります。",
+                "wrongReason": "酸性とアルカリ性が互いの性質を打ち消し合う反応の名称を確認しましょう。"
               },
               "difficulty": "applied",
               "important": true,
               "sourceQuestionNumber": 6,
               "sourceDifficulty": "review",
-              "sourceLabel": "要点チェック 問4 (1)"
+              "sourceLabel": "要点チェック 問4 (1)",
+              "selectionInstruction": "正しいものを1つ選び、「回答を確認」を押してください。"
             },
             {
               "id": "sci03-review-07",
-              "type": "text",
+              "type": "choice",
               "question": "酸性の水溶液とアルカリ性の水溶液の中和反応によってできるものは何ですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "answer": "塩と水",
-              "acceptedAnswers": [
-                "塩と水"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "酸素と水素"
+                },
+                {
+                  "id": "B",
+                  "text": "塩と水"
+                },
+                {
+                  "id": "C",
+                  "text": "二酸化炭素と水"
+                },
+                {
+                  "id": "D",
+                  "text": "金属と水素"
+                }
               ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "塩と水",
+              "acceptedAnswers": [],
               "hints": [
-                "中和反応の生成物を思い出します。",
-                "中和反応によって塩と水ができます。",
-                "塩酸と水酸化ナトリウムなら食塩と水です。",
-                "問いに含まれる条件を整理し、求める内容に合わせて答えます。"
+                "中和反応によってできる物質を考えます。",
+                "中和反応では、酸の陰イオンとアルカリの陽イオンから塩ができます。",
+                "もう一つできる物質は水です。"
               ],
               "explanation": {
-                "correctReason": "塩と水",
-                "keyPoint": "中和反応によって塩と水ができます。",
-                "wrongReason": "問題文の条件と、答えに必要な用語・数値を確認しましょう。"
+                "correctReason": "正解はBです。酸性の水溶液とアルカリ性の水溶液が中和すると、塩と水ができます。",
+                "keyPoint": "中和反応の生成物は塩と水です。例えば塩酸と水酸化ナトリウム水溶液からは、食塩と水ができます。",
+                "wrongReason": "中和反応でできる物質は、塩と水の組み合わせです。"
               },
               "difficulty": "applied",
               "important": true,
               "sourceQuestionNumber": 7,
               "sourceDifficulty": "review",
-              "sourceLabel": "要点チェック 問4 (2)"
+              "sourceLabel": "要点チェック 問4 (2)",
+              "selectionInstruction": "正しいものを1つ選び、「回答を確認」を押してください。"
             },
             {
               "id": "sci03-review-08",
