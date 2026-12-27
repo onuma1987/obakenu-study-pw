@@ -1195,3 +1195,32 @@ html, body { width:100%; height:100%; min-height:100%; overflow:hidden; }
  #app > .quiz-layout{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr) auto!important;}
  #app > .quiz-layout > .quiz-main{overflow:hidden!important;}
 }
+
+
+/* v1.6: Rika 05 figure fit. Keep the approved two-pane quiz UI fixed and
+   give each source figure the remaining vertical space; never crop the image. */
+#app > .quiz-layout > .quiz-main .question-diagram{
+  flex:1 1 0!important;
+  min-height:0!important;
+  max-height:none!important;
+  height:auto!important;
+  width:100%!important;
+  max-width:100%!important;
+  overflow:hidden!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  margin:2px auto!important;
+}
+#app > .quiz-layout > .quiz-main .question-diagram img,
+#app > .quiz-layout > .quiz-main img.source-diagram{
+  flex:0 1 auto!important;
+  display:block!important;
+  width:auto!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  object-fit:contain!important;
+  object-position:center center!important;
+  margin:0 auto!important;
+}
