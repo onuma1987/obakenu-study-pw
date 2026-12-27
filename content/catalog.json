@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1.6-rika05-diagram-fit-no-scroll",
+  "contentVersion": "1.7-rika05-diagram-crop-fit",
   "subjects": [
     {
       "id": "science",
@@ -8085,7 +8085,7 @@
               ]
             }
           ],
-          "revision": "1.22"
+          "revision": "1.7"
         },
         {
           "id": "science-16-electricity-magnetism",

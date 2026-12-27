@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v1-6-rika05-diagram-fit-no-scroll';
+const CACHE='obakenu-study-pwa-v1-7-rika05-diagram-crop-fit';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=1.6',
- './app.js?v=1.6',
- './content/catalog.json?v=1.6-rika05-diagram-fit-no-scroll',
+ './styles.css?v=1.7',
+ './app.js?v=1.7',
+ './content/catalog.json?v=1.7-rika05-diagram-fit-no-scroll',
  './assets/rika02/q26-27_wheel_axis.png',
  './assets/rika02/q24-25_pulley_pair.png',
  './assets/rika02/q21-23_pulley_XY.png',
