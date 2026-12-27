@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1.4-rika03-fixed-layout",
+  "contentVersion": "1.5-rika04-choice-all32",
   "subjects": [
     {
       "id": "science",
@@ -5267,24 +5267,42 @@
             },
             {
               "id": "sci04-review-24",
-              "question": "次の消化器官を、口を先頭にして食べ物が通る順に並べなさい。\n(ア) 胃　(イ) 大腸　(ウ) 小腸　(エ) 食道",
+              "question": "次の消化器官を、口を先頭にして食べ物が通る順に並べたものはどれですか。\n（ア）胃　（イ）大腸　（ウ）小腸　（エ）食道",
               "hints": [
-                "食道は口と胃の間にあります。"
+                "食べ物が口から肛門へ進む道すじを思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "食べ物は、口→食道→胃→小腸→大腸の順に通ります。",
-                "keyPoint": "食道を胃の前に置き、小腸を大腸の前に置きます。",
-                "wrongReason": "(エ) 食道 → (ア) 胃 → (ウ) 小腸 → (イ) 大腸"
+                "correctReason": "食べ物は、口から食道、胃、小腸、大腸の順に通ります。",
+                "keyPoint": "食道は胃の前、小腸は大腸の前です。",
+                "wrongReason": "胃と食道、または小腸と大腸の順序が入れ替わっています。"
               },
               "difficulty": "review",
               "important": true,
               "sourceQuestionNumber": 24,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック 問3",
-              "type": "text",
-              "answer": "エ→ア→ウ→イ",
-              "acceptedAnswers": [
-                "エ→ア→ウ→イ"
+              "type": "choice",
+              "answer": "エ → ア → ウ → イ",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "エ → ア → ウ → イ"
+                },
+                {
+                  "id": "B",
+                  "text": "ア → エ → ウ → イ"
+                },
+                {
+                  "id": "C",
+                  "text": "エ → ウ → ア → イ"
+                },
+                {
+                  "id": "D",
+                  "text": "エ → ア → イ → ウ"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
               ]
             },
             {
@@ -5329,156 +5347,282 @@
             },
             {
               "id": "sci04-review-26",
-              "question": "デンプンは消化されて最終的に何という物質になりますか。",
+              "question": "デンプンは消化されて、最終的に何という物質になりますか。",
               "hints": [
-                "デンプンは、だ液や小腸の消化酵素によって分解されます。"
+                "デンプンが最後にどこまで分解されるかを考えましょう。"
               ],
               "explanation": {
-                "correctReason": "デンプンは最終的にブドウ糖になります。",
-                "keyPoint": "麦芽糖は途中でできる物質です。",
-                "wrongReason": "ブドウ糖"
+                "correctReason": "デンプンは消化酵素によって分解され、最終的にブドウ糖になります。",
+                "keyPoint": "麦芽糖はデンプンが分解される途中でできる物質です。",
+                "wrongReason": "麦芽糖は途中の物質であり、最終産物ではありません。"
               },
               "difficulty": "review",
               "important": true,
               "sourceQuestionNumber": 26,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック 問5",
-              "type": "text",
+              "type": "choice",
               "answer": "ブドウ糖",
-              "acceptedAnswers": [
-                "ブドウ糖"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "麦芽糖"
+                },
+                {
+                  "id": "B",
+                  "text": "ブドウ糖"
+                },
+                {
+                  "id": "C",
+                  "text": "アミノ酸"
+                },
+                {
+                  "id": "D",
+                  "text": "しぼう酸とモノグリセリド"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
               "id": "sci04-review-27",
-              "question": "だ液にふくまれる、デンプンを消化する消化酵素は何ですか。",
+              "question": "だ液に含まれ、デンプンを消化する消化酵素はどれですか。",
               "hints": [
-                "だ液の消化酵素です。"
+                "だ液が口の中で消化する養分を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "だ液アミラーゼ（プチアリン）です。",
-                "keyPoint": "胃液のペプシンと区別します。",
-                "wrongReason": "だ液アミラーゼ（プチアリン）"
+                "correctReason": "だ液には、デンプンを分解するだ液アミラーゼ（プチアリン）が含まれます。",
+                "keyPoint": "だ液アミラーゼはデンプンにはたらきます。",
+                "wrongReason": "ペプシン・トリプシンは主にタンパク質、リパーゼはしぼうにはたらく酵素です。"
               },
               "difficulty": "review",
               "important": true,
               "sourceQuestionNumber": 27,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック 問6",
-              "type": "text",
+              "type": "choice",
               "answer": "だ液アミラーゼ",
-              "acceptedAnswers": [
-                "だ液アミラーゼ"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ペプシン"
+                },
+                {
+                  "id": "B",
+                  "text": "だ液アミラーゼ"
+                },
+                {
+                  "id": "C",
+                  "text": "トリプシン"
+                },
+                {
+                  "id": "D",
+                  "text": "リパーゼ"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             },
             {
               "id": "sci04-review-28",
-              "question": "タンパク質は消化され、消化・吸収されるときには何という物質になりますか。",
+              "question": "タンパク質は消化されると、最終的に何という物質になりますか。",
               "hints": [
-                "タンパク質は胃や小腸で消化されます。"
+                "タンパク質をつくる基本的な単位を考えましょう。"
               ],
               "explanation": {
-                "correctReason": "タンパク質は最終的にアミノ酸になります。",
-                "keyPoint": "途中でできるペプトンから、さらに分解されます。",
-                "wrongReason": "アミノ酸"
+                "correctReason": "タンパク質は消化酵素によって分解され、最終的にアミノ酸になります。",
+                "keyPoint": "タンパク質の消化産物はアミノ酸です。",
+                "wrongReason": "ブドウ糖や麦芽糖は炭水化物、しぼう酸などはしぼうの消化産物です。"
               },
               "difficulty": "review",
               "important": true,
               "sourceQuestionNumber": 28,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック 問7",
-              "type": "text",
+              "type": "choice",
               "answer": "アミノ酸",
-              "acceptedAnswers": [
-                "アミノ酸"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ブドウ糖"
+                },
+                {
+                  "id": "B",
+                  "text": "麦芽糖"
+                },
+                {
+                  "id": "C",
+                  "text": "アミノ酸"
+                },
+                {
+                  "id": "D",
+                  "text": "しぼう酸とモノグリセリド"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
               ]
             },
             {
               "id": "sci04-review-29",
-              "question": "しぼうは消化され、吸収されるときには何と何という物質になりますか。",
+              "question": "しぼうは消化されると、主に何と何になりますか。",
               "hints": [
-                "リパーゼによってしぼうが分解されます。"
+                "しぼうにはたらく消化酵素と、その分解産物を考えましょう。"
               ],
               "explanation": {
-                "correctReason": "しぼう酸とモノグリセリドになります。",
-                "keyPoint": "2つの物質名を答えます。",
-                "wrongReason": "しぼう酸、モノグリセリド"
+                "correctReason": "しぼうはリパーゼによって分解され、しぼう酸とモノグリセリドになります。",
+                "keyPoint": "しぼうの消化産物は、しぼう酸とモノグリセリドです。",
+                "wrongReason": "ブドウ糖・麦芽糖は炭水化物、アミノ酸はタンパク質の消化産物です。"
               },
               "difficulty": "review",
               "important": true,
               "sourceQuestionNumber": 29,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック 問8",
-              "type": "text",
-              "answer": "しぼう酸・モノグリセリド",
-              "acceptedAnswers": [
-                "しぼう酸・モノグリセリド"
+              "type": "choice",
+              "answer": "しぼう酸とモノグリセリド",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ブドウ糖と麦芽糖"
+                },
+                {
+                  "id": "B",
+                  "text": "アミノ酸とブドウ糖"
+                },
+                {
+                  "id": "C",
+                  "text": "しぼう酸とモノグリセリド"
+                },
+                {
+                  "id": "D",
+                  "text": "グリセリンとアミノ酸"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
               ]
             },
             {
               "id": "sci04-review-30",
-              "question": "小腸の内側のかべのひだにある、小さなとっ起を何といいますか。",
+              "question": "小腸の内側のかべにある、表面積を大きくする小さな突起を何といいますか。",
               "hints": [
-                "小腸の表面積を大きくする小さな突起です。"
+                "小腸の内側にたくさんある突起の名前を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "柔毛（じゅうもう）といいます。",
-                "keyPoint": "ひだの表面にある小さな突起の名前です。",
-                "wrongReason": "柔毛"
+                "correctReason": "小腸の内側には柔毛があり、表面積を大きくして養分を効率よく吸収します。",
+                "keyPoint": "小腸の内側の小さな突起は柔毛です。",
+                "wrongReason": "肺胞は肺、胃腺は胃、腎小体は腎臓にあるつくりです。"
               },
               "difficulty": "review",
               "important": true,
               "sourceQuestionNumber": 30,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック 問9",
-              "type": "text",
-              "answer": "柔毛",
-              "acceptedAnswers": [
-                "柔毛"
+              "type": "choice",
+              "answer": "柔毛（じゅうもう）",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "柔毛（じゅうもう）"
+                },
+                {
+                  "id": "B",
+                  "text": "肺胞"
+                },
+                {
+                  "id": "C",
+                  "text": "胃腺"
+                },
+                {
+                  "id": "D",
+                  "text": "腎小体"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
               ]
             },
             {
               "id": "sci04-review-31",
-              "question": "問9で答えたつくりにある管のうち、問5・問7・問8で答えた物質はそれぞれ何という管に吸収されますか。",
+              "question": "ブドウ糖・アミノ酸・しぼう酸とモノグリセリドが、小腸の柔毛から吸収される管の組み合わせとして正しいものはどれですか。",
               "hints": [
-                "ブドウ糖・アミノ酸と、しぼうの消化産物では吸収先が異なります。"
+                "ブドウ糖・アミノ酸と、しぼうの消化産物の吸収先を分けて考えましょう。"
               ],
               "explanation": {
                 "correctReason": "ブドウ糖とアミノ酸は毛細血管へ、しぼう酸とモノグリセリドはリンパ管へ吸収されます。",
-                "keyPoint": "問5＝ブドウ糖、問7＝アミノ酸、問8＝しぼう酸・モノグリセリドです。",
-                "wrongReason": "問5の物質：毛細血管\n問7の物質：毛細血管\n問8の物質：リンパ管"
+                "keyPoint": "水に溶けやすいブドウ糖・アミノ酸と、しぼうの消化産物では吸収される管が異なります。",
+                "wrongReason": "3種類の養分すべてが同じ管に入るわけではありません。"
               },
               "difficulty": "review",
               "important": true,
               "sourceQuestionNumber": 31,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック 問10",
-              "type": "text",
-              "answer": "問5：毛細血管、問7：毛細血管、問8：リンパ管",
-              "acceptedAnswers": [
-                "問5：毛細血管、問7：毛細血管、問8：リンパ管"
+              "type": "choice",
+              "answer": "ブドウ糖とアミノ酸は毛細血管、しぼうの消化産物はリンパ管に吸収される",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "すべて毛細血管に吸収される"
+                },
+                {
+                  "id": "B",
+                  "text": "すべてリンパ管に吸収される"
+                },
+                {
+                  "id": "C",
+                  "text": "ブドウ糖とアミノ酸は毛細血管、しぼうの消化産物はリンパ管に吸収される"
+                },
+                {
+                  "id": "D",
+                  "text": "ブドウ糖はリンパ管、アミノ酸としぼうの消化産物は毛細血管に吸収される"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
               ]
             },
             {
               "id": "sci04-review-32",
-              "question": "肉食動物と草食動物のうち、消化管が長いのはどちらですか。",
+              "question": "肉食動物と草食動物のうち、一般に消化管が長いのはどちらですか。",
               "hints": [
-                "草に多く含まれるせんい質は消化に時間がかかります。"
+                "肉と草の消化のしやすさの違いを考えましょう。"
               ],
               "explanation": {
-                "correctReason": "草食動物の消化管は長くなっています。",
-                "keyPoint": "肉食動物との違いを答えます。",
-                "wrongReason": "草食動物"
+                "correctReason": "草食動物は、せんい質を多く含む植物を消化するため、一般に消化管が長くなっています。",
+                "keyPoint": "一般に草食動物の消化管は肉食動物より長いです。",
+                "wrongReason": "草に多く含まれるせんい質の消化には時間がかかります。"
               },
               "difficulty": "review",
               "important": false,
               "sourceQuestionNumber": 32,
               "sourceDifficulty": "要点チェック",
               "sourceLabel": "要点チェック 問11",
-              "type": "text",
+              "type": "choice",
               "answer": "草食動物",
-              "acceptedAnswers": [
-                "草食動物"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "肉食動物"
+                },
+                {
+                  "id": "B",
+                  "text": "草食動物"
+                },
+                {
+                  "id": "C",
+                  "text": "どちらも同じ長さ"
+                },
+                {
+                  "id": "D",
+                  "text": "動物の種類によらず一定"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
               ]
             }
           ]
