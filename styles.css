@@ -1141,41 +1141,57 @@ html, body { width:100%; height:100%; min-height:100%; overflow:hidden; }
 @media(max-width:760px){.numeric-keypad{width:min(100%,390px);margin:8px 0 0}.numeric-key{min-height:44px;font-size:19px}.multi-answer-fields{grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px}}
 
 
-/* v1.3: preserve the approved quiz layout; prevent source figures from being clipped.
-   The left question pane scrolls internally when content is taller than the iPad viewport.
-   The right hint/navigation panel and its button labels/positions remain unchanged. */
-#app > .quiz-layout {
-  height:100% !important; min-height:0 !important; max-height:100% !important;
-  overflow:hidden !important; grid-template-columns:minmax(0,1fr) 250px !important;
+
+
+/* v1.4: fixed iPad landscape quiz. No vertical scrolling on the question screen.
+   Keep the approved two-pane UI and right-side navigation unchanged. */
+#app > .quiz-layout{
+  display:grid!important; width:100%!important; height:100%!important; min-height:0!important; max-height:100%!important;
+  grid-template-columns:minmax(0,1fr) 250px!important; grid-template-rows:minmax(0,1fr)!important;
+  overflow:hidden!important; gap:12px!important;
 }
-#app > .quiz-layout > .quiz-main {
-  min-height:0 !important; height:100% !important; max-height:100% !important;
-  display:flex !important; flex-direction:column !important; justify-content:flex-start !important;
-  overflow-x:hidden !important; overflow-y:auto !important;
-  -webkit-overflow-scrolling:touch; overscroll-behavior-y:contain;
-  touch-action:pan-y pinch-zoom;
+#app > .quiz-layout > .quiz-main{
+  display:flex!important; flex-direction:column!important; justify-content:flex-start!important;
+  width:100%!important; height:100%!important; min-width:0!important; min-height:0!important; max-height:100%!important;
+  overflow:hidden!important; padding:clamp(10px,1.15vw,16px)!important; gap:clamp(3px,.55vh,6px)!important;
 }
+#app > .quiz-layout > .quiz-main .question-title,
+#app > .quiz-layout > .quiz-main .q-meta,
+#app > .quiz-layout > .quiz-main .progress,
+#app > .quiz-layout > .quiz-main .question{flex:0 0 auto!important; min-width:0!important;}
+#app > .quiz-layout > .quiz-main .question{font-size:clamp(18px,1.8vw,25px)!important;line-height:1.22!important;max-height:2.45em!important;overflow:hidden!important;margin:2px 0!important;}
 #app > .quiz-layout > .quiz-main .question-diagram,
-#app > .quiz-layout > .quiz-main .rika-source-figure {
-  flex:0 0 auto !important; width:100% !important; max-width:100% !important;
-  height:auto !important; max-height:none !important; overflow:visible !important;
-  margin:10px auto !important; box-sizing:border-box;
+#app > .quiz-layout > .quiz-main .rika-source-figure{
+  flex:0 1 auto!important; min-height:0!important; width:100%!important; max-width:100%!important;
+  height:auto!important; max-height:18vh!important; overflow:hidden!important; margin:2px auto!important;
+  display:flex!important; flex-direction:column!important; justify-content:center!important; align-items:center!important;
 }
 #app > .quiz-layout > .quiz-main .question-diagram img,
 #app > .quiz-layout > .quiz-main .rika-source-figure img,
-#app > .quiz-layout > .quiz-main img.source-diagram {
-  display:block !important; width:auto !important; height:auto !important;
-  max-width:100% !important; max-height:min(46vh,420px) !important;
-  object-fit:contain !important; margin:0 auto !important;
+#app > .quiz-layout > .quiz-main img.source-diagram{
+  display:block!important; width:auto!important; height:auto!important; max-width:100%!important;
+  max-height:16vh!important; object-fit:contain!important; margin:0 auto!important;
 }
-#app > .quiz-layout > .quiz-main .choices,
-#app > .quiz-layout > .quiz-main .multi-confirm-actions,
-#app > .quiz-layout > .quiz-main #feedback { flex:0 0 auto !important; }
-#app > .quiz-layout > .quiz-main .multi-confirm-actions { margin:12px 0 4px !important; }
-@media (max-width:760px) {
-  #app > .quiz-layout { grid-template-columns:minmax(0,1fr) !important; grid-template-rows:minmax(0,1fr) auto !important; }
-  #app > .quiz-layout > .quiz-main { max-height:100% !important; }
-  #app > .quiz-layout > .quiz-main .question-diagram img,
-  #app > .quiz-layout > .quiz-main .rika-source-figure img,
-  #app > .quiz-layout > .quiz-main img.source-diagram { max-height:38vh !important; }
+#app > .quiz-layout > .quiz-main .rika-compact-figure img{max-height:16vh!important;width:auto!important;}
+#app > .quiz-layout > .quiz-main .rika-source-figure figcaption{font-size:10px!important;line-height:1.1!important;margin-top:2px!important;}
+#app > .quiz-layout > .quiz-main .multiple-choice-wrap,
+#app > .quiz-layout > .quiz-main .choices{flex:0 1 auto!important;min-height:0!important;}
+#app > .quiz-layout > .quiz-main .choices{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important;}
+#app > .quiz-layout > .quiz-main .choice{min-width:0!important;min-height:clamp(38px,5.5vh,54px)!important;padding:7px 10px!important;font-size:clamp(13px,1.2vw,17px)!important;line-height:1.25!important;}
+#app > .quiz-layout > .quiz-main .selection-instruction{flex:0 0 auto!important;margin:1px 0 3px!important;font-size:13px!important;}
+#app > .quiz-layout > .quiz-main .quiz-actions{flex:0 0 auto!important;margin:3px 0 0!important;display:flex!important;justify-content:flex-end!important;position:relative!important;z-index:2!important;}
+#app > .quiz-layout > .quiz-main .multi-confirm-actions{margin:3px 0 0!important;}
+#app > .quiz-layout > .quiz-main .multi-confirm-actions button{min-height:42px!important;min-width:160px!important;}
+#app > .quiz-layout > .quiz-main #feedback{flex:0 1 auto!important;min-height:0!important;max-height:15vh!important;overflow:hidden!important;font-size:12px!important;line-height:1.25!important;}
+#app > .quiz-layout > .quiz-main #feedback p{margin:2px 0!important;}
+#app > .quiz-layout > .hint-panel{height:100%!important;min-height:0!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;}
+@media(max-height:700px) and (orientation:landscape){
+ #app > .quiz-layout > .quiz-main{gap:3px!important;padding:8px!important;}
+ #app > .quiz-layout > .quiz-main .question-diagram,#app > .quiz-layout > .quiz-main .rika-source-figure{max-height:15vh!important;}
+ #app > .quiz-layout > .quiz-main .question-diagram img,#app > .quiz-layout > .quiz-main .rika-source-figure img{max-height:13vh!important;}
+ #app > .quiz-layout > .quiz-main .choice{min-height:34px!important;padding:5px 8px!important;}
+}
+@media(max-width:760px){
+ #app > .quiz-layout{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr) auto!important;}
+ #app > .quiz-layout > .quiz-main{overflow:hidden!important;}
 }

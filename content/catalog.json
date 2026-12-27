@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "1.3-rika03-review27-32-choice",
+  "contentVersion": "1.4-rika03-fixed-layout",
   "subjects": [
     {
       "id": "science",
@@ -3857,7 +3857,7 @@
               "sourceQuestionNumber": 8,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (1)",
-              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p36_review_graph.png\" alt=\"要点チェック問5の残った固体の重さのグラフ\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>",
+              "diagramHtml": "<figure class=\"rika-source-figure rika-compact-figure\"><img class=\"source-diagram\" src=\"assets/rika03/p36_review_graph_crop.png\" alt=\"残った固体の重さのグラフ（A〜F）\"><figcaption>原資料 p.36 のグラフ部分を切り抜き</figcaption></figure>",
               "selectionInstruction": "正しい点を1つ選んでください。"
             },
             {
@@ -3912,7 +3912,7 @@
               "sourceQuestionNumber": 9,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (2)",
-              "diagramHtml": "<figure class=\"rika-source-figure\"><img src=\"assets/rika03/p36_review_graph.png\" alt=\"要点チェック問5の残った固体の重さのグラフ\" style=\"display:block;width:100%;max-width:100%;height:auto;max-height:360px;object-fit:contain;margin:0 auto\"><figcaption style=\"font-size:.82em;color:#586174;text-align:center\">教科書 第3回・原資料図版</figcaption></figure>",
+              "diagramHtml": "<figure class=\"rika-source-figure rika-compact-figure\"><img class=\"source-diagram\" src=\"assets/rika03/p36_review_graph_crop.png\" alt=\"残った固体の重さのグラフ（A〜F）\"><figcaption>原資料 p.36 のグラフ部分を切り抜き</figcaption></figure>",
               "selectionInstruction": "あてはまる点をすべて選んでください。"
             },
             {
