@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v2-1-social-06-kamakura-choice';
+const CACHE='obakenu-study-pwa-v2-3-social-07-muromachi-choice';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=2.1',
- './app.js?v=2.1',
- './content/catalog.json?v=obakenu-v2.1-social-06-kamakura-choice',
+ './styles.css?v=2.3',
+ './app.js?v=2.3',
+ './content/catalog.json?v=obakenu-v2.3-social-07-muromachi-choice',
  './assets/bone-original.png',
  './assets/math01-ratio-q26-source-figure.jpg',
  './assets/math09-page-p99.jpg',
