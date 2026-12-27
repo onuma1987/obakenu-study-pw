@@ -4,7 +4,7 @@ const UPDATED=[
  './','./index.html',
  './styles.css?v=2.3',
  './app.js?v=2.3',
- './content/catalog.json?v=obakenu-v2.3-social-07-muromachi-choice',
+ './content/catalog.json?v=obakenu-v2.6-social-07-muromachi-choice',
  './assets/bone-original.png',
  './assets/math01-ratio-q26-source-figure.jpg',
  './assets/math09-page-p99.jpg',
