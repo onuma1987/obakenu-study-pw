@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2.0-social-06-kamakura-v3",
+  "contentVersion": "2.1-social-06-kamakura-choice",
   "subjects": [
     {
       "id": "science",
@@ -7117,635 +7117,1147 @@
           "questions": [
             {
               "id": "soc06-q01",
-              "type": "text",
-              "question": "1185年に、源氏が平氏を滅ぼした戦いの名を答えましょう。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "1185年に、源氏が平氏を滅ぼした戦いの名を選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "一ノ谷の戦い"
+                },
+                {
+                  "id": "B",
+                  "text": "屋島の戦い"
+                },
+                {
+                  "id": "C",
+                  "text": "壇ノ浦の戦い"
+                },
+                {
+                  "id": "D",
+                  "text": "保元の乱"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
               "answer": "壇ノ浦の戦い",
               "acceptedAnswers": [
-                "壇ノ浦の戦い",
-                "壇ノ浦"
+                "壇ノ浦の戦い"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "1185年、源義経らが平氏を壇ノ浦の戦いで滅ぼしました。",
-                "keyPoint": "戦いの名",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "源義経らが平氏を滅ぼした最後の戦いが壇ノ浦の戦いです。",
+                "keyPoint": "源義経らが平氏を滅ぼした最後の戦いが壇ノ浦の戦いです。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問1",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問1｜戦いの名"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問1｜戦いの名",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q02",
-              "type": "text",
-              "question": "問1の戦いの後、源頼朝が国ごとに置いて、軍事・警察などの仕事にあたらせた役職は何ですか。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "源頼朝が国ごとに置き、軍事・警察などの仕事を担当させた役職はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "地頭"
+                },
+                {
+                  "id": "B",
+                  "text": "守護"
+                },
+                {
+                  "id": "C",
+                  "text": "執権"
+                },
+                {
+                  "id": "D",
+                  "text": "六波羅探題"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
               "answer": "守護",
               "acceptedAnswers": [
                 "守護"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "源頼朝は国ごとに守護、荘園や公領などに地頭を置きました。守護は軍事・警察の仕事を担当しました。",
-                "keyPoint": "役職",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "守護は国ごとに置かれ、軍事・警察の仕事を担当しました。地頭は荘園や公領などに置かれました。",
+                "keyPoint": "守護は国ごとに置かれ、軍事・警察の仕事を担当しました。地頭は荘園や公領などに置かれました。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問2",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問2｜役職"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問2｜役職",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q03",
-              "type": "text",
-              "question": "1192年、源頼朝が朝廷から任命された役職を答えましょう。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "1192年、源頼朝が朝廷から任命された役職はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "右近衛大将"
+                },
+                {
+                  "id": "B",
+                  "text": "太政大臣"
+                },
+                {
+                  "id": "C",
+                  "text": "征夷大将軍"
+                },
+                {
+                  "id": "D",
+                  "text": "関白"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
               "answer": "征夷大将軍",
               "acceptedAnswers": [
                 "征夷大将軍"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
                 "correctReason": "源頼朝は1192年に征夷大将軍に任命されました。",
-                "keyPoint": "役職",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "keyPoint": "源頼朝は1192年に征夷大将軍に任命されました。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問3",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問3｜役職"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問3｜役職",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q04",
-              "type": "text",
-              "question": "将軍と家来の武士の関係について答えましょう。\n1　将軍と主従関係を結んだ武士を答えなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "将軍と主従関係を結び、将軍に仕えた武士を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "地頭"
+                },
+                {
+                  "id": "B",
+                  "text": "守護"
+                },
+                {
+                  "id": "C",
+                  "text": "御家人"
+                },
+                {
+                  "id": "D",
+                  "text": "国司"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
               "answer": "御家人",
               "acceptedAnswers": [
                 "御家人"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "将軍が御家人に領地を与えたり保護したりすることを御恩、御家人が将軍のために働くことを奉公といい、この関係を封建制度といいます。",
-                "keyPoint": "1　将軍と主従関係を結んだ武士",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "将軍と主従関係を結んだ武士を御家人といいます。",
+                "keyPoint": "将軍と主従関係を結んだ武士を御家人といいます。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問4",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問4｜1　将軍と主従関係を結んだ武士"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問4｜1　将軍と主従関係を結んだ武士",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q05",
-              "type": "text",
-              "question": "将軍と家来の武士の関係について答えましょう。\n2　将軍が領地を認めて保護したり、新しい領地を与えたりすることを答えなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "将軍が御家人の領地を認めて保護したり、新しい領地を与えたりすることを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "奉公"
+                },
+                {
+                  "id": "B",
+                  "text": "御恩"
+                },
+                {
+                  "id": "C",
+                  "text": "守護"
+                },
+                {
+                  "id": "D",
+                  "text": "地頭請"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
               "answer": "御恩",
               "acceptedAnswers": [
                 "御恩"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "将軍が御家人に領地を与えたり保護したりすることを御恩、御家人が将軍のために働くことを奉公といい、この関係を封建制度といいます。",
-                "keyPoint": "2　将軍が領地を認めて保護したり、新しい領地を与えたりすること",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "将軍が御家人に領地を与えたり保護したりすることを御恩といいます。",
+                "keyPoint": "将軍が御家人に領地を与えたり保護したりすることを御恩といいます。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問4",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問4｜2　将軍が領地を認めて保護したり、新しい領地を与えたりすること"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問4｜2　将軍が領地を認めて保護したり、新しい領地を与えたりすること",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q06",
-              "type": "text",
-              "question": "将軍と家来の武士の関係について答えましょう。\n3　家来の武士が将軍のために戦ったり、警備をしたりすることを答えなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "御家人が将軍のために戦ったり、京都や鎌倉の警備をしたりすることを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "御恩"
+                },
+                {
+                  "id": "B",
+                  "text": "地頭"
+                },
+                {
+                  "id": "C",
+                  "text": "奉公"
+                },
+                {
+                  "id": "D",
+                  "text": "守護"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
               "answer": "奉公",
               "acceptedAnswers": [
                 "奉公"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "将軍が御家人に領地を与えたり保護したりすることを御恩、御家人が将軍のために働くことを奉公といい、この関係を封建制度といいます。",
-                "keyPoint": "3　家来の武士が将軍のために戦ったり、警備をしたりすること",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "御家人が将軍のために働くことを奉公といいます。",
+                "keyPoint": "御家人が将軍のために働くことを奉公といいます。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問4",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問4｜3　家来の武士が将軍のために戦ったり、警備をしたりすること"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問4｜3　家来の武士が将軍のために戦ったり、警備をしたりすること",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q07",
-              "type": "text",
-              "question": "将軍と家来の武士の関係について答えましょう。\n4　領地を仲立ちとした主人と家来の関係を答えなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "領地を仲立ちとして、将軍と御家人が御恩と奉公で結ばれる主従関係のしくみを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "荘園制度"
+                },
+                {
+                  "id": "B",
+                  "text": "班田収授法"
+                },
+                {
+                  "id": "C",
+                  "text": "封建制度"
+                },
+                {
+                  "id": "D",
+                  "text": "公地公民制"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
               "answer": "封建制度",
               "acceptedAnswers": [
                 "封建制度"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "将軍が御家人に領地を与えたり保護したりすることを御恩、御家人が将軍のために働くことを奉公といい、この関係を封建制度といいます。",
-                "keyPoint": "4　領地を仲立ちとした主人と家来の関係",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "土地を仲立ちとした主人と家来の関係を封建制度といいます。",
+                "keyPoint": "土地を仲立ちとした主人と家来の関係を封建制度といいます。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問4",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問4｜4　領地を仲立ちとした主人と家来の関係"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問4｜4　領地を仲立ちとした主人と家来の関係",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q08",
-              "type": "text",
-              "question": "源頼朝の死後、政治の実権をにぎった一族と、その一族が代々ついた将軍を助ける役職を答えましょう。\n一族を答えなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "源頼朝の死後、幕府の政治の実権をにぎった一族はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "平氏"
+                },
+                {
+                  "id": "B",
+                  "text": "藤原氏"
+                },
+                {
+                  "id": "C",
+                  "text": "足利氏"
+                },
+                {
+                  "id": "D",
+                  "text": "北条氏"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
               "answer": "北条氏",
               "acceptedAnswers": [
-                "北条氏",
-                "北条"
+                "北条氏"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
                 "correctReason": "源頼朝の死後、北条氏が執権として幕府の政治を動かしました。",
-                "keyPoint": "一族",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "keyPoint": "源頼朝の死後、北条氏が執権として幕府の政治を動かしました。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問5",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問5｜一族"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問5｜一族",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q09",
-              "type": "text",
-              "question": "源頼朝の死後、政治の実権をにぎった一族と、その一族が代々ついた将軍を助ける役職を答えましょう。\n役職を答えなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "北条氏が代々つき、将軍を助けて幕府の政治を行った役職はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "管領"
+                },
+                {
+                  "id": "B",
+                  "text": "執権"
+                },
+                {
+                  "id": "C",
+                  "text": "関白"
+                },
+                {
+                  "id": "D",
+                  "text": "院政"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
               "answer": "執権",
               "acceptedAnswers": [
                 "執権"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "源頼朝の死後、北条氏が執権として幕府の政治を動かしました。",
-                "keyPoint": "役職",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "北条氏は執権として幕府の政治を動かしました。",
+                "keyPoint": "北条氏は執権として幕府の政治を動かしました。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問5",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問5｜役職"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問5｜役職",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q10",
-              "type": "text",
-              "question": "1221年、幕府から政治の実権をうばおうと後鳥羽上皇が起こした戦いの名を答えましょう。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "1221年、後鳥羽上皇が鎌倉幕府を倒そうとして起こした戦いはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "承久の乱"
+                },
+                {
+                  "id": "B",
+                  "text": "保元の乱"
+                },
+                {
+                  "id": "C",
+                  "text": "平治の乱"
+                },
+                {
+                  "id": "D",
+                  "text": "応仁の乱"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
               "answer": "承久の乱",
               "acceptedAnswers": [
                 "承久の乱"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "1221年、後鳥羽上皇が幕府を倒そうとして起こした戦いを承久の乱といいます。幕府側が勝利し、朝廷を監視するため京都に六波羅探題を置きました。",
-                "keyPoint": "戦いの名",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "1221年、後鳥羽上皇が幕府を倒そうとして起こした戦いを承久の乱といいます。",
+                "keyPoint": "1221年、後鳥羽上皇が幕府を倒そうとして起こした戦いを承久の乱といいます。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問6",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問6｜戦いの名"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問6｜戦いの名",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q11",
-              "type": "text",
-              "question": "元の軍が2度にわたって日本に攻めてきたときの戦いを起こった順に答え、当時、執権だった人物の名も答えましょう。\n1度目の戦いを答えなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "元軍が日本に攻めてきた1度目の戦いはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "弘安の役"
+                },
+                {
+                  "id": "B",
+                  "text": "文永の役"
+                },
+                {
+                  "id": "C",
+                  "text": "応永の外寇"
+                },
+                {
+                  "id": "D",
+                  "text": "刀伊の入寇"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
               "answer": "文永の役",
               "acceptedAnswers": [
                 "文永の役"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "元軍は1274年の文永の役、1281年の弘安の役と2度攻めてきました。当時の執権は北条時宗です。",
-                "keyPoint": "1度目の戦い",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "1度目は1274年の文永の役です。2度目は1281年の弘安の役です。",
+                "keyPoint": "1度目は1274年の文永の役です。2度目は1281年の弘安の役です。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問7",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問7｜1度目の戦い"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問7｜1度目の戦い",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q12",
-              "type": "text",
-              "question": "元の軍が2度にわたって日本に攻めてきたときの戦いを起こった順に答え、当時、執権だった人物の名も答えましょう。\n2度目の戦いを答えなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "元軍が日本に攻めてきた2度目の戦いはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "文永の役"
+                },
+                {
+                  "id": "B",
+                  "text": "弘安の役"
+                },
+                {
+                  "id": "C",
+                  "text": "承久の乱"
+                },
+                {
+                  "id": "D",
+                  "text": "壬申の乱"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
               "answer": "弘安の役",
               "acceptedAnswers": [
                 "弘安の役"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "元軍は1274年の文永の役、1281年の弘安の役と2度攻めてきました。当時の執権は北条時宗です。",
-                "keyPoint": "2度目の戦い",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "2度目は1281年の弘安の役です。",
+                "keyPoint": "2度目は1281年の弘安の役です。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問7",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問7｜2度目の戦い"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問7｜2度目の戦い",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q13",
-              "type": "text",
-              "question": "元の軍が2度にわたって日本に攻めてきたときの戦いを起こった順に答え、当時、執権だった人物の名も答えましょう。\n執権を答えなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "文永の役・弘安の役のころ、鎌倉幕府で執権を務めていた人物は誰ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "北条義時"
+                },
+                {
+                  "id": "B",
+                  "text": "北条泰時"
+                },
+                {
+                  "id": "C",
+                  "text": "北条時宗"
+                },
+                {
+                  "id": "D",
+                  "text": "北条高時"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
               "answer": "北条時宗",
               "acceptedAnswers": [
                 "北条時宗"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "元軍は1274年の文永の役、1281年の弘安の役と2度攻めてきました。当時の執権は北条時宗です。",
-                "keyPoint": "執権",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "元軍が攻めてきたころの執権は北条時宗です。",
+                "keyPoint": "元軍が攻めてきたころの執権は北条時宗です。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問7",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問7｜執権"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問7｜執権",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q14",
-              "type": "text",
-              "question": "鎌倉時代などに、商工業者がつくった同業者の組合を何といいますか。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "鎌倉時代、商工業者がつくった同業者の組合を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "問丸"
+                },
+                {
+                  "id": "B",
+                  "text": "馬借"
+                },
+                {
+                  "id": "C",
+                  "text": "座"
+                },
+                {
+                  "id": "D",
+                  "text": "惣"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
               "answer": "座",
               "acceptedAnswers": [
                 "座"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
                 "correctReason": "同じ商工業を営む人々がつくった同業者の組合を座といいます。",
-                "keyPoint": "組合の名",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "keyPoint": "同じ商工業を営む人々がつくった同業者の組合を座といいます。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問8",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問8｜組合の名"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問8｜組合の名",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q15",
-              "type": "text",
-              "question": "鎌倉時代の仏教について答えましょう。\n1　法然が開いた宗派を答えなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "法然が開いた、念仏を唱えて阿弥陀仏にすがる教えの宗派はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "浄土宗"
+                },
+                {
+                  "id": "B",
+                  "text": "浄土真宗"
+                },
+                {
+                  "id": "C",
+                  "text": "臨済宗"
+                },
+                {
+                  "id": "D",
+                  "text": "日蓮宗"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
               "answer": "浄土宗",
               "acceptedAnswers": [
                 "浄土宗"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "法然は浄土宗、親鸞は浄土真宗（一向宗）を開き、栄西は臨済宗を伝えました。",
-                "keyPoint": "1　法然が開いた宗派",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "法然は浄土宗を開きました。",
+                "keyPoint": "法然は浄土宗を開きました。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問9",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問9｜1　法然が開いた宗派"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問9｜1　法然が開いた宗派",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q16",
-              "type": "text",
-              "question": "鎌倉時代の仏教について答えましょう。\n2　親鸞が開いた宗派を答えなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "親鸞が開いた宗派はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "浄土宗"
+                },
+                {
+                  "id": "B",
+                  "text": "時宗"
+                },
+                {
+                  "id": "C",
+                  "text": "浄土真宗"
+                },
+                {
+                  "id": "D",
+                  "text": "曹洞宗"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
               "answer": "浄土真宗",
               "acceptedAnswers": [
-                "浄土真宗",
-                "一向宗",
-                "浄土真宗（一向宗）"
+                "浄土真宗"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "法然は浄土宗、親鸞は浄土真宗（一向宗）を開き、栄西は臨済宗を伝えました。",
-                "keyPoint": "2　親鸞が開いた宗派",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "親鸞は浄土真宗（一向宗）を開きました。",
+                "keyPoint": "親鸞は浄土真宗（一向宗）を開きました。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問9",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問9｜2　親鸞が開いた宗派"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問9｜2　親鸞が開いた宗派",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q17",
-              "type": "text",
-              "question": "鎌倉時代の仏教について答えましょう。\n3　栄西が宋から伝え、幕府の保護を受けた禅宗を答えなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "栄西が宋から伝え、鎌倉幕府の保護を受けた禅宗はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "浄土宗"
+                },
+                {
+                  "id": "B",
+                  "text": "日蓮宗"
+                },
+                {
+                  "id": "C",
+                  "text": "曹洞宗"
+                },
+                {
+                  "id": "D",
+                  "text": "臨済宗"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
               "answer": "臨済宗",
               "acceptedAnswers": [
                 "臨済宗"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "法然は浄土宗、親鸞は浄土真宗（一向宗）を開き、栄西は臨済宗を伝えました。",
-                "keyPoint": "3　栄西が宋から伝え、幕府の保護を受けた禅宗",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "栄西は臨済宗を宋から伝えました。",
+                "keyPoint": "栄西は臨済宗を宋から伝えました。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問9",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問9｜3　栄西が宋から伝え、幕府の保護を受けた禅宗"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問9｜3　栄西が宋から伝え、幕府の保護を受けた禅宗",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q18",
-              "type": "text",
-              "question": "運慶や快慶によってつくられた、東大寺南大門にある彫刻の名を答えましょう。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "運慶や快慶らによってつくられた、東大寺南大門にある力強い彫刻はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "阿弥陀如来像"
+                },
+                {
+                  "id": "B",
+                  "text": "金剛力士像"
+                },
+                {
+                  "id": "C",
+                  "text": "薬師如来像"
+                },
+                {
+                  "id": "D",
+                  "text": "釈迦如来像"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
               "answer": "金剛力士像",
               "acceptedAnswers": [
                 "金剛力士像"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "運慶・快慶らによる力強い写実的な彫刻の代表例が、東大寺南大門の金剛力士像です。",
-                "keyPoint": "彫刻の名",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "東大寺南大門の金剛力士像は、運慶・快慶らによる力強い写実的な彫刻です。",
+                "keyPoint": "東大寺南大門の金剛力士像は、運慶・快慶らによる力強い写実的な彫刻です。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": true,
               "sourceQuestionNumber": "問10",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜問10｜彫刻の名"
+              "sourceLabel": "社会 第6回 鎌倉時代｜問10｜彫刻の名",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q19",
-              "type": "text",
-              "question": "鎌倉時代の農業では、耕作にどの動物が使われましたか。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "鎌倉時代の農業で、田畑を耕すために使われた動物の組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "牛と鹿"
+                },
+                {
+                  "id": "B",
+                  "text": "牛馬"
+                },
+                {
+                  "id": "C",
+                  "text": "馬と羊"
+                },
+                {
+                  "id": "D",
+                  "text": "犬と牛"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
               "answer": "牛馬",
               "acceptedAnswers": [
-                "牛馬",
-                "牛や馬",
-                "牛・馬"
+                "牛馬"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "牛馬を使った耕作が行われました。",
-                "keyPoint": "動物",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "鎌倉時代には牛馬を使った耕作が行われました。",
+                "keyPoint": "鎌倉時代には牛馬を使った耕作が行われました。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": "ポイント A",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜ポイント A｜動物"
+              "sourceLabel": "社会 第6回 鎌倉時代｜ポイント A｜動物",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q20",
-              "type": "text",
-              "question": "鎌倉時代、草や木を燃やしてできたものは、何に利用されましたか。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "鎌倉時代、草や木を燃やしてできた灰は、主に何に利用されましたか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "肥料"
+                },
+                {
+                  "id": "B",
+                  "text": "家屋の屋根材"
+                },
+                {
+                  "id": "C",
+                  "text": "武器の材料"
+                },
+                {
+                  "id": "D",
+                  "text": "染物の布"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
               "answer": "肥料",
               "acceptedAnswers": [
                 "肥料"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "草や木の灰を肥料に用いました。",
-                "keyPoint": "用途",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "草や木を燃やしてできた灰は、肥料として利用されました。",
+                "keyPoint": "草や木を燃やしてできた灰は、肥料として利用されました。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": "ポイント B",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜ポイント B｜用途"
+              "sourceLabel": "社会 第6回 鎌倉時代｜ポイント B｜用途",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q21",
-              "type": "text",
-              "question": "鎌倉時代、西日本で米を刈り取った後に麦をつくる農業を何といいますか。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "鎌倉時代、西日本で米を刈り取った後に同じ田で麦をつくる農業を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "二期作"
+                },
+                {
+                  "id": "B",
+                  "text": "輪作"
+                },
+                {
+                  "id": "C",
+                  "text": "焼畑農業"
+                },
+                {
+                  "id": "D",
+                  "text": "二毛作"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
               "answer": "二毛作",
               "acceptedAnswers": [
                 "二毛作"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "同じ田畑で一年に二種類の作物をつくる二毛作が、西日本に広まりました。",
-                "keyPoint": "農業の名",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "同じ田畑で一年に二種類の作物をつくる農業を二毛作といいます。",
+                "keyPoint": "同じ田畑で一年に二種類の作物をつくる農業を二毛作といいます。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": "ポイント C",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜ポイント C｜農業の名"
+              "sourceLabel": "社会 第6回 鎌倉時代｜ポイント C｜農業の名",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q22",
-              "type": "text",
-              "question": "鎌倉時代、月に3回開かれた市を何といいますか。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "鎌倉時代、月に3回など、決まった日に開かれた市を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "座"
+                },
+                {
+                  "id": "B",
+                  "text": "定期市"
+                },
+                {
+                  "id": "C",
+                  "text": "問丸"
+                },
+                {
+                  "id": "D",
+                  "text": "荘園市"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
               "answer": "定期市",
               "acceptedAnswers": [
                 "定期市"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "交通の便がよい場所などで、月に3回の定期市が開かれました。",
-                "keyPoint": "市の名",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "決まった日に開かれる市を定期市といいます。",
+                "keyPoint": "決まった日に開かれる市を定期市といいます。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": "ポイント D",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜ポイント D｜市の名"
+              "sourceLabel": "社会 第6回 鎌倉時代｜ポイント D｜市の名",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q23",
-              "type": "text",
+              "type": "choice",
               "question": "鎌倉時代、年貢などを保管したり運んだりした運送業者を何といいますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "answer": "問",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "馬借"
+                },
+                {
+                  "id": "B",
+                  "text": "座"
+                },
+                {
+                  "id": "C",
+                  "text": "問丸"
+                },
+                {
+                  "id": "D",
+                  "text": "地頭"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "問丸",
               "acceptedAnswers": [
-                "問",
-                "問丸",
-                "といまる"
+                "問丸"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
                 "correctReason": "年貢などを保管・運搬する運送業者を問（問丸）といいます。",
-                "keyPoint": "名称",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "keyPoint": "年貢などを保管・運搬する運送業者を問（問丸）といいます。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": "ポイント E",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜ポイント E｜名称"
+              "sourceLabel": "社会 第6回 鎌倉時代｜ポイント E｜名称",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q24",
-              "type": "text",
-              "question": "鎌倉時代の軍記物で、琵琶法師によって語り伝えられた作品は何ですか。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "鎌倉時代の軍記物で、琵琶法師によって語り伝えられた作品はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "方丈記"
+                },
+                {
+                  "id": "B",
+                  "text": "徒然草"
+                },
+                {
+                  "id": "C",
+                  "text": "平家物語"
+                },
+                {
+                  "id": "D",
+                  "text": "吾妻鏡"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
               "answer": "平家物語",
               "acceptedAnswers": [
                 "平家物語"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
-                "correctReason": "平家物語は、戦乱を題材とし、琵琶法師によって語り伝えられました。",
-                "keyPoint": "作品名",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "correctReason": "平家物語は、平氏の栄華と滅亡などを描いた軍記物で、琵琶法師によって語り伝えられました。",
+                "keyPoint": "平家物語は、平氏の栄華と滅亡などを描いた軍記物で、琵琶法師によって語り伝えられました。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": "ポイント F",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜ポイント F｜作品名"
+              "sourceLabel": "社会 第6回 鎌倉時代｜ポイント F｜作品名",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q25",
-              "type": "text",
-              "question": "鎌倉時代の随筆で、鴨長明が書いた作品は何ですか。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "鎌倉時代の随筆で、鴨長明が書いた作品はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "徒然草"
+                },
+                {
+                  "id": "B",
+                  "text": "平家物語"
+                },
+                {
+                  "id": "C",
+                  "text": "方丈記"
+                },
+                {
+                  "id": "D",
+                  "text": "奥の細道"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
               "answer": "方丈記",
               "acceptedAnswers": [
                 "方丈記"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
                 "correctReason": "方丈記は鴨長明による随筆です。",
-                "keyPoint": "作品名",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "keyPoint": "方丈記は鴨長明による随筆です。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": "ポイント G",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜ポイント G｜作品名"
+              "sourceLabel": "社会 第6回 鎌倉時代｜ポイント G｜作品名",
+              "sourceStatus": "adapted-choice"
             },
             {
               "id": "soc06-q26",
-              "type": "text",
-              "question": "鎌倉時代の随筆で、兼好法師（吉田兼好）が書いた作品は何ですか。",
-              "choices": [],
-              "correctChoiceIds": [],
+              "type": "choice",
+              "question": "鎌倉時代の随筆で、兼好法師（吉田兼好）が書いた作品はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "方丈記"
+                },
+                {
+                  "id": "B",
+                  "text": "徒然草"
+                },
+                {
+                  "id": "C",
+                  "text": "平家物語"
+                },
+                {
+                  "id": "D",
+                  "text": "枕草子"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
               "answer": "徒然草",
               "acceptedAnswers": [
                 "徒然草"
               ],
               "hints": [
-                "問題文の時代・人物・出来事の関係を整理して、教科書の鎌倉時代の内容を思い出しましょう。"
+                "問題文の人物・年代・できごとや、用語の意味を手がかりに、鎌倉時代の学習内容を思い出しましょう。"
               ],
               "explanation": {
                 "correctReason": "徒然草は兼好法師（吉田兼好）による随筆です。",
-                "keyPoint": "作品名",
-                "wrongReason": "用語の意味・人物・年代・出来事の組み合わせを確認し、解説と自分の答えを比べましょう。"
+                "keyPoint": "徒然草は兼好法師（吉田兼好）による随筆です。",
+                "wrongReason": "似た時代の人物・役職・制度・作品と混同していないか、問題文の条件と選択肢を一つずつ比べましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": "ポイント H",
               "sourceDifficulty": "基本",
-              "sourceLabel": "社会 第6回 鎌倉時代｜ポイント H｜作品名"
+              "sourceLabel": "社会 第6回 鎌倉時代｜ポイント H｜作品名",
+              "sourceStatus": "adapted-choice"
             }
           ]
         },
