@@ -88,7 +88,7 @@ function home(){
    <button class="tool-button" id="showProgress">✓　習得度・復習</button>
    <button class="tool-button" id="settings">⚙　設定</button>
   </div>
-  <div class="app-version" aria-label="アプリバージョン">v2.8</div>
+  <div class="app-version" aria-label="アプリバージョン">v2.9</div>
  </section>`;
  root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;selectedUnitId=null;unitsPage()});
  document.getElementById('showBones').onclick=bonePage;refreshBoneBalance();updateResumeButton();
@@ -111,7 +111,7 @@ async function unitsPage(){
  document.querySelector('.app-shell')?.classList.remove('on-home');
  root.classList.add('is-scroll-page');
  if(unitBadgeRefreshTimer){clearTimeout(unitBadgeRefreshTimer);unitBadgeRefreshTimer=null;}
- const s=catalog.subjects.find(x=>x.name===subject),units=s?.units||[];
+ const s=catalog.subjects.find(x=>x.name===subject),units=[...(s?.units||[])].sort((a,b)=>{const an=Number.isFinite(Number(a.lessonNumber))?Number(a.lessonNumber):(Number((String(a.name||'').match(/第\s*(\d+)\s*回/)||[])[1])||0);const bn=Number.isFinite(Number(b.lessonNumber))?Number(b.lessonNumber):(Number((String(b.name||'').match(/第\s*(\d+)\s*回/)||[])[1])||0);return an-bn;});
  const ledger=await getBoneLedger(),now=Date.now();
  const states=units.map(u=>({unit:u,available:STUDY_MODES.some(m=>modeCanEarn(ledger,subject,u.id,m,now))}));
  root.innerHTML=`<section class="panel mode-panel"><div class="bilingual-heading mode-title"><h1>${esc(subject)}の単元選択</h1><span>SELECT UNIT</span></div><p class="muted">学習する単元を選んでください。</p><div class="mode-list">${states.map(({unit:u,available})=>`<button class="mode unit-choice${available?' has-bone-available':''}" data-unit="${esc(u.id)}">${available?'<img class="unit-bone-badge" src="assets/bone-original.png" alt="骨を獲得できます">':''}<span>📘</span><div><b>${esc(u.name)}</b><small>${u.questions.length}問</small></div><i>›</i></button>`).join('')}</div><div class="actions"><button class="secondary" id="unitBack">教科選択に戻る</button></div></section>`;
@@ -637,6 +637,6 @@ async function opening(){
  document.addEventListener('touchstart',startOpening,true);
  document.addEventListener('keydown',startOpening,true);
 }
-async function init(){try{await openDB();const saved=await getOne('settings','appSettings');if(saved?.value)settings={...settings,...saved.value};const response=await fetch('./content/catalog.json?v=obakenu-v2.8-social-11-edo2-choice');if(!response.ok)throw new Error('教材カタログを読み込めません');catalog=await response.json();await opening()}catch(e){root.innerHTML=`<section class="panel"><h1>起動できませんでした</h1><p>${esc(e.message)}</p><button class="primary" onclick="location.reload()">再読み込み</button></section>`}}
+async function init(){try{await openDB();const saved=await getOne('settings','appSettings');if(saved?.value)settings={...settings,...saved.value};const response=await fetch('./content/catalog.json?v=obakenu-v2.9-unit-order-numeric');if(!response.ok)throw new Error('教材カタログを読み込めません');catalog=await response.json();await opening()}catch(e){root.innerHTML=`<section class="panel"><h1>起動できませんでした</h1><p>${esc(e.message)}</p><button class="primary" onclick="location.reload()">再読み込み</button></section>`}}
 if('serviceWorker'in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(e=>console.error('SW registration failed',e)))}
 init();

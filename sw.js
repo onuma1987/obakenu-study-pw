@@ -4,7 +4,7 @@ const UPDATED=[
  './','./index.html',
  './styles.css?v=2.8',
  './app.js?v=2.8',
- './content/catalog.json?v=obakenu-v2.8-social-11-edo2-choice',
+ './content/catalog.json?v=obakenu-v2.9-social-11-edo2-choice',
  './assets/bone-original.png',
  './assets/math01-ratio-q26-source-figure.jpg',
  './assets/math09-page-p99.jpg',
