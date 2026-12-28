@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "5.5",
+  "contentVersion": "5.6",
   "subjects": [
     {
       "id": "science",
@@ -3808,7 +3808,7 @@
               "sourceQuestionNumber": 8,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (1)",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"残った固体の重さと水酸化ナトリウム水溶液の量のグラフ\"><rect x=\"48\" y=\"15\" width=\"270\" height=\"165\" fill=\"#fbfdff\" stroke=\"#52627a\" stroke-width=\"2\"/><g stroke=\"#d9e1ee\" stroke-width=\"1\"><path d=\"M102 15v165M156 15v165M210 15v165M264 15v165M48 48h270M48 81h270M48 114h270M48 147h270\"/></g><path d=\"M48 180L210 55L318 24\" fill=\"none\" stroke=\"#315eea\" stroke-width=\"4\"/><g fill=\"#17233a\" font-size=\"15\"><text x=\"64\" y=\"164\">A</text><text x=\"102\" y=\"137\">B</text><text x=\"155\" y=\"96\">C</text><text x=\"203\" y=\"50\">D</text><text x=\"266\" y=\"39\">E</text><text x=\"302\" y=\"24\">F</text><text x=\"43\" y=\"201\">0</text><text x=\"105\" y=\"220\">水酸化ナトリウム水溶液の量</text><text transform=\"translate(20 168) rotate(-90)\">残った固体の重さ</text></g></svg>",
+              "diagramHtml": "<img src=\"./assets/rika03_q30_q31_source_graph.webp\" alt=\"教科書資料のグラフ（A〜F）\" style=\"display:block;width:100%;max-width:420px;height:auto;margin:10px auto;\">",
               "selectionInstruction": "正しい点を1つ選んでください。"
             },
             {
@@ -3863,7 +3863,7 @@
               "sourceQuestionNumber": 9,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (2)",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"残った固体の重さと水酸化ナトリウム水溶液の量のグラフ\"><rect x=\"48\" y=\"15\" width=\"270\" height=\"165\" fill=\"#fbfdff\" stroke=\"#52627a\" stroke-width=\"2\"/><g stroke=\"#d9e1ee\" stroke-width=\"1\"><path d=\"M102 15v165M156 15v165M210 15v165M264 15v165M48 48h270M48 81h270M48 114h270M48 147h270\"/></g><path d=\"M48 180L210 55L318 24\" fill=\"none\" stroke=\"#315eea\" stroke-width=\"4\"/><g fill=\"#17233a\" font-size=\"15\"><text x=\"64\" y=\"164\">A</text><text x=\"102\" y=\"137\">B</text><text x=\"155\" y=\"96\">C</text><text x=\"203\" y=\"50\">D</text><text x=\"266\" y=\"39\">E</text><text x=\"302\" y=\"24\">F</text><text x=\"43\" y=\"201\">0</text><text x=\"105\" y=\"220\">水酸化ナトリウム水溶液の量</text><text transform=\"translate(20 168) rotate(-90)\">残った固体の重さ</text></g></svg>",
+              "diagramHtml": "<img src=\"./assets/rika03_q30_q31_source_graph.webp\" alt=\"教科書資料のグラフ（A〜F）\" style=\"display:block;width:100%;max-width:420px;height:auto;margin:10px auto;\">",
               "selectionInstruction": "あてはまる点をすべて選んでください。"
             },
             {
@@ -3908,8 +3908,7 @@
               "important": true,
               "sourceQuestionNumber": 10,
               "sourceDifficulty": "review",
-              "sourceLabel": "要点チェック 問5 (3)",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"残った固体の重さと水酸化ナトリウム水溶液の量のグラフ\"><rect x=\"48\" y=\"15\" width=\"270\" height=\"165\" fill=\"#fbfdff\" stroke=\"#52627a\" stroke-width=\"2\"/><g stroke=\"#d9e1ee\" stroke-width=\"1\"><path d=\"M102 15v165M156 15v165M210 15v165M264 15v165M48 48h270M48 81h270M48 114h270M48 147h270\"/></g><path d=\"M48 180L210 55L318 24\" fill=\"none\" stroke=\"#315eea\" stroke-width=\"4\"/><g fill=\"#17233a\" font-size=\"15\"><text x=\"64\" y=\"164\">A</text><text x=\"102\" y=\"137\">B</text><text x=\"155\" y=\"96\">C</text><text x=\"203\" y=\"50\">D</text><text x=\"266\" y=\"39\">E</text><text x=\"302\" y=\"24\">F</text><text x=\"43\" y=\"201\">0</text><text x=\"105\" y=\"220\">水酸化ナトリウム水溶液の量</text><text transform=\"translate(20 168) rotate(-90)\">残った固体の重さ</text></g></svg>"
+              "sourceLabel": "要点チェック 問5 (3)"
             }
           ]
         },
