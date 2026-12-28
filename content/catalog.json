@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "5.6",
+  "contentVersion": "5.7",
   "subjects": [
     {
       "id": "science",
@@ -3808,7 +3808,7 @@
               "sourceQuestionNumber": 8,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (1)",
-              "diagramHtml": "<img src=\"./assets/rika03_q30_q31_source_graph.webp\" alt=\"教科書資料のグラフ（A〜F）\" style=\"display:block;width:100%;max-width:420px;height:auto;margin:10px auto;\">",
+              "diagramHtml": "<img src=\"./assets/rika03_q30_q31_source_graph.webp\" alt=\"教科書資料のグラフ（A〜F）。縦軸は残った固体の重さ、横軸は水酸化ナトリウム水溶液の量\" style=\"display:block;width:100%;max-width:520px;height:auto;object-fit:contain;margin:10px auto;\">",
               "selectionInstruction": "正しい点を1つ選んでください。"
             },
             {
@@ -3863,7 +3863,7 @@
               "sourceQuestionNumber": 9,
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (2)",
-              "diagramHtml": "<img src=\"./assets/rika03_q30_q31_source_graph.webp\" alt=\"教科書資料のグラフ（A〜F）\" style=\"display:block;width:100%;max-width:420px;height:auto;margin:10px auto;\">",
+              "diagramHtml": "<img src=\"./assets/rika03_q30_q31_source_graph.webp\" alt=\"教科書資料のグラフ（A〜F）。縦軸は残った固体の重さ、横軸は水酸化ナトリウム水溶液の量\" style=\"display:block;width:100%;max-width:520px;height:auto;object-fit:contain;margin:10px auto;\">",
               "selectionInstruction": "あてはまる点をすべて選んでください。"
             },
             {
