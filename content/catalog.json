@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "4.8",
+  "contentVersion": "4.9",
   "subjects": [
     {
       "id": "science",
@@ -2146,7 +2146,8 @@
               "important": true,
               "sourceQuestionNumber": 2,
               "sourceDifficulty": "review",
-              "sourceLabel": "要点チェック 問2"
+              "sourceLabel": "要点チェック 問2",
+              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 190\" role=\"img\" aria-label=\"固定滑車Xと動滑車Y\"><g fill=\"none\" stroke=\"#64748b\" stroke-width=\"5\"><path d=\"M32 25h120M207 25h120\"/><path d=\"M52 25v66M52 91a32 32 0 0 0 64 0V25\"/><path d=\"M224 25v52M224 77a32 32 0 0 0 64 0V25M288 77v35\"/></g><circle cx=\"84\" cy=\"91\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><circle cx=\"256\" cy=\"77\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><path d=\"M84 119v28M256 105v25\" stroke=\"#43536e\" stroke-width=\"4\"/><rect x=\"67\" y=\"147\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><rect x=\"239\" y=\"130\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><text x=\"82\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">X 固定</text><text x=\"256\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">Y 動く</text><text x=\"84\" y=\"184\" text-anchor=\"middle\" font-size=\"17\">100g</text><text x=\"256\" y=\"177\" text-anchor=\"middle\" font-size=\"17\">100g</text></svg>"
             },
             {
               "id": "sci02-review-03",
@@ -12000,8 +12001,7 @@
               "important": false,
               "sourceQuestionNumber": 2,
               "sourceDifficulty": "基本",
-              "selectionInstruction": "最も適切なものを1つ選んでください。",
-              "diagramHtml": "<figure style=\"margin:0\"><img src=\"assets/rika07_fire_extinguishing_ABC.webp\" alt=\"火を消す3つの方法 A 燃える物をなくす、B 空気をさえぎる、C 温度を発火点以下にする\" style=\"display:block;width:100%;height:auto;max-width:560px;margin:auto\"><figcaption style=\"font-size:.9em;margin-top:6px\">火を消す3つの方法（教科書72ページ）</figcaption></figure>"
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika7-q3",
@@ -12039,8 +12039,7 @@
               "important": false,
               "sourceQuestionNumber": 3,
               "sourceDifficulty": "基本",
-              "selectionInstruction": "最も適切なものを1つ選んでください。",
-              "diagramHtml": "<figure style=\"margin:0\"><img src=\"assets/rika07_fire_extinguishing_ABC.webp\" alt=\"火を消す3つの方法 A 燃える物をなくす、B 空気をさえぎる、C 温度を発火点以下にする\" style=\"display:block;width:100%;height:auto;max-width:560px;margin:auto\"><figcaption style=\"font-size:.9em;margin-top:6px\">火を消す3つの方法（教科書72ページ）</figcaption></figure>"
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika7-q4",
@@ -12078,8 +12077,7 @@
               "important": false,
               "sourceQuestionNumber": 4,
               "sourceDifficulty": "基本",
-              "selectionInstruction": "最も適切なものを1つ選んでください。",
-              "diagramHtml": "<figure style=\"margin:0\"><img src=\"assets/rika07_fire_extinguishing_ABC.webp\" alt=\"火を消す3つの方法 A 燃える物をなくす、B 空気をさえぎる、C 温度を発火点以下にする\" style=\"display:block;width:100%;height:auto;max-width:560px;margin:auto\"><figcaption style=\"font-size:.9em;margin-top:6px\">火を消す3つの方法（教科書72ページ）</figcaption></figure>"
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika7-q5",

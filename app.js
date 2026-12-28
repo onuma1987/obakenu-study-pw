@@ -32,7 +32,36 @@ function mathSourceTitle(q){
 }
 
 
-const messages=['一意専心 — 一つのことに集中して取り組もう！','初志貫徹 — 決めた目標を最後までやり抜こう！','七転八起 — 失敗しても、何度でも挑戦しよう！','日進月歩 — 少しずつでも、毎日成長していこう！','温故知新 — 復習から新しい発見を見つけよう！','切磋琢磨 — 努力を重ねて、さらに成長しよう！','千里の道も一歩から — まずは今日の一問から！'];
+// 「きょうのことば」: 四字熟語を停止し、日付に応じた豆知識を表示する。
+const dailyFacts=[
+ 'タコの心臓は3つあります。2つはえらへ血液を送り、もう1つが全身へ送ります。',
+ 'ミツバチは、花の場所を仲間に伝えるとき、ダンスの向きや動きで道しるべを示します。',
+ '月は自分で光っているのではなく、太陽の光を反射して明るく見えています。',
+ 'キリンの首の骨の数は、人間と同じ7個です。1つ1つの骨が長いのです。',
+ '日本で最初の郵便制度は、1871年に東京・京都・大阪の間で始まりました。',
+ '地球の大気の約78％は窒素、約21％は酸素です。',
+ 'シロナガスクジラは、地球上で知られている最大の動物です。',
+ '植物は光合成で二酸化炭素と水を使い、光のエネルギーで養分をつくります。',
+ '雷の光が見えてから音が聞こえるまでの時間で、雷までのおよその距離がわかります。',
+ '日本の国立公園制度は、1931年に国立公園法が制定されたことから始まりました。',
+ '人間の体で最も大きな臓器は皮膚です。体を外から守る役割があります。',
+ '地球が太陽のまわりを1周するには、約365日と6時間かかります。'
+];
+const datedFacts={
+ '01-01':'1月1日は元日。日本では新しい年の始まりを祝い、年賀状や初詣などの習慣があります。',
+ '02-11':'2月11日は「建国記念の日」。日本の建国をしのび、国を愛する心を養う日とされています。',
+ '03-03':'3月3日はひな祭り。女の子の健やかな成長と幸せを願う行事です。',
+ '04-22':'4月22日はアースデイ。地球環境について考え、行動する日として世界各地で取り組みが行われます。',
+ '05-05':'5月5日はこどもの日。子どもの人格を重んじ、幸福を願う国民の祝日です。',
+ '06-05':'6月5日は世界環境デー。環境を守るために何ができるか考える国際的な記念日です。',
+ '07-07':'7月7日は七夕。短冊に願いを書き、笹に飾る日本の伝統行事です。',
+ '08-11':'8月11日は山の日。山に親しむ機会を得て、山の恩恵に感謝する祝日です。',
+ '09-23':'秋分の日ごろは、昼と夜の長さがほぼ等しくなります。',
+ '10-31':'10月31日はハロウィーン。秋の収穫や古いヨーロッパの風習に由来する行事です。',
+ '11-03':'11月3日は文化の日。自由と平和を愛し、文化をすすめる国民の祝日です。',
+ '12-28':'1895年12月28日、パリでリュミエール兄弟による映画の有料公開上映が行われました。映画の歴史を語るうえで重要な日です。'
+};
+function todayMessage(){const now=new Date(),key=String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0');return datedFacts[key]||dailyFacts[Math.floor((Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())-Date.UTC(now.getFullYear(),0,1))/86400000)%dailyFacts.length];}
 let subject='理科',mode='all',index=0,selected=null,answerConfirmed=false,answers=[],processedAnswers=new Set(),activeQuestions=[],hintLevel=0,startedAt=0,elapsed=0,reviewQueue=[],currentRecord=null,settings={opening:true,bgm:true},sessionBoneStart=0;
 let db;let sessionBonusLabels=[];let sessionHintsUsed=false;
 let choiceOrderCache=new Map();
@@ -75,7 +104,7 @@ function home(){
  document.querySelector('.app-shell')?.classList.add('on-home');
  root.classList.remove('is-scroll-page');
  ensureDailyLoginBone().then(refreshBoneBalance);
- const msg=messages[Math.floor(Math.random()*messages.length)];
+ const msg=todayMessage();
  root.innerHTML=`<section class="home-screen">
   <div class="home-hero" aria-label="オバケーヌ Study"></div>
   <div class="subjects">${[['理科','⚗️','SCIENCE'],['社会','🏛️','SOCIAL STUDIES'],['算数','📐','MATHEMATICS'],['国語','📚','JAPANESE']].map(([n,i,e])=>`<button class="subject" data-s="${n}"><span class="subject-icon">${i}</span><b>${n}</b><small>${e}</small><i>›</i></button>`).join('')}</div>
@@ -88,7 +117,7 @@ function home(){
    <button class="tool-button" id="showProgress">✓　習得度・復習</button>
    <button class="tool-button" id="settings">⚙　設定</button>
   </div>
-  <div class="app-version" aria-label="アプリバージョン">v4.8</div>
+  <div class="app-version" aria-label="アプリバージョン">v4.9</div>
  </section>`;
  root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;selectedUnitId=null;unitsPage()});
  document.getElementById('showBones').onclick=bonePage;refreshBoneBalance();updateResumeButton();
