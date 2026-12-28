@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v5-7-rika03-q30-31-diagram-fit';
+const CACHE='obakenu-study-pwa-v5-8-rika04-allquestions-audit';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
  './styles.css?v=2.8',
- './app.js?v=5.5',
- './content/catalog.json?v=obakenu-v5.7-rika03-q30-31-diagram-fit',
+ './app.js?v=5.8',
+ './content/catalog.json?v=obakenu-v5.8-rika04-allquestions-audit',
   './assets/rika03_q30_q31_source_graph.webp',
  './assets/rika02_review_q2_fig1.webp',
  './assets/rika02_review_q5_fig2.webp',
