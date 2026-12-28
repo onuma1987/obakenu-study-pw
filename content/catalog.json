@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "3.9",
+  "contentVersion": "4.1",
   "subjects": [
     {
       "id": "science",
@@ -3713,6 +3713,3713 @@
               "sourceDifficulty": "review",
               "sourceLabel": "要点チェック 問5 (3)",
               "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"残った固体の重さと水酸化ナトリウム水溶液の量のグラフ\"><rect x=\"48\" y=\"15\" width=\"270\" height=\"165\" fill=\"#fbfdff\" stroke=\"#52627a\" stroke-width=\"2\"/><g stroke=\"#d9e1ee\" stroke-width=\"1\"><path d=\"M102 15v165M156 15v165M210 15v165M264 15v165M48 48h270M48 81h270M48 114h270M48 147h270\"/></g><path d=\"M48 180L210 55L318 24\" fill=\"none\" stroke=\"#315eea\" stroke-width=\"4\"/><g fill=\"#17233a\" font-size=\"15\"><text x=\"64\" y=\"164\">A</text><text x=\"102\" y=\"137\">B</text><text x=\"155\" y=\"96\">C</text><text x=\"203\" y=\"50\">D</text><text x=\"266\" y=\"39\">E</text><text x=\"302\" y=\"24\">F</text><text x=\"43\" y=\"201\">0</text><text x=\"105\" y=\"220\">水酸化ナトリウム水溶液の量</text><text transform=\"translate(20 168) rotate(-90)\">残った固体の重さ</text></g></svg>"
+            }
+          ]
+        },
+        {
+          "id": "science-04-human-animal-digestion-absorption",
+          "name": "第4回 ヒトと動物の消化・吸収",
+          "lessonNumber": 4,
+          "sourceStatus": "adapted",
+          "source": "ユーザー提供HTML「理科_第4回_ヒトと動物の消化・吸収」",
+          "questions": [
+            {
+              "id": "sci04-key-01",
+              "type": "choice",
+              "question": "食物と養分：動物が食物から取り入れているものとして、最も適切な組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "エネルギーと、からだをつくる材料"
+                },
+                {
+                  "id": "B",
+                  "text": "酸素と二酸化炭素"
+                },
+                {
+                  "id": "C",
+                  "text": "水だけ"
+                },
+                {
+                  "id": "D",
+                  "text": "体温だけ"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "エネルギーと、からだをつくる材料",
+              "hints": [
+                "食物に含まれる養分のはたらきを考えます。"
+              ],
+              "explanation": {
+                "correctReason": "食物は、生きていくためのエネルギーや、からだをつくる材料になります。",
+                "keyPoint": "エネルギーだけでなく、からだをつくる材料も必要です。 両方を含む選択肢を選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜食物と養分"
+            },
+            {
+              "id": "sci04-key-02",
+              "type": "choice",
+              "question": "炭水化物：デンプンや糖などの炭水化物の主なはたらきはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "からだをつくる材料になる"
+                },
+                {
+                  "id": "B",
+                  "text": "生きていくためのエネルギー源になる"
+                },
+                {
+                  "id": "C",
+                  "text": "胆汁をつくる"
+                },
+                {
+                  "id": "D",
+                  "text": "消化酵素をつくる"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "生きていくためのエネルギー源になる",
+              "hints": [
+                "米や麦などの穀物に多く含まれています。"
+              ],
+              "explanation": {
+                "correctReason": "炭水化物は、主にエネルギー源になります。",
+                "keyPoint": "食物に含まれる栄養素のはたらきを区別します。 炭水化物の主な役割を選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜炭水化物"
+            },
+            {
+              "id": "sci04-key-03",
+              "type": "choice",
+              "question": "タンパク質：タンパク質の主なはたらきはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "筋肉・皮ふ・内臓など、からだをつくる材料になる"
+                },
+                {
+                  "id": "B",
+                  "text": "食物を腸へ送る"
+                },
+                {
+                  "id": "C",
+                  "text": "しぼうを乳化する"
+                },
+                {
+                  "id": "D",
+                  "text": "からだの水分を排出する"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "筋肉・皮ふ・内臓など、からだをつくる材料になる",
+              "hints": [
+                "肉・魚・牛乳・卵・ダイズなどに多く含まれます。"
+              ],
+              "explanation": {
+                "correctReason": "タンパク質は、からだをつくる材料になります。",
+                "keyPoint": "からだのどの部分の材料になるか考えます。 本文の説明に合うものを選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜タンパク質"
+            },
+            {
+              "id": "sci04-key-04",
+              "type": "choice",
+              "question": "しぼう：しぼうのはたらきとして正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "生きていくためのエネルギー源になる"
+                },
+                {
+                  "id": "B",
+                  "text": "食物を消化管に送る"
+                },
+                {
+                  "id": "C",
+                  "text": "酸素を運ぶ"
+                },
+                {
+                  "id": "D",
+                  "text": "デンプンを糖に変える"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "生きていくためのエネルギー源になる",
+              "hints": [
+                "バターや肉のあぶら身に多く含まれます。"
+              ],
+              "explanation": {
+                "correctReason": "しぼうは、エネルギー源になります。",
+                "keyPoint": "炭水化物と同じく、エネルギー源になる養分です。 しぼうのはたらきを選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜しぼう"
+            },
+            {
+              "id": "sci04-key-05",
+              "type": "choice",
+              "question": "ビタミン・ミネラル：ビタミンやミネラルのはたらきとして正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "からだの調子を整えたり、成長を助けたりする"
+                },
+                {
+                  "id": "B",
+                  "text": "デンプンを直接つくる"
+                },
+                {
+                  "id": "C",
+                  "text": "胃液を中和する"
+                },
+                {
+                  "id": "D",
+                  "text": "消化管の長さを変える"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "からだの調子を整えたり、成長を助けたりする",
+              "hints": [
+                "ビタミンはからだの調子、ミネラルは骨や歯などにも関係します。"
+              ],
+              "explanation": {
+                "correctReason": "ビタミンやミネラルには、からだの調子を整えたり成長を助けたりするはたらきがあります。",
+                "keyPoint": "エネルギー源・からだの材料とは別の役割です。 調子を整える、成長を助けるを選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜ビタミン・ミネラル"
+            },
+            {
+              "id": "sci04-key-06",
+              "type": "choice",
+              "question": "消化：食物中の養分を、体内に吸収できる細かいつぶに変えるはたらきを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "呼吸"
+                },
+                {
+                  "id": "B",
+                  "text": "消化"
+                },
+                {
+                  "id": "C",
+                  "text": "循環"
+                },
+                {
+                  "id": "D",
+                  "text": "排出"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "消化",
+              "hints": [
+                "食べ物を細かくし、吸収できる形にします。"
+              ],
+              "explanation": {
+                "correctReason": "食物に含まれる養分を、吸収できる細かいつぶに変えるはたらきが消化です。",
+                "keyPoint": "吸収の前に行われる過程です。 用語を選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜消化"
+            },
+            {
+              "id": "sci04-key-07",
+              "type": "choice",
+              "question": "消化管と消化器官：口から肛門までつながった、食物が通る1本の管を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "消化器官"
+                },
+                {
+                  "id": "B",
+                  "text": "消化管"
+                },
+                {
+                  "id": "C",
+                  "text": "毛細血管"
+                },
+                {
+                  "id": "D",
+                  "text": "リンパ管"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "消化管",
+              "hints": [
+                "食物が実際に通っていく道すじの名前です。"
+              ],
+              "explanation": {
+                "correctReason": "口から肛門までつながる食物の通り道を消化管といいます。",
+                "keyPoint": "肝臓やすい臓は食物の通り道ではありません。 「管」と「器官」を区別して選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜消化管と消化器官"
+            },
+            {
+              "id": "sci04-key-08",
+              "type": "choice",
+              "question": "だ液の消化酵素：だ液に含まれ、デンプンを消化する消化酵素はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ペプシン"
+                },
+                {
+                  "id": "B",
+                  "text": "だ液アミラーゼ"
+                },
+                {
+                  "id": "C",
+                  "text": "トリプシン"
+                },
+                {
+                  "id": "D",
+                  "text": "リパーゼ"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "だ液アミラーゼ",
+              "hints": [
+                "だ液の中にある酵素です。"
+              ],
+              "explanation": {
+                "correctReason": "だ液には、デンプンを消化するだ液アミラーゼ（プチアリン）が含まれます。",
+                "keyPoint": "胃液やすい液に含まれる酵素と区別します。 だ液に含まれる名前を選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜だ液の消化酵素"
+            },
+            {
+              "id": "sci04-key-09",
+              "type": "choice",
+              "question": "デンプンの消化：だ液アミラーゼは、デンプンを何に変えますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ブドウ糖"
+                },
+                {
+                  "id": "B",
+                  "text": "麦芽糖"
+                },
+                {
+                  "id": "C",
+                  "text": "アミノ酸"
+                },
+                {
+                  "id": "D",
+                  "text": "脂肪酸とモノグリセリド"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "麦芽糖",
+              "hints": [
+                "デンプンはブドウ糖が多数つながったものです。"
+              ],
+              "explanation": {
+                "correctReason": "だ液アミラーゼはデンプンのつながりを切り、麦芽糖などに変えます。",
+                "keyPoint": "デンプンの消化は、口の中で始まります。 ブドウ糖まで完全に分解する段階とは区別します。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜デンプンの消化"
+            },
+            {
+              "id": "sci04-key-10",
+              "type": "choice",
+              "question": "胃液と消化：胃液に含まれるペプシンが消化する養分はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "デンプン"
+                },
+                {
+                  "id": "B",
+                  "text": "タンパク質"
+                },
+                {
+                  "id": "C",
+                  "text": "しぼう"
+                },
+                {
+                  "id": "D",
+                  "text": "ビタミン"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "タンパク質",
+              "hints": [
+                "胃ではタンパク質の消化が進みます。"
+              ],
+              "explanation": {
+                "correctReason": "胃液のペプシンは、タンパク質をペプトンに変えます。",
+                "keyPoint": "消化酵素と養分の組み合わせを考えます。 ペプシンがはたらく養分を選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜胃液と消化"
+            },
+            {
+              "id": "sci04-key-11",
+              "type": "choice",
+              "question": "胆汁：胆汁について正しい説明はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "すい臓でつくられ、デンプンを分解する"
+                },
+                {
+                  "id": "B",
+                  "text": "肝臓でつくられ、胆のうにたくわえられて十二指腸に出される"
+                },
+                {
+                  "id": "C",
+                  "text": "胃でつくられ、タンパク質を分解する"
+                },
+                {
+                  "id": "D",
+                  "text": "小腸でつくられ、糖を分解する"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "肝臓でつくられ、胆のうにたくわえられて十二指腸に出される",
+              "hints": [
+                "胆汁がつくられる場所、たくわえられる場所、出される場所を順に考えます。"
+              ],
+              "explanation": {
+                "correctReason": "胆汁は肝臓でつくられ、胆のうにたくわえられ、十二指腸に出されます。",
+                "keyPoint": "つくられる場所と、たくわえられる場所は別です。 肝臓→胆のう→十二指腸の順を選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜胆汁"
+            },
+            {
+              "id": "sci04-key-12",
+              "type": "choice",
+              "question": "胆汁のはたらき：胆汁のはたらきとして正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "消化酵素としてタンパク質を分解する"
+                },
+                {
+                  "id": "B",
+                  "text": "しぼうを細かいつぶにして、消化液と混ざりやすくする"
+                },
+                {
+                  "id": "C",
+                  "text": "デンプンを麦芽糖に変える"
+                },
+                {
+                  "id": "D",
+                  "text": "食物の水分を吸収する"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "しぼうを細かいつぶにして、消化液と混ざりやすくする",
+              "hints": [
+                "胆汁には消化酵素は含まれていません。"
+              ],
+              "explanation": {
+                "correctReason": "胆汁は、しぼうを細かいつぶにする乳化作用があります。",
+                "keyPoint": "消化酵素による分解とは別のはたらきです。 乳化作用を選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜胆汁のはたらき"
+            },
+            {
+              "id": "sci04-key-13",
+              "type": "choice",
+              "question": "消化酵素のはたらき：小腸で消化が進むと、デンプンやタンパク質は最終的に何になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "デンプンはブドウ糖、タンパク質はアミノ酸"
+                },
+                {
+                  "id": "B",
+                  "text": "デンプンは麦芽糖、タンパク質はペプトン"
+                },
+                {
+                  "id": "C",
+                  "text": "デンプンは脂肪酸、タンパク質はブドウ糖"
+                },
+                {
+                  "id": "D",
+                  "text": "どちらも水だけになる"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "デンプンはブドウ糖、タンパク質はアミノ酸",
+              "hints": [
+                "小腸の消化酵素によって、さらに細かく分解されます。"
+              ],
+              "explanation": {
+                "correctReason": "デンプンはブドウ糖に、タンパク質はアミノ酸に消化されます。",
+                "keyPoint": "口や胃でできた中間の物質から、さらに分解されます。 最終的な養分を選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜消化酵素のはたらき"
+            },
+            {
+              "id": "sci04-key-14",
+              "type": "choice",
+              "question": "しぼうの消化：しぼうが消化されてできるものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ブドウ糖"
+                },
+                {
+                  "id": "B",
+                  "text": "アミノ酸"
+                },
+                {
+                  "id": "C",
+                  "text": "しぼう酸とモノグリセリド"
+                },
+                {
+                  "id": "D",
+                  "text": "麦芽糖"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "しぼう酸とモノグリセリド",
+              "hints": [
+                "胆汁で細かくなった後、消化酵素がはたらきます。"
+              ],
+              "explanation": {
+                "correctReason": "リパーゼによって、しぼうはしぼう酸とモノグリセリドに変わります。",
+                "keyPoint": "しぼうの消化後の物質を答えます。 正しい組み合わせを選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜しぼうの消化"
+            },
+            {
+              "id": "sci04-key-15",
+              "type": "choice",
+              "question": "小腸での吸収：消化された養分の多くが吸収される器官はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "食道"
+                },
+                {
+                  "id": "B",
+                  "text": "胃"
+                },
+                {
+                  "id": "C",
+                  "text": "小腸"
+                },
+                {
+                  "id": "D",
+                  "text": "大腸"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "小腸",
+              "hints": [
+                "小腸の内側にはひだがあります。"
+              ],
+              "explanation": {
+                "correctReason": "食物の消化は小腸で終わり、養分は主に小腸で吸収されます。",
+                "keyPoint": "大腸は主に水分を吸収します。 養分を吸収する器官を選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜小腸での吸収"
+            },
+            {
+              "id": "sci04-key-16",
+              "type": "choice",
+              "question": "柔毛：小腸の内側にある柔毛のはたらきはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "食物を胃へ押し戻す"
+                },
+                {
+                  "id": "B",
+                  "text": "小腸の内側の表面積を大きくし、養分を効率よく吸収する"
+                },
+                {
+                  "id": "C",
+                  "text": "胆汁をつくる"
+                },
+                {
+                  "id": "D",
+                  "text": "水分だけを消化する"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "小腸の内側の表面積を大きくし、養分を効率よく吸収する",
+              "hints": [
+                "小腸の内側には、ひだと小さな突起がたくさんあります。"
+              ],
+              "explanation": {
+                "correctReason": "柔毛は小腸の内側の表面積を大きくし、養分を効率よく吸収できるようにします。",
+                "keyPoint": "柔毛の形が吸収にどう役立つか考えます。 表面積を広げるはたらきを選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜柔毛"
+            },
+            {
+              "id": "sci04-key-17",
+              "type": "choice",
+              "question": "養分の運搬：ブドウ糖やアミノ酸は、柔毛からどこに吸収されますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "毛細血管"
+                },
+                {
+                  "id": "B",
+                  "text": "リンパ管"
+                },
+                {
+                  "id": "C",
+                  "text": "食道"
+                },
+                {
+                  "id": "D",
+                  "text": "胆のう"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "毛細血管",
+              "hints": [
+                "水に溶けやすい養分です。"
+              ],
+              "explanation": {
+                "correctReason": "ブドウ糖やアミノ酸は柔毛の毛細血管に吸収され、門脈を通って肝臓へ運ばれます。",
+                "keyPoint": "しぼうの消化産物とは吸収される管が違います。 毛細血管かリンパ管かを選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜養分の運搬"
+            },
+            {
+              "id": "sci04-key-18",
+              "type": "choice",
+              "question": "しぼうの運搬：しぼう酸とモノグリセリドは、柔毛から主にどこに吸収されますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "毛細血管"
+                },
+                {
+                  "id": "B",
+                  "text": "リンパ管"
+                },
+                {
+                  "id": "C",
+                  "text": "門脈"
+                },
+                {
+                  "id": "D",
+                  "text": "食道"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "リンパ管",
+              "hints": [
+                "柔毛の中で再びしぼうになってから運ばれます。"
+              ],
+              "explanation": {
+                "correctReason": "しぼう酸とモノグリセリドは柔毛の中でしぼうに戻り、リンパ管に吸収されます。",
+                "keyPoint": "ブドウ糖やアミノ酸の経路と区別します。 答えは血管ではなくリンパ管です。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜しぼうの運搬"
+            },
+            {
+              "id": "sci04-key-19",
+              "type": "choice",
+              "question": "肝臓：肝臓のはたらきとして、教科書にあるものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ブドウ糖の一部をグリコーゲンにしてたくわえる"
+                },
+                {
+                  "id": "B",
+                  "text": "胆汁を胃にたくわえる"
+                },
+                {
+                  "id": "C",
+                  "text": "酸素をつくる"
+                },
+                {
+                  "id": "D",
+                  "text": "食物を直接吸収する"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "ブドウ糖の一部をグリコーゲンにしてたくわえる",
+              "hints": [
+                "肝臓に運ばれたブドウ糖の一部は別の物質に変えられます。"
+              ],
+              "explanation": {
+                "correctReason": "肝臓はブドウ糖の一部をグリコーゲンに変えてたくわえます。また、タンパク質をつくる、有害物質を無害にする、熱を発生させるなどのはたらきもあります。",
+                "keyPoint": "胆汁をつくる場所と、たくわえる場所も区別します。 グリコーゲンをたくわえるはたらきを選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜肝臓"
+            },
+            {
+              "id": "sci04-key-20",
+              "type": "choice",
+              "question": "動物の消化管：草食動物の消化管が肉食動物より長い主な理由はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "草に多いせんい質の消化に時間がかかるため"
+                },
+                {
+                  "id": "B",
+                  "text": "草には水分がないため"
+                },
+                {
+                  "id": "C",
+                  "text": "肉食動物には胃がないため"
+                },
+                {
+                  "id": "D",
+                  "text": "草食動物は食物を消化しないため"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "草に多いせんい質の消化に時間がかかるため",
+              "hints": [
+                "草にはせんい質が多く含まれます。"
+              ],
+              "explanation": {
+                "correctReason": "草食動物は、せんい質を多く含む草を消化するのに時間がかかるため、消化管が長くなっています。",
+                "keyPoint": "動物のえさと消化管の長さを結びつけます。 理由が正しいものを選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": true,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜動物の消化管"
+            },
+            {
+              "id": "sci04-key-21",
+              "type": "choice",
+              "question": "動物の歯：肉食動物と草食動物の歯の特徴の組み合わせとして正しいものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "肉食動物は犬歯がするどく、草食動物は草をかみちぎる門歯やすりつぶす臼歯が発達する"
+                },
+                {
+                  "id": "B",
+                  "text": "肉食動物は臼歯だけが発達し、草食動物は犬歯だけが発達する"
+                },
+                {
+                  "id": "C",
+                  "text": "どちらも歯のつくりは同じ"
+                },
+                {
+                  "id": "D",
+                  "text": "草食動物には歯がない"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "肉食動物は犬歯がするどく、草食動物は草をかみちぎる門歯やすりつぶす臼歯が発達する",
+              "hints": [
+                "肉をさいたり、草をかみちぎったりすりつぶしたりする形の違いです。"
+              ],
+              "explanation": {
+                "correctReason": "肉食動物では門歯や犬歯がするどく、草食動物では門歯や臼歯が発達しています。",
+                "keyPoint": "えさの種類と歯の役割を対応させます。 肉食と草食の両方の説明が正しいものを選びます。",
+                "wrongReason": "消化・吸収のどの段階や器官について問われているかを確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 21,
+              "sourceDifficulty": "今回のポイント",
+              "sourceLabel": "HTML第4回｜今回のポイント｜動物の歯"
+            },
+            {
+              "id": "sci04-review-01",
+              "type": "choice",
+              "question": "米・ムギに多くふくまれ、おもに生きていくためのエネルギー源になる栄養素はどれですか。\n(ア) 炭水化物　(イ) タンパク質　(ウ) しぼう　(エ) ミネラル",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "炭水化物"
+                },
+                {
+                  "id": "B",
+                  "text": "タンパク質"
+                },
+                {
+                  "id": "C",
+                  "text": "ビタミン"
+                },
+                {
+                  "id": "D",
+                  "text": "ミネラル"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "炭水化物",
+              "hints": [
+                "米やムギなどの穀物に多く含まれます。"
+              ],
+              "explanation": {
+                "correctReason": "炭水化物は主にエネルギー源になります。",
+                "keyPoint": "からだをつくる材料となるタンパク質と区別します。 米・ムギに多い養分を選びます。",
+                "wrongReason": "消化・吸収のしくみと、養分・器官・通り道の対応を確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "HTML第4回｜要点チェック 問1"
+            },
+            {
+              "id": "sci04-review-02",
+              "type": "choice",
+              "question": "次のうち、タンパク質を多くふくむ食べ物はどれですか。\n(ア) ラッカセイ　(イ) 肉　(ウ) ジャガイモ　(エ) バター",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ラッカセイ"
+                },
+                {
+                  "id": "B",
+                  "text": "肉"
+                },
+                {
+                  "id": "C",
+                  "text": "ジャガイモ"
+                },
+                {
+                  "id": "D",
+                  "text": "バター"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "肉",
+              "hints": [
+                "タンパク質は肉・魚・牛乳・卵・ダイズなどに多いです。"
+              ],
+              "explanation": {
+                "correctReason": "肉はタンパク質を多く含みます。",
+                "keyPoint": "ほかの選択肢に多い養分も考えます。 肉を選びます。",
+                "wrongReason": "消化・吸収のしくみと、養分・器官・通り道の対応を確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "HTML第4回｜要点チェック 問2"
+            },
+            {
+              "id": "sci04-review-03",
+              "type": "choice",
+              "question": "次の消化器官を、口を先頭にして食べ物が通る順に並べなさい。\n(ア) 胃　(イ) 大腸　(ウ) 小腸　(エ) 食道",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "口→食道→胃→小腸→大腸"
+                },
+                {
+                  "id": "B",
+                  "text": "口→胃→食道→大腸→小腸"
+                },
+                {
+                  "id": "C",
+                  "text": "口→小腸→食道→胃→大腸"
+                },
+                {
+                  "id": "D",
+                  "text": "口→食道→小腸→胃→大腸"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "口→食道→胃→小腸→大腸",
+              "hints": [
+                "食道は口と胃の間にあります。"
+              ],
+              "explanation": {
+                "correctReason": "食べ物は、口→食道→胃→小腸→大腸の順に通ります。",
+                "keyPoint": "食道を胃の前に置き、小腸を大腸の前に置きます。 (エ) 食道 → (ア) 胃 → (ウ) 小腸 → (イ) 大腸",
+                "wrongReason": "消化・吸収のしくみと、養分・器官・通り道の対応を確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "HTML第4回｜要点チェック 問3"
+            },
+            {
+              "id": "sci04-review-04",
+              "type": "choice",
+              "question": "消化された養分を吸収する器官はどこですか。問3の(ア)〜(エ)から選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "食道"
+                },
+                {
+                  "id": "B",
+                  "text": "胃"
+                },
+                {
+                  "id": "C",
+                  "text": "小腸"
+                },
+                {
+                  "id": "D",
+                  "text": "大腸"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "小腸",
+              "hints": [
+                "消化された養分の多くは、小腸の内側から吸収されます。"
+              ],
+              "explanation": {
+                "correctReason": "養分を吸収する器官は小腸です。",
+                "keyPoint": "問3の選択肢のうち、小腸の記号を答えます。 小腸は(ウ)です。",
+                "wrongReason": "消化・吸収のしくみと、養分・器官・通り道の対応を確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "HTML第4回｜要点チェック 問4"
+            },
+            {
+              "id": "sci04-review-05",
+              "type": "choice",
+              "question": "デンプンは消化されて最終的に何という物質になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "麦芽糖"
+                },
+                {
+                  "id": "B",
+                  "text": "ブドウ糖"
+                },
+                {
+                  "id": "C",
+                  "text": "アミノ酸"
+                },
+                {
+                  "id": "D",
+                  "text": "脂肪酸"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "ブドウ糖",
+              "hints": [
+                "デンプンは、だ液や小腸の消化酵素によって分解されます。"
+              ],
+              "explanation": {
+                "correctReason": "デンプンは最終的にブドウ糖になります。",
+                "keyPoint": "麦芽糖は途中でできる物質です。 ブドウ糖",
+                "wrongReason": "消化・吸収のしくみと、養分・器官・通り道の対応を確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "HTML第4回｜要点チェック 問5"
+            },
+            {
+              "id": "sci04-review-06",
+              "type": "choice",
+              "question": "だ液にふくまれる、デンプンを消化する消化酵素は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ペプシン"
+                },
+                {
+                  "id": "B",
+                  "text": "だ液アミラーゼ（プチアリン）"
+                },
+                {
+                  "id": "C",
+                  "text": "リパーゼ"
+                },
+                {
+                  "id": "D",
+                  "text": "トリプシン"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "だ液アミラーゼ（プチアリン）",
+              "hints": [
+                "だ液の消化酵素です。"
+              ],
+              "explanation": {
+                "correctReason": "だ液アミラーゼ（プチアリン）です。",
+                "keyPoint": "胃液のペプシンと区別します。 だ液アミラーゼ（プチアリン）",
+                "wrongReason": "消化・吸収のしくみと、養分・器官・通り道の対応を確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "HTML第4回｜要点チェック 問6"
+            },
+            {
+              "id": "sci04-review-07",
+              "type": "choice",
+              "question": "タンパク質は消化され、消化・吸収されるときには何という物質になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ペプトン"
+                },
+                {
+                  "id": "B",
+                  "text": "麦芽糖"
+                },
+                {
+                  "id": "C",
+                  "text": "アミノ酸"
+                },
+                {
+                  "id": "D",
+                  "text": "ブドウ糖"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "アミノ酸",
+              "hints": [
+                "タンパク質は胃や小腸で消化されます。"
+              ],
+              "explanation": {
+                "correctReason": "タンパク質は最終的にアミノ酸になります。",
+                "keyPoint": "途中でできるペプトンから、さらに分解されます。 アミノ酸",
+                "wrongReason": "消化・吸収のしくみと、養分・器官・通り道の対応を確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "HTML第4回｜要点チェック 問7"
+            },
+            {
+              "id": "sci04-review-08",
+              "type": "choice",
+              "question": "しぼうは消化され、吸収されるときには何と何という物質になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ブドウ糖とアミノ酸"
+                },
+                {
+                  "id": "B",
+                  "text": "しぼう酸とモノグリセリド"
+                },
+                {
+                  "id": "C",
+                  "text": "麦芽糖とブドウ糖"
+                },
+                {
+                  "id": "D",
+                  "text": "ペプトンとアミノ酸"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "しぼう酸とモノグリセリド",
+              "hints": [
+                "リパーゼによってしぼうが分解されます。"
+              ],
+              "explanation": {
+                "correctReason": "しぼう酸とモノグリセリドになります。",
+                "keyPoint": "2つの物質名を答えます。 しぼう酸、モノグリセリド",
+                "wrongReason": "消化・吸収のしくみと、養分・器官・通り道の対応を確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "HTML第4回｜要点チェック 問8"
+            },
+            {
+              "id": "sci04-review-09",
+              "type": "choice",
+              "question": "小腸の内側のかべのひだにある、小さなとっ起を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "胃液"
+                },
+                {
+                  "id": "B",
+                  "text": "柔毛"
+                },
+                {
+                  "id": "C",
+                  "text": "絨毛膜"
+                },
+                {
+                  "id": "D",
+                  "text": "胆のう"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "柔毛",
+              "hints": [
+                "小腸の表面積を大きくする小さな突起です。"
+              ],
+              "explanation": {
+                "correctReason": "柔毛（じゅうもう）といいます。",
+                "keyPoint": "ひだの表面にある小さな突起の名前です。 柔毛",
+                "wrongReason": "消化・吸収のしくみと、養分・器官・通り道の対応を確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": true,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "HTML第4回｜要点チェック 問9"
+            },
+            {
+              "id": "sci04-review-10",
+              "type": "choice",
+              "question": "問9で答えたつくりにある管のうち、問5・問7・問8で答えた物質はそれぞれ何という管に吸収されますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ブドウ糖・アミノ酸はリンパ管、しぼうの消化産物は毛細血管"
+                },
+                {
+                  "id": "B",
+                  "text": "すべて毛細血管"
+                },
+                {
+                  "id": "C",
+                  "text": "ブドウ糖・アミノ酸は毛細血管、しぼうの消化産物はリンパ管"
+                },
+                {
+                  "id": "D",
+                  "text": "すべてリンパ管"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "ブドウ糖・アミノ酸は毛細血管、しぼうの消化産物はリンパ管",
+              "hints": [
+                "ブドウ糖・アミノ酸と、しぼうの消化産物では吸収先が異なります。"
+              ],
+              "explanation": {
+                "correctReason": "ブドウ糖とアミノ酸は毛細血管へ、しぼう酸とモノグリセリドはリンパ管へ吸収されます。",
+                "keyPoint": "問5＝ブドウ糖、問7＝アミノ酸、問8＝しぼう酸・モノグリセリドです。 問5の物質：毛細血管\n問7の物質：毛細血管\n問8の物質：リンパ管",
+                "wrongReason": "消化・吸収のしくみと、養分・器官・通り道の対応を確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": true,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "HTML第4回｜要点チェック 問10"
+            },
+            {
+              "id": "sci04-review-11",
+              "type": "choice",
+              "question": "肉食動物と草食動物のうち、消化管が長いのはどちらですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "肉食動物"
+                },
+                {
+                  "id": "B",
+                  "text": "草食動物"
+                },
+                {
+                  "id": "C",
+                  "text": "どちらも同じ長さ"
+                },
+                {
+                  "id": "D",
+                  "text": "動物によって必ず逆になる"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "草食動物",
+              "hints": [
+                "草に多く含まれるせんい質は消化に時間がかかります。"
+              ],
+              "explanation": {
+                "correctReason": "草食動物の消化管は長くなっています。",
+                "keyPoint": "肉食動物との違いを答えます。 草食動物",
+                "wrongReason": "消化・吸収のしくみと、養分・器官・通り道の対応を確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": true,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "HTML第4回｜要点チェック 問11"
+            }
+          ]
+        },
+        {
+          "id": "science-05-comprehensive",
+          "name": "第5回 総合",
+          "lessonNumber": 5,
+          "sourceStatus": "user-material-reviewed",
+          "source": "ユーザー提供HTML「理科_第5回_総合_V2(1).html」",
+          "sourcePages": [
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "sourceNote": "提供HTMLの全60問（学習のまとめ12問、要点チェック・練習問題48問）を確認。元の問題文と正答を保持し、iPadで解答できる四択形式に再構成。図を参照する問題は元HTMLの設問内容に沿って選択式化。",
+          "questions": [
+            {
+              "id": "sci05-q01",
+              "type": "choice",
+              "question": "弱い光の下でも育つことができる植物を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "陰生植物"
+                },
+                {
+                  "id": "B",
+                  "text": "陽生植物"
+                },
+                {
+                  "id": "C",
+                  "text": "寄生植物"
+                },
+                {
+                  "id": "D",
+                  "text": "水生植物"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "陰生植物",
+              "hints": [
+                "陰生植物（陰樹）は弱い光に適応します。"
+              ],
+              "explanation": {
+                "correctReason": "該当する性質・はたらきを選びます。",
+                "keyPoint": "生物のつながり",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q02",
+              "type": "choice",
+              "question": "植物群落が成立する地域を決める主な気候条件は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "風向きと潮の満ち引き"
+                },
+                {
+                  "id": "B",
+                  "text": "年平均気温と年降水量"
+                },
+                {
+                  "id": "C",
+                  "text": "地震の回数"
+                },
+                {
+                  "id": "D",
+                  "text": "土の色だけ"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "年平均気温と年降水量",
+              "hints": [
+                "植物群落は年平均気温と年降水量で決まります。"
+              ],
+              "explanation": {
+                "correctReason": "該当する性質・はたらきを選びます。",
+                "keyPoint": "植物群落",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q03",
+              "type": "choice",
+              "question": "食べる・食べられる関係で、食物連鎖の出発点となる生物を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "消費者"
+                },
+                {
+                  "id": "B",
+                  "text": "分解者"
+                },
+                {
+                  "id": "C",
+                  "text": "生産者"
+                },
+                {
+                  "id": "D",
+                  "text": "捕食者"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "生産者",
+              "hints": [
+                "植物は光合成で有機物をつくる生産者です。"
+              ],
+              "explanation": {
+                "correctReason": "該当する性質・はたらきを選びます。",
+                "keyPoint": "食物連鎖",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q04",
+              "type": "choice",
+              "question": "温室効果ガスの増加などによって進んでいる現象はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "酸性雨だけ"
+                },
+                {
+                  "id": "B",
+                  "text": "オゾン層の回復"
+                },
+                {
+                  "id": "C",
+                  "text": "海水の淡水化"
+                },
+                {
+                  "id": "D",
+                  "text": "地球温暖化"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "地球温暖化",
+              "hints": [
+                "温室効果ガスの影響で地球温暖化が進みます。"
+              ],
+              "explanation": {
+                "correctReason": "該当する性質・はたらきを選びます。",
+                "keyPoint": "地球温暖化",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q05",
+              "type": "choice",
+              "question": "水平なてこがつり合う条件はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "左右の力のモーメントが等しい"
+                },
+                {
+                  "id": "B",
+                  "text": "左右の力の大きさだけが等しい"
+                },
+                {
+                  "id": "C",
+                  "text": "支点に近い力が必ず大きい"
+                },
+                {
+                  "id": "D",
+                  "text": "上向きの力だけが等しい"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "左右の力のモーメントが等しい",
+              "hints": [
+                "力のモーメントは「力×支点からの距離」です。"
+              ],
+              "explanation": {
+                "correctReason": "該当する性質・はたらきを選びます。",
+                "keyPoint": "てこのつり合い",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q06",
+              "type": "choice",
+              "question": "定滑車の主なはたらきはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "必要な力を半分にする"
+                },
+                {
+                  "id": "B",
+                  "text": "力の向きを変える"
+                },
+                {
+                  "id": "C",
+                  "text": "引く距離を半分にする"
+                },
+                {
+                  "id": "D",
+                  "text": "物体を軽くする"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "力の向きを変える",
+              "hints": [
+                "定滑車は力の向きを変えます。"
+              ],
+              "explanation": {
+                "correctReason": "該当する性質・はたらきを選びます。",
+                "keyPoint": "滑車",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q07",
+              "type": "choice",
+              "question": "ひもで支えられ、滑車と物体が一緒に動く動滑車では、理想的には力と距離はどうなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "力は2倍、距離は半分"
+                },
+                {
+                  "id": "B",
+                  "text": "力も距離も半分"
+                },
+                {
+                  "id": "C",
+                  "text": "力は半分、ひもを引く距離は2倍"
+                },
+                {
+                  "id": "D",
+                  "text": "力も距離も2倍"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "力は半分、ひもを引く距離は2倍",
+              "hints": [
+                "動滑車では支えるひもが2本になり、力は半分、距離は2倍です。"
+              ],
+              "explanation": {
+                "correctReason": "該当する性質・はたらきを選びます。",
+                "keyPoint": "動滑車",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q08",
+              "type": "choice",
+              "question": "輪軸を回そうとするはたらきの大きさを表す式はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "力＋半径"
+                },
+                {
+                  "id": "B",
+                  "text": "力÷半径"
+                },
+                {
+                  "id": "C",
+                  "text": "半径÷力"
+                },
+                {
+                  "id": "D",
+                  "text": "力×半径"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "力×半径",
+              "hints": [
+                "輪軸の回転のはたらきは「力×半径」です。"
+              ],
+              "explanation": {
+                "correctReason": "該当する性質・はたらきを選びます。",
+                "keyPoint": "輪軸",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q09",
+              "type": "choice",
+              "question": "BTB液は酸性・中性・アルカリ性でそれぞれ何色ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "黄・緑・青"
+                },
+                {
+                  "id": "B",
+                  "text": "赤・青・黄"
+                },
+                {
+                  "id": "C",
+                  "text": "青・緑・黄"
+                },
+                {
+                  "id": "D",
+                  "text": "緑・黄・青"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "黄・緑・青",
+              "hints": [
+                "酸性は黄色、中性は緑色、アルカリ性は青色です。"
+              ],
+              "explanation": {
+                "correctReason": "該当する性質・はたらきを選びます。",
+                "keyPoint": "水溶液の性質",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q10",
+              "type": "choice",
+              "question": "酸性の水溶液とアルカリ性の水溶液を混ぜると、一般に何ができますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "酸素と水素"
+                },
+                {
+                  "id": "B",
+                  "text": "水と塩"
+                },
+                {
+                  "id": "C",
+                  "text": "糖と水"
+                },
+                {
+                  "id": "D",
+                  "text": "二酸化炭素だけ"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "水と塩",
+              "hints": [
+                "中和反応で水と塩ができます。"
+              ],
+              "explanation": {
+                "correctReason": "該当する性質・はたらきを選びます。",
+                "keyPoint": "中和",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q11",
+              "type": "choice",
+              "question": "デンプンを最初に消化する消化液と器官の組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "胃液・胃"
+                },
+                {
+                  "id": "B",
+                  "text": "胆汁・肝臓"
+                },
+                {
+                  "id": "C",
+                  "text": "だ液・口"
+                },
+                {
+                  "id": "D",
+                  "text": "すい液・大腸"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "だ液・口",
+              "hints": [
+                "だ液中のアミラーゼが口の中でデンプンを消化し始めます。"
+              ],
+              "explanation": {
+                "correctReason": "該当する性質・はたらきを選びます。",
+                "keyPoint": "消化",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q12",
+              "type": "choice",
+              "question": "消化された養分の多くが吸収される器官と、その表面積を広げるつくりはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "大腸・ひだ"
+                },
+                {
+                  "id": "B",
+                  "text": "胃・胃壁"
+                },
+                {
+                  "id": "C",
+                  "text": "食道・筋肉"
+                },
+                {
+                  "id": "D",
+                  "text": "小腸・柔毛"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "小腸・柔毛",
+              "hints": [
+                "小腸の柔毛が表面積を大きくします。"
+              ],
+              "explanation": {
+                "correctReason": "該当する性質・はたらきを選びます。",
+                "keyPoint": "養分の吸収",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q13",
+              "type": "choice",
+              "question": "ケヤキとシイにいろいろな強さの光をあてたとき、シイのように弱い光の下でも育つ植物を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "陰生植物（陰樹）"
+                },
+                {
+                  "id": "B",
+                  "text": "陽生植物"
+                },
+                {
+                  "id": "C",
+                  "text": "陰生植物"
+                },
+                {
+                  "id": "D",
+                  "text": "寄生植物"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "陰生植物（陰樹）",
+              "hints": [
+                "解答PDFの第5回・要点チェックと照合済み。"
+              ],
+              "explanation": {
+                "correctReason": "解答PDFの第5回・要点チェックと照合済み。",
+                "keyPoint": "要点チェック｜第1回 問1",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q14",
+              "type": "choice",
+              "question": "食物連鎖の関係にある生物の個体数のつり合いを表す図で、Aのグループにあてはまる生物は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "陽生植物"
+                },
+                {
+                  "id": "B",
+                  "text": "植物"
+                },
+                {
+                  "id": "C",
+                  "text": "陰生植物"
+                },
+                {
+                  "id": "D",
+                  "text": "寄生植物"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "植物",
+              "hints": [
+                "解答PDFの第5回・要点チェックと照合済み。"
+              ],
+              "explanation": {
+                "correctReason": "解答PDFの第5回・要点チェックと照合済み。",
+                "keyPoint": "要点チェック｜第1回 問2",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q15",
+              "type": "choice",
+              "question": "二酸化炭素濃度が1年の中で最も低くなる季節はいつですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "陽生植物"
+                },
+                {
+                  "id": "B",
+                  "text": "陰生植物"
+                },
+                {
+                  "id": "C",
+                  "text": "夏"
+                },
+                {
+                  "id": "D",
+                  "text": "寄生植物"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "夏",
+              "hints": [
+                "夏は植物の光合成が盛んで、二酸化炭素が多く使われます。"
+              ],
+              "explanation": {
+                "correctReason": "夏は植物の光合成が盛んで、二酸化炭素が多く使われます。",
+                "keyPoint": "要点チェック｜第1回 問3",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q16",
+              "type": "choice",
+              "question": "てこの棒を使った図で、おもりXの重さと、ばねばかりYの値を答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "X：80 g、Y：50 g"
+                },
+                {
+                  "id": "B",
+                  "text": "X：100 g、Y：40 g"
+                },
+                {
+                  "id": "C",
+                  "text": "X：90 g、Y：50 g"
+                },
+                {
+                  "id": "D",
+                  "text": "X：90 g、Y：46 g"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "X：90 g、Y：46 g",
+              "hints": [
+                "解答PDFの第5回・要点チェックと照合済み。"
+              ],
+              "explanation": {
+                "correctReason": "解答PDFの第5回・要点チェックと照合済み。",
+                "keyPoint": "要点チェック｜第2回 問1",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q17",
+              "type": "choice",
+              "question": "動滑車Aを使い、100 gのおもりを支えます。手で引く力と、荷物を10 cm上げるときにひもを引く長さを答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "力：50 g、ひもの長さ：20 cm"
+                },
+                {
+                  "id": "B",
+                  "text": "力：100 g、ひもの長さ：10 cm"
+                },
+                {
+                  "id": "C",
+                  "text": "力：50 g、ひもの長さ：10 cm"
+                },
+                {
+                  "id": "D",
+                  "text": "力：100 g、ひもの長さ：20 cm"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "力：50 g、ひもの長さ：20 cm",
+              "hints": [
+                "解答PDFの第5回・要点チェックと照合済み。"
+              ],
+              "explanation": {
+                "correctReason": "解答PDFの第5回・要点チェックと照合済み。",
+                "keyPoint": "要点チェック｜第2回 問2",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q18",
+              "type": "choice",
+              "question": "大輪と小輪の半径の比が2：1の輪軸です。手で引く力と、おもりを10 cm上げるときのひもの長さを答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "力：100 g、ひもの長さ：10 cm"
+                },
+                {
+                  "id": "B",
+                  "text": "力：50 g、ひもの長さ：20 cm"
+                },
+                {
+                  "id": "C",
+                  "text": "力：50 g、ひもの長さ：10 cm"
+                },
+                {
+                  "id": "D",
+                  "text": "力：25 g、ひもの長さ：20 cm"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "力：50 g、ひもの長さ：20 cm",
+              "hints": [
+                "解答PDFの第5回・要点チェックと照合済み。"
+              ],
+              "explanation": {
+                "correctReason": "解答PDFの第5回・要点チェックと照合済み。",
+                "keyPoint": "要点チェック｜第2回 問3",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q19",
+              "type": "choice",
+              "question": "酸性の水溶液につけた青色リトマス紙は何色になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "青"
+                },
+                {
+                  "id": "B",
+                  "text": "黄"
+                },
+                {
+                  "id": "C",
+                  "text": "赤"
+                },
+                {
+                  "id": "D",
+                  "text": "緑"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "赤",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第3回 問1（1）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q20",
+              "type": "choice",
+              "question": "アルカリ性の水溶液につけた赤色リトマス紙は何色になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "黄"
+                },
+                {
+                  "id": "C",
+                  "text": "緑"
+                },
+                {
+                  "id": "D",
+                  "text": "青"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "青",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第3回 問1（2）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q21",
+              "type": "choice",
+              "question": "酸性の水溶液でBTB液は何色になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "黄"
+                },
+                {
+                  "id": "B",
+                  "text": "赤"
+                },
+                {
+                  "id": "C",
+                  "text": "青"
+                },
+                {
+                  "id": "D",
+                  "text": "緑"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "黄",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第3回 問1（3）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 21,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q22",
+              "type": "choice",
+              "question": "中性の水溶液でBTB液は何色になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "緑"
+                },
+                {
+                  "id": "C",
+                  "text": "青"
+                },
+                {
+                  "id": "D",
+                  "text": "黄"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "緑",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第3回 問1（4）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 22,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q23",
+              "type": "choice",
+              "question": "アルカリ性の水溶液でBTB液は何色になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "黄"
+                },
+                {
+                  "id": "C",
+                  "text": "青"
+                },
+                {
+                  "id": "D",
+                  "text": "緑"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "青",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第3回 問1（5）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 23,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q24",
+              "type": "choice",
+              "question": "酸性の水溶液でフェノールフタレイン液は何色になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "青"
+                },
+                {
+                  "id": "C",
+                  "text": "黄"
+                },
+                {
+                  "id": "D",
+                  "text": "無色"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "無色",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第3回 問1（6）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 24,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q25",
+              "type": "choice",
+              "question": "アルカリ性の水溶液でフェノールフタレイン液は何色になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "青"
+                },
+                {
+                  "id": "C",
+                  "text": "黄"
+                },
+                {
+                  "id": "D",
+                  "text": "緑"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "赤",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第3回 問1（7）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 25,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q26",
+              "type": "choice",
+              "question": "強い酸性の水溶液で、むらさきキャベツ液は何色になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "青"
+                },
+                {
+                  "id": "B",
+                  "text": "赤"
+                },
+                {
+                  "id": "C",
+                  "text": "黄"
+                },
+                {
+                  "id": "D",
+                  "text": "緑"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "赤",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第3回 問1（8）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 26,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q27",
+              "type": "choice",
+              "question": "強いアルカリ性の水溶液で、むらさきキャベツ液は何色になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "青"
+                },
+                {
+                  "id": "C",
+                  "text": "黄"
+                },
+                {
+                  "id": "D",
+                  "text": "緑"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "黄",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第3回 問1（9）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 27,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q28",
+              "type": "choice",
+              "question": "一定量の水酸化ナトリウム水溶液に塩酸を加えたグラフで、完全中和している点はA〜Dのどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "青"
+                },
+                {
+                  "id": "C",
+                  "text": "黄"
+                },
+                {
+                  "id": "D",
+                  "text": "C"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "C",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第3回 問2（1）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 28,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q29",
+              "type": "choice",
+              "question": "同じグラフで、残った固体が2種類になっている点はA〜Dのどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "B"
+                },
+                {
+                  "id": "B",
+                  "text": "赤"
+                },
+                {
+                  "id": "C",
+                  "text": "青"
+                },
+                {
+                  "id": "D",
+                  "text": "黄"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "B",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第3回 問2（2）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 29,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q30",
+              "type": "choice",
+              "question": "ヒトの消化器官の図で、デンプンを最初に消化する消化液を出す器官はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "口"
+                },
+                {
+                  "id": "B",
+                  "text": "あ"
+                },
+                {
+                  "id": "C",
+                  "text": "食道"
+                },
+                {
+                  "id": "D",
+                  "text": "胃"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "あ",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第4回 問1（1）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 30,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q31",
+              "type": "choice",
+              "question": "同じ図で、タンパク質を最初に消化する器官はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "口"
+                },
+                {
+                  "id": "B",
+                  "text": "食道"
+                },
+                {
+                  "id": "C",
+                  "text": "い"
+                },
+                {
+                  "id": "D",
+                  "text": "胃"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "い",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第4回 問1（2）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 31,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q32",
+              "type": "choice",
+              "question": "同じ図で、養分を吸収している器官はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "口"
+                },
+                {
+                  "id": "B",
+                  "text": "食道"
+                },
+                {
+                  "id": "C",
+                  "text": "胃"
+                },
+                {
+                  "id": "D",
+                  "text": "お"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "お",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第4回 問1（3）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 32,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q33",
+              "type": "choice",
+              "question": "同じ図で、吸収した養分をたくわえたり、血液中の養分量を調節したりする器官はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "き"
+                },
+                {
+                  "id": "B",
+                  "text": "口"
+                },
+                {
+                  "id": "C",
+                  "text": "食道"
+                },
+                {
+                  "id": "D",
+                  "text": "胃"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "き",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第4回 問1（4）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 33,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q34",
+              "type": "choice",
+              "question": "養分を吸収するつくりがある器官はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "口"
+                },
+                {
+                  "id": "B",
+                  "text": "小腸"
+                },
+                {
+                  "id": "C",
+                  "text": "食道"
+                },
+                {
+                  "id": "D",
+                  "text": "胃"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "小腸",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第4回 問2（1）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 34,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q35",
+              "type": "choice",
+              "question": "小腸の内側にある、養分を吸収する小さな突起を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "口"
+                },
+                {
+                  "id": "B",
+                  "text": "食道"
+                },
+                {
+                  "id": "C",
+                  "text": "柔毛"
+                },
+                {
+                  "id": "D",
+                  "text": "胃"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "柔毛",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "要点チェック｜第4回 問2（2）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 35,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q36",
+              "type": "choice",
+              "question": "柔毛の「あ」「い」に取り込まれる物質を答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "あ：ブドウ糖・アミノ酸／い：脂肪"
+                },
+                {
+                  "id": "B",
+                  "text": "あ：脂肪酸・モノグリセリド／い：アミノ酸・ブドウ糖"
+                },
+                {
+                  "id": "C",
+                  "text": "あ：水・無機物／い：ブドウ糖・アミノ酸"
+                },
+                {
+                  "id": "D",
+                  "text": "あ：アミノ酸・ブドウ糖　／　い：しぼう酸・モノグリセリド"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "あ：アミノ酸・ブドウ糖　／　い：しぼう酸・モノグリセリド",
+              "hints": [
+                "解答PDFでは「あ」が毛細血管、「い」がリンパ管です。"
+              ],
+              "explanation": {
+                "correctReason": "解答PDFでは「あ」が毛細血管、「い」がリンパ管です。",
+                "keyPoint": "要点チェック｜第4回 問2（3）",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 36,
+              "sourceDifficulty": "基本"
+            },
+            {
+              "id": "sci05-q37",
+              "type": "choice",
+              "question": "植物→動物A→動物B→動物Cのような、生物の食べる・食べられるつながりを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "食物連鎖"
+                },
+                {
+                  "id": "B",
+                  "text": "陽生植物"
+                },
+                {
+                  "id": "C",
+                  "text": "陰生植物"
+                },
+                {
+                  "id": "D",
+                  "text": "寄生植物"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "食物連鎖",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "練習問題1｜問1",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 37,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci05-q38",
+              "type": "choice",
+              "question": "植物→動物A→動物B→動物Cの関係です。選択肢（ア）リス（イ）ヘビ（ウ）カエル（エ）ウサギ（オ）バッタ（カ）ウシから、A・B・Cにあてはまるものを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A：ア（リス）B：イ（ヘビ）C：ウ（カエル）"
+                },
+                {
+                  "id": "B",
+                  "text": "A：オ（バッタ）　B：ウ（カエル）　C：イ（ヘビ）"
+                },
+                {
+                  "id": "C",
+                  "text": "A：エ（ウサギ）B：オ（バッタ）C：イ（ヘビ）"
+                },
+                {
+                  "id": "D",
+                  "text": "A：カ（ウシ）B：ア（リス）C：ウ（カエル）"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "A：オ（バッタ）　B：ウ（カエル）　C：イ（ヘビ）",
+              "hints": [
+                "植物を食べるバッタ、それを食べるカエル、さらに食べるヘビの順です。"
+              ],
+              "explanation": {
+                "correctReason": "植物を食べるバッタ、それを食べるカエル、さらに食べるヘビの順です。",
+                "keyPoint": "練習問題1｜問2",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 38,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci05-q39",
+              "type": "choice",
+              "question": "食物連鎖の中で、植物を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "陽生植物"
+                },
+                {
+                  "id": "B",
+                  "text": "陰生植物"
+                },
+                {
+                  "id": "C",
+                  "text": "生産者"
+                },
+                {
+                  "id": "D",
+                  "text": "寄生植物"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "生産者",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "練習問題1｜問3",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 39,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci05-q40",
+              "type": "choice",
+              "question": "水酸化ナトリウム水溶液30 cm³に塩酸20 cm³を加えると完全中和します。残った水酸化ナトリウムの量を表すグラフは図1〜8のどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "青"
+                },
+                {
+                  "id": "C",
+                  "text": "黄"
+                },
+                {
+                  "id": "D",
+                  "text": "図7"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "図7",
+              "hints": [
+                "初めは残量があり、20 cm³で0になります。"
+              ],
+              "explanation": {
+                "correctReason": "初めは残量があり、20 cm³で0になります。",
+                "keyPoint": "練習問題2｜問1",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 40,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci05-q41",
+              "type": "choice",
+              "question": "同じ実験で、できた食塩の量を表すグラフは図1〜8のどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "図2"
+                },
+                {
+                  "id": "B",
+                  "text": "赤"
+                },
+                {
+                  "id": "C",
+                  "text": "青"
+                },
+                {
+                  "id": "D",
+                  "text": "黄"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "図2",
+              "hints": [
+                "中和が進む20 cm³までは増え、その後は一定です。"
+              ],
+              "explanation": {
+                "correctReason": "中和が進む20 cm³までは増え、その後は一定です。",
+                "keyPoint": "練習問題2｜問2",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 41,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci05-q42",
+              "type": "choice",
+              "question": "同じ実験で、残っている塩化水素の量を表すグラフは図1〜8のどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "図5"
+                },
+                {
+                  "id": "C",
+                  "text": "青"
+                },
+                {
+                  "id": "D",
+                  "text": "黄"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "図5",
+              "hints": [
+                "完全中和の20 cm³までは0で、その後増えます。"
+              ],
+              "explanation": {
+                "correctReason": "完全中和の20 cm³までは0で、その後増えます。",
+                "keyPoint": "練習問題2｜問3",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 42,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci05-q43",
+              "type": "choice",
+              "question": "同じ実験で、塩酸を少しずつ加えながら測った水溶液の温度を表すグラフは図1〜8のどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "青"
+                },
+                {
+                  "id": "C",
+                  "text": "図4"
+                },
+                {
+                  "id": "D",
+                  "text": "黄"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "図4",
+              "hints": [
+                "中和点で最も高くなり、その後は加えた塩酸で下がります。"
+              ],
+              "explanation": {
+                "correctReason": "中和点で最も高くなり、その後は加えた塩酸で下がります。",
+                "keyPoint": "練習問題2｜問4",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 43,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci05-q44",
+              "type": "choice",
+              "question": "〈実験1〉で、緑色のBTB液を加えても色が変わらなかった水溶液A・B・Eの性質は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "青"
+                },
+                {
+                  "id": "C",
+                  "text": "黄"
+                },
+                {
+                  "id": "D",
+                  "text": "中性"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "中性",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "練習問題3｜問1",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 44,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci05-q45",
+              "type": "choice",
+              "question": "〈実験1〉で、BTB液を加えると青く変化した水溶液は全部で何種類ありますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "2種類"
+                },
+                {
+                  "id": "B",
+                  "text": "赤"
+                },
+                {
+                  "id": "C",
+                  "text": "青"
+                },
+                {
+                  "id": "D",
+                  "text": "黄"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "2種類",
+              "hints": [
+                "アルカリ性のものが青色になります。"
+              ],
+              "explanation": {
+                "correctReason": "アルカリ性のものが青色になります。",
+                "keyPoint": "練習問題3｜問2",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 45,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci05-q46",
+              "type": "choice",
+              "question": "加熱して水分を蒸発させたとき、黒っぽい固体が残った水溶液はB・D・E・Fのどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "B"
+                },
+                {
+                  "id": "C",
+                  "text": "青"
+                },
+                {
+                  "id": "D",
+                  "text": "黄"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "B",
+              "hints": [
+                "ブドウ糖は加熱すると黒くこげます。"
+              ],
+              "explanation": {
+                "correctReason": "ブドウ糖は加熱すると黒くこげます。",
+                "keyPoint": "練習問題3｜問3",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 46,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci05-q47",
+              "type": "choice",
+              "question": "水溶液にしたとき電流を通さない物質を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "赤"
+                },
+                {
+                  "id": "B",
+                  "text": "青"
+                },
+                {
+                  "id": "C",
+                  "text": "非電解質"
+                },
+                {
+                  "id": "D",
+                  "text": "黄"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "非電解質",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "練習問題3｜問4",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 47,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci05-q48",
+              "type": "choice",
+              "question": "実験結果から、水溶液A・B・D・Fはそれぞれ何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A：オ、B：ア、D：カ、F：ウ"
+                },
+                {
+                  "id": "B",
+                  "text": "A：ア、B：カ、D：オ、F：ウ"
+                },
+                {
+                  "id": "C",
+                  "text": "A：ア、B：オ、D：ウ、F：カ"
+                },
+                {
+                  "id": "D",
+                  "text": "A：ア（アルコール水溶液）　B：オ（ブドウ糖水溶液）　D：カ（ホウ酸水）　F：ウ（水酸化ナトリウム水溶液）"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "A：ア（アルコール水溶液）　B：オ（ブドウ糖水溶液）　D：カ（ホウ酸水）　F：ウ（水酸化ナトリウム水溶液）",
+              "hints": [
+                "添付PDFの第5回・練習問題3の解答と照合済み。"
+              ],
+              "explanation": {
+                "correctReason": "添付PDFの第5回・練習問題3の解答と照合済み。",
+                "keyPoint": "練習問題3｜問5",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 48,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci05-q49",
+              "type": "choice",
+              "question": "ベン図の条件を（1）中性、（2）においがある、（3）溶質が液体、としたとき、それぞれに当てはまる条件を選択肢から答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "（1）ウ　（2）オ　（3）キ"
+                },
+                {
+                  "id": "B",
+                  "text": "（1）ア（2）キ（3）オ"
+                },
+                {
+                  "id": "C",
+                  "text": "（1）オ（2）ウ（3）キ"
+                },
+                {
+                  "id": "D",
+                  "text": "（1）ウ（2）キ（3）オ"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "（1）ウ　（2）オ　（3）キ",
+              "hints": [
+                "ベン図の各領域を、水溶液の性質・におい・溶質の状態で分類します。"
+              ],
+              "explanation": {
+                "correctReason": "ベン図の各領域を、水溶液の性質・におい・溶質の状態で分類します。",
+                "keyPoint": "練習問題3｜問6",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 49,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci05-q50",
+              "type": "choice",
+              "question": "ベン図で、①塩酸、②水酸化カルシウム水溶液（石灰水）、③炭酸水が入る位置を答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "①どの条件にも当てはまらない ②（2）のみ ③（2）のみ"
+                },
+                {
+                  "id": "B",
+                  "text": "①：（2）のみ　②：どの条件にも当てはまらない　③：どの条件にも当てはまらない"
+                },
+                {
+                  "id": "C",
+                  "text": "①（3）のみ ②（1）のみ ③どの条件にも当てはまらない"
+                },
+                {
+                  "id": "D",
+                  "text": "①（2）のみ ②（3）のみ ③（1）のみ"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "①：（2）のみ　②：どの条件にも当てはまらない　③：どの条件にも当てはまらない",
+              "hints": [
+                "塩酸はにおいがあり、石灰水は無臭で溶質が固体、炭酸水は溶質が気体です。"
+              ],
+              "explanation": {
+                "correctReason": "塩酸はにおいがあり、石灰水は無臭で溶質が固体、炭酸水は溶質が気体です。",
+                "keyPoint": "練習問題3｜問7",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 50,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci05-q51",
+              "type": "choice",
+              "question": "ヒトの消化の道すじの図で、（ア）・（イ）・（ク）はそれぞれ何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "（ア）胃（イ）食道（ク）すい臓"
+                },
+                {
+                  "id": "B",
+                  "text": "（ア）食道（イ）すい臓（ク）胃"
+                },
+                {
+                  "id": "C",
+                  "text": "（ア）食道　（イ）胃　（ク）肝臓"
+                },
+                {
+                  "id": "D",
+                  "text": "（ア）小腸（イ）胃（ク）肝臓"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "（ア）食道　（イ）胃　（ク）肝臓",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "練習問題4｜問1",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 51,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci05-q52",
+              "type": "choice",
+              "question": "食べ物が通る順に、図の記号を並べなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ア→イ→エ→カ→オ"
+                },
+                {
+                  "id": "B",
+                  "text": "ア→カ→イ→エ→オ"
+                },
+                {
+                  "id": "C",
+                  "text": "イ→ア→カ→エ→オ"
+                },
+                {
+                  "id": "D",
+                  "text": "ア→イ→カ→エ→オ"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ア→イ→カ→エ→オ",
+              "hints": [
+                "食道→胃→小腸の入口（十二指腸）→小腸→大腸の順です。"
+              ],
+              "explanation": {
+                "correctReason": "食道→胃→小腸の入口（十二指腸）→小腸→大腸の順です。",
+                "keyPoint": "練習問題4｜問2",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 52,
+              "sourceDifficulty": "応用"
+            },
+            {
+              "id": "sci05-q53",
+              "type": "choice",
+              "question": "図のうち、消化液をつくる器官をすべて選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "イ・ウ・カ・ク"
+                },
+                {
+                  "id": "B",
+                  "text": "ア・イ・エ・ク"
+                },
+                {
+                  "id": "C",
+                  "text": "イ・ウ・エ・ク"
+                },
+                {
+                  "id": "D",
+                  "text": "ア・ウ・カ・ク"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "イ・ウ・カ・ク",
+              "hints": [
+                "胃・すい臓・胆のう・肝臓。"
+              ],
+              "explanation": {
+                "correctReason": "胃・すい臓・胆のう・肝臓。",
+                "keyPoint": "練習問題4｜問3",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 53,
+              "sourceDifficulty": "発展"
+            },
+            {
+              "id": "sci05-q54",
+              "type": "choice",
+              "question": "ゆでたまご・食パン・焼き魚・牛乳のうち、口で消化が始まる養分を多く含む食べ物はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ア（ゆでたまご）"
+                },
+                {
+                  "id": "B",
+                  "text": "イ（食パン）"
+                },
+                {
+                  "id": "C",
+                  "text": "ウ（焼き魚）"
+                },
+                {
+                  "id": "D",
+                  "text": "エ（牛乳）"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "イ（食パン）",
+              "hints": [
+                "食パンにはデンプンが多く含まれ、だ液で消化が始まります。"
+              ],
+              "explanation": {
+                "correctReason": "食パンにはデンプンが多く含まれ、だ液で消化が始まります。",
+                "keyPoint": "練習問題4｜問4",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 54,
+              "sourceDifficulty": "発展"
+            },
+            {
+              "id": "sci05-q55",
+              "type": "choice",
+              "question": "問4で選んだ食べ物の養分は、体内で主に何に使われますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ア（体をつくる材料）"
+                },
+                {
+                  "id": "B",
+                  "text": "ウ（体温を下げる）"
+                },
+                {
+                  "id": "C",
+                  "text": "イ（エネルギーをつくり出す）"
+                },
+                {
+                  "id": "D",
+                  "text": "エ（消化液をつくる）"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "イ（エネルギーをつくり出す）",
+              "hints": [
+                "食パンのデンプンは炭水化物で、主にエネルギー源になります。"
+              ],
+              "explanation": {
+                "correctReason": "食パンのデンプンは炭水化物で、主にエネルギー源になります。",
+                "keyPoint": "練習問題4｜問5",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 55,
+              "sourceDifficulty": "発展"
+            },
+            {
+              "id": "sci05-q56",
+              "type": "choice",
+              "question": "消化された養分が主に吸収される場所と、その器官にある吸収のためのつくりを答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "場所：エ（大腸） つくり：ひだ"
+                },
+                {
+                  "id": "B",
+                  "text": "場所：イ（胃） つくり：胃壁"
+                },
+                {
+                  "id": "C",
+                  "text": "場所：カ（小腸） つくり：筋肉"
+                },
+                {
+                  "id": "D",
+                  "text": "場所：カ（小腸）　つくり：柔毛"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "場所：カ（小腸）　つくり：柔毛",
+              "hints": [
+                "設問の条件を整理してから答えます。"
+              ],
+              "explanation": {
+                "correctReason": "設問の条件を整理してから答えます。",
+                "keyPoint": "練習問題4｜問6",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 56,
+              "sourceDifficulty": "発展"
+            },
+            {
+              "id": "sci05-q57",
+              "type": "choice",
+              "question": "図のP点にかかっている力は何gですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "100 g"
+                },
+                {
+                  "id": "B",
+                  "text": "80 g"
+                },
+                {
+                  "id": "C",
+                  "text": "50 g"
+                },
+                {
+                  "id": "D",
+                  "text": "150 g"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "100 g",
+              "hints": [
+                "おもりBの回転のはたらきは300×2＝600。半径6 cmの反対側にかかるPの力は600÷6＝100 gです。"
+              ],
+              "explanation": {
+                "correctReason": "おもりBの回転のはたらきは300×2＝600。半径6 cmの反対側にかかるPの力は600÷6＝100 gです。",
+                "keyPoint": "練習問題5｜問1",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 57,
+              "sourceDifficulty": "発展"
+            },
+            {
+              "id": "sci05-q58",
+              "type": "choice",
+              "question": "ばねばかりは何gを示しますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "40 g"
+                },
+                {
+                  "id": "B",
+                  "text": "50 g"
+                },
+                {
+                  "id": "C",
+                  "text": "100 g"
+                },
+                {
+                  "id": "D",
+                  "text": "25 g"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "50 g",
+              "hints": [
+                "輪軸のつり合いより、100×2÷4＝50 gです。"
+              ],
+              "explanation": {
+                "correctReason": "輪軸のつり合いより、100×2÷4＝50 gです。",
+                "keyPoint": "練習問題5｜問2",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 58,
+              "sourceDifficulty": "発展"
+            },
+            {
+              "id": "sci05-q59",
+              "type": "choice",
+              "question": "滑車の重さ（図のX）は何gですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "20 g"
+                },
+                {
+                  "id": "B",
+                  "text": "50 g"
+                },
+                {
+                  "id": "C",
+                  "text": "40 g"
+                },
+                {
+                  "id": "D",
+                  "text": "60 g"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "40 g",
+              "hints": [
+                "動滑車とおもりAを支える力は50×2＝100 g。滑車の重さは100−60＝40 gです。"
+              ],
+              "explanation": {
+                "correctReason": "動滑車とおもりAを支える力は50×2＝100 g。滑車の重さは100−60＝40 gです。",
+                "keyPoint": "練習問題5｜問3",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 59,
+              "sourceDifficulty": "発展"
+            },
+            {
+              "id": "sci05-q60",
+              "type": "choice",
+              "question": "おもりBを10 cm引き下げると、P点とおもりAはそれぞれ何cm動きますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "P点：10 cm、おもりA：30 cm"
+                },
+                {
+                  "id": "B",
+                  "text": "P点：30 cm、おもりA：10 cm"
+                },
+                {
+                  "id": "C",
+                  "text": "P点：20 cm、おもりA：20 cm"
+                },
+                {
+                  "id": "D",
+                  "text": "P点：30 cm　おもりA：30 cm"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "P点：30 cm　おもりA：30 cm",
+              "hints": [
+                "輪軸の半径比からPは30 cm動きます。動滑車側のひもは60 cm動き、Aはその半分の30 cm上がります。"
+              ],
+              "explanation": {
+                "correctReason": "輪軸の半径比からPは30 cm動きます。動滑車側のひもは60 cm動き、Aはその半分の30 cm上がります。",
+                "keyPoint": "練習問題5｜問4",
+                "wrongReason": "問題文の条件と、用語・図・数値の関係をもう一度確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 60,
+              "sourceDifficulty": "発展"
             }
           ]
         },

@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v3-7-social-13-edo-4';
+const CACHE='obakenu-study-pwa-v4-0-rika-04-digestion';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
  './styles.css?v=2.8',
  './app.js?v=2.8',
- './content/catalog.json?v=obakenu-v3.9-social13-edo4',
+ './content/catalog.json?v=obakenu-v4.1-rika04-digestion',
  './assets/bone-original.png',
  './assets/math01-ratio-q26-source-figure.jpg',
  './assets/math09-page-p99.jpg',
