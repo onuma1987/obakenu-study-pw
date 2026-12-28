@@ -1,0 +1,5 @@
+オバケーヌ Study v4.3
+追加：理科 第7回「物の燃焼」
+- ユーザー提供HTML V2の全29問を収録（要点チェック13問＋今回のポイント16問）
+- 四択形式に再構成。正答・許容解答・ヒントを保持
+- contentVersion / Service Worker cache version を v4.3 に更新
