@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "4.6",
+  "contentVersion": "4.7",
   "subjects": [
     {
       "id": "science",
@@ -11959,19 +11959,15 @@
               "choices": [
                 {
                   "id": "A",
-                  "text": "A"
+                  "text": "燃える物をなくす"
                 },
                 {
                   "id": "B",
-                  "text": "1.6g"
+                  "text": "空気（酸素）をさえぎる"
                 },
                 {
                   "id": "C",
-                  "text": "物の温度が発火点以上になること"
-                },
-                {
-                  "id": "D",
-                  "text": "B"
+                  "text": "温度を発火点以下にする"
                 }
               ],
               "correctChoiceIds": [
@@ -11992,7 +11988,8 @@
               "important": false,
               "sourceQuestionNumber": 2,
               "sourceDifficulty": "基本",
-              "selectionInstruction": "最も適切なものを1つ選んでください。"
+              "selectionInstruction": "最も適切なものを1つ選んでください。",
+              "diagramHtml": "<figure style=\"margin:0\"><img src=\"assets/rika07_fire_extinguishing_ABC.webp\" alt=\"火を消す3つの方法 A 燃える物をなくす、B 空気をさえぎる、C 温度を発火点以下にする\" style=\"display:block;width:100%;height:auto;max-width:560px;margin:auto\"><figcaption style=\"font-size:.9em;margin-top:6px\">火を消す3つの方法（教科書72ページ）</figcaption></figure>"
             },
             {
               "id": "rika7-q3",
@@ -12001,19 +11998,15 @@
               "choices": [
                 {
                   "id": "A",
-                  "text": "物の温度が発火点以上になること"
+                  "text": "燃える物をなくす"
                 },
                 {
                   "id": "B",
-                  "text": "一定である"
+                  "text": "空気（酸素）をさえぎる"
                 },
                 {
                   "id": "C",
-                  "text": "酸素"
-                },
-                {
-                  "id": "D",
-                  "text": "C"
+                  "text": "温度を発火点以下にする"
                 }
               ],
               "correctChoiceIds": [
@@ -12034,7 +12027,8 @@
               "important": false,
               "sourceQuestionNumber": 3,
               "sourceDifficulty": "基本",
-              "selectionInstruction": "最も適切なものを1つ選んでください。"
+              "selectionInstruction": "最も適切なものを1つ選んでください。",
+              "diagramHtml": "<figure style=\"margin:0\"><img src=\"assets/rika07_fire_extinguishing_ABC.webp\" alt=\"火を消す3つの方法 A 燃える物をなくす、B 空気をさえぎる、C 温度を発火点以下にする\" style=\"display:block;width:100%;height:auto;max-width:560px;margin:auto\"><figcaption style=\"font-size:.9em;margin-top:6px\">火を消す3つの方法（教科書72ページ）</figcaption></figure>"
             },
             {
               "id": "rika7-q4",
@@ -12043,19 +12037,15 @@
               "choices": [
                 {
                   "id": "A",
-                  "text": "A"
+                  "text": "燃える物をなくす"
                 },
                 {
                   "id": "B",
-                  "text": "B"
+                  "text": "空気（酸素）をさえぎる"
                 },
                 {
                   "id": "C",
-                  "text": "メタン"
-                },
-                {
-                  "id": "D",
-                  "text": "白色"
+                  "text": "温度を発火点以下にする"
                 }
               ],
               "correctChoiceIds": [
@@ -12076,7 +12066,8 @@
               "important": false,
               "sourceQuestionNumber": 4,
               "sourceDifficulty": "基本",
-              "selectionInstruction": "最も適切なものを1つ選んでください。"
+              "selectionInstruction": "最も適切なものを1つ選んでください。",
+              "diagramHtml": "<figure style=\"margin:0\"><img src=\"assets/rika07_fire_extinguishing_ABC.webp\" alt=\"火を消す3つの方法 A 燃える物をなくす、B 空気をさえぎる、C 温度を発火点以下にする\" style=\"display:block;width:100%;height:auto;max-width:560px;margin:auto\"><figcaption style=\"font-size:.9em;margin-top:6px\">火を消す3つの方法（教科書72ページ）</figcaption></figure>"
             },
             {
               "id": "rika7-q5",
@@ -12340,7 +12331,8 @@
               "important": false,
               "sourceQuestionNumber": 10,
               "sourceDifficulty": "基本",
-              "selectionInstruction": "最も適切なものを1つ選んでください。"
+              "selectionInstruction": "最も適切なものを1つ選んでください。",
+              "diagramHtml": "<figure style=\"margin:0\"><img src=\"assets/rika07_iron_oxidation_graph.webp\" alt=\"鉄を燃やす前の重さと完全燃焼後の酸化物の重さのグラフ。鉄5gに対して酸化物7g\" style=\"display:block;width:auto;height:auto;max-width:100%;max-height:440px;margin:auto\"><figcaption style=\"font-size:.9em;margin-top:6px\">鉄の燃焼前後の重さ（教科書72ページ）</figcaption></figure>"
             },
             {
               "id": "rika7-q11",
@@ -12382,7 +12374,8 @@
               "important": false,
               "sourceQuestionNumber": 11,
               "sourceDifficulty": "基本",
-              "selectionInstruction": "最も適切なものを1つ選んでください。"
+              "selectionInstruction": "最も適切なものを1つ選んでください。",
+              "diagramHtml": "<figure style=\"margin:0\"><img src=\"assets/rika07_iron_oxidation_graph.webp\" alt=\"鉄を燃やす前の重さと完全燃焼後の酸化物の重さのグラフ。鉄5gに対して酸化物7g\" style=\"display:block;width:auto;height:auto;max-width:100%;max-height:440px;margin:auto\"><figcaption style=\"font-size:.9em;margin-top:6px\">鉄の燃焼前後の重さ（教科書72ページ）</figcaption></figure>"
             },
             {
               "id": "rika7-q12",
@@ -12424,7 +12417,8 @@
               "important": false,
               "sourceQuestionNumber": 12,
               "sourceDifficulty": "基本",
-              "selectionInstruction": "最も適切なものを1つ選んでください。"
+              "selectionInstruction": "最も適切なものを1つ選んでください。",
+              "diagramHtml": "<figure style=\"margin:0\"><img src=\"assets/rika07_iron_oxidation_graph.webp\" alt=\"鉄を燃やす前の重さと完全燃焼後の酸化物の重さのグラフ。鉄5gに対して酸化物7g\" style=\"display:block;width:auto;height:auto;max-width:100%;max-height:440px;margin:auto\"><figcaption style=\"font-size:.9em;margin-top:6px\">鉄の燃焼前後の重さ（教科書72ページ）</figcaption></figure>"
             },
             {
               "id": "rika7-q13",
@@ -12466,7 +12460,8 @@
               "important": false,
               "sourceQuestionNumber": 13,
               "sourceDifficulty": "基本",
-              "selectionInstruction": "最も適切なものを1つ選んでください。"
+              "selectionInstruction": "最も適切なものを1つ選んでください。",
+              "diagramHtml": "<figure style=\"margin:0\"><img src=\"assets/rika07_iron_oxidation_graph.webp\" alt=\"鉄を燃やす前の重さと完全燃焼後の酸化物の重さのグラフ。鉄5gに対して酸化物7g\" style=\"display:block;width:auto;height:auto;max-width:100%;max-height:440px;margin:auto\"><figcaption style=\"font-size:.9em;margin-top:6px\">鉄の燃焼前後の重さ（教科書72ページ）</figcaption></figure>"
             },
             {
               "id": "rika7-q14",

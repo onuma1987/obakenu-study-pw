@@ -3,8 +3,10 @@ const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
  './styles.css?v=2.8',
- './app.js?v=2.8',
- './content/catalog.json?v=obakenu-v4.6-rika10-comprehensive',
+ './app.js?v=4.7',
+ './content/catalog.json?v=obakenu-v4.7-rika07-diagrams',
+ './assets/rika07_fire_extinguishing_ABC.webp',
+ './assets/rika07_iron_oxidation_graph.webp',
  './assets/bone-original.png',
  './assets/math01-ratio-q26-source-figure.jpg',
  './assets/math09-page-p99.jpg',
