@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "4.7",
+  "contentVersion": "4.8",
   "subjects": [
     {
       "id": "science",
@@ -2065,24 +2065,38 @@
             },
             {
               "id": "sci02-review-01",
-              "type": "text",
+              "type": "choice",
               "question": "次の文の（①）・（②）にあてはまることばを答えなさい。\n「てこが（①）とき、てこのどの位置に（②）をとっても、『左に回そうとするはたらき＝右に回そうとするはたらき』は成り立つ。」",
-              "choices": [],
-              "correctChoiceIds": [],
-              "answer": "① つり合っている　② 支点",
-              "acceptedAnswers": [
-                "① つり合っている　② 支点"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "① つり合っている　② 支点"
+                },
+                {
+                  "id": "B",
+                  "text": "① 動いている　② 力点"
+                },
+                {
+                  "id": "C",
+                  "text": "① 傾いている　② 作用点"
+                },
+                {
+                  "id": "D",
+                  "text": "① 静止している　② てんびん"
+                }
               ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "① つり合っている　② 支点",
               "hints": [
-                "てこが静止して水平になっている状態です。",
-                "どこを基準にしても左右の回すはたらきはつり合います。",
-                "①は状態、②は回転の中心の名称です。",
-                "つり合いの条件を思い出します。"
+                "てこのつり合いの決まりを思い出しましょう。",
+                "どの位置を支点にしても、左右の回そうとするはたらきは等しくなります。"
               ],
               "explanation": {
-                "correctReason": "① つり合っている　② 支点",
-                "keyPoint": "どこを基準にしても左右の回すはたらきはつり合います。",
-                "wrongReason": "問題文の条件と、答えに必要な用語・数値を確認しましょう。"
+                "correctReason": "てこがつり合っているときは、てこのどの位置を支点にとっても、左に回そうとするはたらきと右に回そうとするはたらきが等しくなります。",
+                "keyPoint": "①は「つり合っている」、②は「支点」です。",
+                "wrongReason": "てこのつり合いの条件と、回転の中心となる点の名称を確認しましょう。"
               },
               "difficulty": "applied",
               "important": true,
@@ -2132,9 +2146,7 @@
               "important": true,
               "sourceQuestionNumber": 2,
               "sourceDifficulty": "review",
-              "sourceLabel": "要点チェック 問2",
-              "diagramHtml": "<svg class=\"diagram\" viewBox=\"0 0 360 190\" role=\"img\" aria-label=\"固定滑車Xと動滑車Y\"><g fill=\"none\" stroke=\"#64748b\" stroke-width=\"5\"><path d=\"M32 25h120M207 25h120\"/><path d=\"M52 25v66M52 91a32 32 0 0 0 64 0V25\"/><path d=\"M224 25v52M224 77a32 32 0 0 0 64 0V25M288 77v35\"/></g><circle cx=\"84\" cy=\"91\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><circle cx=\"256\" cy=\"77\" r=\"28\" fill=\"#d7def1\" stroke=\"#56698a\" stroke-width=\"3\"/><path d=\"M84 119v28M256 105v25\" stroke=\"#43536e\" stroke-width=\"4\"/><rect x=\"67\" y=\"147\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><rect x=\"239\" y=\"130\" width=\"34\" height=\"23\" rx=\"3\" fill=\"#9ba9c2\"/><text x=\"82\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">X 固定</text><text x=\"256\" y=\"17\" text-anchor=\"middle\" font-size=\"19\">Y 動く</text><text x=\"84\" y=\"184\" text-anchor=\"middle\" font-size=\"17\">100g</text><text x=\"256\" y=\"177\" text-anchor=\"middle\" font-size=\"17\">100g</text></svg>",
-              "selectionInstruction": "正しい組み合わせを1つ選んでください。"
+              "sourceLabel": "要点チェック 問2"
             },
             {
               "id": "sci02-review-03",

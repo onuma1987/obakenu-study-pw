@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v4-6-rika-10-comprehensive';
+const CACHE='obakenu-study-pwa-v4-8-rika-02-audit';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
  './styles.css?v=2.8',
- './app.js?v=4.7',
- './content/catalog.json?v=obakenu-v4.7-rika07-diagrams',
+ './app.js?v=4.8',
+ './content/catalog.json?v=obakenu-v4.8-rika02-audit',
  './assets/rika07_fire_extinguishing_ABC.webp',
  './assets/rika07_iron_oxidation_graph.webp',
  './assets/bone-original.png',
