@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "3.6",
+  "contentVersion": "3.9",
   "subjects": [
     {
       "id": "science",
@@ -23679,6 +23679,2479 @@
               "sourceQuestionNumber": 20,
               "sourceDifficulty": "追加練習",
               "sourceLabel": "社会第12回「江戸時代（3）」｜追加練習・問20"
+            }
+          ]
+        },
+        {
+          "id": "social-13-edo4",
+          "name": "第13回 江戸時代（4）",
+          "lessonNumber": 13,
+          "sourceStatus": "adapted",
+          "source": "ユーザー提供HTML「社会_第13回_江戸時代（4）_V2(1).html」",
+          "sourcePages": "予習シリーズ 社会5年下 p.123〜131（ユーザー提供HTMLに記載）",
+          "sourceNote": "問1〜8は元HTMLのp.132「要点チェック」の問題を四択形式に再構成。問9〜20は元HTMLの同範囲の追加練習を四択形式に再構成。元HTMLの正答・ヒント・解説を反映し、選択肢IDによる採点に統一。",
+          "questions": [
+            {
+              "id": "soc13-key-01",
+              "type": "choice",
+              "question": "鎖国を守るために、沿岸に近づいた外国船を追い払うように命じた法令の名を選びなさい。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "天保の改革"
+                },
+                {
+                  "id": "B",
+                  "text": "薪水給与令"
+                },
+                {
+                  "id": "A",
+                  "text": "異国船打払令（外国船打払令）"
+                },
+                {
+                  "id": "D",
+                  "text": "海舶互市新例"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "異国船打払令（外国船打払令）",
+              "hints": [
+                "1825年に出された命令です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「異国船打払令（外国船打払令）」です。",
+                "keyPoint": "1825年、幕府は外国船が近づいたらただちに追い払う異国船打払令を出しました。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜要点チェック・問1"
+            },
+            {
+              "id": "soc13-key-02",
+              "type": "choice",
+              "question": "1853年に4隻の軍艦を率いて来航した人物と、幕府と交渉した場所の組み合わせを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ペリー・浦賀"
+                },
+                {
+                  "id": "B",
+                  "text": "ハリス・下田"
+                },
+                {
+                  "id": "C",
+                  "text": "ラクスマン・長崎"
+                },
+                {
+                  "id": "D",
+                  "text": "プチャーチン・函館"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "ペリー・浦賀",
+              "hints": [
+                "アメリカから来た人物と、神奈川県の地名です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「ペリー・浦賀」です。",
+                "keyPoint": "アメリカのペリーは1853年、4隻の軍艦を率いて浦賀に来航しました。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜要点チェック・問2"
+            },
+            {
+              "id": "soc13-key-03",
+              "type": "choice",
+              "question": "1854年の日米和親条約の内容として正しい組み合わせを選びなさい。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "日米修好通商条約／下田・函館／井伊直弼"
+                },
+                {
+                  "id": "B",
+                  "text": "日米修好通商条約／横浜・長崎／ペリー"
+                },
+                {
+                  "id": "C",
+                  "text": "日米和親条約／横浜・兵庫／ハリス"
+                },
+                {
+                  "id": "A",
+                  "text": "日米和親条約／下田・函館／ハリス"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "answer": "日米和親条約／下田・函館／ハリス",
+              "hints": [
+                "条約名、開港した2港、アメリカの総領事を順に確認します。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「日米和親条約／下田・函館／ハリス」です。",
+                "keyPoint": "日米和親条約によって下田と函館が開港され、アメリカの総領事ハリスが日本に派遣されました。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜要点チェック・問3"
+            },
+            {
+              "id": "soc13-key-04",
+              "type": "choice",
+              "question": "1858年の日米修好通商条約について、正しい内容の組み合わせを選びなさい。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "日米和親条約／下田・函館／井伊直弼／関税自主権あり・領事裁判権なし"
+                },
+                {
+                  "id": "A",
+                  "text": "日米修好通商条約／函館・横浜・長崎・新潟・兵庫／井伊直弼／関税自主権なし・領事裁判権を認める"
+                },
+                {
+                  "id": "C",
+                  "text": "日米修好通商条約／下田・浦賀・長崎・新潟・兵庫／徳川慶喜／関税自主権あり・領事裁判権なし"
+                },
+                {
+                  "id": "D",
+                  "text": "日米和親条約／函館・横浜・長崎・新潟・兵庫／ペリー／関税自主権なし・領事裁判権を認める"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "日米修好通商条約／函館・横浜・長崎・新潟・兵庫／井伊直弼／関税自主権なし・領事裁判権を認める",
+              "hints": [
+                "条約を結んだ年・大老・貿易港・不平等な内容をまとめて確認します。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「日米修好通商条約／函館・横浜・長崎・新潟・兵庫／井伊直弼／関税自主権なし・領事裁判権を認める」です。",
+                "keyPoint": "日米修好通商条約は1858年に結ばれました。日本には関税自主権がなく、アメリカに領事裁判権を認める不平等な内容でした。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜要点チェック・問4"
+            },
+            {
+              "id": "soc13-key-05",
+              "type": "choice",
+              "question": "開国後、日本から最も多く輸出された品と、このころの最大の貿易相手国の組み合わせを選びなさい。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "茶・アメリカ"
+                },
+                {
+                  "id": "A",
+                  "text": "生糸・イギリス"
+                },
+                {
+                  "id": "C",
+                  "text": "綿織物・フランス"
+                },
+                {
+                  "id": "D",
+                  "text": "石炭・ロシア"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "生糸・イギリス",
+              "hints": [
+                "日本の主な輸出品と、最大の貿易相手国です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「生糸・イギリス」です。",
+                "keyPoint": "開国後、日本から最も多く輸出されたのは生糸で、最大の貿易相手国はイギリスでした。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜要点チェック・問5"
+            },
+            {
+              "id": "soc13-key-06",
+              "type": "choice",
+              "question": "坂本龍馬らの仲立ちで、薩摩藩と長州藩が結んだ同盟を選びなさい。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "大政奉還"
+                },
+                {
+                  "id": "B",
+                  "text": "公武合体"
+                },
+                {
+                  "id": "C",
+                  "text": "日英同盟"
+                },
+                {
+                  "id": "A",
+                  "text": "薩長同盟"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "answer": "薩長同盟",
+              "hints": [
+                "1866年、倒幕を目指す2つの藩が結びました。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「薩長同盟」です。",
+                "keyPoint": "1866年、西郷隆盛・大久保利通ら薩摩藩と、木戸孝允ら長州藩が、坂本龍馬らの仲立ちで薩長同盟を結びました。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜要点チェック・問6"
+            },
+            {
+              "id": "soc13-key-07",
+              "type": "choice",
+              "question": "江戸幕府の15代将軍と、1867年に政権を朝廷に返したできごとの組み合わせを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "徳川慶喜・大政奉還"
+                },
+                {
+                  "id": "B",
+                  "text": "徳川家茂・王政復古の大号令"
+                },
+                {
+                  "id": "C",
+                  "text": "徳川慶喜・廃藩置県"
+                },
+                {
+                  "id": "D",
+                  "text": "徳川家定・版籍奉還"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "徳川慶喜・大政奉還",
+              "hints": [
+                "15代将軍の名前と、政権を返したできごとです。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「徳川慶喜・大政奉還」です。",
+                "keyPoint": "15代将軍徳川慶喜は1867年、政権を朝廷に返す大政奉還を行いました。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜要点チェック・問7"
+            },
+            {
+              "id": "soc13-key-08",
+              "type": "choice",
+              "question": "1868〜1869年に新政府軍と旧幕府軍の間で続いた戦いと、最後の戦場となった現在の都市の組み合わせを選びなさい。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "戊辰戦争・京都市"
+                },
+                {
+                  "id": "B",
+                  "text": "西南戦争・鹿児島市"
+                },
+                {
+                  "id": "A",
+                  "text": "戊辰戦争・函館市"
+                },
+                {
+                  "id": "D",
+                  "text": "日清戦争・下関市"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "戊辰戦争・函館市",
+              "hints": [
+                "戦いの名称と、五稜郭がある都市です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「戊辰戦争・函館市」です。",
+                "keyPoint": "新政府軍と旧幕府軍の戦いが戊辰戦争です。旧幕府軍は五稜郭の戦いで降伏し、戦いは終わりました。五稜郭がある現在の都市は函館市です。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜要点チェック・問8"
+            },
+            {
+              "id": "soc13-key-09",
+              "type": "choice",
+              "question": "1792年、根室に来航して通商を求めたロシアの使節を選びなさい。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "ペリー"
+                },
+                {
+                  "id": "B",
+                  "text": "レザノフ"
+                },
+                {
+                  "id": "C",
+                  "text": "プチャーチン"
+                },
+                {
+                  "id": "A",
+                  "text": "ラクスマン"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "answer": "ラクスマン",
+              "hints": [
+                "1792年に根室へ来航したロシアの使節です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「ラクスマン」です。",
+                "keyPoint": "1792年、ラクスマンが根室に来航し、通商を求めました。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜追加練習・問9"
+            },
+            {
+              "id": "soc13-key-10",
+              "type": "choice",
+              "question": "1825年に幕府が出した異国船打払令の内容を選びなさい。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "外国船に食料や水を与えて帰国させる命令"
+                },
+                {
+                  "id": "A",
+                  "text": "外国船が近づいたらただちに追い払う命令"
+                },
+                {
+                  "id": "C",
+                  "text": "外国船との貿易を自由に認める命令"
+                },
+                {
+                  "id": "D",
+                  "text": "外国船を長崎に集めて取り調べる命令"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "外国船が近づいたらただちに追い払う命令",
+              "hints": [
+                "外国船が沿岸に近づいたときの対応です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「外国船が近づいたらただちに追い払う命令」です。",
+                "keyPoint": "幕府は外国船が近づいたらただちに追い払うよう命じました。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜追加練習・問10"
+            },
+            {
+              "id": "soc13-key-11",
+              "type": "choice",
+              "question": "アヘン戦争で清がイギリスに敗れたことを知り、水野忠邦が行った改革を選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "天保の改革"
+                },
+                {
+                  "id": "B",
+                  "text": "享保の改革"
+                },
+                {
+                  "id": "C",
+                  "text": "寛政の改革"
+                },
+                {
+                  "id": "D",
+                  "text": "安政の改革"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "天保の改革",
+              "hints": [
+                "老中の水野忠邦が行った改革です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「天保の改革」です。",
+                "keyPoint": "清がアヘン戦争で敗れたことに危機感を持った幕府は、水野忠邦に天保の改革を行わせました。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜追加練習・問11"
+            },
+            {
+              "id": "soc13-key-12",
+              "type": "choice",
+              "question": "1854年の日米和親条約で開港された、下田ともう一つの港を選びなさい。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "長崎"
+                },
+                {
+                  "id": "B",
+                  "text": "横浜"
+                },
+                {
+                  "id": "A",
+                  "text": "函館（箱館）"
+                },
+                {
+                  "id": "D",
+                  "text": "兵庫"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "函館（箱館）",
+              "hints": [
+                "下田とともに開港された港です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「函館（箱館）」です。",
+                "keyPoint": "日米和親条約では、下田と函館が開港されました。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜追加練習・問12"
+            },
+            {
+              "id": "soc13-key-13",
+              "type": "choice",
+              "question": "開国に反対する人々を処罰した井伊直弼の政治弾圧を選びなさい。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "桜田門外の変"
+                },
+                {
+                  "id": "A",
+                  "text": "安政の大獄"
+                },
+                {
+                  "id": "C",
+                  "text": "蛮社の獄"
+                },
+                {
+                  "id": "D",
+                  "text": "禁門の変"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "安政の大獄",
+              "hints": [
+                "井伊直弼が行った政治弾圧です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「安政の大獄」です。",
+                "keyPoint": "井伊直弼は、幕府を批判する吉田松陰らを厳しく処罰しました。これを安政の大獄といいます。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜追加練習・問13"
+            },
+            {
+              "id": "soc13-key-14",
+              "type": "choice",
+              "question": "日米修好通商条約で認められた領事裁判権の説明として正しいものを選びなさい。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "外国との貿易税率を、日本が自由に決める権利"
+                },
+                {
+                  "id": "B",
+                  "text": "日本人の犯罪を、外国の領事が裁判する権利"
+                },
+                {
+                  "id": "C",
+                  "text": "外国人の犯罪を、日本の裁判所だけが裁判する権利"
+                },
+                {
+                  "id": "A",
+                  "text": "外国人の犯罪を、その外国の領事が裁判する権利"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "answer": "外国人の犯罪を、その外国の領事が裁判する権利",
+              "hints": [
+                "日本にいる外国人が犯罪を犯した場合、誰が裁判するかを考えます。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「外国人の犯罪を、その外国の領事が裁判する権利」です。",
+                "keyPoint": "領事裁判権とは、日本にいる外国人の犯罪を、その外国の領事が裁判する権利です。日本にとって不利な内容でした。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜追加練習・問14"
+            },
+            {
+              "id": "soc13-key-15",
+              "type": "choice",
+              "question": "開国後、生糸が大量に輸出された結果、国内で起きた影響を選びなさい。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "生糸の輸出が禁止された"
+                },
+                {
+                  "id": "B",
+                  "text": "国内で生糸が余り、値段が下がった"
+                },
+                {
+                  "id": "A",
+                  "text": "国内で生糸が不足し、値段が上がった"
+                },
+                {
+                  "id": "D",
+                  "text": "生糸の生産が必要なくなった"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "国内で生糸が不足し、値段が上がった",
+              "hints": [
+                "輸出が増えると、国内で使える生糸の量はどうなるでしょう。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「国内で生糸が不足し、値段が上がった」です。",
+                "keyPoint": "生糸が大量に輸出されたため、国内では生糸が不足し、値段が上がりました。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "応用",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜追加練習・問15"
+            },
+            {
+              "id": "soc13-key-16",
+              "type": "choice",
+              "question": "天皇を中心とする政治に改めようとする考えと、それが攘夷論と結びついた運動の組み合わせを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "尊王論・尊王攘夷運動"
+                },
+                {
+                  "id": "B",
+                  "text": "公武合体論・倒幕運動"
+                },
+                {
+                  "id": "C",
+                  "text": "開国論・自由民権運動"
+                },
+                {
+                  "id": "D",
+                  "text": "攘夷論・文明開化運動"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "尊王論・尊王攘夷運動",
+              "hints": [
+                "「尊王」は天皇を敬い、中心とする考えです。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「尊王論・尊王攘夷運動」です。",
+                "keyPoint": "尊王論は天皇を中心に政治を改めようとする考えで、攘夷論と結びつき尊王攘夷運動となりました。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "応用",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜追加練習・問16"
+            },
+            {
+              "id": "soc13-key-17",
+              "type": "choice",
+              "question": "薩摩藩と長州藩が倒幕に向けて協力するようになる背景として、それぞれが経験した外国との戦いの組み合わせを選びなさい。",
+              "choices": [
+                {
+                  "id": "D",
+                  "text": "長州藩＝戊辰戦争・薩摩藩＝西南戦争"
+                },
+                {
+                  "id": "B",
+                  "text": "長州藩＝薩英戦争・薩摩藩＝下関戦争"
+                },
+                {
+                  "id": "C",
+                  "text": "長州藩＝日清戦争・薩摩藩＝日露戦争"
+                },
+                {
+                  "id": "A",
+                  "text": "長州藩＝下関戦争（馬関戦争）・薩摩藩＝薩英戦争"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "answer": "長州藩＝下関戦争（馬関戦争）・薩摩藩＝薩英戦争",
+              "hints": [
+                "長州藩と薩摩藩、それぞれの戦いを対応させます。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「長州藩＝下関戦争（馬関戦争）・薩摩藩＝薩英戦争」です。",
+                "keyPoint": "長州藩は下関戦争、薩摩藩は薩英戦争を経験しました。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "応用",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜追加練習・問17"
+            },
+            {
+              "id": "soc13-key-18",
+              "type": "choice",
+              "question": "薩長同盟を結んだ薩摩藩・長州藩の中心人物の組み合わせを選びなさい。",
+              "choices": [
+                {
+                  "id": "B",
+                  "text": "薩摩藩＝木戸孝允・高杉晋作／長州藩＝西郷隆盛"
+                },
+                {
+                  "id": "A",
+                  "text": "薩摩藩＝西郷隆盛・大久保利通／長州藩＝木戸孝允"
+                },
+                {
+                  "id": "C",
+                  "text": "薩摩藩＝坂本龍馬・勝海舟／長州藩＝井伊直弼"
+                },
+                {
+                  "id": "D",
+                  "text": "薩摩藩＝徳川慶喜・大久保利通／長州藩＝ペリー"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "薩摩藩＝西郷隆盛・大久保利通／長州藩＝木戸孝允",
+              "hints": [
+                "薩摩藩側の2人と、長州藩側の人物を確認します。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「薩摩藩＝西郷隆盛・大久保利通／長州藩＝木戸孝允」です。",
+                "keyPoint": "薩摩藩では西郷隆盛・大久保利通、長州藩では木戸孝允らが中心となりました。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "応用",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜追加練習・問18"
+            },
+            {
+              "id": "soc13-key-19",
+              "type": "choice",
+              "question": "1867年、徳川慶喜が大政奉還を行った後、朝廷側が新しい政治を行うことを宣言したできごとを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "王政復古の大号令"
+                },
+                {
+                  "id": "B",
+                  "text": "五箇条の御誓文"
+                },
+                {
+                  "id": "C",
+                  "text": "版籍奉還"
+                },
+                {
+                  "id": "D",
+                  "text": "廃藩置県"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "王政復古の大号令",
+              "hints": [
+                "大政奉還の後、朝廷が新しい政治を宣言したできごとです。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「王政復古の大号令」です。",
+                "keyPoint": "徳川慶喜が政権を返した後、朝廷は王政復古の大号令を発表し、天皇を中心とする政治を行うことを宣言しました。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "advanced",
+              "important": true,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "発展",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜追加練習・問19"
+            },
+            {
+              "id": "soc13-key-20",
+              "type": "choice",
+              "question": "戊辰戦争の始まりとなった、旧幕府軍と新政府軍が京都近くで戦った戦いを選びなさい。",
+              "choices": [
+                {
+                  "id": "C",
+                  "text": "会津戦争"
+                },
+                {
+                  "id": "B",
+                  "text": "五稜郭の戦い"
+                },
+                {
+                  "id": "A",
+                  "text": "鳥羽・伏見の戦い"
+                },
+                {
+                  "id": "D",
+                  "text": "箱館戦争"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "鳥羽・伏見の戦い",
+              "hints": [
+                "戊辰戦争の最初に起きた、京都近くでの戦いです。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「鳥羽・伏見の戦い」です。",
+                "keyPoint": "1868年、鳥羽・伏見の戦いで旧幕府軍が敗れ、新政府軍が東へ進みました。その後、戦いは各地に広がり、1869年に函館で終結しました。",
+                "wrongReason": "問題文で問われている年・人物・できごと・内容を整理し、選択肢を比べましょう。"
+              },
+              "difficulty": "advanced",
+              "important": true,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "発展",
+              "sourceLabel": "社会第13回「江戸時代（4）」｜追加練習・問20"
+            }
+          ]
+        },
+        {
+          "id": "social-14-meiji-1",
+          "name": "第14回 明治時代（1）",
+          "lessonNumber": 14,
+          "sourceStatus": "adapted-four-choice",
+          "source": "ユーザー提供HTML「社会_第14回_明治時代（1）_V1(1).html」",
+          "sourceNote": "HTML全20問を確認し、記述式の解答を四択形式に再構成。問題文・正答・ヒント・解説の内容を反映。基本14問、応用4問、発展2問。",
+          "questions": [
+            {
+              "id": "soc14-q01",
+              "type": "choice",
+              "question": "幕末から明治時代の初めにかけて行われた、政治や社会の改革を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "明治維新"
+                },
+                {
+                  "id": "B",
+                  "text": "文明開化"
+                },
+                {
+                  "id": "C",
+                  "text": "富国強兵"
+                },
+                {
+                  "id": "D",
+                  "text": "自由民権運動"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "明治維新",
+              "hints": [
+                "江戸時代から明治時代へ移る時期の大きな改革です。"
+              ],
+              "explanation": {
+                "correctReason": "幕末から明治時代の初めにかけて行われた政治や社会の改革を、明治維新といいます。",
+                "keyPoint": "明治維新",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q02",
+              "type": "choice",
+              "question": "1869年、大名が治めていた土地と人民を天皇に返させた政策を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "廃藩置県"
+                },
+                {
+                  "id": "B",
+                  "text": "版籍奉還"
+                },
+                {
+                  "id": "C",
+                  "text": "地租改正"
+                },
+                {
+                  "id": "D",
+                  "text": "徴兵令"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "版籍奉還",
+              "hints": [
+                "「版」は土地、「籍」は人民を表します。"
+              ],
+              "explanation": {
+                "correctReason": "1869年に、大名が治めていた土地（版）と人民（籍）を朝廷に返させた政策です。",
+                "keyPoint": "版籍奉還",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q03",
+              "type": "choice",
+              "question": "1871年、全国の藩を廃止して府や県を置いた政策を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "版籍奉還"
+                },
+                {
+                  "id": "B",
+                  "text": "地租改正"
+                },
+                {
+                  "id": "C",
+                  "text": "廃藩置県"
+                },
+                {
+                  "id": "D",
+                  "text": "学制"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "廃藩置県",
+              "hints": [
+                "藩をなくし、政府が任命した役人を各府県に置きました。"
+              ],
+              "explanation": {
+                "correctReason": "1871年に藩を廃止し、府や県を置いた政策を廃藩置県といいます。",
+                "keyPoint": "廃藩置県",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q04",
+              "type": "choice",
+              "question": "国の経済力と軍事力を強くするという、明治政府のスローガンを答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "殖産興業"
+                },
+                {
+                  "id": "B",
+                  "text": "文明開化"
+                },
+                {
+                  "id": "C",
+                  "text": "自由民権運動"
+                },
+                {
+                  "id": "D",
+                  "text": "富国強兵"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "富国強兵",
+              "hints": [
+                "「富国」と「強兵」の二つの言葉からできています。"
+              ],
+              "explanation": {
+                "correctReason": "富国強兵は、国の経済力と軍事力を強くすることです。",
+                "keyPoint": "富国強兵",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q05",
+              "type": "choice",
+              "question": "産業をおこして生産を増やすという、明治政府のスローガンを答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "殖産興業"
+                },
+                {
+                  "id": "B",
+                  "text": "富国強兵"
+                },
+                {
+                  "id": "C",
+                  "text": "地租改正"
+                },
+                {
+                  "id": "D",
+                  "text": "版籍奉還"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "殖産興業",
+              "hints": [
+                "工業などの産業を発展させる政策です。"
+              ],
+              "explanation": {
+                "correctReason": "殖産興業は、産業をおこして生産を増やすことです。",
+                "keyPoint": "殖産興業",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q06",
+              "type": "choice",
+              "question": "土地の所有者に地価の一定割合を現金で納めさせる税制改革を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "廃藩置県"
+                },
+                {
+                  "id": "B",
+                  "text": "地租改正"
+                },
+                {
+                  "id": "C",
+                  "text": "徴兵令"
+                },
+                {
+                  "id": "D",
+                  "text": "学制"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "地租改正",
+              "hints": [
+                "土地の価格を基準に税を決めました。"
+              ],
+              "explanation": {
+                "correctReason": "政府は地価を基準に税を納めさせる地租改正を行いました。",
+                "keyPoint": "地租改正",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q07",
+              "type": "choice",
+              "question": "地租改正で、当初、地価の何％を地租として納めることになりましたか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "2.5％"
+                },
+                {
+                  "id": "B",
+                  "text": "5％"
+                },
+                {
+                  "id": "C",
+                  "text": "3％"
+                },
+                {
+                  "id": "D",
+                  "text": "1％"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "3％",
+              "hints": [
+                "地価に対する割合を数字で答えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "地租改正当初の地租は地価の3％でした。1877年には2.5％に引き下げられました。",
+                "keyPoint": "3％",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q08",
+              "type": "choice",
+              "question": "中津藩（大分県）の出身で、『学問のすゝめ』を著した人物は誰ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "板垣退助"
+                },
+                {
+                  "id": "B",
+                  "text": "伊藤博文"
+                },
+                {
+                  "id": "C",
+                  "text": "西郷隆盛"
+                },
+                {
+                  "id": "D",
+                  "text": "福沢諭吉"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "福沢諭吉",
+              "hints": [
+                "「天は人の上に人を造らず、人の下に人を造らず」という書き出しで知られます。"
+              ],
+              "explanation": {
+                "correctReason": "福沢諭吉は『学問のすゝめ』を著し、人間の平等と学問の大切さを説きました。",
+                "keyPoint": "福沢諭吉",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q09",
+              "type": "choice",
+              "question": "薩摩藩・長州藩など、特定の藩の出身者が政府の重要な役職を独占して行った政治を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "藩閥政治"
+                },
+                {
+                  "id": "B",
+                  "text": "立憲政治"
+                },
+                {
+                  "id": "C",
+                  "text": "議会政治"
+                },
+                {
+                  "id": "D",
+                  "text": "幕藩政治"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "藩閥政治",
+              "hints": [
+                "政府の重要な役職に、特定の藩の出身者が多く就きました。"
+              ],
+              "explanation": {
+                "correctReason": "薩摩藩や長州藩などの出身者が政府の役職を独占した政治を藩閥政治といいます。",
+                "keyPoint": "藩閥政治",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q10",
+              "type": "choice",
+              "question": "板垣退助らが国会開設を求めて、1874年に政府に提出した意見書を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "五箇条の御誓文"
+                },
+                {
+                  "id": "B",
+                  "text": "民撰議院設立建白書"
+                },
+                {
+                  "id": "C",
+                  "text": "大日本帝国憲法"
+                },
+                {
+                  "id": "D",
+                  "text": "日米和親条約"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "民撰議院設立建白書",
+              "hints": [
+                "「民撰」は国民が選ぶという意味です。"
+              ],
+              "explanation": {
+                "correctReason": "板垣退助らは1874年、民撰議院設立建白書を政府に提出しました。",
+                "keyPoint": "民撰議院設立建白書",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q11",
+              "type": "choice",
+              "question": "板垣退助らの建白書提出をきっかけとして起こった、国会開設などを求める運動を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "尊王攘夷運動"
+                },
+                {
+                  "id": "B",
+                  "text": "征韓論"
+                },
+                {
+                  "id": "C",
+                  "text": "自由民権運動"
+                },
+                {
+                  "id": "D",
+                  "text": "殖産興業"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "自由民権運動",
+              "hints": [
+                "国民の政治参加や国会開設を求める運動です。"
+              ],
+              "explanation": {
+                "correctReason": "国会開設や憲法制定などを求める運動が自由民権運動です。",
+                "keyPoint": "自由民権運動",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q12",
+              "type": "choice",
+              "question": "憲法などを調査するため、1882年にヨーロッパへ渡った人物は誰ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "岩倉具視"
+                },
+                {
+                  "id": "B",
+                  "text": "大久保利通"
+                },
+                {
+                  "id": "C",
+                  "text": "木戸孝允"
+                },
+                {
+                  "id": "D",
+                  "text": "伊藤博文"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "伊藤博文",
+              "hints": [
+                "後に初代内閣総理大臣となった人物です。"
+              ],
+              "explanation": {
+                "correctReason": "伊藤博文は1882年にヨーロッパへ渡り、各国の憲法や議会政治を調査しました。",
+                "keyPoint": "伊藤博文",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q13",
+              "type": "choice",
+              "question": "伊藤博文が憲法の手本とした国はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ドイツ（プロイセン）"
+                },
+                {
+                  "id": "B",
+                  "text": "イギリス"
+                },
+                {
+                  "id": "C",
+                  "text": "フランス"
+                },
+                {
+                  "id": "D",
+                  "text": "アメリカ"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ドイツ（プロイセン）",
+              "hints": [
+                "君主の権力が強い国の憲法を手本にしました。"
+              ],
+              "explanation": {
+                "correctReason": "伊藤博文は、君主（皇帝）の権力が強いドイツ（プロイセン）の憲法を手本にしました。",
+                "keyPoint": "ドイツ（プロイセン）",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q14",
+              "type": "choice",
+              "question": "1889年に発布された憲法の正式な名称を答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "五箇条の御誓文"
+                },
+                {
+                  "id": "B",
+                  "text": "大日本帝国憲法"
+                },
+                {
+                  "id": "C",
+                  "text": "日本国憲法"
+                },
+                {
+                  "id": "D",
+                  "text": "民撰議院設立建白書"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "大日本帝国憲法",
+              "hints": [
+                "1889年2月11日に発布されました。"
+              ],
+              "explanation": {
+                "correctReason": "1889年2月11日に、大日本帝国憲法が発布されました。",
+                "keyPoint": "大日本帝国憲法",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q15",
+              "type": "choice",
+              "question": "1873年に定められた徴兵令では、原則として何歳以上の男子が兵役の義務を負いましたか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "満18歳以上"
+                },
+                {
+                  "id": "B",
+                  "text": "満25歳以上"
+                },
+                {
+                  "id": "C",
+                  "text": "満20歳以上"
+                },
+                {
+                  "id": "D",
+                  "text": "満30歳以上"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "満20歳以上",
+              "hints": [
+                "年齢と性別に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "1873年の徴兵令では、満20歳以上の男子が兵役の義務を負いました。ただし、家の主人や長男などは免除されました。",
+                "keyPoint": "満20歳以上",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q16",
+              "type": "choice",
+              "question": "地租改正に反対する農民一揆などを受け、1877年に地租は地価の何％に引き下げられましたか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "3％"
+                },
+                {
+                  "id": "B",
+                  "text": "1.5％"
+                },
+                {
+                  "id": "C",
+                  "text": "5％"
+                },
+                {
+                  "id": "D",
+                  "text": "2.5％"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "2.5％",
+              "hints": [
+                "当初の3％から引き下げられました。"
+              ],
+              "explanation": {
+                "correctReason": "地租は当初の3％から、1877年に2.5％へ引き下げられました。",
+                "keyPoint": "2.5％",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q17",
+              "type": "choice",
+              "question": "政府がフランスの技術を取り入れて群馬県につくった、代表的な官営工場を答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "富岡製糸場"
+                },
+                {
+                  "id": "B",
+                  "text": "八幡製鉄所"
+                },
+                {
+                  "id": "C",
+                  "text": "足尾銅山"
+                },
+                {
+                  "id": "D",
+                  "text": "鹿鳴館"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "富岡製糸場",
+              "hints": [
+                "生糸をつくる製糸工場です。"
+              ],
+              "explanation": {
+                "correctReason": "1872年につくられた富岡製糸場は、政府が設立した官営工場の一つです。",
+                "keyPoint": "富岡製糸場",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q18",
+              "type": "choice",
+              "question": "1872年に定められ、6歳以上の男女に教育を受けさせることを目指した制度を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "徴兵令"
+                },
+                {
+                  "id": "B",
+                  "text": "学制"
+                },
+                {
+                  "id": "C",
+                  "text": "地租改正"
+                },
+                {
+                  "id": "D",
+                  "text": "廃藩置県"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "学制",
+              "hints": [
+                "全国に小学校をつくることが進められました。"
+              ],
+              "explanation": {
+                "correctReason": "1872年に学制が定められ、6歳以上の男女に教育を受けさせることを目指しました。",
+                "keyPoint": "学制",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q19",
+              "type": "choice",
+              "question": "西郷隆盛が鹿児島の士族を中心に1877年に起こした、士族による最後の大きな反乱を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "佐賀の乱"
+                },
+                {
+                  "id": "B",
+                  "text": "戊辰戦争"
+                },
+                {
+                  "id": "C",
+                  "text": "西南戦争"
+                },
+                {
+                  "id": "D",
+                  "text": "日清戦争"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "西南戦争",
+              "hints": [
+                "政府軍と士族の反乱軍が戦いました。"
+              ],
+              "explanation": {
+                "correctReason": "西南戦争は1877年に起こった士族による最後の大きな反乱で、徴兵制で集められた平民などからなる政府軍がしずめました。",
+                "keyPoint": "西南戦争",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "発展",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc14-q20",
+              "type": "choice",
+              "question": "第1回衆議院議員総選挙で選挙権があたえられた人の条件を、年齢・性別・納税額の3点を含めて答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "満20歳以上の男女で、直接国税10円以上を納める人"
+                },
+                {
+                  "id": "B",
+                  "text": "満30歳以上の男子で、直接国税5円以上を納める人"
+                },
+                {
+                  "id": "C",
+                  "text": "満25歳以上の男子で、直接国税5円以上を納める人"
+                },
+                {
+                  "id": "D",
+                  "text": "満25歳以上の男子で、直接国税15円以上を納める人"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "満25歳以上の男子で、直接国税15円以上を納める人",
+              "hints": [
+                "年齢・性別・直接国税の金額をそろえて答えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "第1回衆議院議員総選挙の選挙権は、直接国税15円以上を納める満25歳以上の男子に限られていました。",
+                "keyPoint": "満25歳以上の男子で、直接国税15円以上を納める人",
+                "wrongReason": "年代・人物・制度・出来事の関係を確認し、似た用語と区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "発展",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "social-15-comprehensive",
+          "name": "第15回 総合",
+          "lessonNumber": 15,
+          "sourceStatus": "adapted-four-choice",
+          "source": "ユーザー提供HTML「社会_第15回_総合_V2(1).html」",
+          "sourceNote": "HTML全20問を確認。記述・複数解答形式を四択に再構成。第11回〜第14回の総復習。基本14問、応用4問、発展2問。図版資料を含む設問は画像を保持。",
+          "questions": [
+            {
+              "id": "soc15-q01",
+              "type": "choice",
+              "question": "1787年、老中の松平定信が行った改革を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "寛政の改革"
+                },
+                {
+                  "id": "B",
+                  "text": "享保の改革"
+                },
+                {
+                  "id": "C",
+                  "text": "天保の改革"
+                },
+                {
+                  "id": "D",
+                  "text": "明治維新"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "寛政の改革",
+              "hints": [
+                "松平定信が老中として行った改革です。"
+              ],
+              "explanation": {
+                "correctReason": "松平定信が行った改革は寛政の改革です。",
+                "keyPoint": "寛政の改革",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q02",
+              "type": "choice",
+              "question": "杉田玄白・前野良沢らが、オランダ語の医学書を翻訳して出版した書物は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "古事記伝"
+                },
+                {
+                  "id": "B",
+                  "text": "解体新書"
+                },
+                {
+                  "id": "C",
+                  "text": "蘭学事始"
+                },
+                {
+                  "id": "D",
+                  "text": "西洋事情"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "解体新書",
+              "hints": [
+                "人体のしくみを説明した医学書です。"
+              ],
+              "explanation": {
+                "correctReason": "翻訳・出版された書物は『解体新書』です。",
+                "keyPoint": "解体新書",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q03",
+              "type": "choice",
+              "question": "右の図のア〜ウのうち、脱穀に使う農具を選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ア"
+                },
+                {
+                  "id": "B",
+                  "text": "ウ"
+                },
+                {
+                  "id": "C",
+                  "text": "イ"
+                },
+                {
+                  "id": "D",
+                  "text": "エ"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "イ",
+              "hints": [
+                "図の中央にある、歯のついた農具に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "イは千歯こきです。稲の穂からもみを落とす脱穀に使います。",
+                "keyPoint": "イ",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。",
+              "materialImage": "data:image/jpeg;base64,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"
+            },
+            {
+              "id": "soc15-q04",
+              "type": "choice",
+              "question": "江戸と京都を結ぶ五街道のうち、内陸を通る街道は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "東海道"
+                },
+                {
+                  "id": "B",
+                  "text": "甲州街道"
+                },
+                {
+                  "id": "C",
+                  "text": "日光街道"
+                },
+                {
+                  "id": "D",
+                  "text": "中山道"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "中山道",
+              "hints": [
+                "東海道と並ぶ、江戸と京都を結ぶ街道です。"
+              ],
+              "explanation": {
+                "correctReason": "内陸を通る街道は中山道です。",
+                "keyPoint": "中山道",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q05",
+              "type": "choice",
+              "question": "1853年に浦賀へ来航し、日本に開国を求めたアメリカの提督は誰ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ペリー"
+                },
+                {
+                  "id": "B",
+                  "text": "ハリス"
+                },
+                {
+                  "id": "C",
+                  "text": "プチャーチン"
+                },
+                {
+                  "id": "D",
+                  "text": "ビッドル"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "ペリー",
+              "hints": [
+                "黒船を率いて来航しました。"
+              ],
+              "explanation": {
+                "correctReason": "1853年に浦賀へ来航したのはペリーです。",
+                "keyPoint": "ペリー",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q06",
+              "type": "choice",
+              "question": "1854年、幕府がアメリカと結んだ条約を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "日米修好通商条約"
+                },
+                {
+                  "id": "B",
+                  "text": "日米和親条約"
+                },
+                {
+                  "id": "C",
+                  "text": "日英同盟"
+                },
+                {
+                  "id": "D",
+                  "text": "下関条約"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "日米和親条約",
+              "hints": [
+                "この条約によって下田と函館が開かれました。"
+              ],
+              "explanation": {
+                "correctReason": "1854年に結ばれたのは日米和親条約です。",
+                "keyPoint": "日米和親条約",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q07",
+              "type": "choice",
+              "question": "明治時代の初め、藩閥政治の中心となった人物は誰ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "西郷隆盛"
+                },
+                {
+                  "id": "B",
+                  "text": "木戸孝允"
+                },
+                {
+                  "id": "C",
+                  "text": "大久保利通"
+                },
+                {
+                  "id": "D",
+                  "text": "板垣退助"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "大久保利通",
+              "hints": [
+                "選択肢のアにあたる人物です。"
+              ],
+              "explanation": {
+                "correctReason": "正解はアの大久保利通です。記号・人物名のどちらで入力しても正解になります。",
+                "keyPoint": "大久保利通",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q08",
+              "type": "choice",
+              "question": "右の地券について答えなさい。① Aに入ることばは何ですか。② Bに示されている人はどのような人ですか。②は記号または内容で答えなさい。選択肢：ア この土地の持ち主／イ この土地を借りて耕作している人／ウ この土地の面積などを調べた人",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "地租／土地を借りている人"
+                },
+                {
+                  "id": "B",
+                  "text": "収穫高／村の代表者"
+                },
+                {
+                  "id": "C",
+                  "text": "年貢／土地を耕す人"
+                },
+                {
+                  "id": "D",
+                  "text": "地価／土地の持ち主"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "地価／土地の持ち主",
+              "hints": [
+                "地券に書かれた土地の価格と、土地の所有者を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "①Aは地価（土地の価格）です。②Bは土地の所有者なので、アです。",
+                "keyPoint": "地価／土地の持ち主",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。",
+              "materialImage": "data:image/jpeg;base64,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"
+            },
+            {
+              "id": "soc15-q09",
+              "type": "choice",
+              "question": "1867年、徳川慶喜が政権を朝廷に返したできごとを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "大政奉還"
+                },
+                {
+                  "id": "B",
+                  "text": "王政復古の大号令"
+                },
+                {
+                  "id": "C",
+                  "text": "版籍奉還"
+                },
+                {
+                  "id": "D",
+                  "text": "廃藩置県"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "大政奉還",
+              "hints": [
+                "年表の1867年のできごとです。"
+              ],
+              "explanation": {
+                "correctReason": "1867年のできごとは大政奉還です。",
+                "keyPoint": "大政奉還",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q10",
+              "type": "choice",
+              "question": "1854年の日米和親条約によって開かれた港を2つ答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "横浜・神戸"
+                },
+                {
+                  "id": "B",
+                  "text": "下田・函館"
+                },
+                {
+                  "id": "C",
+                  "text": "長崎・新潟"
+                },
+                {
+                  "id": "D",
+                  "text": "下田・長崎"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "下田・函館",
+              "hints": [
+                "開かれた港は、伊豆と北海道にそれぞれ1つずつあります。"
+              ],
+              "explanation": {
+                "correctReason": "日米和親条約によって下田と函館が開かれました。順番は問いません。",
+                "keyPoint": "下田・函館",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q11",
+              "type": "choice",
+              "question": "1874年、板垣退助らが政府に提出し、国会開設を求めた意見書を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "五箇条の御誓文"
+                },
+                {
+                  "id": "B",
+                  "text": "大日本帝国憲法"
+                },
+                {
+                  "id": "C",
+                  "text": "民撰議院設立建白書"
+                },
+                {
+                  "id": "D",
+                  "text": "教育勅語"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "民撰議院設立建白書",
+              "hints": [
+                "「議院を設立する」という語が入ります。"
+              ],
+              "explanation": {
+                "correctReason": "意見書の名称は民撰議院設立建白書です。",
+                "keyPoint": "民撰議院設立建白書",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q12",
+              "type": "choice",
+              "question": "1889年に発布された憲法の正式名称を答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "日本国憲法"
+                },
+                {
+                  "id": "B",
+                  "text": "五箇条の御誓文"
+                },
+                {
+                  "id": "C",
+                  "text": "民撰議院設立建白書"
+                },
+                {
+                  "id": "D",
+                  "text": "大日本帝国憲法"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "大日本帝国憲法",
+              "hints": [
+                "明治時代に発布された憲法です。"
+              ],
+              "explanation": {
+                "correctReason": "正式名称は大日本帝国憲法です。",
+                "keyPoint": "大日本帝国憲法",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q13",
+              "type": "choice",
+              "question": "最上川流域で生産された紅花は、京都で何に加工されましたか。2つ答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "口紅・染料"
+                },
+                {
+                  "id": "B",
+                  "text": "絹織物・紙"
+                },
+                {
+                  "id": "C",
+                  "text": "薬・香料"
+                },
+                {
+                  "id": "D",
+                  "text": "酒・しょうゆ"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "口紅・染料",
+              "hints": [
+                "本文中の「紅花は、京都で…」という説明を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "紅花は京都で口紅や染料に加工されました。",
+                "keyPoint": "口紅・染料",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q14",
+              "type": "choice",
+              "question": "江戸時代、酒田から敦賀へ船で運ばれた紅花を、敦賀から京都へ運ぶときに利用された湖は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "霞ヶ浦"
+                },
+                {
+                  "id": "B",
+                  "text": "琵琶湖"
+                },
+                {
+                  "id": "C",
+                  "text": "諏訪湖"
+                },
+                {
+                  "id": "D",
+                  "text": "浜名湖"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "琵琶湖",
+              "hints": [
+                "敦賀から京都へ向かう水運に関係する湖です。"
+              ],
+              "explanation": {
+                "correctReason": "利用された湖は琵琶湖です。",
+                "keyPoint": "琵琶湖",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "基本",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q15",
+              "type": "choice",
+              "question": "1877年、西郷隆盛ら士族が起こした反乱を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "佐賀の乱"
+                },
+                {
+                  "id": "B",
+                  "text": "萩の乱"
+                },
+                {
+                  "id": "C",
+                  "text": "西南戦争"
+                },
+                {
+                  "id": "D",
+                  "text": "神風連の乱"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "西南戦争",
+              "hints": [
+                "明治政府に対する士族の大きな反乱です。"
+              ],
+              "explanation": {
+                "correctReason": "1877年に起こった反乱は西南戦争です。",
+                "keyPoint": "西南戦争",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q16",
+              "type": "choice",
+              "question": "江戸時代、酒造りで百姓や職人を工場に集め、分業して生産する方法を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "問屋制家内工業"
+                },
+                {
+                  "id": "B",
+                  "text": "機械制工業"
+                },
+                {
+                  "id": "C",
+                  "text": "株仲間"
+                },
+                {
+                  "id": "D",
+                  "text": "工場制手工業"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "工場制手工業",
+              "hints": [
+                "人々が工場に集まり、工程を分担して生産します。"
+              ],
+              "explanation": {
+                "correctReason": "この生産方法は工場制手工業です。",
+                "keyPoint": "工場制手工業",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q17",
+              "type": "choice",
+              "question": "1858年、日米修好通商条約をはじめ、日本が欧米5か国と結んだ条約を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "安政の五か国条約"
+                },
+                {
+                  "id": "B",
+                  "text": "日米和親条約"
+                },
+                {
+                  "id": "C",
+                  "text": "不平等条約改正"
+                },
+                {
+                  "id": "D",
+                  "text": "日英同盟"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "安政の五か国条約",
+              "hints": [
+                "条約が結ばれた年と、結んだ国の数に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "この条約は安政の五か国条約です。",
+                "keyPoint": "安政の五か国条約",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q18",
+              "type": "choice",
+              "question": "安政の五か国条約で、日本が自分で関税を決める権利を認められなかったことに関係する、この権利の名称を答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "領事裁判権"
+                },
+                {
+                  "id": "B",
+                  "text": "関税自主権"
+                },
+                {
+                  "id": "C",
+                  "text": "治外法権"
+                },
+                {
+                  "id": "D",
+                  "text": "最恵国待遇"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "関税自主権",
+              "hints": [
+                "輸入品などにかける税を、自国で決める権利です。"
+              ],
+              "explanation": {
+                "correctReason": "この権利は関税自主権です。",
+                "keyPoint": "関税自主権",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "applied",
+              "important": false,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "応用",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q19",
+              "type": "choice",
+              "question": "『学問のすゝめ』を著し、人間の平等と学問の必要性を説いた人物は誰ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "中江兆民"
+                },
+                {
+                  "id": "B",
+                  "text": "板垣退助"
+                },
+                {
+                  "id": "C",
+                  "text": "福沢諭吉"
+                },
+                {
+                  "id": "D",
+                  "text": "伊藤博文"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "福沢諭吉",
+              "hints": [
+                "中津藩（現在の大分県）の出身です。"
+              ],
+              "explanation": {
+                "correctReason": "『学問のすゝめ』を著した人物は福沢諭吉です。",
+                "keyPoint": "福沢諭吉",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "発展",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
+            },
+            {
+              "id": "soc15-q20",
+              "type": "choice",
+              "question": "『東海道五十三次』を代表作とした、江戸時代の浮世絵師は誰ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "葛飾北斎"
+                },
+                {
+                  "id": "B",
+                  "text": "喜多川歌麿"
+                },
+                {
+                  "id": "C",
+                  "text": "東洲斎写楽"
+                },
+                {
+                  "id": "D",
+                  "text": "歌川広重"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "歌川広重",
+              "hints": [
+                "本文の人物紹介と作品名を結びつけましょう。"
+              ],
+              "explanation": {
+                "correctReason": "『東海道五十三次』を代表作とした浮世絵師は歌川広重です。",
+                "keyPoint": "歌川広重",
+                "wrongReason": "時代・人物・制度・用語の特徴を整理して、似た選択肢と区別しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "発展",
+              "selectionInstruction": "正しい答えを1つ選んでください。"
             }
           ]
         },
