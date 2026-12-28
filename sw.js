@@ -1,10 +1,11 @@
-const CACHE='obakenu-study-pwa-v4-9-rika02-rika07-dailyfacts';
+const CACHE='obakenu-study-pwa-v5-0-rika02-q21-diagram';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
  './styles.css?v=2.8',
- './app.js?v=4.9',
- './content/catalog.json?v=obakenu-v4.9-rika02-rika07-dailyfacts',
+ './app.js?v=5.0',
+ './content/catalog.json?v=obakenu-v5.0-rika02-q21-diagram',
+ './assets/rika02_review_q2_fig1.webp',
  './assets/rika07_fire_extinguishing_ABC.webp',
  './assets/rika07_iron_oxidation_graph.webp',
  './assets/bone-original.png',
