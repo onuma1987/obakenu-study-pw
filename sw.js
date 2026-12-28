@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v5-3-rika03-navigation-fix';
+const CACHE='obakenu-study-pwa-v5-4-rika03-q27-29-choice';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
  './styles.css?v=2.8',
- './app.js?v=5.3',
- './content/catalog.json?v=obakenu-v5.3-rika03-navigation-fix',
+ './app.js?v=5.5',
+ './content/catalog.json?v=obakenu-v5.5-rika03-q32-choice',
  './assets/rika02_review_q2_fig1.webp',
  './assets/rika02_review_q5_fig2.webp',
  './assets/rika02_review_q6_fig3.webp',
