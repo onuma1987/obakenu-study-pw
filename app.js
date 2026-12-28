@@ -117,7 +117,7 @@ function home(){
    <button class="tool-button" id="showProgress">✓　習得度・復習</button>
    <button class="tool-button" id="settings">⚙　設定</button>
   </div>
-  <div class="app-version" aria-label="アプリバージョン">v5.2</div>
+  <div class="app-version" aria-label="アプリバージョン">v5.3</div>
  </section>`;
  root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{subject=b.dataset.s;selectedUnitId=null;unitsPage()});
  document.getElementById('showBones').onclick=bonePage;refreshBoneBalance();updateResumeButton();
@@ -271,8 +271,7 @@ function quiz(){
    }else{selected=id;answerConfirmed=true;answers[index]=id;playAnswerSound(isCorrect(q,id));quiz();}
   });
   if(q.type==='multiple'||q.type==='true_false_combo'){
-   const old=document.getElementById('next');old.disabled=false;old.textContent='選択を確定　›';
-   old.onclick=()=>{if(!Array.isArray(selected)||!selected.length)return;answerConfirmed=true;quizConfirm();}
+   const old=document.getElementById('next');old.disabled=false;
   }
  }
  if(!answered&&isText){
@@ -292,6 +291,10 @@ function quiz(){
  }
  document.getElementById('hint1').onclick=()=>{sessionHintsUsed=true;hintLevel=Math.max(hintLevel,1);quiz()};
  document.getElementById('next').onclick=async()=>{
+  if(!answerConfirmed&&(q.type==='multiple'||q.type==='true_false_combo')){
+   if(!Array.isArray(selected)||!selected.length)return;
+   answers[index]=selected.slice();answerConfirmed=true;playAnswerSound(isCorrect(q,selected));quizConfirm();return;
+  }
   if(answerConfirmed){await advanceAnswer();}
   else if(index<activeQuestions.length-1){index++;selected=answers[index]??null;answerConfirmed=selected!==null;hintLevel=0;await saveSession();quiz();}
   else{await clearSession();await finish();}
@@ -299,7 +302,7 @@ function quiz(){
  const prev=document.getElementById('prev');if(prev)prev.onclick=async()=>{if(index>0){index--;selected=answers[index]??null;answerConfirmed=selected!==null;hintLevel=0;await saveSession();quiz();}};
  document.getElementById('exit').onclick=modes;document.getElementById('home').onclick=home;
 }
-function quizConfirm(){answerConfirmed=true;const q=activeQuestions[index];const explanation=q.explanation||{};const correct=isCorrect(q,selected);root.querySelector('#feedback').innerHTML=`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p><b>正解の理由：</b>${esc(explanation.correctReason||q.explain||'解答を確認しましょう。')}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||q.point||'')}</p><p><b>間違いの理由：</b>${esc(explanation.wrongReason||'自分の回答と正解を比べ、どの考え方が違ったか確認しましょう。')}</p>${!correct?`<p><b>正解：</b>${esc(q.type==='text'?(q.answer||''):answerLabel(q,correctIds(q)))}</p>`:''}</div>`;root.querySelectorAll('[data-choice]').forEach(b=>{b.disabled=true;if(correctIds(q).includes(b.dataset.choice))b.classList.add('correct');if((selected||[]).includes(b.dataset.choice)&&!correctIds(q).includes(b.dataset.choice))b.classList.add('wrong')});root.querySelector('#next').textContent=index===activeQuestions.length-1?'結果を見る　›':'次の問題へ　›';root.querySelector('#next').onclick=async()=>{await advanceAnswer();};root.querySelector('#hint1').disabled=true;}
+function quizConfirm(){answerConfirmed=true;const q=activeQuestions[index];const explanation=q.explanation||{};const correct=isCorrect(q,selected);root.querySelector('#feedback').innerHTML=`<div class="feedback ${correct?'good':'bad'}"><b>${correct?'正解！':'不正解'}</b><p><b>正解の理由：</b>${esc(explanation.correctReason||q.explain||'解答を確認しましょう。')}</p><p><b>重要ポイント：</b>${esc(explanation.keyPoint||q.point||'')}</p><p><b>間違いの理由：</b>${esc(explanation.wrongReason||'自分の回答と正解を比べ、どの考え方が違ったか確認しましょう。')}</p>${!correct?`<p><b>正解：</b>${esc(q.type==='text'?(q.answer||''):answerLabel(q,correctIds(q)))}</p>`:''}</div>`;root.querySelectorAll('[data-choice]').forEach(b=>{b.disabled=true;if(correctIds(q).includes(b.dataset.choice))b.classList.add('correct');if((selected||[]).includes(b.dataset.choice)&&!correctIds(q).includes(b.dataset.choice))b.classList.add('wrong')});root.querySelector('#next').innerHTML=`<span aria-hidden="true">→</span><small>${index===activeQuestions.length-1?'結果を見る':'次の問題'}</small>`;root.querySelector('#next').onclick=async()=>{await advanceAnswer();};root.querySelector('#hint1').disabled=true;}
 
 // V18 bone ledger: learning rewards and weekly login stamps share one balance.
 function localDateKey(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}

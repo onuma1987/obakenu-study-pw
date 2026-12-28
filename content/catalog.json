@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "5.2",
+  "contentVersion": "5.3",
   "subjects": [
     {
       "id": "science",
@@ -3399,14 +3399,30 @@
             },
             {
               "id": "sci03-review-01",
-              "type": "text",
+              "type": "choice",
               "question": "BTB液は、酸性・中性・アルカリ性のとき、それぞれ何色を示しますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "answer": "酸性：黄色、中性：緑色、アルカリ性：青色",
-              "acceptedAnswers": [
-                "酸性：黄色、中性：緑色、アルカリ性：青色"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "酸性：黄色、中性：緑色、アルカリ性：青色"
+                },
+                {
+                  "id": "B",
+                  "text": "酸性：青色、中性：緑色、アルカリ性：黄色"
+                },
+                {
+                  "id": "C",
+                  "text": "酸性：緑色、中性：黄色、アルカリ性：青色"
+                },
+                {
+                  "id": "D",
+                  "text": "酸性：黄色、中性：青色、アルカリ性：緑色"
+                }
               ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "酸性：黄色、中性：緑色、アルカリ性：青色",
               "hints": [
                 "BTB液は液性によって色が変わります。",
                 "酸性・中性・アルカリ性の順に、黄色・緑色・青色です。",
@@ -3414,9 +3430,9 @@
                 "問いに含まれる条件を整理し、求める内容に合わせて答えます。"
               ],
               "explanation": {
-                "correctReason": "酸性：黄色、中性：緑色、アルカリ性：青色",
-                "keyPoint": "酸性・中性・アルカリ性の順に、黄色・緑色・青色です。",
-                "wrongReason": "問題文の条件と、答えに必要な用語・数値を確認しましょう。"
+                "correctReason": "BTB液は、酸性で黄色、中性で緑色、アルカリ性で青色になります。",
+                "keyPoint": "BTB液の色は、酸性・中性・アルカリ性の順に「黄色・緑色・青色」です。",
+                "wrongReason": "3つの液性と色の組み合わせを、順番に確認しましょう。"
               },
               "difficulty": "applied",
               "important": true,
