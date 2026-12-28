@@ -1,11 +1,23 @@
-const CACHE='obakenu-study-pwa-v5-9-rika04-allquestions-audit';
+const CACHE='obakenu-study-pwa-v6-0-rika05-diagrams-choice-audit';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
  './styles.css?v=2.8',
- './app.js?v=5.9',
- './content/catalog.json?v=obakenu-v5.9-rika04-q22-q24-label-consistency',
+ './app.js?v=6.0',
+ './content/catalog.json?v=obakenu-v6.0-rika05-diagrams-choice-audit',
   './assets/rika03_q30_q31_source_graph.webp',
+ './assets/rika05_q14_food_web.png',
+ './assets/rika05_q15_co2_graph.png',
+ './assets/rika05_q16_lever.png',
+ './assets/rika05_q17_pulley.png',
+ './assets/rika05_q18_wheel_axle.png',
+ './assets/rika05_q28_neutralization_graph.png',
+ './assets/rika05_q30_digestive_organs.png',
+ './assets/rika05_q34_villi.png',
+ './assets/rika05_q40_graphs_1to8.png',
+ './assets/rika05_q44_experiments_venn.png',
+ './assets/rika05_q51_digestive_path.png',
+ './assets/rika05_q57_pulley_system.png',
  './assets/rika02_review_q2_fig1.webp',
  './assets/rika02_review_q5_fig2.webp',
  './assets/rika02_review_q6_fig3.webp',
