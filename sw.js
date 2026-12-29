@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v6-5-rika07-choice-graph-audit';
+const CACHE='obakenu-study-pwa-v6-6-rika07-choice-quality-audit';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=6.5',
- './app.js?v=6.5',
- './content/catalog.json?v=obakenu-v6.5-rika07-choice-graph-audit',
+ './styles.css?v=6.6',
+ './app.js?v=6.6',
+ './content/catalog.json?v=obakenu-v6.6-rika07-choice-quality-audit',
   './assets/rika03_q30_q31_source_graph.webp',
  './assets/rika05_q14_food_web.png',
  './assets/rika05_q15_co2_graph.png',
