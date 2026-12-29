@@ -1200,3 +1200,18 @@ html, body { width:100%; height:100%; min-height:100%; overflow:hidden; }
 .rika05-exp-grid>div{background:#f2f6f9;border-left:3px solid #7395b0;border-radius:4px;padding:4px 6px;min-width:0}
 .rika05-exp-grid b,.rika05-exp-grid span{display:block}.rika05-exp-grid b{font-size:1em;color:#24476a}.rika05-exp-grid span{font-size:.95em}
 @media(max-width:760px){.question-diagram:has(img.rika05-fit){max-height:36vh!important}.question-diagram img.rika05-fit{max-height:35vh!important}.question-diagram:has(.rika05-experiment-panel){max-height:42vh!important}.rika05-venn-wrap{grid-template-columns:1fr 1.15fr;gap:4px}.rika05-venn{max-height:150px}.rika05-exp-grid{gap:3px}.rika05-key{font-size:9px}}
+
+/* v6.2: Rika 05 diagram fit and compact experiment summary */
+.question-diagram:has(img.rika05-fit){display:flex!important;align-items:center!important;justify-content:center!important;width:min(100%,900px)!important;max-width:100%!important;height:auto!important;max-height:clamp(120px,29vh,255px)!important;overflow:hidden!important;position:relative!important;margin:5px auto!important;padding:3px!important;box-sizing:border-box!important;}
+.question-diagram img.rika05-fit{display:block!important;position:static!important;float:none!important;width:auto!important;height:auto!important;max-width:100%!important;max-height:clamp(112px,27vh,238px)!important;object-fit:contain!important;object-position:center!important;margin:0 auto!important;}
+.question-diagram img.rika05-small-figure{max-height:clamp(100px,24vh,210px)!important;}
+.question-diagram:has(.rika05-experiment-panel){display:block!important;width:min(100%,900px)!important;max-width:100%!important;height:auto!important;max-height:clamp(210px,36vh,315px)!important;overflow:hidden!important;position:relative!important;padding:5px 8px!important;margin:4px auto!important;box-sizing:border-box!important;}
+.rika05-experiment-panel.rika05-compact{display:grid!important;grid-template-columns:minmax(170px,0.85fr) minmax(260px,1.4fr)!important;grid-template-rows:auto auto!important;gap:5px 10px!important;align-items:center!important;font-size:clamp(10px,0.95vw,12px)!important;line-height:1.18!important;}
+.rika05-compact .rika05-venn-wrap{grid-column:1;grid-row:1 / span 2;display:flex!important;flex-direction:column!important;align-items:center!important;gap:2px!important;}
+.rika05-compact .rika05-venn{width:100%!important;height:auto!important;max-height:175px!important;}
+.rika05-compact .rika05-key{font-size:clamp(8px,0.72vw,10px)!important;line-height:1.15!important;margin:0!important;}
+.rika05-compact .rika05-exp-title{grid-column:2;grid-row:1;font-weight:700!important;margin:0!important;padding:2px 4px!important;}
+.rika05-compact .rika05-exp-grid{grid-column:2;grid-row:2;display:grid!important;grid-template-columns:1fr 1fr!important;gap:4px!important;margin:0!important;}
+.rika05-compact .rika05-exp-grid>div{padding:4px 6px!important;min-width:0!important;}
+.rika05-compact .rika05-exp-grid b,.rika05-compact .rika05-exp-grid span{display:block!important;margin:0!important;}
+@media(max-width:760px){.question-diagram:has(.rika05-experiment-panel){max-height:40vh!important}.rika05-experiment-panel.rika05-compact{grid-template-columns:1fr!important}.rika05-compact .rika05-venn-wrap{grid-column:1;grid-row:auto}.rika05-compact .rika05-venn{max-height:115px!important}.rika05-compact .rika05-exp-title,.rika05-compact .rika05-exp-grid{grid-column:1;grid-row:auto}.rika05-compact .rika05-key{font-size:9px!important}}
