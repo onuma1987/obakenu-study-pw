@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "6.0",
+  "contentVersion": "6.1",
   "subjects": [
     {
       "id": "science",
@@ -5858,7 +5858,7 @@
               "important": false,
               "sourceQuestionNumber": 16,
               "sourceDifficulty": "基本",
-              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/rika05_q16_lever.png\" alt=\"てこの棒とばねばかり、おもりの図\">"
+              "diagramHtml": "<img class=\"source-diagram rika05-fit\" src=\"assets/rika05_q16_lever.png\" alt=\"てこの棒とばねばかり、おもりの図\">"
             },
             {
               "id": "sci05-q17",
@@ -5940,7 +5940,7 @@
               "important": false,
               "sourceQuestionNumber": 18,
               "sourceDifficulty": "基本",
-              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/rika05_q18_wheel_axle.png\" alt=\"大輪と小輪の輪軸の図\">"
+              "diagramHtml": "<img class=\"source-diagram rika05-fit\" src=\"assets/rika05_q18_wheel_axle.png\" alt=\"大輪と小輪の輪軸の図\">"
             },
             {
               "id": "sci05-q19",
@@ -6341,7 +6341,7 @@
               "important": false,
               "sourceQuestionNumber": 28,
               "sourceDifficulty": "基本",
-              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/rika05_q28_neutralization_graph.png\" alt=\"残った固体の量と塩酸の量の関係を示すグラフ\">"
+              "diagramHtml": "<img class=\"source-diagram rika05-fit\" src=\"assets/rika05_q28_neutralization_graph.png\" alt=\"残った固体の量と塩酸の量の関係を示すグラフ\">"
             },
             {
               "id": "sci05-q29",
@@ -6382,7 +6382,7 @@
               "important": false,
               "sourceQuestionNumber": 29,
               "sourceDifficulty": "基本",
-              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/rika05_q28_neutralization_graph.png\" alt=\"残った固体の量と塩酸の量の関係を示すグラフ\">"
+              "diagramHtml": "<img class=\"source-diagram rika05-fit\" src=\"assets/rika05_q28_neutralization_graph.png\" alt=\"残った固体の量と塩酸の量の関係を示すグラフ\">"
             },
             {
               "id": "sci05-q30",
@@ -6846,7 +6846,7 @@
               "important": false,
               "sourceQuestionNumber": 40,
               "sourceDifficulty": "応用",
-              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/rika05_q40_graphs_1to8.png\" alt=\"塩酸を加えたときの変化を示す8種類のグラフ\">"
+              "diagramHtml": "<img class=\"source-diagram rika05-fit\" src=\"assets/rika05_q40_graphs_1to8.png\" alt=\"塩酸を加えたときの変化を示す8種類のグラフ\">"
             },
             {
               "id": "sci05-q41",
@@ -6903,7 +6903,7 @@
               "important": false,
               "sourceQuestionNumber": 41,
               "sourceDifficulty": "応用",
-              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/rika05_q40_graphs_1to8.png\" alt=\"塩酸を加えたときの変化を示す8種類のグラフ\">"
+              "diagramHtml": "<img class=\"source-diagram rika05-fit\" src=\"assets/rika05_q40_graphs_1to8.png\" alt=\"塩酸を加えたときの変化を示す8種類のグラフ\">"
             },
             {
               "id": "sci05-q42",
@@ -6960,7 +6960,7 @@
               "important": false,
               "sourceQuestionNumber": 42,
               "sourceDifficulty": "応用",
-              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/rika05_q40_graphs_1to8.png\" alt=\"塩酸を加えたときの変化を示す8種類のグラフ\">"
+              "diagramHtml": "<img class=\"source-diagram rika05-fit\" src=\"assets/rika05_q40_graphs_1to8.png\" alt=\"塩酸を加えたときの変化を示す8種類のグラフ\">"
             },
             {
               "id": "sci05-q43",
@@ -7017,7 +7017,7 @@
               "important": false,
               "sourceQuestionNumber": 43,
               "sourceDifficulty": "応用",
-              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/rika05_q40_graphs_1to8.png\" alt=\"塩酸を加えたときの変化を示す8種類のグラフ\">"
+              "diagramHtml": "<img class=\"source-diagram rika05-fit\" src=\"assets/rika05_q40_graphs_1to8.png\" alt=\"塩酸を加えたときの変化を示す8種類のグラフ\">"
             },
             {
               "id": "sci05-q44",
@@ -7058,7 +7058,7 @@
               "important": false,
               "sourceQuestionNumber": 44,
               "sourceDifficulty": "応用",
-              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/rika05_q44_experiments_venn.png\" alt=\"水溶液AからGのベン図、選択肢、実験1から5の説明\">"
+              "diagramHtml": "<div class=\"rika05-experiment-panel\">\n<div class=\"rika05-venn-wrap\"><div class=\"rika05-venn-title\">A〜Gの分類（図）</div>\n<svg class=\"rika05-venn\" viewBox=\"0 0 330 205\" role=\"img\" aria-label=\"3つの条件のベン図。Aは3つすべて、BとEは条件1、Gは条件2、Cは条件2と3、DとFはどの条件にも入らない\">\n<circle cx=\"165\" cy=\"73\" r=\"65\"/><circle cx=\"125\" cy=\"130\" r=\"65\"/><circle cx=\"205\" cy=\"130\" r=\"65\"/>\n<g class=\"vlabel\"><text x=\"165\" y=\"20\">（1）</text><text x=\"28\" y=\"145\">（2）</text><text x=\"302\" y=\"145\">（3）</text></g>\n<g class=\"vletters\"><text x=\"165\" y=\"55\">B・E</text><text x=\"82\" y=\"128\">G</text><text x=\"205\" y=\"128\">C</text><text x=\"165\" y=\"106\">A</text><text x=\"280\" y=\"38\">D・F</text></g></svg>\n<div class=\"rika05-key\">水溶液の候補：ア アルコール水溶液／イ アンモニア水／ウ 水酸化ナトリウム水溶液／エ 酢酸水溶液／オ ブドウ糖水溶液／カ ホウ酸水／キ 食塩水</div></div>\n<div class=\"rika05-exp-title\">実験結果（要点）</div>\n<div class=\"rika05-exp-grid\">\n<div><b>実験1｜BTB液</b><span>A・B・E：色変化なし</span></div>\n<div><b>実験2｜赤色リトマス紙</b><span>青色に変化：F・G</span></div>\n<div><b>実験3｜加熱・蒸発</b><span>固体が残る：B・D・E・F<br>白色3つ／黒っぽい1つ</span></div>\n<div><b>実験4｜電流</b><span>電流を通さない：A・B</span></div>\n<div><b>実験5｜溶ける量</b><span>A・C：水に無制限に溶ける</span></div>\n</div></div>"
             },
             {
               "id": "sci05-q45",
@@ -7099,7 +7099,7 @@
               "important": false,
               "sourceQuestionNumber": 45,
               "sourceDifficulty": "応用",
-              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/rika05_q44_experiments_venn.png\" alt=\"水溶液AからGのベン図、選択肢、実験1から5の説明\">"
+              "diagramHtml": "<div class=\"rika05-experiment-panel\">\n<div class=\"rika05-venn-wrap\"><div class=\"rika05-venn-title\">A〜Gの分類（図）</div>\n<svg class=\"rika05-venn\" viewBox=\"0 0 330 205\" role=\"img\" aria-label=\"3つの条件のベン図。Aは3つすべて、BとEは条件1、Gは条件2、Cは条件2と3、DとFはどの条件にも入らない\">\n<circle cx=\"165\" cy=\"73\" r=\"65\"/><circle cx=\"125\" cy=\"130\" r=\"65\"/><circle cx=\"205\" cy=\"130\" r=\"65\"/>\n<g class=\"vlabel\"><text x=\"165\" y=\"20\">（1）</text><text x=\"28\" y=\"145\">（2）</text><text x=\"302\" y=\"145\">（3）</text></g>\n<g class=\"vletters\"><text x=\"165\" y=\"55\">B・E</text><text x=\"82\" y=\"128\">G</text><text x=\"205\" y=\"128\">C</text><text x=\"165\" y=\"106\">A</text><text x=\"280\" y=\"38\">D・F</text></g></svg>\n<div class=\"rika05-key\">水溶液の候補：ア アルコール水溶液／イ アンモニア水／ウ 水酸化ナトリウム水溶液／エ 酢酸水溶液／オ ブドウ糖水溶液／カ ホウ酸水／キ 食塩水</div></div>\n<div class=\"rika05-exp-title\">実験結果（要点）</div>\n<div class=\"rika05-exp-grid\">\n<div><b>実験1｜BTB液</b><span>A・B・E：色変化なし</span></div>\n<div><b>実験2｜赤色リトマス紙</b><span>青色に変化：F・G</span></div>\n<div><b>実験3｜加熱・蒸発</b><span>固体が残る：B・D・E・F<br>白色3つ／黒っぽい1つ</span></div>\n<div><b>実験4｜電流</b><span>電流を通さない：A・B</span></div>\n<div><b>実験5｜溶ける量</b><span>A・C：水に無制限に溶ける</span></div>\n</div></div>"
             },
             {
               "id": "sci05-q46",
@@ -7140,7 +7140,7 @@
               "important": false,
               "sourceQuestionNumber": 46,
               "sourceDifficulty": "応用",
-              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/rika05_q44_experiments_venn.png\" alt=\"水溶液AからGのベン図、選択肢、実験1から5の説明\">"
+              "diagramHtml": "<div class=\"rika05-experiment-panel\">\n<div class=\"rika05-venn-wrap\"><div class=\"rika05-venn-title\">A〜Gの分類（図）</div>\n<svg class=\"rika05-venn\" viewBox=\"0 0 330 205\" role=\"img\" aria-label=\"3つの条件のベン図。Aは3つすべて、BとEは条件1、Gは条件2、Cは条件2と3、DとFはどの条件にも入らない\">\n<circle cx=\"165\" cy=\"73\" r=\"65\"/><circle cx=\"125\" cy=\"130\" r=\"65\"/><circle cx=\"205\" cy=\"130\" r=\"65\"/>\n<g class=\"vlabel\"><text x=\"165\" y=\"20\">（1）</text><text x=\"28\" y=\"145\">（2）</text><text x=\"302\" y=\"145\">（3）</text></g>\n<g class=\"vletters\"><text x=\"165\" y=\"55\">B・E</text><text x=\"82\" y=\"128\">G</text><text x=\"205\" y=\"128\">C</text><text x=\"165\" y=\"106\">A</text><text x=\"280\" y=\"38\">D・F</text></g></svg>\n<div class=\"rika05-key\">水溶液の候補：ア アルコール水溶液／イ アンモニア水／ウ 水酸化ナトリウム水溶液／エ 酢酸水溶液／オ ブドウ糖水溶液／カ ホウ酸水／キ 食塩水</div></div>\n<div class=\"rika05-exp-title\">実験結果（要点）</div>\n<div class=\"rika05-exp-grid\">\n<div><b>実験1｜BTB液</b><span>A・B・E：色変化なし</span></div>\n<div><b>実験2｜赤色リトマス紙</b><span>青色に変化：F・G</span></div>\n<div><b>実験3｜加熱・蒸発</b><span>固体が残る：B・D・E・F<br>白色3つ／黒っぽい1つ</span></div>\n<div><b>実験4｜電流</b><span>電流を通さない：A・B</span></div>\n<div><b>実験5｜溶ける量</b><span>A・C：水に無制限に溶ける</span></div>\n</div></div>"
             },
             {
               "id": "sci05-q47",
@@ -7181,7 +7181,7 @@
               "important": false,
               "sourceQuestionNumber": 47,
               "sourceDifficulty": "応用",
-              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/rika05_q44_experiments_venn.png\" alt=\"水溶液AからGのベン図、選択肢、実験1から5の説明\">"
+              "diagramHtml": "<div class=\"rika05-experiment-panel\">\n<div class=\"rika05-venn-wrap\"><div class=\"rika05-venn-title\">A〜Gの分類（図）</div>\n<svg class=\"rika05-venn\" viewBox=\"0 0 330 205\" role=\"img\" aria-label=\"3つの条件のベン図。Aは3つすべて、BとEは条件1、Gは条件2、Cは条件2と3、DとFはどの条件にも入らない\">\n<circle cx=\"165\" cy=\"73\" r=\"65\"/><circle cx=\"125\" cy=\"130\" r=\"65\"/><circle cx=\"205\" cy=\"130\" r=\"65\"/>\n<g class=\"vlabel\"><text x=\"165\" y=\"20\">（1）</text><text x=\"28\" y=\"145\">（2）</text><text x=\"302\" y=\"145\">（3）</text></g>\n<g class=\"vletters\"><text x=\"165\" y=\"55\">B・E</text><text x=\"82\" y=\"128\">G</text><text x=\"205\" y=\"128\">C</text><text x=\"165\" y=\"106\">A</text><text x=\"280\" y=\"38\">D・F</text></g></svg>\n<div class=\"rika05-key\">水溶液の候補：ア アルコール水溶液／イ アンモニア水／ウ 水酸化ナトリウム水溶液／エ 酢酸水溶液／オ ブドウ糖水溶液／カ ホウ酸水／キ 食塩水</div></div>\n<div class=\"rika05-exp-title\">実験結果（要点）</div>\n<div class=\"rika05-exp-grid\">\n<div><b>実験1｜BTB液</b><span>A・B・E：色変化なし</span></div>\n<div><b>実験2｜赤色リトマス紙</b><span>青色に変化：F・G</span></div>\n<div><b>実験3｜加熱・蒸発</b><span>固体が残る：B・D・E・F<br>白色3つ／黒っぽい1つ</span></div>\n<div><b>実験4｜電流</b><span>電流を通さない：A・B</span></div>\n<div><b>実験5｜溶ける量</b><span>A・C：水に無制限に溶ける</span></div>\n</div></div>"
             },
             {
               "id": "sci05-q48",
@@ -7222,7 +7222,7 @@
               "important": false,
               "sourceQuestionNumber": 48,
               "sourceDifficulty": "応用",
-              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/rika05_q44_experiments_venn.png\" alt=\"水溶液AからGのベン図、選択肢、実験1から5の説明\">"
+              "diagramHtml": "<div class=\"rika05-experiment-panel\">\n<div class=\"rika05-venn-wrap\"><div class=\"rika05-venn-title\">A〜Gの分類（図）</div>\n<svg class=\"rika05-venn\" viewBox=\"0 0 330 205\" role=\"img\" aria-label=\"3つの条件のベン図。Aは3つすべて、BとEは条件1、Gは条件2、Cは条件2と3、DとFはどの条件にも入らない\">\n<circle cx=\"165\" cy=\"73\" r=\"65\"/><circle cx=\"125\" cy=\"130\" r=\"65\"/><circle cx=\"205\" cy=\"130\" r=\"65\"/>\n<g class=\"vlabel\"><text x=\"165\" y=\"20\">（1）</text><text x=\"28\" y=\"145\">（2）</text><text x=\"302\" y=\"145\">（3）</text></g>\n<g class=\"vletters\"><text x=\"165\" y=\"55\">B・E</text><text x=\"82\" y=\"128\">G</text><text x=\"205\" y=\"128\">C</text><text x=\"165\" y=\"106\">A</text><text x=\"280\" y=\"38\">D・F</text></g></svg>\n<div class=\"rika05-key\">水溶液の候補：ア アルコール水溶液／イ アンモニア水／ウ 水酸化ナトリウム水溶液／エ 酢酸水溶液／オ ブドウ糖水溶液／カ ホウ酸水／キ 食塩水</div></div>\n<div class=\"rika05-exp-title\">実験結果（要点）</div>\n<div class=\"rika05-exp-grid\">\n<div><b>実験1｜BTB液</b><span>A・B・E：色変化なし</span></div>\n<div><b>実験2｜赤色リトマス紙</b><span>青色に変化：F・G</span></div>\n<div><b>実験3｜加熱・蒸発</b><span>固体が残る：B・D・E・F<br>白色3つ／黒っぽい1つ</span></div>\n<div><b>実験4｜電流</b><span>電流を通さない：A・B</span></div>\n<div><b>実験5｜溶ける量</b><span>A・C：水に無制限に溶ける</span></div>\n</div></div>"
             },
             {
               "id": "sci05-q49",
@@ -7263,7 +7263,7 @@
               "important": false,
               "sourceQuestionNumber": 49,
               "sourceDifficulty": "応用",
-              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/rika05_q44_experiments_venn.png\" alt=\"水溶液AからGのベン図、選択肢、実験1から5の説明\">"
+              "diagramHtml": "<div class=\"rika05-experiment-panel\">\n<div class=\"rika05-venn-wrap\"><div class=\"rika05-venn-title\">A〜Gの分類（図）</div>\n<svg class=\"rika05-venn\" viewBox=\"0 0 330 205\" role=\"img\" aria-label=\"3つの条件のベン図。Aは3つすべて、BとEは条件1、Gは条件2、Cは条件2と3、DとFはどの条件にも入らない\">\n<circle cx=\"165\" cy=\"73\" r=\"65\"/><circle cx=\"125\" cy=\"130\" r=\"65\"/><circle cx=\"205\" cy=\"130\" r=\"65\"/>\n<g class=\"vlabel\"><text x=\"165\" y=\"20\">（1）</text><text x=\"28\" y=\"145\">（2）</text><text x=\"302\" y=\"145\">（3）</text></g>\n<g class=\"vletters\"><text x=\"165\" y=\"55\">B・E</text><text x=\"82\" y=\"128\">G</text><text x=\"205\" y=\"128\">C</text><text x=\"165\" y=\"106\">A</text><text x=\"280\" y=\"38\">D・F</text></g></svg>\n<div class=\"rika05-key\">水溶液の候補：ア アルコール水溶液／イ アンモニア水／ウ 水酸化ナトリウム水溶液／エ 酢酸水溶液／オ ブドウ糖水溶液／カ ホウ酸水／キ 食塩水</div></div>\n<div class=\"rika05-exp-title\">実験結果（要点）</div>\n<div class=\"rika05-exp-grid\">\n<div><b>実験1｜BTB液</b><span>A・B・E：色変化なし</span></div>\n<div><b>実験2｜赤色リトマス紙</b><span>青色に変化：F・G</span></div>\n<div><b>実験3｜加熱・蒸発</b><span>固体が残る：B・D・E・F<br>白色3つ／黒っぽい1つ</span></div>\n<div><b>実験4｜電流</b><span>電流を通さない：A・B</span></div>\n<div><b>実験5｜溶ける量</b><span>A・C：水に無制限に溶ける</span></div>\n</div></div>"
             },
             {
               "id": "sci05-q50",
@@ -7304,7 +7304,7 @@
               "important": false,
               "sourceQuestionNumber": 50,
               "sourceDifficulty": "応用",
-              "diagramHtml": "<img class=\"source-diagram\" src=\"assets/rika05_q44_experiments_venn.png\" alt=\"水溶液AからGのベン図、選択肢、実験1から5の説明\">"
+              "diagramHtml": "<div class=\"rika05-experiment-panel\">\n<div class=\"rika05-venn-wrap\"><div class=\"rika05-venn-title\">A〜Gの分類（図）</div>\n<svg class=\"rika05-venn\" viewBox=\"0 0 330 205\" role=\"img\" aria-label=\"3つの条件のベン図。Aは3つすべて、BとEは条件1、Gは条件2、Cは条件2と3、DとFはどの条件にも入らない\">\n<circle cx=\"165\" cy=\"73\" r=\"65\"/><circle cx=\"125\" cy=\"130\" r=\"65\"/><circle cx=\"205\" cy=\"130\" r=\"65\"/>\n<g class=\"vlabel\"><text x=\"165\" y=\"20\">（1）</text><text x=\"28\" y=\"145\">（2）</text><text x=\"302\" y=\"145\">（3）</text></g>\n<g class=\"vletters\"><text x=\"165\" y=\"55\">B・E</text><text x=\"82\" y=\"128\">G</text><text x=\"205\" y=\"128\">C</text><text x=\"165\" y=\"106\">A</text><text x=\"280\" y=\"38\">D・F</text></g></svg>\n<div class=\"rika05-key\">水溶液の候補：ア アルコール水溶液／イ アンモニア水／ウ 水酸化ナトリウム水溶液／エ 酢酸水溶液／オ ブドウ糖水溶液／カ ホウ酸水／キ 食塩水</div></div>\n<div class=\"rika05-exp-title\">実験結果（要点）</div>\n<div class=\"rika05-exp-grid\">\n<div><b>実験1｜BTB液</b><span>A・B・E：色変化なし</span></div>\n<div><b>実験2｜赤色リトマス紙</b><span>青色に変化：F・G</span></div>\n<div><b>実験3｜加熱・蒸発</b><span>固体が残る：B・D・E・F<br>白色3つ／黒っぽい1つ</span></div>\n<div><b>実験4｜電流</b><span>電流を通さない：A・B</span></div>\n<div><b>実験5｜溶ける量</b><span>A・C：水に無制限に溶ける</span></div>\n</div></div>"
             },
             {
               "id": "sci05-q51",
