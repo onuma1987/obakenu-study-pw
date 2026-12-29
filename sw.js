@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v7-3-rika10-allquestions-diagrams';
+const CACHE='obakenu-study-pwa-v7-6-rika11-light-sound';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=7.5',
- './app.js?v=7.5',
- './content/catalog.json?v=obakenu-v7.5-rika09-choice-duplicate-audit',
+ './styles.css?v=7.6',
+ './app.js?v=7.6',
+ './content/catalog.json?v=obakenu-v7.6-rika11-light-sound',
   './assets/rika03_q30_q31_source_graph.webp',
  './assets/rika05_q14_food_web.png',
  './assets/rika05_q15_co2_graph.png',
