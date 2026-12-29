@@ -2,9 +2,9 @@ const CACHE='obakenu-study-pwa-v7-3-rika10-allquestions-diagrams';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=7.3',
- './app.js?v=7.3',
- './content/catalog.json?v=obakenu-v7.3-rika09-choice-duplicate-audit',
+ './styles.css?v=7.5',
+ './app.js?v=7.5',
+ './content/catalog.json?v=obakenu-v7.5-rika09-choice-duplicate-audit',
   './assets/rika03_q30_q31_source_graph.webp',
  './assets/rika05_q14_food_web.png',
  './assets/rika05_q15_co2_graph.png',
