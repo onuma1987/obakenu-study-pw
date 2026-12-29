@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v6-3-rika05-original-venn.2';
+const CACHE='obakenu-study-pwa-v6-4-rika05-experiment-text-small';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=2.8',
- './app.js?v=6.1',
- './content/catalog.json?v=obakenu-v6.3-rika05-original-venn',
+ './styles.css?v=6.4',
+ './app.js?v=6.4',
+ './content/catalog.json?v=obakenu-v6.4-rika05-experiment-text-small',
   './assets/rika03_q30_q31_source_graph.webp',
  './assets/rika05_q14_food_web.png',
  './assets/rika05_q15_co2_graph.png',
