@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v6-6-rika07-choice-quality-audit';
+const CACHE='obakenu-study-pwa-v7-1-rika08-figure-context-fixes';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=6.6',
- './app.js?v=6.6',
- './content/catalog.json?v=obakenu-v6.6-rika07-choice-quality-audit',
+ './styles.css?v=7.1',
+ './app.js?v=7.1',
+ './content/catalog.json?v=obakenu-v7.1-rika08-figure-context-fixes',
   './assets/rika03_q30_q31_source_graph.webp',
  './assets/rika05_q14_food_web.png',
  './assets/rika05_q15_co2_graph.png',
@@ -23,6 +23,9 @@ const UPDATED=[
  './assets/rika02_review_q6_fig3.webp',
  './assets/rika07_fire_extinguishing_ABC.webp',
  './assets/rika07_iron_oxidation_graph.webp',
+ './assets/rika08_q02_series_springs.png',
+ './assets/rika08_q05_q07_buoyancy.png',
+ './assets/rika08_q08_brick_pressure.png',
  './assets/bone-original.png',
  './assets/math01-ratio-q26-source-figure.jpg',
  './assets/math09-page-p99.jpg',
