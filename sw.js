@@ -1,10 +1,10 @@
-const CACHE='obakenu-study-pwa-v7-6-rika11-light-sound';
+const CACHE='obakenu-study-pwa-v7-7-rika12-volcano-earthquake';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=7.6',
- './app.js?v=7.6',
- './content/catalog.json?v=obakenu-v7.6-rika11-light-sound',
+ './styles.css?v=7.7',
+ './app.js?v=7.7',
+ './content/catalog.json?v=obakenu-v7.7-rika12-volcano-earthquake',
   './assets/rika03_q30_q31_source_graph.webp',
  './assets/rika05_q14_food_web.png',
  './assets/rika05_q15_co2_graph.png',

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "7.6",
+  "contentVersion": "7.7",
   "subjects": [
     {
       "id": "science",
@@ -19059,6 +19059,836 @@
               "sourceQuestionNumber": 20,
               "sourceDifficulty": "追加練習",
               "sourceLabel": "第11回 光と音｜問題20",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "science-12-volcano-earthquake",
+          "name": "第12回 火山と地震",
+          "lessonNumber": 12,
+          "sourceStatus": "adapted",
+          "source": "ユーザー提供HTML「理科_第12回_火山と地震_V2(2).html」",
+          "sourceNote": "元HTMLの全20問を確認し、短答・数値問題を内容に合う四択に再構成。選択肢の重複と正解位置を確認。問6は2つ選ぶ設問のため、組み合わせ選択肢に変更。",
+          "questions": [
+            {
+              "id": "rika12-q01",
+              "type": "choice",
+              "question": "地球の表面の地殻の下にあり，高温でねばりけのある液体のような性質をもつ部分を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "地殻"
+                },
+                {
+                  "id": "B",
+                  "text": "マントル"
+                },
+                {
+                  "id": "C",
+                  "text": "外核"
+                },
+                {
+                  "id": "D",
+                  "text": "内核"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "マントル",
+              "hints": [
+                "地殻のすぐ下にある層です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「マントル」です。",
+                "keyPoint": "テキスト p.110。マントルは岩石からできた固体ですが，高温のためねばりけのある液体のような性質をもちます。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第12回 火山と地震｜問題1",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q02",
+              "type": "choice",
+              "question": "地殻とマントルの上部をふくむ，厚さ約10〜200kmのかたい板状の岩石の層を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "大陸棚"
+                },
+                {
+                  "id": "B",
+                  "text": "プレート"
+                },
+                {
+                  "id": "C",
+                  "text": "海溝"
+                },
+                {
+                  "id": "D",
+                  "text": "断層"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "プレート",
+              "hints": [
+                "地球表面をおおう，十数枚に分かれた板です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「プレート」です。",
+                "keyPoint": "テキスト p.110。地殻とマントル上部をふくむかたい板状の岩石の層をプレートといいます。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第12回 火山と地震｜問題2",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q03",
+              "type": "choice",
+              "question": "現在も噴火などの活動を続けていたり，過去1万年以内に噴火したことがわかっていたりする火山を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "休火山"
+                },
+                {
+                  "id": "B",
+                  "text": "死火山"
+                },
+                {
+                  "id": "C",
+                  "text": "活火山"
+                },
+                {
+                  "id": "D",
+                  "text": "成層火山"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "活火山",
+              "hints": [
+                "「活動している火山」という意味の用語です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「活火山」です。",
+                "keyPoint": "テキスト p.110。現在活動を続けている，または過去1万年以内に噴火した火山を活火山といいます。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第12回 火山と地震｜問題3",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q04",
+              "type": "choice",
+              "question": "岩石が高温で少しずつとけ出してできた，どろどろした物質を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "火山灰"
+                },
+                {
+                  "id": "B",
+                  "text": "マグマ"
+                },
+                {
+                  "id": "C",
+                  "text": "溶岩"
+                },
+                {
+                  "id": "D",
+                  "text": "火山ガス"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "マグマ",
+              "hints": [
+                "地下深くで岩石がとけてできます。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「マグマ」です。",
+                "keyPoint": "テキスト p.111。地下の高温・高圧で岩石がとけたものをマグマといいます。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第12回 火山と地震｜問題4",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q05",
+              "type": "choice",
+              "question": "火山から噴出する火山ガスで，最も多い成分は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "二酸化炭素"
+                },
+                {
+                  "id": "B",
+                  "text": "窒素"
+                },
+                {
+                  "id": "C",
+                  "text": "酸素"
+                },
+                {
+                  "id": "D",
+                  "text": "水蒸気"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "answer": "水蒸気",
+              "hints": [
+                "火山ガスの大部分を占める気体です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「水蒸気」です。",
+                "keyPoint": "テキスト p.112。火山ガスの大部分は水蒸気です。二酸化炭素や二酸化硫黄などもふくまれます。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第12回 火山と地震｜問題5",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q06",
+              "type": "choice",
+              "question": "次のうち，円すい形の火山（成層火山）を2つ選び，記号で答えなさい。\nア 雲仙普賢岳　イ 昭和新山　ウ 富士山　エ 桜島",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ア・イ"
+                },
+                {
+                  "id": "B",
+                  "text": "ア・ウ"
+                },
+                {
+                  "id": "C",
+                  "text": "イ・エ"
+                },
+                {
+                  "id": "D",
+                  "text": "ウ・エ"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "answer": "ウ・エ",
+              "hints": [
+                "溶岩と火山さいせつ物が交互に積み重なってできた火山です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「ウ・エ」です。",
+                "keyPoint": "テキスト p.113。円すい形の火山（成層火山）の例は富士山・桜島です。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第12回 火山と地震｜問題6",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q07",
+              "type": "choice",
+              "question": "深成岩は，マグマがどのようにしてできた岩石ですか。\nア 地表や地表近くで急に冷やされてできた。\nイ 地下の深いところでゆっくりと冷えてできた。\nウ おし固められてできた。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "地表近くで急に冷えてできた"
+                },
+                {
+                  "id": "B",
+                  "text": "地下深くでゆっくり冷えてできた"
+                },
+                {
+                  "id": "C",
+                  "text": "火山灰などが積もってできた"
+                },
+                {
+                  "id": "D",
+                  "text": "水中で砂や泥が固まってできた"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "地下深くでゆっくり冷えてできた",
+              "hints": [
+                "火山岩と深成岩の冷え方の違いを確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「地下深くでゆっくり冷えてできた」です。",
+                "keyPoint": "テキスト p.114。深成岩は地下深くでマグマがゆっくり冷えてでき，結晶が大きく成長します。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第12回 火山と地震｜問題7",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q08",
+              "type": "choice",
+              "question": "次のうち，深成岩にあてはまるものを選びなさい。\nア ギョウカイ岩　イ カコウ岩　ウ ゲンブ岩　エ セッカイ岩",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ギョウカイ岩"
+                },
+                {
+                  "id": "B",
+                  "text": "カコウ岩"
+                },
+                {
+                  "id": "C",
+                  "text": "ゲンブ岩"
+                },
+                {
+                  "id": "D",
+                  "text": "セッカイ岩"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "カコウ岩",
+              "hints": [
+                "火成岩のうち，深成岩に分類される岩石です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「カコウ岩」です。",
+                "keyPoint": "テキスト p.114。カコウ岩は深成岩です。ギョウカイ岩は火山灰などが固まった堆積岩，ゲンブ岩は火山岩です。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第12回 火山と地震｜問題8",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q09",
+              "type": "choice",
+              "question": "震度は何段階で表されますか。また，最も小さい震度はいくつですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "7段階で，最も小さい震度は0"
+                },
+                {
+                  "id": "B",
+                  "text": "8段階で，最も小さい震度は1"
+                },
+                {
+                  "id": "C",
+                  "text": "10段階で，最も小さい震度は0"
+                },
+                {
+                  "id": "D",
+                  "text": "10段階で，最も小さい震度は1"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "10段階で，最も小さい震度は0",
+              "hints": [
+                "震度の階級は0から7までですが，5と6には強・弱があります。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「10段階で，最も小さい震度は0」です。",
+                "keyPoint": "テキスト p.115。震度は0，1，2，3，4，5弱，5強，6弱，6強，7の10段階です。最も小さいのは震度0です。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第12回 火山と地震｜問題9",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q10",
+              "type": "choice",
+              "question": "P波が伝わってからS波が伝わるまでの，小さなゆれが続く時間を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "主要動継続時間"
+                },
+                {
+                  "id": "B",
+                  "text": "初期微動継続時間"
+                },
+                {
+                  "id": "C",
+                  "text": "震源距離"
+                },
+                {
+                  "id": "D",
+                  "text": "地震発生時間"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "初期微動継続時間",
+              "hints": [
+                "P波による小さなゆれが続く時間です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「初期微動継続時間」です。",
+                "keyPoint": "テキスト p.115。P波が到着してからS波が到着するまでの時間を初期微動継続時間といいます。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第12回 火山と地震｜問題10",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q11",
+              "type": "choice",
+              "question": "地震そのものの大きさを表す単位・尺度は何ですか。記号も答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "震度（I）"
+                },
+                {
+                  "id": "B",
+                  "text": "マグニチュード（M）"
+                },
+                {
+                  "id": "C",
+                  "text": "震源（S）"
+                },
+                {
+                  "id": "D",
+                  "text": "地殻変動（C）"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "マグニチュード（M）",
+              "hints": [
+                "震度は場所ごとのゆれ，こちらは地震そのものの規模です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「マグニチュード（M）」です。",
+                "keyPoint": "テキスト p.116。地震そのものの大きさはマグニチュード（M）で表します。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第12回 火山と地震｜問題11",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q12",
+              "type": "choice",
+              "question": "地球の表面をおおう地殻の厚さは，平均でおよそ何kmですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "約5 km"
+                },
+                {
+                  "id": "B",
+                  "text": "約35 km"
+                },
+                {
+                  "id": "C",
+                  "text": "約100 km"
+                },
+                {
+                  "id": "D",
+                  "text": "約200 km"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "約35 km",
+              "hints": [
+                "テキストの地球断面図の数値を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「約35 km」です。",
+                "keyPoint": "テキスト p.110。地殻の厚さは平均約35kmです。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第12回 火山と地震｜問題12",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q13",
+              "type": "choice",
+              "question": "プレートが少しずつ動く原因となる，マントル内部の動きを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "海水の循環"
+                },
+                {
+                  "id": "B",
+                  "text": "マントルの対流"
+                },
+                {
+                  "id": "C",
+                  "text": "地殻の侵食"
+                },
+                {
+                  "id": "D",
+                  "text": "プレートの分裂"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "マントルの対流",
+              "hints": [
+                "温められた物質が上昇し，冷えた物質が下降する動きです。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「マントルの対流」です。",
+                "keyPoint": "テキスト p.110。マントルの対流によってプレートは少しずつ移動しています。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第12回 火山と地震｜問題13",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q14",
+              "type": "choice",
+              "question": "日本の火山は，海溝からおよそ何kmはなれたところに，海溝とほぼ平行に分布していますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "約10〜30 km"
+                },
+                {
+                  "id": "B",
+                  "text": "約50〜100 km"
+                },
+                {
+                  "id": "C",
+                  "text": "約100〜300 km"
+                },
+                {
+                  "id": "D",
+                  "text": "約500〜800 km"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "約100〜300 km",
+              "hints": [
+                "テキストにある日本列島と海溝・プレートの図を思い出しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「約100〜300 km」です。",
+                "keyPoint": "テキスト p.110。日本の火山は海溝から100〜300kmほどはなれて，ほぼ平行に分布しています。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第12回 火山と地震｜問題14",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q15",
+              "type": "choice",
+              "question": "マグマにふくまれる二酸化ケイ素が少ないほど，マグマのねばりけはどうなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "強くなる"
+                },
+                {
+                  "id": "B",
+                  "text": "弱くなる"
+                },
+                {
+                  "id": "C",
+                  "text": "変わらない"
+                },
+                {
+                  "id": "D",
+                  "text": "必ず固体になる"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "弱くなる",
+              "hints": [
+                "二酸化ケイ素の量とねばりけの関係です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「弱くなる」です。",
+                "keyPoint": "テキスト p.111。二酸化ケイ素が少ないほど，マグマのねばりけは弱くなります。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "standard",
+              "important": false,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第12回 火山と地震｜問題15",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q16",
+              "type": "choice",
+              "question": "マグマのねばりけが弱い火山では，どのような噴火になりやすく，どのような形の火山ができますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "激しく噴火し，急な円すい形になる"
+                },
+                {
+                  "id": "B",
+                  "text": "おだやかに噴火し，平たい形になる"
+                },
+                {
+                  "id": "C",
+                  "text": "噴火せず，ドーム状だけになる"
+                },
+                {
+                  "id": "D",
+                  "text": "水中だけで噴火し，平らになる"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "おだやかに噴火し，平たい形になる",
+              "hints": [
+                "ねばりけが弱い溶岩は流れやすく，広がります。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「おだやかに噴火し，平たい形になる」です。",
+                "keyPoint": "テキスト p.112〜113。ねばりけの弱いマグマはおだやかに溶岩を流し出し，平たい形の火山（たて状火山）をつくります。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "standard",
+              "important": false,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第12回 火山と地震｜問題16",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q17",
+              "type": "choice",
+              "question": "火山の噴出物を，溶岩・火山ガス以外にもう1つ答えなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "火山さいせつ物"
+                },
+                {
+                  "id": "B",
+                  "text": "地層"
+                },
+                {
+                  "id": "C",
+                  "text": "深成岩"
+                },
+                {
+                  "id": "D",
+                  "text": "プレート"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "火山さいせつ物",
+              "hints": [
+                "噴火で飛び散った固体の物質の総称です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「火山さいせつ物」です。",
+                "keyPoint": "テキスト p.112。火山噴出物は溶岩・火山ガス・火山さいせつ物に分けられます。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "standard",
+              "important": false,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第12回 火山と地震｜問題17",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q18",
+              "type": "choice",
+              "question": "火山岩と深成岩では，岩石をつくる結晶の大きさや組織にどのような違いがありますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "火山岩は等粒状組織，深成岩は斑状組織"
+                },
+                {
+                  "id": "B",
+                  "text": "火山岩も深成岩も同じ大きさの結晶"
+                },
+                {
+                  "id": "C",
+                  "text": "火山岩は斑状組織，深成岩は等粒状組織"
+                },
+                {
+                  "id": "D",
+                  "text": "火山岩は結晶がなく，深成岩はガラス質"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "火山岩は斑状組織，深成岩は等粒状組織",
+              "hints": [
+                "地表近くで急に冷えるか，地下深くでゆっくり冷えるかの違いです。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「火山岩は斑状組織，深成岩は等粒状組織」です。",
+                "keyPoint": "テキスト p.114。火山岩は細かい石基の中に大きな斑晶がある斑状組織，深成岩は結晶がほぼ同じ大きさの等粒状組織です。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "standard",
+              "important": false,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第12回 火山と地震｜問題18",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q19",
+              "type": "choice",
+              "question": "震源から40kmはなれた地点では初期微動継続時間が5秒、80kmでは10秒でした。この関係を使うと、震源から120kmはなれた地点では何秒になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "5秒"
+                },
+                {
+                  "id": "B",
+                  "text": "10秒"
+                },
+                {
+                  "id": "C",
+                  "text": "15秒"
+                },
+                {
+                  "id": "D",
+                  "text": "20秒"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "15秒",
+              "hints": [
+                "震源からの距離が2倍になると、初期微動継続時間も2倍になります。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「15秒」です。",
+                "keyPoint": "40kmで5秒、80kmで10秒なので、距離と初期微動継続時間は比例します。120kmは40kmの3倍なので、5×3＝15秒です。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第12回 火山と地震｜問題19",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika12-q20",
+              "type": "choice",
+              "question": "マグニチュードが1大きくなると，地震のエネルギーはおよそ何倍になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "約3倍"
+                },
+                {
+                  "id": "B",
+                  "text": "約10倍"
+                },
+                {
+                  "id": "C",
+                  "text": "約32倍"
+                },
+                {
+                  "id": "D",
+                  "text": "約100倍"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "約32倍",
+              "hints": [
+                "マグニチュードとエネルギーの関係を確認しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「約32倍」です。",
+                "keyPoint": "テキスト p.116。マグニチュードが1大きくなると，地震のエネルギーは約32倍になります。",
+                "wrongReason": "問題文の条件と、各選択肢の用語・内容を照らし合わせましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第12回 火山と地震｜問題20",
               "selectionInstruction": "最も適切なものを1つ選んでください。"
             }
           ]
