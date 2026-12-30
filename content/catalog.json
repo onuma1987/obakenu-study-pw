@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "7.10",
+  "contentVersion": "7.11",
   "subjects": [
     {
       "id": "science",
@@ -21568,6 +21568,856 @@
               "sourceQuestionNumber": 20,
               "sourceDifficulty": "発展",
               "sourceLabel": "第14回 電流と抵抗｜問題20",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "science-15-comprehensive",
+          "name": "第15回 総合",
+          "lessonNumber": 15,
+          "sourceStatus": "adapted",
+          "source": "ユーザー提供HTML「理科_第15回_総合_V3.html」",
+          "sourceNote": "全20問を4択の単一選択式に統一。全問について問題文・正答・選択肢・解説を確認。基本14問・応用4問・発展2問。",
+          "questions": [
+            {
+              "id": "rika15-q01",
+              "type": "choice",
+              "question": "光の進み方について、正しい性質の組み合わせを選びなさい。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "直進・反射・屈折"
+                },
+                {
+                  "id": "B",
+                  "text": "直進・吸収・蒸発"
+                },
+                {
+                  "id": "C",
+                  "text": "反射・屈折・燃焼"
+                },
+                {
+                  "id": "D",
+                  "text": "直進・発光・凝結"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "直進・反射・屈折",
+              "hints": [
+                "光が進むようすや、物体との境界での進み方を思い出しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "光には、直進・反射・屈折する性質があります。",
+                "keyPoint": "光には、直進・反射・屈折する性質があります。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "第15回 総合｜問題1",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q02",
+              "type": "choice",
+              "question": "凸レンズで物体の像をつくります。物体が焦点より遠くにあるとき、できる実像はどのような向きですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "正立"
+                },
+                {
+                  "id": "B",
+                  "text": "倒立"
+                },
+                {
+                  "id": "C",
+                  "text": "上下左右が反転しない"
+                },
+                {
+                  "id": "D",
+                  "text": "像は必ずできない"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "倒立",
+              "hints": [
+                "凸レンズでできる実像と虚像の向きの違いを考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "物体が焦点より遠くにあるとき、凸レンズがつくる実像は倒立像です。",
+                "keyPoint": "物体が焦点より遠くにあるとき、凸レンズがつくる実像は倒立像です。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "第15回 総合｜問題2",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q03",
+              "type": "choice",
+              "question": "音は物体の何によって起こりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "発光"
+                },
+                {
+                  "id": "B",
+                  "text": "振動"
+                },
+                {
+                  "id": "C",
+                  "text": "温度上昇"
+                },
+                {
+                  "id": "D",
+                  "text": "物体の移動"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "振動",
+              "hints": [
+                "音が出ている物体そのものの動きに注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "音は物体の振動によって起こります。",
+                "keyPoint": "音は物体の振動によって起こります。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "第15回 総合｜問題3",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q04",
+              "type": "choice",
+              "question": "音が伝わる速さが最も遅いものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "固体"
+                },
+                {
+                  "id": "B",
+                  "text": "液体"
+                },
+                {
+                  "id": "C",
+                  "text": "気体"
+                },
+                {
+                  "id": "D",
+                  "text": "真空"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "気体",
+              "hints": [
+                "音は物質を通して伝わります。物質の状態による違いを比べましょう。"
+              ],
+              "explanation": {
+                "correctReason": "音が伝わる速さは、一般に固体、液体、気体の順に遅くなります。真空中では音は伝わりません。",
+                "keyPoint": "音が伝わる速さは、一般に固体、液体、気体の順に遅くなります。真空中では音は伝わりません。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "第15回 総合｜問題4",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q05",
+              "type": "choice",
+              "question": "地下にあるマグマが地表に出てくることを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "風化"
+                },
+                {
+                  "id": "B",
+                  "text": "侵食"
+                },
+                {
+                  "id": "C",
+                  "text": "噴火"
+                },
+                {
+                  "id": "D",
+                  "text": "堆積"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "噴火",
+              "hints": [
+                "火山活動によって、地下の物質が地表へ出る現象です。"
+              ],
+              "explanation": {
+                "correctReason": "マグマが地表に出てくることを噴火といいます。",
+                "keyPoint": "マグマが地表に出てくることを噴火といいます。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "第15回 総合｜問題5",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q06",
+              "type": "choice",
+              "question": "マグマが冷えて固まってできる岩石を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "堆積岩"
+                },
+                {
+                  "id": "B",
+                  "text": "火成岩"
+                },
+                {
+                  "id": "C",
+                  "text": "変成岩"
+                },
+                {
+                  "id": "D",
+                  "text": "化石岩"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "火成岩",
+              "hints": [
+                "岩石のでき方による分類を思い出しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "マグマが冷えて固まってできる岩石を火成岩といいます。",
+                "keyPoint": "マグマが冷えて固まってできる岩石を火成岩といいます。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "第15回 総合｜問題6",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q07",
+              "type": "choice",
+              "question": "地下で大きな力がはたらくことによって起きる現象は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "地震"
+                },
+                {
+                  "id": "B",
+                  "text": "潮汐"
+                },
+                {
+                  "id": "C",
+                  "text": "台風"
+                },
+                {
+                  "id": "D",
+                  "text": "風化"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "地震",
+              "hints": [
+                "地面がゆれ動く現象の原因に注目しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "地下で大きな力がはたらくと地震が起きます。",
+                "keyPoint": "地下で大きな力がはたらくと地震が起きます。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "第15回 総合｜問題7",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q08",
+              "type": "choice",
+              "question": "水中に卵を産む魚類と両生類の受精は、一般にどちらですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "体内受精"
+                },
+                {
+                  "id": "B",
+                  "text": "体外受精"
+                },
+                {
+                  "id": "C",
+                  "text": "無性生殖"
+                },
+                {
+                  "id": "D",
+                  "text": "受精しない"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "体外受精",
+              "hints": [
+                "卵と精子が出会う場所を考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "水中に卵を産む魚類や両生類は、一般に体外受精をします。",
+                "keyPoint": "水中に卵を産む魚類や両生類は、一般に体外受精をします。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "第15回 総合｜問題8",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q09",
+              "type": "choice",
+              "question": "ヒトの受精卵は、どこで受精したあと子宮へ移動しますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "卵巣"
+                },
+                {
+                  "id": "B",
+                  "text": "子宮"
+                },
+                {
+                  "id": "C",
+                  "text": "卵管"
+                },
+                {
+                  "id": "D",
+                  "text": "胎盤"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
+              "answer": "卵管",
+              "hints": [
+                "卵巣から子宮へつながる器官の名前を思い出しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "ヒトの受精卵は卵管で受精し、子宮へ移動します。",
+                "keyPoint": "ヒトの受精卵は卵管で受精し、子宮へ移動します。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "第15回 総合｜問題9",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q10",
+              "type": "choice",
+              "question": "同じ豆電球を直列つなぎにする個数を増やすと、回路全体の抵抗はどうなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "大きくなる"
+                },
+                {
+                  "id": "B",
+                  "text": "小さくなる"
+                },
+                {
+                  "id": "C",
+                  "text": "変わらない"
+                },
+                {
+                  "id": "D",
+                  "text": "0になる"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "大きくなる",
+              "hints": [
+                "直列つなぎでは、各部分の抵抗がどのように合わさるか考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "豆電球を直列につなぐ個数が増えると、回路全体の抵抗は大きくなります。",
+                "keyPoint": "豆電球を直列につなぐ個数が増えると、回路全体の抵抗は大きくなります。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "第15回 総合｜問題10",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q11",
+              "type": "choice",
+              "question": "同じ豆電球を並列つなぎにする個数を増やすと、回路全体の抵抗はどうなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "大きくなる"
+                },
+                {
+                  "id": "B",
+                  "text": "小さくなる"
+                },
+                {
+                  "id": "C",
+                  "text": "変わらない"
+                },
+                {
+                  "id": "D",
+                  "text": "無限に大きくなる"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "小さくなる",
+              "hints": [
+                "並列につなぐ枝が増えると、電流の通り道はどうなるでしょう。"
+              ],
+              "explanation": {
+                "correctReason": "豆電球を並列につなぐ個数が増えると、回路全体の抵抗は小さくなります。",
+                "keyPoint": "豆電球を並列につなぐ個数が増えると、回路全体の抵抗は小さくなります。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "第15回 総合｜問題11",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q12",
+              "type": "choice",
+              "question": "電熱線の材質と断面積が同じとき、電気抵抗は電熱線の長さとどのような関係がありますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "長さに比例する"
+                },
+                {
+                  "id": "B",
+                  "text": "長さに反比例する"
+                },
+                {
+                  "id": "C",
+                  "text": "長さの2乗に比例する"
+                },
+                {
+                  "id": "D",
+                  "text": "長さに関係しない"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "長さに比例する",
+              "hints": [
+                "同じ太さの電熱線を長くした場合を考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "電熱線の電気抵抗は、長さに比例します。",
+                "keyPoint": "電熱線の電気抵抗は、長さに比例します。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "第15回 総合｜問題12",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q13",
+              "type": "choice",
+              "question": "電熱線の材質と長さが同じとき、電気抵抗は断面積とどのような関係がありますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "断面積に比例する"
+                },
+                {
+                  "id": "B",
+                  "text": "断面積に反比例する"
+                },
+                {
+                  "id": "C",
+                  "text": "断面積の2乗に比例する"
+                },
+                {
+                  "id": "D",
+                  "text": "断面積に関係しない"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "断面積に反比例する",
+              "hints": [
+                "太さが変わると、電流の通りやすさがどう変化するか考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "電熱線の電気抵抗は、断面積に反比例します。",
+                "keyPoint": "電熱線の電気抵抗は、断面積に反比例します。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "第15回 総合｜問題13",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q14",
+              "type": "choice",
+              "question": "ヒトの胎児を包み、胎児が浮かんでいる液体を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "血しょう"
+                },
+                {
+                  "id": "B",
+                  "text": "羊水"
+                },
+                {
+                  "id": "C",
+                  "text": "リンパ液"
+                },
+                {
+                  "id": "D",
+                  "text": "胆汁"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "羊水",
+              "hints": [
+                "胎児を子宮の中で保護する液体の名称です。"
+              ],
+              "explanation": {
+                "correctReason": "胎児を包んでいる液体は羊水です。",
+                "keyPoint": "胎児を包んでいる液体は羊水です。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "basic",
+              "important": false,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "基本",
+              "sourceLabel": "第15回 総合｜問題14",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q15",
+              "type": "choice",
+              "question": "同じ材質・同じ長さの弦を同じ強さではじいたとき、細い弦と太い弦では、どちらが高い音になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "細い弦"
+                },
+                {
+                  "id": "B",
+                  "text": "太い弦"
+                },
+                {
+                  "id": "C",
+                  "text": "どちらも同じ高さ"
+                },
+                {
+                  "id": "D",
+                  "text": "材質が同じなら長さに関係なく同じ高さ"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "細い弦",
+              "hints": [
+                "弦の太さによる振動の違いを比べましょう。"
+              ],
+              "explanation": {
+                "correctReason": "同じ材質・同じ長さなら、細い弦の方が高い音になります。",
+                "keyPoint": "同じ材質・同じ長さなら、細い弦の方が高い音になります。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "application",
+              "important": false,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "応用",
+              "sourceLabel": "第15回 総合｜問題15",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q16",
+              "type": "choice",
+              "question": "実験2では、太さと材質が同じで、長さの異なる弦C～Eを同じ強さではじきました。Cは15cm、Dは20cm、Eは30cmです。音の高さを高い順に並べたものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "C → D → E"
+                },
+                {
+                  "id": "B",
+                  "text": "E → D → C"
+                },
+                {
+                  "id": "C",
+                  "text": "D → C → E"
+                },
+                {
+                  "id": "D",
+                  "text": "C → E → D"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "C → D → E",
+              "hints": [
+                "材質と太さが同じとき、弦の長さと音の高さの関係を使いましょう。"
+              ],
+              "explanation": {
+                "correctReason": "Cは15cm、Dは20cm、Eは30cmです。同じ材質・太さなら短い弦ほど高い音になるため、C → D → Eの順です。",
+                "keyPoint": "Cは15cm、Dは20cm、Eは30cmです。同じ材質・太さなら短い弦ほど高い音になるため、C → D → Eの順です。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "application",
+              "important": true,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "応用",
+              "sourceLabel": "第15回 総合｜問題16",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q17",
+              "type": "choice",
+              "question": "P波の速さは毎秒8km、S波の速さは毎秒4kmです。同じ距離を進むとき、伝わる時間の比（P波：S波）はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "1：2"
+                },
+                {
+                  "id": "B",
+                  "text": "2：1"
+                },
+                {
+                  "id": "C",
+                  "text": "1：4"
+                },
+                {
+                  "id": "D",
+                  "text": "4：1"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "1：2",
+              "hints": [
+                "同じ距離を進む時間は、速さが大きいほど短くなります。"
+              ],
+              "explanation": {
+                "correctReason": "同じ距離では時間は速さに反比例します。P波はS波の2倍の速さなので、時間の比は1：2です。",
+                "keyPoint": "同じ距離では時間は速さに反比例します。P波はS波の2倍の速さなので、時間の比は1：2です。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "application",
+              "important": true,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "応用",
+              "sourceLabel": "第15回 総合｜問題17",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q18",
+              "type": "choice",
+              "question": "乾電池1個に豆電球3個をつなぎ、3個を直列につなぎます。豆電球1個だけをつないだ場合と比べて、豆電球の明るさはどうなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "明るくなる"
+                },
+                {
+                  "id": "B",
+                  "text": "暗くなる"
+                },
+                {
+                  "id": "C",
+                  "text": "変わらない"
+                },
+                {
+                  "id": "D",
+                  "text": "必ず点灯しなくなる"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
+              "answer": "暗くなる",
+              "hints": [
+                "直列につなぐ個数が増えたときの回路全体の抵抗と電流を考えましょう。"
+              ],
+              "explanation": {
+                "correctReason": "直列つなぎでは抵抗が大きくなり、流れる電流が小さくなるため、豆電球は暗くなります。",
+                "keyPoint": "直列つなぎでは抵抗が大きくなり、流れる電流が小さくなるため、豆電球は暗くなります。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "application",
+              "important": false,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "応用",
+              "sourceLabel": "第15回 総合｜問題18",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q19",
+              "type": "choice",
+              "question": "実験1では弦の材質や太さを、実験2では弦の長さを比べました。音の高低を決める条件として、これらの実験で調べられていないものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "弦の材質"
+                },
+                {
+                  "id": "B",
+                  "text": "弦の太さ"
+                },
+                {
+                  "id": "C",
+                  "text": "弦の長さ"
+                },
+                {
+                  "id": "D",
+                  "text": "弦を張る強さ"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "acceptedAnswers": [],
+              "answer": "弦を張る強さ",
+              "hints": [
+                "実験で変えた条件と、変えずにそろえた条件を整理しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "実験1では材質と太さ、実験2では長さを調べています。弦を張る強さは変えて比べていないため、結果から決定できません。",
+                "keyPoint": "実験1では材質と太さ、実験2では長さを調べています。弦を張る強さは変えて比べていないため、結果から決定できません。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": true,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "発展",
+              "sourceLabel": "第15回 総合｜問題19",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika15-q20",
+              "type": "choice",
+              "question": "同じ豆電球を3個使い、直列部分と並列部分が組み合わさった複雑な回路を考えます。回路を分けて考えるときの基本となる2種類のつなぎ方はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "直列つなぎと並列つなぎ"
+                },
+                {
+                  "id": "B",
+                  "text": "直列つなぎと交差つなぎ"
+                },
+                {
+                  "id": "C",
+                  "text": "並列つなぎと分岐なしつなぎ"
+                },
+                {
+                  "id": "D",
+                  "text": "直列つなぎと単独つなぎ"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "直列つなぎと並列つなぎ",
+              "hints": [
+                "回路の基本となる2つの接続方法を思い出しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "複雑な回路は、直列つなぎと並列つなぎのまとまりに分けて考えます。",
+                "keyPoint": "複雑な回路は、直列つなぎと並列つなぎのまとまりに分けて考えます。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
+              },
+              "difficulty": "advanced",
+              "important": true,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "発展",
+              "sourceLabel": "第15回 総合｜問題20",
               "selectionInstruction": "最も適切なものを1つ選んでください。"
             }
           ]
