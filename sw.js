@@ -2,9 +2,9 @@ const CACHE='obakenu-study-pwa-v7-9-rika14-electricity-resistance';
 const PREFIX='obakenu-study-pwa-';
 const UPDATED=[
  './','./index.html',
- './styles.css?v=7.9',
- './app.js?v=7.9',
- './content/catalog.json?v=obakenu-v7.9-rika14-electricity-resistance',
+ './styles.css?v=7.10',
+ './app.js?v=7.10',
+ './content/catalog.json?v=obakenu-v7.10-rika14-electricity-resistance',
   './assets/rika03_q30_q31_source_graph.webp',
  './assets/rika05_q14_food_web.png',
  './assets/rika05_q15_co2_graph.png',

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "7.9",
+  "contentVersion": "7.10",
   "subjects": [
     {
       "id": "science",
@@ -20728,7 +20728,7 @@
           "lessonNumber": 14,
           "sourceStatus": "adapted",
           "source": "ユーザー提供HTML「理科_第14回_電流と抵抗_V5(1).html」",
-          "sourceNote": "元HTMLの全20問を収録。短答・数値問題は記述式、選択問題は元資料の選択肢を維持。難易度は基本14問・応用4問・発展2問。",
+          "sourceNote": "全20問を4択の単一選択式に統一。各問の選択肢は4つ、正解は1つ。難易度は基本14問・応用4問・発展2問。",
           "questions": [
             {
               "id": "rika14-q01",
@@ -20746,6 +20746,10 @@
                 {
                   "id": "C",
                   "text": "半分になる"
+                },
+                {
+                  "id": "D",
+                  "text": "4倍になる"
                 }
               ],
               "correctChoiceIds": [
@@ -20757,9 +20761,9 @@
                 "乾電池を直列につなぐと、電圧が足し合わされます。"
               ],
               "explanation": {
-                "correctReason": "乾電池を2個直列につなぐと電圧は2倍になり、回路に流れる電流も2倍になります。",
+                "correctReason": "乾電池を2個直列につなぐと電圧は2倍になり、同じ抵抗なら回路に流れる電流も2倍になります。",
                 "keyPoint": "テキスト p.130。乾電池を直列につなぐと、電圧が足し合わされます。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "basic",
               "important": false,
@@ -20784,6 +20788,10 @@
                 {
                   "id": "C",
                   "text": "暗くなる"
+                },
+                {
+                  "id": "D",
+                  "text": "消えてしまう"
                 }
               ],
               "correctChoiceIds": [
@@ -20797,7 +20805,7 @@
               "explanation": {
                 "correctReason": "乾電池を並列につないでも電圧は変わらないため、豆電球の明るさは同じです。乾電池は長持ちします。",
                 "keyPoint": "テキスト p.130。並列つなぎでは、豆電球にかかる電圧は変わりません。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "basic",
               "important": false,
@@ -20808,13 +20816,30 @@
             },
             {
               "id": "rika14-q03",
-              "type": "text",
+              "type": "choice",
               "question": "豆電球を直列につなぐ個数を増やすと、回路全体の抵抗はどうなりますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "大きくなる"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "大きくなる"
+                },
+                {
+                  "id": "B",
+                  "text": "小さくなる"
+                },
+                {
+                  "id": "C",
+                  "text": "変わらない"
+                },
+                {
+                  "id": "D",
+                  "text": "0になる"
+                }
               ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
               "answer": "大きくなる",
               "hints": [
                 "直列つなぎでは、それぞれの抵抗を足し合わせます。"
@@ -20822,23 +20847,41 @@
               "explanation": {
                 "correctReason": "豆電球を直列につなぐと回路全体の抵抗は大きくなります。",
                 "keyPoint": "テキスト p.130〜131。直列つなぎでは、それぞれの抵抗を足し合わせます。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 3,
               "sourceDifficulty": "基本",
-              "sourceLabel": "第14回 電流と抵抗｜問題3"
+              "sourceLabel": "第14回 電流と抵抗｜問題3",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika14-q04",
-              "type": "text",
-              "question": "豆電球を直列につなぐ個数を増やすと、回路に流れる電流はどうなりますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "小さくなる"
+              "type": "choice",
+              "question": "同じ乾電池につないだ豆電球を直列につなぐ個数を増やすと、回路に流れる電流はどうなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "大きくなる"
+                },
+                {
+                  "id": "B",
+                  "text": "小さくなる"
+                },
+                {
+                  "id": "C",
+                  "text": "変わらない"
+                },
+                {
+                  "id": "D",
+                  "text": "流れなくなる"
+                }
               ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
               "answer": "小さくなる",
               "hints": [
                 "電圧が同じなら、抵抗が大きいほど電流は小さくなります。"
@@ -20846,23 +20889,41 @@
               "explanation": {
                 "correctReason": "直列につなぐ豆電球が増えると抵抗が大きくなり、回路に流れる電流は小さくなります。",
                 "keyPoint": "テキスト p.130〜131。電圧が同じなら、抵抗が大きいほど電流は小さくなります。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 4,
               "sourceDifficulty": "基本",
-              "sourceLabel": "第14回 電流と抵抗｜問題4"
+              "sourceLabel": "第14回 電流と抵抗｜問題4",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika14-q05",
-              "type": "text",
+              "type": "choice",
               "question": "豆電球を並列につないだとき、それぞれの豆電球の明るさは、1個だけをつないだときと比べてどうなりますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "変わらない"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "明るくなる"
+                },
+                {
+                  "id": "B",
+                  "text": "暗くなる"
+                },
+                {
+                  "id": "C",
+                  "text": "変わらない"
+                },
+                {
+                  "id": "D",
+                  "text": "必ず消える"
+                }
               ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
               "answer": "変わらない",
               "hints": [
                 "並列つなぎでは、それぞれの豆電球に同じ電圧がかかります。"
@@ -20870,23 +20931,41 @@
               "explanation": {
                 "correctReason": "並列つなぎでは各豆電球にかかる電圧が同じなので、1個だけのときと明るさは変わりません。",
                 "keyPoint": "テキスト p.131。並列つなぎでは、それぞれの豆電球に同じ電圧がかかります。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 5,
               "sourceDifficulty": "基本",
-              "sourceLabel": "第14回 電流と抵抗｜問題5"
+              "sourceLabel": "第14回 電流と抵抗｜問題5",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika14-q06",
-              "type": "text",
-              "question": "豆電球を並列につなぐ個数を増やすと、乾電池から回路全体に流れる電流はどうなりますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "大きくなる"
+              "type": "choice",
+              "question": "同じ乾電池に豆電球を並列につなぐ個数を増やすと、乾電池から回路全体に流れる電流はどうなりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "大きくなる"
+                },
+                {
+                  "id": "B",
+                  "text": "小さくなる"
+                },
+                {
+                  "id": "C",
+                  "text": "変わらない"
+                },
+                {
+                  "id": "D",
+                  "text": "0になる"
+                }
               ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
               "answer": "大きくなる",
               "hints": [
                 "並列では枝分かれした電流を最後に足し合わせます。"
@@ -20894,18 +20973,19 @@
               "explanation": {
                 "correctReason": "並列につなぐ豆電球が増えると、回路全体に流れる電流は大きくなります。",
                 "keyPoint": "テキスト p.131。並列では枝分かれした電流を最後に足し合わせます。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 6,
               "sourceDifficulty": "基本",
-              "sourceLabel": "第14回 電流と抵抗｜問題6"
+              "sourceLabel": "第14回 電流と抵抗｜問題6",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika14-q07",
               "type": "choice",
-              "question": "電流の大きさと抵抗の大きさは、どのような関係ですか。",
+              "question": "電圧を一定にしたとき、電流の大きさと抵抗の大きさは、どのような関係ですか。",
               "choices": [
                 {
                   "id": "A",
@@ -20918,6 +20998,10 @@
                 {
                   "id": "C",
                   "text": "関係しない"
+                },
+                {
+                  "id": "D",
+                  "text": "常に等しくなる"
                 }
               ],
               "correctChoiceIds": [
@@ -20929,9 +21013,9 @@
                 "電圧が一定のときの関係を考えます。"
               ],
               "explanation": {
-                "correctReason": "テキストでは、電流の大きさと抵抗の大きさは反比例の関係と説明されています。",
+                "correctReason": "電圧が一定なら、電流の大きさと抵抗の大きさは反比例の関係です。",
                 "keyPoint": "テキスト p.132。電圧が一定のときの関係を考えます。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "basic",
               "important": false,
@@ -20942,63 +21026,114 @@
             },
             {
               "id": "rika14-q08",
-              "type": "text",
-              "question": "電圧は、抵抗と電流を使ってどのように表せますか。式で答えなさい。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "電圧＝抵抗×電流"
+              "type": "choice",
+              "question": "オームの法則で、電圧は抵抗と電流を使ってどのように表せますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "電圧＝抵抗＋電流"
+                },
+                {
+                  "id": "B",
+                  "text": "電圧＝抵抗×電流"
+                },
+                {
+                  "id": "C",
+                  "text": "電圧＝抵抗÷電流"
+                },
+                {
+                  "id": "D",
+                  "text": "電圧＝電流÷抵抗"
+                }
               ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
               "answer": "電圧＝抵抗×電流",
               "hints": [
-                "オームの法則の式です。"
+                "オームの法則の式を思い出しましょう。"
               ],
               "explanation": {
                 "correctReason": "オームの法則は「電圧＝抵抗×電流」です。",
-                "keyPoint": "テキスト p.132。オームの法則の式です。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "keyPoint": "テキスト p.132。オームの法則の式を思い出しましょう。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 8,
               "sourceDifficulty": "基本",
-              "sourceLabel": "第14回 電流と抵抗｜問題8"
+              "sourceLabel": "第14回 電流と抵抗｜問題8",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika14-q09",
-              "type": "text",
-              "question": "複雑な回路を考えるとき、豆電球のまとまりを何と何のつなぎ方に分けて考えるとよいですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "直列つなぎ・並列つなぎ",
-                "直列つなぎと並列つなぎ",
-                "直列と並列"
+              "type": "choice",
+              "question": "複雑な回路を考えるとき、豆電球のまとまりを基本的に何と何のつなぎ方に分けて考えるとよいですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "直列つなぎと並列つなぎ"
+                },
+                {
+                  "id": "B",
+                  "text": "直列つなぎと交差つなぎ"
+                },
+                {
+                  "id": "C",
+                  "text": "並列つなぎと交差つなぎ"
+                },
+                {
+                  "id": "D",
+                  "text": "直列つなぎと単独つなぎ"
+                }
               ],
-              "answer": "直列つなぎ・並列つなぎ／直列つなぎと並列つなぎ／直列と並列",
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "直列つなぎと並列つなぎ",
               "hints": [
-                "2種類の基本的なつなぎ方を、自分で書いて答えましょう。"
+                "2種類の基本的なつなぎ方を思い出しましょう。"
               ],
               "explanation": {
                 "correctReason": "回路全体を直列つなぎまたは並列つなぎのブロックに分けて考えます。",
-                "keyPoint": "テキスト p.133。2種類の基本的なつなぎ方を、自分で書いて答えましょう。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "keyPoint": "テキスト p.133。2種類の基本的なつなぎ方を思い出しましょう。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 9,
               "sourceDifficulty": "基本",
-              "sourceLabel": "第14回 電流と抵抗｜問題9"
+              "sourceLabel": "第14回 電流と抵抗｜問題9",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika14-q10",
-              "type": "text",
-              "question": "電流が流れる区間をスイッチで導線につなぎ、電流が抵抗のある部分を通らずに流れる状態を何といいますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "ショート（短絡）"
+              "type": "choice",
+              "question": "電流が抵抗のある部分を通らず、抵抗の小さい導線を通って流れる状態を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "断線"
+                },
+                {
+                  "id": "B",
+                  "text": "ショート（短絡）"
+                },
+                {
+                  "id": "C",
+                  "text": "絶縁"
+                },
+                {
+                  "id": "D",
+                  "text": "誘導"
+                }
               ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
               "answer": "ショート（短絡）",
               "hints": [
                 "抵抗のない導線で直接つながる状態です。"
@@ -21006,23 +21141,41 @@
               "explanation": {
                 "correctReason": "抵抗のない導線でつながり、電流がそちらに流れることをショート（短絡）といいます。",
                 "keyPoint": "テキスト p.134。抵抗のない導線で直接つながる状態です。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 10,
               "sourceDifficulty": "基本",
-              "sourceLabel": "第14回 電流と抵抗｜問題10"
+              "sourceLabel": "第14回 電流と抵抗｜問題10",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika14-q11",
-              "type": "text",
+              "type": "choice",
               "question": "電熱線によく使われる、ニッケルやクロムなどを混ぜた合金を何といいますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "ニクロム"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "銅"
+                },
+                {
+                  "id": "B",
+                  "text": "アルミニウム"
+                },
+                {
+                  "id": "C",
+                  "text": "ニクロム"
+                },
+                {
+                  "id": "D",
+                  "text": "鉄"
+                }
               ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
               "answer": "ニクロム",
               "hints": [
                 "フィラメントに使われるタングステンとは別の材料です。"
@@ -21030,23 +21183,41 @@
               "explanation": {
                 "correctReason": "電熱線には、ニッケルやクロムなどを混ぜた合金であるニクロムが使われます。",
                 "keyPoint": "テキスト p.135。フィラメントに使われるタングステンとは別の材料です。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 11,
               "sourceDifficulty": "基本",
-              "sourceLabel": "第14回 電流と抵抗｜問題11"
+              "sourceLabel": "第14回 電流と抵抗｜問題11",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika14-q12",
-              "type": "text",
-              "question": "電熱線の長さを2倍にすると、電気抵抗は何倍になりますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "2倍"
+              "type": "choice",
+              "question": "同じ材質・同じ太さの電熱線で、長さを2倍にすると、電気抵抗は何倍になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "1/2倍"
+                },
+                {
+                  "id": "B",
+                  "text": "2倍"
+                },
+                {
+                  "id": "C",
+                  "text": "3倍"
+                },
+                {
+                  "id": "D",
+                  "text": "4倍"
+                }
               ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
               "answer": "2倍",
               "hints": [
                 "電熱線の抵抗は長さに比例します。"
@@ -21054,23 +21225,41 @@
               "explanation": {
                 "correctReason": "電熱線の抵抗は長さに比例するため、長さが2倍なら抵抗も2倍です。",
                 "keyPoint": "テキスト p.135。電熱線の抵抗は長さに比例します。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 12,
               "sourceDifficulty": "基本",
-              "sourceLabel": "第14回 電流と抵抗｜問題12"
+              "sourceLabel": "第14回 電流と抵抗｜問題12",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika14-q13",
-              "type": "text",
-              "question": "電熱線の断面積を2倍にすると、電気抵抗は何倍になりますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "1/2倍"
+              "type": "choice",
+              "question": "同じ材質・同じ長さの電熱線で、断面積を2倍にすると、電気抵抗は何倍になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "2倍"
+                },
+                {
+                  "id": "B",
+                  "text": "4倍"
+                },
+                {
+                  "id": "C",
+                  "text": "1/2倍"
+                },
+                {
+                  "id": "D",
+                  "text": "変わらない"
+                }
               ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
               "answer": "1/2倍",
               "hints": [
                 "断面積と抵抗は反比例します。"
@@ -21078,23 +21267,41 @@
               "explanation": {
                 "correctReason": "断面積が2倍になると抵抗は1/2になります。",
                 "keyPoint": "テキスト p.135〜136。断面積と抵抗は反比例します。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 13,
               "sourceDifficulty": "基本",
-              "sourceLabel": "第14回 電流と抵抗｜問題13"
+              "sourceLabel": "第14回 電流と抵抗｜問題13",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika14-q14",
-              "type": "text",
+              "type": "choice",
               "question": "電圧を一定にしたとき、電熱線に流れる電流の大きさは電熱線の抵抗とどのような関係になりますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "反比例する"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "比例する"
+                },
+                {
+                  "id": "B",
+                  "text": "反比例する"
+                },
+                {
+                  "id": "C",
+                  "text": "抵抗の2乗に比例する"
+                },
+                {
+                  "id": "D",
+                  "text": "抵抗に関係しない"
+                }
               ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
               "answer": "反比例する",
               "hints": [
                 "オームの法則を使います。"
@@ -21102,23 +21309,41 @@
               "explanation": {
                 "correctReason": "電圧が一定なら、抵抗が大きいほど電流は小さくなるため反比例します。",
                 "keyPoint": "テキスト p.136。オームの法則を使います。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "basic",
               "important": false,
               "sourceQuestionNumber": 14,
               "sourceDifficulty": "基本",
-              "sourceLabel": "第14回 電流と抵抗｜問題14"
+              "sourceLabel": "第14回 電流と抵抗｜問題14",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika14-q15",
-              "type": "text",
+              "type": "choice",
               "question": "同じ電圧をかけた電熱線AとBがあります。Aの抵抗がBの2倍なら、Aに流れる電流はBの何倍ですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "1/2倍"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "2倍"
+                },
+                {
+                  "id": "B",
+                  "text": "1/2倍"
+                },
+                {
+                  "id": "C",
+                  "text": "1/4倍"
+                },
+                {
+                  "id": "D",
+                  "text": "同じ"
+                }
               ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
               "answer": "1/2倍",
               "hints": [
                 "抵抗と電流は反比例します。"
@@ -21126,23 +21351,41 @@
               "explanation": {
                 "correctReason": "電流は抵抗に反比例するので、抵抗が2倍のAに流れる電流はBの1/2です。",
                 "keyPoint": "テキスト p.136。抵抗と電流は反比例します。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "applied",
               "important": true,
               "sourceQuestionNumber": 15,
               "sourceDifficulty": "応用",
-              "sourceLabel": "第14回 電流と抵抗｜問題15"
+              "sourceLabel": "第14回 電流と抵抗｜問題15",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika14-q16",
-              "type": "text",
+              "type": "choice",
               "question": "同じ材質の電熱線で、長さが同じまま断面積を3倍にしました。抵抗は何倍になりますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "1/3倍"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "3倍"
+                },
+                {
+                  "id": "B",
+                  "text": "1/3倍"
+                },
+                {
+                  "id": "C",
+                  "text": "1/9倍"
+                },
+                {
+                  "id": "D",
+                  "text": "変わらない"
+                }
               ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
               "answer": "1/3倍",
               "hints": [
                 "抵抗は断面積に反比例します。"
@@ -21150,18 +21393,19 @@
               "explanation": {
                 "correctReason": "断面積を3倍にすると抵抗は1/3になります。",
                 "keyPoint": "テキスト p.136。抵抗は断面積に反比例します。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "applied",
               "important": true,
               "sourceQuestionNumber": 16,
               "sourceDifficulty": "応用",
-              "sourceLabel": "第14回 電流と抵抗｜問題16"
+              "sourceLabel": "第14回 電流と抵抗｜問題16",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika14-q17",
               "type": "choice",
-              "question": "電熱線A・B・Cの長さと断面積は次の通りです。A：20cm・0.2mm²、B：40cm・0.2mm²、C：20cm・0.4mm²。抵抗が最も大きいのはどれですか。",
+              "question": "同じ材質の電熱線A・B・Cの長さと断面積は次の通りです。A：20cm・0.2mm²、B：40cm・0.2mm²、C：20cm・0.4mm²。抵抗が最も大きいのはどれですか。",
               "choices": [
                 {
                   "id": "A",
@@ -21174,6 +21418,10 @@
                 {
                   "id": "C",
                   "text": "C"
+                },
+                {
+                  "id": "D",
+                  "text": "AとC"
                 }
               ],
               "correctChoiceIds": [
@@ -21187,7 +21435,7 @@
               "explanation": {
                 "correctReason": "AとBは断面積が同じでBの長さが2倍。CはAと同じ長さで断面積が2倍なので、Bが最大です。",
                 "keyPoint": "テキスト p.136。抵抗は長さに比例し、断面積に反比例します。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "applied",
               "important": true,
@@ -21198,61 +21446,114 @@
             },
             {
               "id": "rika14-q18",
-              "type": "text",
-              "question": "電熱線に流れる電流が同じなら、発熱量は電流を流した時間とどのような関係になりますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "比例する"
+              "type": "choice",
+              "question": "同じ電熱線に同じ大きさの電流を流すとき、発熱量は電流を流した時間とどのような関係になりますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "時間に比例する"
+                },
+                {
+                  "id": "B",
+                  "text": "時間に反比例する"
+                },
+                {
+                  "id": "C",
+                  "text": "時間の2乗に比例する"
+                },
+                {
+                  "id": "D",
+                  "text": "時間に関係しない"
+                }
               ],
-              "answer": "比例する",
+              "correctChoiceIds": [
+                "A"
+              ],
+              "acceptedAnswers": [],
+              "answer": "時間に比例する",
               "hints": [
                 "時間が2倍、3倍になるときの発熱量を考えます。"
               ],
               "explanation": {
-                "correctReason": "同じ電流を流す場合、発熱量は時間に比例します。",
+                "correctReason": "同じ電熱線に同じ大きさの電流を流す場合、発熱量は時間に比例します。",
                 "keyPoint": "テキスト p.136。時間が2倍、3倍になるときの発熱量を考えます。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "applied",
               "important": true,
               "sourceQuestionNumber": 18,
               "sourceDifficulty": "応用",
-              "sourceLabel": "第14回 電流と抵抗｜問題18"
+              "sourceLabel": "第14回 電流と抵抗｜問題18",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika14-q19",
-              "type": "text",
+              "type": "choice",
               "question": "同じ電熱線で水を温めます。水の量を2倍にし、同じ温度上昇をさせるには、加熱時間は何倍にする必要がありますか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "2倍"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "1/2倍"
+                },
+                {
+                  "id": "B",
+                  "text": "2倍"
+                },
+                {
+                  "id": "C",
+                  "text": "3倍"
+                },
+                {
+                  "id": "D",
+                  "text": "4倍"
+                }
               ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "acceptedAnswers": [],
               "answer": "2倍",
               "hints": [
-                "水の量と上昇温度の関係は反比例です。"
+                "同じ温度上昇に必要な熱量と水の量の関係を考えます。"
               ],
               "explanation": {
                 "correctReason": "同じ電熱線・同じ条件では、同じ温度上昇に必要な熱量は水の量に比例するため、時間も2倍です。",
-                "keyPoint": "テキスト p.136〜137。水の量と上昇温度の関係は反比例です。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "keyPoint": "テキスト p.136〜137。同じ温度上昇に必要な熱量と水の量の関係を考えます。",
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "advanced",
               "important": true,
               "sourceQuestionNumber": 19,
               "sourceDifficulty": "発展",
-              "sourceLabel": "第14回 電流と抵抗｜問題19"
+              "sourceLabel": "第14回 電流と抵抗｜問題19",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             },
             {
               "id": "rika14-q20",
-              "type": "text",
+              "type": "choice",
               "question": "豆電球を並列につないだ回路で、枝分かれした各枝に流れる電流が1Aと2Aでした。乾電池から回路全体に流れる電流は何Aですか。",
-              "choices": [],
-              "correctChoiceIds": [],
-              "acceptedAnswers": [
-                "3A"
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "1A"
+                },
+                {
+                  "id": "B",
+                  "text": "2A"
+                },
+                {
+                  "id": "C",
+                  "text": "3A"
+                },
+                {
+                  "id": "D",
+                  "text": "4A"
+                }
               ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "acceptedAnswers": [],
               "answer": "3A",
               "hints": [
                 "並列回路では、枝分かれした電流を足し合わせます。"
@@ -21260,13 +21561,14 @@
               "explanation": {
                 "correctReason": "並列回路の全体の電流は各枝の電流の和です。1A＋2A＝3Aです。",
                 "keyPoint": "テキスト p.131〜133。並列回路では、枝分かれした電流を足し合わせます。",
-                "wrongReason": "問題文の条件と、答えの内容・単位を照らし合わせましょう。"
+                "wrongReason": "選択肢の内容を、問題文の条件と照らし合わせて確認しましょう。"
               },
               "difficulty": "advanced",
               "important": true,
               "sourceQuestionNumber": 20,
               "sourceDifficulty": "発展",
-              "sourceLabel": "第14回 電流と抵抗｜問題20"
+              "sourceLabel": "第14回 電流と抵抗｜問題20",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
             }
           ]
         }
