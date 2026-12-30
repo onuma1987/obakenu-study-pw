@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "7.7",
+  "contentVersion": "7.8",
   "subjects": [
     {
       "id": "science",
@@ -19889,6 +19889,835 @@
               "sourceQuestionNumber": 20,
               "sourceDifficulty": "追加練習",
               "sourceLabel": "第12回 火山と地震｜問題20",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            }
+          ]
+        },
+        {
+          "id": "science-13-birth-of-life",
+          "name": "第13回 生命の誕生",
+          "lessonNumber": 13,
+          "sourceStatus": "adapted",
+          "source": "ユーザー提供HTML「理科_第13回_生命の誕生_V3.html」",
+          "questions": [
+            {
+              "id": "rika13-q01",
+              "type": "choice",
+              "question": "メダカのめすに見られる特徴を2つ組み合わせたものはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "イ・オ（背びれと尾びれ）"
+                },
+                {
+                  "id": "B",
+                  "text": "ア・イ（胸びれと背びれ）"
+                },
+                {
+                  "id": "C",
+                  "text": "ア・オ（胸びれと尾びれ）"
+                },
+                {
+                  "id": "D",
+                  "text": "ウ・エ（腹びれとしりびれ）"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "answer": "ウ・エ（腹びれがふくらみ，しりびれの後ろが短い）",
+              "hints": [
+                "メダカのめすは腹びれがふくらみ，しりびれの後ろが短い特徴があります。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「ウ・エ（腹びれがふくらみ，しりびれの後ろが短い）」です。",
+                "keyPoint": "p.120。めすの特徴は腹びれとしりびれの形に表れます。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 1,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第13回 生命の誕生｜問題1",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q02",
+              "type": "choice",
+              "question": "メダカやカエルのように，水中で精子と卵が出会って受精する方法を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "体外受精"
+                },
+                {
+                  "id": "B",
+                  "text": "着床"
+                },
+                {
+                  "id": "C",
+                  "text": "体内受精"
+                },
+                {
+                  "id": "D",
+                  "text": "胎生"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "体外受精",
+              "hints": [
+                "体の外，水中で受精します。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「体外受精」です。",
+                "keyPoint": "p.121。魚類や両生類の多くに見られる受精方法です。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 2,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第13回 生命の誕生｜問題2",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q03",
+              "type": "choice",
+              "question": "めすの体内で子が育ち，親と似たすがたで産まれるふえ方を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "体外受精"
+                },
+                {
+                  "id": "B",
+                  "text": "分裂生殖"
+                },
+                {
+                  "id": "C",
+                  "text": "胎生"
+                },
+                {
+                  "id": "D",
+                  "text": "卵生"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "胎生",
+              "hints": [
+                "哺乳類の多くに見られるふえ方です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「胎生」です。",
+                "keyPoint": "p.121。子が母親の体内で育ってから産まれる方法を胎生といいます。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 3,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第13回 生命の誕生｜問題3",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q04",
+              "type": "choice",
+              "question": "ふつう子育てをする動物の組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "魚類と両生類"
+                },
+                {
+                  "id": "B",
+                  "text": "両生類とハチュウ類"
+                },
+                {
+                  "id": "C",
+                  "text": "ハチュウ類と魚類"
+                },
+                {
+                  "id": "D",
+                  "text": "鳥類とホニュウ類"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "answer": "鳥類とホニュウ類",
+              "hints": [
+                "鳥類と哺乳類は，親が子を保護することが一般的です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「鳥類とホニュウ類」です。",
+                "keyPoint": "p.122。子育てをする動物の分類を確認します。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 4,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第13回 生命の誕生｜問題4",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q05",
+              "type": "choice",
+              "question": "ヒトの受精が行われる場所はどこですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "ぼうこう"
+                },
+                {
+                  "id": "B",
+                  "text": "子宮"
+                },
+                {
+                  "id": "C",
+                  "text": "卵巣"
+                },
+                {
+                  "id": "D",
+                  "text": "卵管"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "answer": "卵管",
+              "hints": [
+                "卵子と精子が出会う場所です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「卵管」です。",
+                "keyPoint": "p.125。受精は卵管で起こり，受精卵は子宮へ移動します。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 5,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第13回 生命の誕生｜問題5",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q06",
+              "type": "choice",
+              "question": "たいばんを通して，たい児が母親から受け取るものの組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "尿と二酸化炭素"
+                },
+                {
+                  "id": "B",
+                  "text": "精子と卵子"
+                },
+                {
+                  "id": "C",
+                  "text": "二酸化炭素と不要物"
+                },
+                {
+                  "id": "D",
+                  "text": "酸素と養分"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "answer": "酸素と養分",
+              "hints": [
+                "たい児の成長に必要な物質です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「酸素と養分」です。",
+                "keyPoint": "p.126〜127。母親から酸素や養分を受け取り，二酸化炭素や不要物を母親側へ渡します。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 6,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第13回 生命の誕生｜問題6",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q07",
+              "type": "choice",
+              "question": "ヒトは受精してからおよそ何週で誕生しますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "約20週"
+                },
+                {
+                  "id": "B",
+                  "text": "約30週"
+                },
+                {
+                  "id": "C",
+                  "text": "約38週"
+                },
+                {
+                  "id": "D",
+                  "text": "約10週"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "約38週",
+              "hints": [
+                "日数にすると約266日です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「約38週」です。",
+                "keyPoint": "p.127。受精から誕生までは約38週です。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 7,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第13回 生命の誕生｜問題7",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q08",
+              "type": "choice",
+              "question": "産まれたばかりのヒトの平均身長と平均体重の組み合わせはどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "約30cm・約1000g"
+                },
+                {
+                  "id": "B",
+                  "text": "約40cm・約2000g"
+                },
+                {
+                  "id": "C",
+                  "text": "約50cm・約3000g"
+                },
+                {
+                  "id": "D",
+                  "text": "約60cm・約4000g"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "約50cm・約3000g",
+              "hints": [
+                "身長，体重の順に確認します。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「約50cm・約3000g」です。",
+                "keyPoint": "p.127。誕生時の平均身長は約50cm，平均体重は約3000gです。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 8,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第13回 生命の誕生｜問題8",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q09",
+              "type": "choice",
+              "question": "産まれたばかりの子がうぶ声をあげるとともに始まる呼吸を何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "気管呼吸"
+                },
+                {
+                  "id": "B",
+                  "text": "えら呼吸"
+                },
+                {
+                  "id": "C",
+                  "text": "皮膚呼吸"
+                },
+                {
+                  "id": "D",
+                  "text": "肺呼吸"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "answer": "肺呼吸",
+              "hints": [
+                "肺を使った呼吸が始まります。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「肺呼吸」です。",
+                "keyPoint": "p.127。誕生後，肺に空気を取り入れる肺呼吸が始まります。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 9,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第13回 生命の誕生｜問題9",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q10",
+              "type": "choice",
+              "question": "メダカの産卵・受精行動が主に見られる時間帯はいつですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "真夜中"
+                },
+                {
+                  "id": "B",
+                  "text": "早朝"
+                },
+                {
+                  "id": "C",
+                  "text": "正午ごろ"
+                },
+                {
+                  "id": "D",
+                  "text": "夕方"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "早朝",
+              "hints": [
+                "明るくなり始めるころです。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「早朝」です。",
+                "keyPoint": "p.123。メダカは早朝に産卵することが多いです。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 10,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第13回 生命の誕生｜問題10",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q11",
+              "type": "choice",
+              "question": "水温が約25℃のとき，メダカの卵はおよそ何日でふ化しますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "約10日"
+                },
+                {
+                  "id": "B",
+                  "text": "約20日"
+                },
+                {
+                  "id": "C",
+                  "text": "約25日"
+                },
+                {
+                  "id": "D",
+                  "text": "約5日"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "約10日",
+              "hints": [
+                "積算温度の目安は約250です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「約10日」です。",
+                "keyPoint": "p.123。250÷25＝10日です。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 11,
+              "sourceDifficulty": "要点チェック",
+              "sourceLabel": "第13回 生命の誕生｜問題11",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q12",
+              "type": "choice",
+              "question": "鳥類やホニュウ類のように，めすの体内で精子と卵が受精する方法は何ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "体外受精"
+                },
+                {
+                  "id": "B",
+                  "text": "体内受精"
+                },
+                {
+                  "id": "C",
+                  "text": "胎生"
+                },
+                {
+                  "id": "D",
+                  "text": "着床"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "体内受精",
+              "hints": [
+                "体外受精と区別しましょう。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「体内受精」です。",
+                "keyPoint": "p.121〜122。体内で受精する方法を体内受精といいます。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 12,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第13回 生命の誕生｜問題12",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q13",
+              "type": "choice",
+              "question": "メダカの卵の直径はおよそ何mmですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "約10mm"
+                },
+                {
+                  "id": "B",
+                  "text": "約0.2mm"
+                },
+                {
+                  "id": "C",
+                  "text": "約1.2mm"
+                },
+                {
+                  "id": "D",
+                  "text": "約5mm"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "約1.2mm",
+              "hints": [
+                "卵の直径の数値です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「約1.2mm」です。",
+                "keyPoint": "p.123。メダカの卵は直径約1.2mmです。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 13,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第13回 生命の誕生｜問題13",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q14",
+              "type": "choice",
+              "question": "受精卵が細胞分裂をくり返し，子宮の壁に取りこまれることを何といいますか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "着床"
+                },
+                {
+                  "id": "B",
+                  "text": "出産"
+                },
+                {
+                  "id": "C",
+                  "text": "排卵"
+                },
+                {
+                  "id": "D",
+                  "text": "受精"
+                }
+              ],
+              "correctChoiceIds": [
+                "A"
+              ],
+              "answer": "着床",
+              "hints": [
+                "受精卵が子宮の壁に付着します。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「着床」です。",
+                "keyPoint": "p.125。受精卵が子宮の壁に取りこまれることを着床といいます。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "basic",
+              "important": true,
+              "sourceQuestionNumber": 14,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第13回 生命の誕生｜問題14",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q15",
+              "type": "choice",
+              "question": "メダカの卵がふ化するまでの積算温度の目安は約いくつですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "約100度日"
+                },
+                {
+                  "id": "B",
+                  "text": "約250度日"
+                },
+                {
+                  "id": "C",
+                  "text": "約1000度日"
+                },
+                {
+                  "id": "D",
+                  "text": "約25度日"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "約250度日",
+              "hints": [
+                "水温（℃）と日数をかけた値です。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「約250度日」です。",
+                "keyPoint": "p.123。水温とふ化までの日数の積は約250を目安とします。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "intermediate",
+              "important": false,
+              "sourceQuestionNumber": 15,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第13回 生命の誕生｜問題15",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q16",
+              "type": "choice",
+              "question": "メダカの卵がふ化した直後，子メダカがすぐにえさをとらなくてもよいのは，体に何が残っているからですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "たいばん"
+                },
+                {
+                  "id": "B",
+                  "text": "へそのお"
+                },
+                {
+                  "id": "C",
+                  "text": "卵黄"
+                },
+                {
+                  "id": "D",
+                  "text": "羊水"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "卵黄",
+              "hints": [
+                "ふ化直後の腹に残っています。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「卵黄」です。",
+                "keyPoint": "p.123。子メダカは腹に残った卵黄から栄養を得ます。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "intermediate",
+              "important": false,
+              "sourceQuestionNumber": 16,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第13回 生命の誕生｜問題16",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q17",
+              "type": "choice",
+              "question": "卵や幼虫の間に多くが死ぬ動物で，産卵数が多い傾向があるのはなぜですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "受精をしないため"
+                },
+                {
+                  "id": "B",
+                  "text": "親が必ず全ての卵を育てるため"
+                },
+                {
+                  "id": "C",
+                  "text": "生き残る数が少ないため，多く産んで次の世代を残す"
+                },
+                {
+                  "id": "D",
+                  "text": "卵が大きくなるため"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "生き残る数が少ないため，多く産んで次の世代を残す",
+              "hints": [
+                "生き残る割合と産卵数の関係を考えます。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「生き残る数が少ないため，多く産んで次の世代を残す」です。",
+                "keyPoint": "p.124。生存率が低い動物は，次の世代を残すために多くの卵を産む傾向があります。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "intermediate",
+              "important": false,
+              "sourceQuestionNumber": 17,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第13回 生命の誕生｜問題17",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q18",
+              "type": "choice",
+              "question": "子育てをする動物で，産卵数（産子数）が少なくなる傾向と関係する特徴はどれですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "卵が必ず水中にある"
+                },
+                {
+                  "id": "B",
+                  "text": "受精が起こらない"
+                },
+                {
+                  "id": "C",
+                  "text": "子の初期の死亡率が高い"
+                },
+                {
+                  "id": "D",
+                  "text": "子の初期の死亡率が低く，生存率が高い"
+                }
+              ],
+              "correctChoiceIds": [
+                "D"
+              ],
+              "answer": "子の初期の死亡率が低く，生存率が高い",
+              "hints": [
+                "親が子を保護することが関係します。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「子の初期の死亡率が低く，生存率が高い」です。",
+                "keyPoint": "p.124。子育てによって子の生存率が高まり，少ない産子数でも次世代を残しやすくなります。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "intermediate",
+              "important": false,
+              "sourceQuestionNumber": 18,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第13回 生命の誕生｜問題18",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q19",
+              "type": "choice",
+              "question": "水温が20℃で一定のとき，積算温度を約250として，メダカの卵がふ化するまでの日数はおよそ何日ですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "約10日"
+                },
+                {
+                  "id": "B",
+                  "text": "約12.5日"
+                },
+                {
+                  "id": "C",
+                  "text": "約20日"
+                },
+                {
+                  "id": "D",
+                  "text": "約5日"
+                }
+              ],
+              "correctChoiceIds": [
+                "B"
+              ],
+              "answer": "約12.5日",
+              "hints": [
+                "積算温度を水温で割ります。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「約12.5日」です。",
+                "keyPoint": "p.123。250÷20＝12.5日です。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 19,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第13回 生命の誕生｜問題19",
+              "selectionInstruction": "最も適切なものを1つ選んでください。"
+            },
+            {
+              "id": "rika13-q20",
+              "type": "choice",
+              "question": "母親とたい児の血液が混ざらないのに，たい児が酸素や養分を受け取れるのはなぜですか。",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "母親の血液がそのままたい児の血管に流れこむから"
+                },
+                {
+                  "id": "B",
+                  "text": "たい児が肺で酸素を取り入れるから"
+                },
+                {
+                  "id": "C",
+                  "text": "たいばんの膜を通して酸素や養分が移動するから"
+                },
+                {
+                  "id": "D",
+                  "text": "へそのおが空気を取りこむから"
+                }
+              ],
+              "correctChoiceIds": [
+                "C"
+              ],
+              "answer": "たいばんの膜を通して酸素や養分が移動するから",
+              "hints": [
+                "血液そのものが混ざるわけではありません。"
+              ],
+              "explanation": {
+                "correctReason": "正解は「たいばんの膜を通して酸素や養分が移動するから」です。",
+                "keyPoint": "p.126〜127。たいばんを介して酸素や養分などが受け渡されます。",
+                "wrongReason": "問題文で問われている内容と，各選択肢の説明を照らし合わせましょう。"
+              },
+              "difficulty": "advanced",
+              "important": false,
+              "sourceQuestionNumber": 20,
+              "sourceDifficulty": "追加練習",
+              "sourceLabel": "第13回 生命の誕生｜問題20",
               "selectionInstruction": "最も適切なものを1つ選んでください。"
             }
           ]
